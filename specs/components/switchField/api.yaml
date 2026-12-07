@@ -1,0 +1,81 @@
+title: Switch Field
+anatomy:
+  root:
+    type: container
+  checkboxAndLabel:
+    type: container
+    $extensions:
+      com.figma:
+        name: Checkbox and Label
+  label:
+    type: text
+    role: label
+    $extensions:
+      com.figma:
+        name: Label
+  switch:
+    type: container
+    role: switch
+    $extensions:
+      com.figma:
+        name: Switch
+  knob:
+    type: vector
+    role: indicator
+    $extensions:
+      com.figma:
+        name: Knob
+  description:
+    type: text
+    role: description
+    $extensions:
+      com.figma:
+        name: Description
+props:
+  state:
+    type: string
+    default: Default
+    enum:
+      - Disabled
+      - Default
+      - Hover
+      - Focus
+    nullable: false
+    $extensions:
+      com.figma:
+        name: State
+  valueType:
+    type: string
+    default: Checked
+    enum:
+      - Unchecked
+      - Checked
+    nullable: false
+    $extensions:
+      com.figma:
+        name: Value Type
+  description:
+    type: string
+    examples:
+      - Description
+    nullable: true
+    $extensions:
+      com.figma:
+        visibilityProp: Has Description
+        name: Description
+  label:
+    type: string
+    examples:
+      - Label
+    nullable: true
+    $extensions:
+      com.figma:
+        visibilityProp: Has Label
+        name: Label
+metadata:
+  source:
+    pageId: 128:10423
+    nodeId: 9762:1902
+    nodeType: COMPONENT_SET
+  lastUpdated: 2026-12-07T14:55:08.000Z
+  concern: api

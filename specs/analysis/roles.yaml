@@ -1,0 +1,230 @@
+summary:
+  components: 20
+  componentsAnnotated: 8
+  elements: 102
+  elementsAnnotated: 40
+  conceptsInUse:
+    description: 7
+    label: 7
+    value: 7
+    errormessage: 6
+    indicator: 3
+    button: 2
+    decoration: 2
+    textbox: 2
+    checkbox: 1
+    group: 1
+    searchbox: 1
+    switch: 1
+  conceptsUnused:
+    - alert
+    - decrement
+    - disclosure
+    - image
+    - increment
+    - link
+    - panel
+    - password
+    - placeholder
+    - progressbar
+    - radio
+    - slider
+    - spinbutton
+    - status
+    - textarea
+    - togglebutton
+  conceptsInertInUse:
+    group: specified
+    searchbox: specified
+  findings: 0
+byComponent:
+  button:
+    annotated: 0
+    unannotated: 3
+    bare:
+      root: container
+      container: glyph
+      button: text
+  buttonGroup:
+    annotated: 0
+    unannotated: 2
+    bare:
+      root: container
+      button: instance
+  checkboxField:
+    annotated: 6
+    unannotated: 5
+    roles:
+      checkbox: checkbox
+      check: indicator
+      label: label
+      description: description
+      error: errormessage
+      minus: indicator
+    bare:
+      root: container
+      checkboxAndLabel: container
+      descriptionRow: container
+      space: container
+      errorRow: container
+  dateInputField:
+    annotated: 7
+    unannotated: 2
+    roles:
+      root: group
+      label: label
+      description: description
+      dD: value
+      mM: value
+      yYYY: value
+      error: errormessage
+    bare:
+      inputs: container
+      input: container
+  datePickerField:
+    annotated: 6
+    unannotated: 2
+    roles:
+      label: label
+      description: description
+      textbox: textbox
+      value: value
+      calendar: button
+      error: errormessage
+    bare:
+      root: container
+      input: container
+  dialog:
+    annotated: 0
+    unannotated: 2
+    bare:
+      root: container
+      dialogBody: instance
+  dialogBody:
+    annotated: 0
+    unannotated: 4
+    bare:
+      root: container
+      slot: slot
+      iconButton: instance
+      layer: slot
+  formContact:
+    annotated: 0
+    unannotated: 4
+    bare:
+      root: container
+      inputField: instance
+      textareaField: instance
+      buttonGroup: instance
+  heroForm:
+    annotated: 0
+    unannotated: 3
+    bare:
+      root: container
+      textContentTitle: instance
+      formContact: instance
+  iconButton:
+    annotated: 0
+    unannotated: 2
+    bare:
+      root: container
+      container: glyph
+  inputField:
+    annotated: 5
+    unannotated: 1
+    roles:
+      label: label
+      input: textbox
+      value: value
+      description: description
+      error: errormessage
+    bare:
+      root: container
+  pageProductResults:
+    annotated: 0
+    unannotated: 10
+    bare:
+      root: container
+      filterMenu: container
+      slot: slot
+      sectionProductGrid: container
+      filterBar: container
+      searchFilter: container
+      iconButton: instance
+      search: instance
+      tagToggleGroup: instance
+      cardGrid: slot
+  radioField:
+    annotated: 3
+    unannotated: 7
+    roles:
+      label: label
+      description: description
+      error: errormessage
+    bare:
+      root: container
+      checkboxAndLabel: container
+      radio: container
+      selected: ellipse
+      descriptionRow: container
+      space: container
+      errorRow: container
+  search:
+    annotated: 4
+    unannotated: 1
+    roles:
+      input: searchbox
+      value: value
+      search: decoration
+      clear: button
+    bare:
+      root: container
+  switchField:
+    annotated: 4
+    unannotated: 2
+    roles:
+      label: label
+      switch: switch
+      knob: indicator
+      description: description
+    bare:
+      root: container
+      checkboxAndLabel: container
+  tag:
+    annotated: 0
+    unannotated: 3
+    bare:
+      root: container
+      tag: text
+      x: glyph
+  tagToggle:
+    annotated: 0
+    unannotated: 3
+    bare:
+      root: container
+      check: glyph
+      title: text
+  tagToggleGroup:
+    annotated: 0
+    unannotated: 1
+    bare:
+      root: container
+  textContentTitle:
+    annotated: 0
+    unannotated: 3
+    bare:
+      root: container
+      title: text
+      subtitle: text
+  textareaField:
+    annotated: 5
+    unannotated: 2
+    roles:
+      label: label
+      description: description
+      value: value
+      drag: decoration
+      hint: errormessage
+    bare:
+      root: container
+      textarea: container

@@ -1,0 +1,47 @@
+summary:
+  specsWithDocument: 0
+  specsWithout: 27
+  rules: 0
+  proposed: 0
+  ratified: 0
+  unverifiable: 0
+byLevel: []
+prohibitionsWithoutRemedy: []
+remedyForm:
+  alternatives: 0
+  instead: 0
+  both: 0
+  none: 0
+byConcern: []
+bySpec: []
+coverage:
+  withDocument: []
+  without:
+    - button
+    - buttonGroup
+    - checkboxField
+    - dateInputField
+    - datePickerField
+    - dialog
+    - dialogBody
+    - dialogCookiesDesktop
+    - dialogCookiesMobileDark
+    - dialogCookiesMobileLight
+    - dialogUpgradeDesktopDark
+    - dialogUpgradeDesktopLight
+    - dialogUpgradeMobileDark
+    - dialogUpgradeMobileOverride
+    - formContact
+    - heroForm
+    - iconButton
+    - inputField
+    - pageProductResults
+    - radioField
+    - search
+    - switchField
+    - tag
+    - tagToggle
+    - tagToggleGroup
+    - textContentTitle
+    - textareaField
+awaitingRatification: []

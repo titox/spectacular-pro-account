@@ -1,0 +1,31 @@
+summary:
+  groups:
+    total: 8
+    selected: 0
+    unselected: 8
+  themes:
+    total: 12
+    selected: 0
+    unselected: 12
+groups:
+  - Color
+  - Color Primitives
+  - Responsive
+  - Size
+  - Spectacular
+  - Spectacular Layout
+  - Typography
+  - Typography Primitives
+themes:
+  - "Color Primitives: Value"
+  - "Color: SDS Dark"
+  - "Color: SDS Light"
+  - "Responsive: Desktop"
+  - "Responsive: Mobile"
+  - "Responsive: Tablet"
+  - "Size: Default"
+  - "Spectacular Layout: Default"
+  - "Spectacular: Dark"
+  - "Spectacular: Light"
+  - "Typography Primitives: Default"
+  - "Typography: Mode 1"

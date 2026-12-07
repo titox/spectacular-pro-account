@@ -1,0 +1,575 @@
+icons:
+  - name: Activity
+    key: activity
+  - name: Airplay
+    key: airplay
+  - name: Alert circle
+    key: alertCircle
+  - name: Alert octagon
+    key: alertOctagon
+  - name: Alert triangle
+    key: alertTriangle
+  - name: Align center
+    key: alignCenter
+  - name: Align justify
+    key: alignJustify
+  - name: Align left
+    key: alignLeft
+  - name: Align right
+    key: alignRight
+  - name: Anchor
+    key: anchor
+  - name: Aperture
+    key: aperture
+  - name: Archive
+    key: archive
+  - name: Arrow down
+    key: arrowDown
+  - name: Arrow down-circle
+    key: arrowDownCircle
+  - name: Arrow down-left
+    key: arrowDownLeft
+  - name: Arrow down-right
+    key: arrowDownRight
+  - name: Arrow left
+    key: arrowLeft
+  - name: Arrow left-circle
+    key: arrowLeftCircle
+  - name: Arrow right
+    key: arrowRight
+  - name: Arrow right-circle
+    key: arrowRightCircle
+  - name: Arrow up
+    key: arrowUp
+  - name: Arrow up-circle
+    key: arrowUpCircle
+  - name: Arrow up-left
+    key: arrowUpLeft
+  - name: Arrow up-right
+    key: arrowUpRight
+  - name: At sign
+    key: atSign
+  - name: Award
+    key: award
+  - name: Bar chart
+    key: barChart
+  - name: Bar chart-2
+    key: barChart2
+  - name: Battery
+    key: battery
+  - name: Battery charging
+    key: batteryCharging
+  - name: Bell
+    key: bell
+  - name: Bell off
+    key: bellOff
+  - name: Bluetooth
+    key: bluetooth
+  - name: Bold
+    key: bold
+  - name: Book
+    key: book
+  - name: Book open
+    key: bookOpen
+  - name: Bookmark
+    key: bookmark
+  - name: Box
+    key: box
+  - name: Briefcase
+    key: briefcase
+  - name: Calendar
+    key: calendar
+  - name: Camera
+    key: camera
+  - name: Camera off
+    key: cameraOff
+  - name: Cast
+    key: cast
+  - name: Check
+    key: check
+  - name: Check circle
+    key: checkCircle
+  - name: Check square
+    key: checkSquare
+  - name: Chevron down
+    key: chevronDown
+  - name: Chevron left
+    key: chevronLeft
+  - name: Chevron right
+    key: chevronRight
+  - name: Chevron up
+    key: chevronUp
+  - name: Chevrons down
+    key: chevronsDown
+  - name: Chevrons left
+    key: chevronsLeft
+  - name: Chevrons right
+    key: chevronsRight
+  - name: Chevrons up
+    key: chevronsUp
+  - name: Chrome
+    key: chrome
+  - name: Circle
+    key: circle
+  - name: Clipboard
+    key: clipboard
+  - name: Clock
+    key: clock
+  - name: Cloud
+    key: cloud
+  - name: Cloud drizzle
+    key: cloudDrizzle
+  - name: Cloud lightning
+    key: cloudLightning
+  - name: Cloud off
+    key: cloudOff
+  - name: Cloud rain
+    key: cloudRain
+  - name: Cloud snow
+    key: cloudSnow
+  - name: Code
+    key: code
+  - name: Codepen
+    key: codepen
+  - name: Codesandbox
+    key: codesandbox
+  - name: Coffee
+    key: coffee
+  - name: Columns
+    key: columns
+  - name: Command
+    key: command
+  - name: Compass
+    key: compass
+  - name: Copy
+    key: copy
+  - name: Corner down-left
+    key: cornerDownLeft
+  - name: Corner down-right
+    key: cornerDownRight
+  - name: Corner left-down
+    key: cornerLeftDown
+  - name: Corner left-up
+    key: cornerLeftUp
+  - name: Corner right-down
+    key: cornerRightDown
+  - name: Corner right-up
+    key: cornerRightUp
+  - name: Corner up-left
+    key: cornerUpLeft
+  - name: Corner up-right
+    key: cornerUpRight
+  - name: Cpu
+    key: cpu
+  - name: Credit card
+    key: creditCard
+  - name: Crop
+    key: crop
+  - name: Crosshair
+    key: crosshair
+  - name: Database
+    key: database
+  - name: Delete
+    key: delete
+  - name: Disc
+    key: disc
+  - name: Divide
+    key: divide
+  - name: Divide circle
+    key: divideCircle
+  - name: Divide square
+    key: divideSquare
+  - name: Dollar sign
+    key: dollarSign
+  - name: Download
+    key: download
+  - name: Download cloud
+    key: downloadCloud
+  - name: Dribbble
+    key: dribbble
+  - name: Droplet
+    key: droplet
+  - name: Edit
+    key: edit
+  - name: Edit 2
+    key: edit2
+  - name: Edit 3
+    key: edit3
+  - name: External link
+    key: externalLink
+  - name: Eye
+    key: eye
+  - name: Eye off
+    key: eyeOff
+  - name: Facebook
+    key: facebook
+  - name: Fast forward
+    key: fastForward
+  - name: Feather
+    key: feather
+  - name: Figma
+    key: figma
+  - name: File
+    key: file
+  - name: File minus
+    key: fileMinus
+  - name: File plus
+    key: filePlus
+  - name: File text
+    key: fileText
+  - name: Film
+    key: film
+  - name: Filter
+    key: filter
+  - name: Flag
+    key: flag
+  - name: Folder
+    key: folder
+  - name: Folder minus
+    key: folderMinus
+  - name: Folder plus
+    key: folderPlus
+  - name: Framer
+    key: framer
+  - name: Frown
+    key: frown
+  - name: Gift
+    key: gift
+  - name: Git branch
+    key: gitBranch
+  - name: Git commit
+    key: gitCommit
+  - name: Git merge
+    key: gitMerge
+  - name: Git pull-request
+    key: gitPullRequest
+  - name: Github
+    key: github
+  - name: Gitlab
+    key: gitlab
+  - name: Globe
+    key: globe
+  - name: Grid
+    key: grid
+  - name: Hard drive
+    key: hardDrive
+  - name: Hash
+    key: hash
+  - name: Headphones
+    key: headphones
+  - name: Heart
+    key: heart
+  - name: Help circle
+    key: helpCircle
+  - name: Hexagon
+    key: hexagon
+  - name: Home
+    key: home
+  - name: Image
+    key: image
+  - name: Inbox
+    key: inbox
+  - name: Info
+    key: info
+  - name: Instagram
+    key: instagram
+  - name: Italic
+    key: italic
+  - name: Key
+    key: key
+  - name: Layers
+    key: layers
+  - name: Layout
+    key: layout
+  - name: Life buoy
+    key: lifeBuoy
+  - name: Link
+    key: link
+  - name: Link 2
+    key: link2
+  - name: Linkedin
+    key: linkedin
+  - name: List
+    key: list
+  - name: Loader
+    key: loader
+  - name: Lock
+    key: lock
+  - name: Log in
+    key: logIn
+  - name: Log out
+    key: logOut
+  - name: Mail
+    key: mail
+  - name: Map
+    key: map
+  - name: Map pin
+    key: mapPin
+  - name: Maximize
+    key: maximize
+  - name: Maximize 2
+    key: maximize2
+  - name: Meh
+    key: meh
+  - name: Menu
+    key: menu
+  - name: Message circle
+    key: messageCircle
+  - name: Message square
+    key: messageSquare
+  - name: Mic
+    key: mic
+  - name: Mic off
+    key: micOff
+  - name: Minimize
+    key: minimize
+  - name: Minimize 2
+    key: minimize2
+  - name: Minus
+    key: minus
+  - name: Minus circle
+    key: minusCircle
+  - name: Minus square
+    key: minusSquare
+  - name: Monitor
+    key: monitor
+  - name: Moon
+    key: moon
+  - name: More horizontal
+    key: moreHorizontal
+  - name: More vertical
+    key: moreVertical
+  - name: Mouse pointer
+    key: mousePointer
+  - name: Move
+    key: move
+  - name: Music
+    key: music
+  - name: Navigation
+    key: navigation
+  - name: Navigation 2
+    key: navigation2
+  - name: Octagon
+    key: octagon
+  - name: Package
+    key: package
+  - name: Paperclip
+    key: paperclip
+  - name: Pause
+    key: pause
+  - name: Pause circle
+    key: pauseCircle
+  - name: Pen tool
+    key: penTool
+  - name: Percent
+    key: percent
+  - name: Phone
+    key: phone
+  - name: Phone call
+    key: phoneCall
+  - name: Phone forwarded
+    key: phoneForwarded
+  - name: Phone incoming
+    key: phoneIncoming
+  - name: Phone missed
+    key: phoneMissed
+  - name: Phone off
+    key: phoneOff
+  - name: Phone outgoing
+    key: phoneOutgoing
+  - name: Pie chart
+    key: pieChart
+  - name: Play
+    key: play
+  - name: Play circle
+    key: playCircle
+  - name: Plus
+    key: plus
+  - name: Plus circle
+    key: plusCircle
+  - name: Plus square
+    key: plusSquare
+  - name: Pocket
+    key: pocket
+  - name: Power
+    key: power
+  - name: Printer
+    key: printer
+  - name: Radio
+    key: radio
+  - name: Refresh ccw
+    key: refreshCcw
+  - name: Refresh cw
+    key: refreshCw
+  - name: Repeat
+    key: repeat
+  - name: Rewind
+    key: rewind
+  - name: Rotate ccw
+    key: rotateCcw
+  - name: Rotate cw
+    key: rotateCw
+  - name: Rss
+    key: rss
+  - name: Save
+    key: save
+  - name: Scissors
+    key: scissors
+  - name: Search
+    key: search
+  - name: Send
+    key: send
+  - name: Server
+    key: server
+  - name: Settings
+    key: settings
+  - name: Share
+    key: share
+  - name: Share 2
+    key: share2
+  - name: Shield
+    key: shield
+  - name: Shield off
+    key: shieldOff
+  - name: Shopping bag
+    key: shoppingBag
+  - name: Shopping cart
+    key: shoppingCart
+  - name: Shuffle
+    key: shuffle
+  - name: Sidebar
+    key: sidebar
+  - name: Skip back
+    key: skipBack
+  - name: Skip forward
+    key: skipForward
+  - name: Slack
+    key: slack
+  - name: Slash
+    key: slash
+  - name: Sliders
+    key: sliders
+  - name: Smartphone
+    key: smartphone
+  - name: Smile
+    key: smile
+  - name: Speaker
+    key: speaker
+  - name: Square
+    key: square
+  - name: Star
+    key: star
+  - name: Stop circle
+    key: stopCircle
+  - name: Sun
+    key: sun
+  - name: Sunrise
+    key: sunrise
+  - name: Sunset
+    key: sunset
+  - name: Table
+    key: table
+  - name: Tablet
+    key: tablet
+  - name: Tag
+    key: tag
+  - name: Target
+    key: target
+  - name: Terminal
+    key: terminal
+  - name: Thermometer
+    key: thermometer
+  - name: Thumbs down
+    key: thumbsDown
+  - name: Thumbs up
+    key: thumbsUp
+  - name: Toggle left
+    key: toggleLeft
+  - name: Toggle right
+    key: toggleRight
+  - name: Tool
+    key: tool
+  - name: Trash
+    key: trash
+  - name: Trash 2
+    key: trash2
+  - name: Trello
+    key: trello
+  - name: Trending down
+    key: trendingDown
+  - name: Trending up
+    key: trendingUp
+  - name: Triangle
+    key: triangle
+  - name: Truck
+    key: truck
+  - name: Tv
+    key: tv
+  - name: Twitch
+    key: twitch
+  - name: Twitter
+    key: twitter
+  - name: Type
+    key: type
+  - name: Umbrella
+    key: umbrella
+  - name: Underline
+    key: underline
+  - name: Unlock
+    key: unlock
+  - name: Upload
+    key: upload
+  - name: Upload cloud
+    key: uploadCloud
+  - name: User
+    key: user
+  - name: User check
+    key: userCheck
+  - name: User minus
+    key: userMinus
+  - name: User plus
+    key: userPlus
+  - name: User x
+    key: userX
+  - name: Users
+    key: users
+  - name: Video
+    key: video
+  - name: Video off
+    key: videoOff
+  - name: Voicemail
+    key: voicemail
+  - name: Volume
+    key: volume
+  - name: Volume 1
+    key: volume1
+  - name: Volume 2
+    key: volume2
+  - name: Volume x
+    key: volumeX
+  - name: Watch
+    key: watch
+  - name: Wifi
+    key: wifi
+  - name: Wifi off
+    key: wifiOff
+  - name: Wind
+    key: wind
+  - name: X
+    key: x
+  - name: X circle
+    key: xCircle
+  - name: X octagon
+    key: xOctagon
+  - name: X square
+    key: xSquare
+  - name: Youtube
+    key: youtube
+  - name: Zap
+    key: zap
+  - name: Zap off
+    key: zapOff
+  - name: Zoom in
+    key: zoomIn
+  - name: Zoom out
+    key: zoomOut

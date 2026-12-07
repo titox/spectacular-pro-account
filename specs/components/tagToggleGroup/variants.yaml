@@ -1,0 +1,21 @@
+default:
+  elements:
+    root:
+      children:
+        $binding: "#/props/slot"
+        examples:
+          - $slotContent: "#/components/tagToggleGroup/slotContentExamples/tagToggleGroup__slot__default"
+      styles:
+        crossAxisAlignment: CENTER
+        layoutMode: HORIZONTAL
+        layoutSizingHorizontal: HUG
+        layoutSizingVertical: HUG
+        itemSpacing: 8
+variants: []
+metadata:
+  source:
+    pageId: 128:10523
+    nodeId: 157:10352
+    nodeType: COMPONENT
+  lastUpdated: 2026-12-07T14:55:08.000Z
+  concern: variants

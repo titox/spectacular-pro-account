@@ -1,0 +1,162 @@
+/* Generated. Do not edit — regenerate with `specs react`. */
+
+@layer specs {
+
+.icon-button, .icon-button * {
+  box-sizing: border-box;
+}
+
+.icon-button {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  gap: var(--size-space-200);
+  width: fit-content;
+  height: fit-content;
+  background: var(--color-background-brand-default);
+  outline-color: var(--color-border-brand-default);
+  outline-style: solid;
+  outline-width: var(--size-stroke-border);
+  outline-offset: calc(-1 * var(--size-stroke-border));
+  border-radius: var(--typography-primitives-scale-06);
+  padding: var(--size-space-300);
+  overflow: hidden;
+}
+
+.icon-button__container {
+  flex-shrink: 0;
+  background-color: var(--color-icon-brand-on-brand);
+  width: 20px;
+  height: 20px;
+  mask: var(--glyph, none) no-repeat center / contain;
+  -webkit-mask: var(--glyph, none) no-repeat center / contain;
+  display: block;
+}
+
+/* Variant: size=Small */
+.icon-button[data-size="small"] {
+  gap: 0;
+  padding: var(--size-space-200);
+}
+
+/* Variant: state=Hover */
+.icon-button:hover:not(:disabled):not([aria-disabled="true"]) {
+  background: var(--color-background-brand-hover);
+}
+
+/* Variant: state=Disabled */
+.icon-button:disabled,
+.icon-button[aria-disabled="true"] {
+  background: var(--color-background-disabled-default);
+  outline-color: var(--color-border-disabled-default);
+  outline-style: solid;
+}
+
+/* Variant: state=Disabled — container */
+.icon-button:disabled .icon-button__container,
+.icon-button[aria-disabled="true"] .icon-button__container {
+  background-color: var(--color-icon-disabled-on-disabled);
+}
+
+/* Variant: state=Focus */
+.icon-button:has(:focus-visible) {
+  outline-color: var(--color-icon-danger-tertiary);
+  outline-style: solid;
+  outline-width: var(--size-stroke-focus-ring);
+}
+
+/* Variant: variant=Neutral */
+.icon-button[data-variant="neutral"] {
+  background: var(--color-background-default-secondary);
+  outline-color: var(--color-border-default-default);
+  outline-style: solid;
+}
+
+/* Variant: variant=Neutral — container */
+.icon-button[data-variant="neutral"] .icon-button__container {
+  background-color: var(--color-icon-default-default);
+}
+
+/* Variant: variant=Subtle */
+.icon-button[data-variant="subtle"] {
+  background: transparent;
+  border-color: transparent;
+  outline-style: none;
+  border-width: 0;
+  outline-width: 0;
+  width: var(--typography-primitives-scale-07);
+  height: var(--typography-primitives-scale-07);
+}
+
+/* Variant: variant=Subtle — container */
+.icon-button[data-variant="subtle"] .icon-button__container {
+  background-color: var(--color-icon-default-default);
+}
+
+/* Variant: variant=Neutral, state=Hover */
+.icon-button[data-variant="neutral"]:hover:not(:disabled):not([aria-disabled="true"]) {
+  background: var(--color-background-default-secondary-hover);
+}
+
+/* Variant: variant=Neutral, state=Disabled */
+.icon-button[data-variant="neutral"]:disabled,
+.icon-button[data-variant="neutral"][aria-disabled="true"] {
+  background: var(--color-background-disabled-default);
+  outline-color: var(--color-border-disabled-default);
+  outline-style: solid;
+}
+
+/* Variant: variant=Neutral, state=Disabled — container */
+.icon-button[data-variant="neutral"]:disabled .icon-button__container,
+.icon-button[data-variant="neutral"][aria-disabled="true"] .icon-button__container {
+  background-color: var(--color-icon-disabled-on-disabled);
+}
+
+/* Variant: variant=Neutral, state=Focus */
+.icon-button[data-variant="neutral"]:has(:focus-visible) {
+  outline-color: var(--color-icon-danger-tertiary);
+  outline-style: solid;
+}
+
+/* Variant: variant=Subtle, size=Small */
+.icon-button[data-variant="subtle"][data-size="small"] {
+  width: fit-content;
+  height: fit-content;
+}
+
+/* Variant: variant=Subtle, state=Hover */
+.icon-button[data-variant="subtle"]:hover:not(:disabled):not([aria-disabled="true"]) {
+  background: var(--color-background-default-default-hover);
+}
+
+/* Variant: variant=Subtle, state=Disabled */
+.icon-button[data-variant="subtle"]:disabled,
+.icon-button[data-variant="subtle"][aria-disabled="true"] {
+  background: var(--color-background-disabled-default);
+  outline-color: var(--color-border-disabled-default);
+  outline-style: solid;
+  outline-width: var(--size-stroke-border);
+  outline-offset: calc(-1 * var(--size-stroke-border));
+}
+
+/* Variant: variant=Subtle, state=Disabled — container */
+.icon-button[data-variant="subtle"]:disabled .icon-button__container,
+.icon-button[data-variant="subtle"][aria-disabled="true"] .icon-button__container {
+  background-color: var(--color-icon-disabled-on-disabled);
+}
+
+/* Variant: variant=Subtle, state=Focus */
+.icon-button[data-variant="subtle"]:has(:focus-visible) {
+  outline-color: var(--color-icon-danger-tertiary);
+  outline-style: solid;
+  outline-width: var(--size-stroke-focus-ring);
+}
+
+/* Disabled affordance: the states convention names a disabled concept. */
+.icon-button:disabled,
+.icon-button[aria-disabled="true"] {
+  cursor: not-allowed;
+}
+
+}

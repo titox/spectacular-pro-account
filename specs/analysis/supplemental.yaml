@@ -1,0 +1,37 @@
+summary:
+  componentsWithDocument: 0
+  componentsWithout: 20
+  entries: 0
+  schemaSurfacesCited: 0
+  verified:
+    automated: 0
+    assisted: 0
+    manual: 0
+    unstated: 0
+bySchemaGap: []
+byConcern: []
+byPlatform: []
+byComponent: []
+coverage:
+  withDocument: []
+  without:
+    - button
+    - buttonGroup
+    - checkboxField
+    - dateInputField
+    - datePickerField
+    - dialog
+    - dialogBody
+    - formContact
+    - heroForm
+    - iconButton
+    - inputField
+    - pageProductResults
+    - radioField
+    - search
+    - switchField
+    - tag
+    - tagToggle
+    - tagToggleGroup
+    - textContentTitle
+    - textareaField

@@ -1,0 +1,4269 @@
+{
+  "$meta": {
+    "workspace": "spectacular-pro-account",
+    "scale": 2,
+    "sources": {
+      "localSimpleDesignSystem": {
+        "fileKey": "YOUR_FIGMA_FILE_KEY",
+        "fileLastModified": "2026-12-07T13:29:40Z"
+      }
+    }
+  },
+  "components": {
+    "button": {
+      "kind": "component",
+      "source": "localSimpleDesignSystem",
+      "fileKey": "YOUR_FIGMA_FILE_KEY",
+      "nodeHash": "5da402b18d698011316cd96ccf18d327f564e2e7e56e977801d3c0985d616f3f",
+      "setNodeId": "4185:3778",
+      "nodeType": "COMPONENT_SET",
+      "pageId": "128:10284",
+      "pageCanvas": "#f5f5f5",
+      "storyTitle": "Button",
+      "propMap": {
+        "Variant": {
+          "prop": "variant",
+          "type": "string",
+          "kind": "arg",
+          "default": "primary"
+        },
+        "State": {
+          "prop": "state",
+          "type": "string",
+          "kind": "arg",
+          "default": "default"
+        },
+        "Size": {
+          "prop": "size",
+          "type": "string",
+          "kind": "arg",
+          "default": "medium"
+        }
+      },
+      "unmappedProps": [],
+      "resets": {
+        "label": "Button",
+        "iconEnd": null,
+        "iconStart": null
+      },
+      "children": [
+        {
+          "nodeId": "4185:3779",
+          "name": "Variant=Primary, State=Default, Size=Medium",
+          "config": {
+            "Variant": "Primary",
+            "State": "Default",
+            "Size": "Medium"
+          },
+          "size": [
+            75,
+            40
+          ],
+          "pinWidth": true,
+          "args": {},
+          "status": "shootable"
+        },
+        {
+          "nodeId": "4185:3783",
+          "name": "Variant=Primary, State=Hover, Size=Medium",
+          "config": {
+            "Variant": "Primary",
+            "State": "Hover",
+            "Size": "Medium"
+          },
+          "size": [
+            75,
+            40
+          ],
+          "pinWidth": true,
+          "args": {},
+          "status": "deferred-interaction"
+        },
+        {
+          "nodeId": "4185:3787",
+          "name": "Variant=Primary, State=Disabled, Size=Medium",
+          "config": {
+            "Variant": "Primary",
+            "State": "Disabled",
+            "Size": "Medium"
+          },
+          "size": [
+            75,
+            40
+          ],
+          "pinWidth": true,
+          "args": {
+            "state": "disabled"
+          },
+          "status": "shootable"
+        },
+        {
+          "nodeId": "4185:3791",
+          "name": "Variant=Neutral, State=Default, Size=Medium",
+          "config": {
+            "Variant": "Neutral",
+            "State": "Default",
+            "Size": "Medium"
+          },
+          "size": [
+            75,
+            40
+          ],
+          "pinWidth": true,
+          "args": {
+            "variant": "neutral"
+          },
+          "status": "shootable"
+        },
+        {
+          "nodeId": "4185:3795",
+          "name": "Variant=Neutral, State=Hover, Size=Medium",
+          "config": {
+            "Variant": "Neutral",
+            "State": "Hover",
+            "Size": "Medium"
+          },
+          "size": [
+            75,
+            40
+          ],
+          "pinWidth": true,
+          "args": {
+            "variant": "neutral"
+          },
+          "status": "deferred-interaction"
+        },
+        {
+          "nodeId": "4185:3799",
+          "name": "Variant=Neutral, State=Disabled, Size=Medium",
+          "config": {
+            "Variant": "Neutral",
+            "State": "Disabled",
+            "Size": "Medium"
+          },
+          "size": [
+            75,
+            40
+          ],
+          "pinWidth": true,
+          "args": {
+            "variant": "neutral",
+            "state": "disabled"
+          },
+          "status": "shootable"
+        },
+        {
+          "nodeId": "4185:3803",
+          "name": "Variant=Subtle, State=Default, Size=Medium",
+          "config": {
+            "Variant": "Subtle",
+            "State": "Default",
+            "Size": "Medium"
+          },
+          "size": [
+            75,
+            40
+          ],
+          "pinWidth": true,
+          "args": {
+            "variant": "subtle"
+          },
+          "status": "shootable"
+        },
+        {
+          "nodeId": "4185:3807",
+          "name": "Variant=Subtle, State=Hover, Size=Medium",
+          "config": {
+            "Variant": "Subtle",
+            "State": "Hover",
+            "Size": "Medium"
+          },
+          "size": [
+            75,
+            40
+          ],
+          "pinWidth": true,
+          "args": {
+            "variant": "subtle"
+          },
+          "status": "deferred-interaction"
+        },
+        {
+          "nodeId": "4185:3811",
+          "name": "Variant=Subtle, State=Disabled, Size=Medium",
+          "config": {
+            "Variant": "Subtle",
+            "State": "Disabled",
+            "Size": "Medium"
+          },
+          "size": [
+            75,
+            40
+          ],
+          "pinWidth": true,
+          "args": {
+            "variant": "subtle",
+            "state": "disabled"
+          },
+          "status": "shootable"
+        },
+        {
+          "nodeId": "4185:3815",
+          "name": "Variant=Primary, State=Default, Size=Small",
+          "config": {
+            "Variant": "Primary",
+            "State": "Default",
+            "Size": "Small"
+          },
+          "size": [
+            67,
+            32
+          ],
+          "pinWidth": true,
+          "args": {
+            "size": "small"
+          },
+          "status": "shootable"
+        },
+        {
+          "nodeId": "4185:3819",
+          "name": "Variant=Primary, State=Hover, Size=Small",
+          "config": {
+            "Variant": "Primary",
+            "State": "Hover",
+            "Size": "Small"
+          },
+          "size": [
+            67,
+            32
+          ],
+          "pinWidth": true,
+          "args": {
+            "size": "small"
+          },
+          "status": "deferred-interaction"
+        },
+        {
+          "nodeId": "4185:3823",
+          "name": "Variant=Primary, State=Disabled, Size=Small",
+          "config": {
+            "Variant": "Primary",
+            "State": "Disabled",
+            "Size": "Small"
+          },
+          "size": [
+            67,
+            32
+          ],
+          "pinWidth": true,
+          "args": {
+            "state": "disabled",
+            "size": "small"
+          },
+          "status": "shootable"
+        },
+        {
+          "nodeId": "4185:3827",
+          "name": "Variant=Neutral, State=Default, Size=Small",
+          "config": {
+            "Variant": "Neutral",
+            "State": "Default",
+            "Size": "Small"
+          },
+          "size": [
+            67,
+            32
+          ],
+          "pinWidth": true,
+          "args": {
+            "variant": "neutral",
+            "size": "small"
+          },
+          "status": "shootable"
+        },
+        {
+          "nodeId": "4185:3831",
+          "name": "Variant=Neutral, State=Hover, Size=Small",
+          "config": {
+            "Variant": "Neutral",
+            "State": "Hover",
+            "Size": "Small"
+          },
+          "size": [
+            67,
+            32
+          ],
+          "pinWidth": true,
+          "args": {
+            "variant": "neutral",
+            "size": "small"
+          },
+          "status": "deferred-interaction"
+        },
+        {
+          "nodeId": "4185:3835",
+          "name": "Variant=Neutral, State=Disabled, Size=Small",
+          "config": {
+            "Variant": "Neutral",
+            "State": "Disabled",
+            "Size": "Small"
+          },
+          "size": [
+            67,
+            32
+          ],
+          "pinWidth": true,
+          "args": {
+            "variant": "neutral",
+            "state": "disabled",
+            "size": "small"
+          },
+          "status": "shootable"
+        },
+        {
+          "nodeId": "4185:3839",
+          "name": "Variant=Subtle, State=Default, Size=Small",
+          "config": {
+            "Variant": "Subtle",
+            "State": "Default",
+            "Size": "Small"
+          },
+          "size": [
+            67,
+            32
+          ],
+          "pinWidth": true,
+          "args": {
+            "variant": "subtle",
+            "size": "small"
+          },
+          "status": "shootable"
+        },
+        {
+          "nodeId": "4185:3843",
+          "name": "Variant=Subtle, State=Hover, Size=Small",
+          "config": {
+            "Variant": "Subtle",
+            "State": "Hover",
+            "Size": "Small"
+          },
+          "size": [
+            67,
+            32
+          ],
+          "pinWidth": true,
+          "args": {
+            "variant": "subtle",
+            "size": "small"
+          },
+          "status": "deferred-interaction"
+        },
+        {
+          "nodeId": "4185:3847",
+          "name": "Variant=Subtle, State=Disabled, Size=Small",
+          "config": {
+            "Variant": "Subtle",
+            "State": "Disabled",
+            "Size": "Small"
+          },
+          "size": [
+            67,
+            32
+          ],
+          "pinWidth": true,
+          "args": {
+            "variant": "subtle",
+            "state": "disabled",
+            "size": "small"
+          },
+          "status": "shootable"
+        },
+        {
+          "nodeId": "3047:4723",
+          "name": "Variant=Primary, State=Focus, Size=Medium",
+          "config": {
+            "Variant": "Primary",
+            "State": "Focus",
+            "Size": "Medium"
+          },
+          "size": [
+            75,
+            40
+          ],
+          "ink": [
+            2,
+            2,
+            79,
+            44
+          ],
+          "pinWidth": true,
+          "args": {},
+          "status": "deferred-interaction"
+        },
+        {
+          "nodeId": "3047:4727",
+          "name": "Variant=Neutral, State=Focus, Size=Medium",
+          "config": {
+            "Variant": "Neutral",
+            "State": "Focus",
+            "Size": "Medium"
+          },
+          "size": [
+            75,
+            40
+          ],
+          "ink": [
+            2,
+            2,
+            79,
+            44
+          ],
+          "pinWidth": true,
+          "args": {
+            "variant": "neutral"
+          },
+          "status": "deferred-interaction"
+        },
+        {
+          "nodeId": "3047:4731",
+          "name": "Variant=Subtle, State=Focus, Size=Medium",
+          "config": {
+            "Variant": "Subtle",
+            "State": "Focus",
+            "Size": "Medium"
+          },
+          "size": [
+            75,
+            40
+          ],
+          "ink": [
+            2,
+            2,
+            79,
+            44
+          ],
+          "pinWidth": true,
+          "args": {
+            "variant": "subtle"
+          },
+          "status": "deferred-interaction"
+        },
+        {
+          "nodeId": "3047:4735",
+          "name": "Variant=Primary, State=Focus, Size=Small",
+          "config": {
+            "Variant": "Primary",
+            "State": "Focus",
+            "Size": "Small"
+          },
+          "size": [
+            67,
+            32
+          ],
+          "ink": [
+            2,
+            2,
+            71,
+            36
+          ],
+          "pinWidth": true,
+          "args": {
+            "size": "small"
+          },
+          "status": "deferred-interaction"
+        },
+        {
+          "nodeId": "3047:4739",
+          "name": "Variant=Neutral, State=Focus, Size=Small",
+          "config": {
+            "Variant": "Neutral",
+            "State": "Focus",
+            "Size": "Small"
+          },
+          "size": [
+            67,
+            32
+          ],
+          "ink": [
+            2,
+            2,
+            71,
+            36
+          ],
+          "pinWidth": true,
+          "args": {
+            "variant": "neutral",
+            "size": "small"
+          },
+          "status": "deferred-interaction"
+        },
+        {
+          "nodeId": "3047:4743",
+          "name": "Variant=Subtle, State=Focus, Size=Small",
+          "config": {
+            "Variant": "Subtle",
+            "State": "Focus",
+            "Size": "Small"
+          },
+          "size": [
+            67,
+            32
+          ],
+          "ink": [
+            2,
+            2,
+            71,
+            36
+          ],
+          "pinWidth": true,
+          "args": {
+            "variant": "subtle",
+            "size": "small"
+          },
+          "status": "deferred-interaction"
+        },
+        {
+          "nodeId": "3065:15695",
+          "name": "Variant=Primary, State=Loading, Size=Medium",
+          "config": {
+            "Variant": "Primary",
+            "State": "Loading",
+            "Size": "Medium"
+          },
+          "size": [
+            99,
+            40
+          ],
+          "pinWidth": true,
+          "args": {
+            "state": "loading"
+          },
+          "status": "shootable"
+        },
+        {
+          "nodeId": "3065:15702",
+          "name": "Variant=Neutral, State=Loading, Size=Medium",
+          "config": {
+            "Variant": "Neutral",
+            "State": "Loading",
+            "Size": "Medium"
+          },
+          "size": [
+            99,
+            40
+          ],
+          "pinWidth": true,
+          "args": {
+            "variant": "neutral",
+            "state": "loading"
+          },
+          "status": "shootable"
+        },
+        {
+          "nodeId": "3065:15709",
+          "name": "Variant=Subtle, State=Loading, Size=Medium",
+          "config": {
+            "Variant": "Subtle",
+            "State": "Loading",
+            "Size": "Medium"
+          },
+          "size": [
+            99,
+            40
+          ],
+          "pinWidth": true,
+          "args": {
+            "variant": "subtle",
+            "state": "loading"
+          },
+          "status": "shootable"
+        },
+        {
+          "nodeId": "3065:15716",
+          "name": "Variant=Primary, State=Loading, Size=Small",
+          "config": {
+            "Variant": "Primary",
+            "State": "Loading",
+            "Size": "Small"
+          },
+          "size": [
+            91,
+            32
+          ],
+          "pinWidth": true,
+          "args": {
+            "state": "loading",
+            "size": "small"
+          },
+          "status": "shootable"
+        },
+        {
+          "nodeId": "3065:15723",
+          "name": "Variant=Neutral, State=Loading, Size=Small",
+          "config": {
+            "Variant": "Neutral",
+            "State": "Loading",
+            "Size": "Small"
+          },
+          "size": [
+            91,
+            32
+          ],
+          "pinWidth": true,
+          "args": {
+            "variant": "neutral",
+            "state": "loading",
+            "size": "small"
+          },
+          "status": "shootable"
+        },
+        {
+          "nodeId": "3065:15730",
+          "name": "Variant=Subtle, State=Loading, Size=Small",
+          "config": {
+            "Variant": "Subtle",
+            "State": "Loading",
+            "Size": "Small"
+          },
+          "size": [
+            91,
+            32
+          ],
+          "pinWidth": true,
+          "args": {
+            "variant": "subtle",
+            "state": "loading",
+            "size": "small"
+          },
+          "status": "shootable"
+        }
+      ]
+    },
+    "buttonGroup": {
+      "kind": "component",
+      "source": "localSimpleDesignSystem",
+      "fileKey": "YOUR_FIGMA_FILE_KEY",
+      "nodeHash": "3bcc0bcd52c3e40d361fbbdb9d2b085433d3fae71abf0868aa477b80edd99fd9",
+      "setNodeId": "2072:9432",
+      "nodeType": "COMPONENT_SET",
+      "pageId": "128:10284",
+      "pageCanvas": "#f5f5f5",
+      "storyTitle": "Button Group",
+      "propMap": {
+        "Align": {
+          "prop": "align",
+          "type": "string",
+          "kind": "arg",
+          "default": "justify"
+        }
+      },
+      "unmappedProps": [],
+      "resets": {
+        "buttonStart": true,
+        "buttonEnd": true
+      },
+      "children": [
+        {
+          "nodeId": "108:12663",
+          "name": "Align=Start",
+          "config": {
+            "Align": "Start"
+          },
+          "size": [
+            240,
+            40
+          ],
+          "pinWidth": true,
+          "args": {
+            "align": "start"
+          },
+          "status": "shootable"
+        },
+        {
+          "nodeId": "2072:9433",
+          "name": "Align=End",
+          "config": {
+            "Align": "End"
+          },
+          "size": [
+            240,
+            40
+          ],
+          "pinWidth": true,
+          "args": {
+            "align": "end"
+          },
+          "status": "shootable"
+        },
+        {
+          "nodeId": "2072:9446",
+          "name": "Align=Center",
+          "config": {
+            "Align": "Center"
+          },
+          "size": [
+            240,
+            40
+          ],
+          "pinWidth": true,
+          "args": {
+            "align": "center"
+          },
+          "status": "shootable"
+        },
+        {
+          "nodeId": "2072:9459",
+          "name": "Align=Justify",
+          "config": {
+            "Align": "Justify"
+          },
+          "size": [
+            240,
+            40
+          ],
+          "pinWidth": true,
+          "args": {},
+          "status": "shootable"
+        },
+        {
+          "nodeId": "280:19104",
+          "name": "Align=Stack",
+          "config": {
+            "Align": "Stack"
+          },
+          "size": [
+            240,
+            96
+          ],
+          "pinWidth": true,
+          "args": {
+            "align": "stack"
+          },
+          "status": "shootable"
+        }
+      ]
+    },
+    "checkboxField": {
+      "kind": "component",
+      "source": "localSimpleDesignSystem",
+      "fileKey": "YOUR_FIGMA_FILE_KEY",
+      "nodeHash": "d274abc174b586ffe9762c3a878134a18d199ecdf13d95b3e85c58b413e93298",
+      "setNodeId": "9762:1441",
+      "nodeType": "COMPONENT_SET",
+      "pageId": "128:10423",
+      "pageCanvas": "#f5f5f5",
+      "storyTitle": "Checkbox Field",
+      "propMap": {
+        "State": {
+          "prop": "state",
+          "type": "string",
+          "kind": "arg",
+          "default": "default"
+        },
+        "Value Type": {
+          "prop": "valueType",
+          "type": "string",
+          "kind": "arg",
+          "default": "checked"
+        }
+      },
+      "unmappedProps": [],
+      "resets": {
+        "hasDescription": true,
+        "description": "Description",
+        "label": "Label",
+        "hasError": false,
+        "error": "Error",
+        "required": true
+      },
+      "children": [
+        {
+          "nodeId": "9762:1442",
+          "name": "State=Default, Value Type=Checked",
+          "config": {
+            "State": "Default",
+            "Value Type": "Checked"
+          },
+          "size": [
+            120,
+            44
+          ],
+          "pinWidth": true,
+          "args": {},
+          "status": "shootable"
+        },
+        {
+          "nodeId": "565:15610",
+          "name": "State=Default, Value Type=Unchecked",
+          "config": {
+            "State": "Default",
+            "Value Type": "Unchecked"
+          },
+          "size": [
+            120,
+            44
+          ],
+          "pinWidth": true,
+          "args": {
+            "valueType": "unchecked"
+          },
+          "status": "shootable"
+        },
+        {
+          "nodeId": "565:15635",
+          "name": "State=Default, Value Type=Indeterminate",
+          "config": {
+            "State": "Default",
+            "Value Type": "Indeterminate"
+          },
+          "size": [
+            120,
+            44
+          ],
+          "pinWidth": true,
+          "args": {
+            "valueType": "indeterminate"
+          },
+          "status": "shootable"
+        },
+        {
+          "nodeId": "565:15661",
+          "name": "State=Disabled, Value Type=Checked",
+          "config": {
+            "State": "Disabled",
+            "Value Type": "Checked"
+          },
+          "size": [
+            120,
+            44
+          ],
+          "pinWidth": true,
+          "args": {
+            "state": "disabled"
+          },
+          "status": "shootable"
+        },
+        {
+          "nodeId": "9762:1448",
+          "name": "State=Disabled, Value Type=Unchecked",
+          "config": {
+            "State": "Disabled",
+            "Value Type": "Unchecked"
+          },
+          "size": [
+            120,
+            44
+          ],
+          "pinWidth": true,
+          "args": {
+            "state": "disabled",
+            "valueType": "unchecked"
+          },
+          "status": "shootable"
+        },
+        {
+          "nodeId": "587:16995",
+          "name": "State=Disabled, Value Type=Indeterminate",
+          "config": {
+            "State": "Disabled",
+            "Value Type": "Indeterminate"
+          },
+          "size": [
+            120,
+            44
+          ],
+          "pinWidth": true,
+          "args": {
+            "state": "disabled",
+            "valueType": "indeterminate"
+          },
+          "status": "shootable"
+        },
+        {
+          "nodeId": "3111:3264",
+          "name": "State=Hover, Value Type=Checked",
+          "config": {
+            "State": "Hover",
+            "Value Type": "Checked"
+          },
+          "size": [
+            120,
+            44
+          ],
+          "pinWidth": true,
+          "args": {},
+          "status": "deferred-interaction"
+        },
+        {
+          "nodeId": "3111:3273",
+          "name": "State=Hover, Value Type=Unchecked",
+          "config": {
+            "State": "Hover",
+            "Value Type": "Unchecked"
+          },
+          "size": [
+            120,
+            44
+          ],
+          "pinWidth": true,
+          "args": {
+            "valueType": "unchecked"
+          },
+          "status": "deferred-interaction"
+        },
+        {
+          "nodeId": "3111:3282",
+          "name": "State=Hover, Value Type=Indeterminate",
+          "config": {
+            "State": "Hover",
+            "Value Type": "Indeterminate"
+          },
+          "size": [
+            120,
+            44
+          ],
+          "pinWidth": true,
+          "args": {
+            "valueType": "indeterminate"
+          },
+          "status": "deferred-interaction"
+        },
+        {
+          "nodeId": "3111:3291",
+          "name": "State=Focus, Value Type=Checked",
+          "config": {
+            "State": "Focus",
+            "Value Type": "Checked"
+          },
+          "size": [
+            120,
+            44
+          ],
+          "ink": [
+            2,
+            0,
+            122,
+            44
+          ],
+          "pinWidth": true,
+          "args": {},
+          "status": "deferred-interaction"
+        },
+        {
+          "nodeId": "3111:3299",
+          "name": "State=Focus, Value Type=Unchecked",
+          "config": {
+            "State": "Focus",
+            "Value Type": "Unchecked"
+          },
+          "size": [
+            120,
+            44
+          ],
+          "ink": [
+            2,
+            0,
+            122,
+            44
+          ],
+          "pinWidth": true,
+          "args": {
+            "valueType": "unchecked"
+          },
+          "status": "deferred-interaction"
+        },
+        {
+          "nodeId": "3111:3307",
+          "name": "State=Focus, Value Type=Indeterminate",
+          "config": {
+            "State": "Focus",
+            "Value Type": "Indeterminate"
+          },
+          "size": [
+            120,
+            44
+          ],
+          "ink": [
+            2,
+            0,
+            122,
+            44
+          ],
+          "pinWidth": true,
+          "args": {
+            "valueType": "indeterminate"
+          },
+          "status": "deferred-interaction"
+        },
+        {
+          "nodeId": "3168:13222",
+          "name": "State=Error, Value Type=Checked",
+          "config": {
+            "State": "Error",
+            "Value Type": "Checked"
+          },
+          "size": [
+            120,
+            44
+          ],
+          "ink": [
+            1,
+            0,
+            121,
+            44
+          ],
+          "pinWidth": true,
+          "args": {
+            "state": "error"
+          },
+          "status": "shootable"
+        },
+        {
+          "nodeId": "3168:13233",
+          "name": "State=Error, Value Type=Unchecked",
+          "config": {
+            "State": "Error",
+            "Value Type": "Unchecked"
+          },
+          "size": [
+            120,
+            44
+          ],
+          "ink": [
+            1,
+            0,
+            121,
+            44
+          ],
+          "pinWidth": true,
+          "args": {
+            "state": "error",
+            "valueType": "unchecked"
+          },
+          "status": "shootable"
+        },
+        {
+          "nodeId": "3168:13244",
+          "name": "State=Error, Value Type=Indeterminate",
+          "config": {
+            "State": "Error",
+            "Value Type": "Indeterminate"
+          },
+          "size": [
+            120,
+            44
+          ],
+          "ink": [
+            1,
+            0,
+            121,
+            44
+          ],
+          "pinWidth": true,
+          "args": {
+            "state": "error",
+            "valueType": "indeterminate"
+          },
+          "status": "shootable"
+        },
+        {
+          "nodeId": "5005:10662",
+          "name": "State=Pressed, Value Type=Checked",
+          "config": {
+            "State": "Pressed",
+            "Value Type": "Checked"
+          },
+          "size": [
+            120,
+            44
+          ],
+          "pinWidth": true,
+          "args": {},
+          "status": "deferred-interaction"
+        },
+        {
+          "nodeId": "5005:10674",
+          "name": "State=Pressed, Value Type=Unchecked",
+          "config": {
+            "State": "Pressed",
+            "Value Type": "Unchecked"
+          },
+          "size": [
+            120,
+            44
+          ],
+          "pinWidth": true,
+          "args": {
+            "valueType": "unchecked"
+          },
+          "status": "deferred-interaction"
+        },
+        {
+          "nodeId": "5005:10686",
+          "name": "State=Pressed, Value Type=Indeterminate",
+          "config": {
+            "State": "Pressed",
+            "Value Type": "Indeterminate"
+          },
+          "size": [
+            120,
+            44
+          ],
+          "pinWidth": true,
+          "args": {
+            "valueType": "indeterminate"
+          },
+          "status": "deferred-interaction"
+        }
+      ]
+    },
+    "dateInputField": {
+      "kind": "component",
+      "source": "localSimpleDesignSystem",
+      "fileKey": "YOUR_FIGMA_FILE_KEY",
+      "nodeHash": "d53d5ca295e33d2490b17e94227bb932056bcd8572ff78921e29d023c679f358",
+      "setNodeId": "4302:7505",
+      "nodeType": "COMPONENT_SET",
+      "pageId": "128:10423",
+      "pageCanvas": "#f5f5f5",
+      "storyTitle": "Date Input Field",
+      "propMap": {
+        "State": {
+          "prop": "state",
+          "type": "string",
+          "kind": "arg",
+          "default": "default"
+        },
+        "Value Type": {
+          "prop": "valueType",
+          "type": "string",
+          "kind": "arg",
+          "default": "default"
+        }
+      },
+      "unmappedProps": [],
+      "resets": {
+        "label": "Label",
+        "error": "Error",
+        "description": null,
+        "day": "DD",
+        "month": "MM",
+        "year": "YYYY"
+      },
+      "children": [
+        {
+          "nodeId": "4302:7506",
+          "name": "State=Default, Value Type=Default",
+          "config": {
+            "State": "Default",
+            "Value Type": "Default"
+          },
+          "size": [
+            240,
+            70
+          ],
+          "ink": [
+            1,
+            0,
+            241,
+            71
+          ],
+          "pinWidth": true,
+          "args": {},
+          "status": "shootable"
+        },
+        {
+          "nodeId": "4302:7512",
+          "name": "State=Default, Value Type=Placeholder",
+          "config": {
+            "State": "Default",
+            "Value Type": "Placeholder"
+          },
+          "size": [
+            240,
+            70
+          ],
+          "ink": [
+            1,
+            0,
+            241,
+            71
+          ],
+          "pinWidth": true,
+          "args": {
+            "valueType": "placeholder"
+          },
+          "status": "shootable"
+        },
+        {
+          "nodeId": "4302:7518",
+          "name": "State=Error, Value Type=Default",
+          "config": {
+            "State": "Error",
+            "Value Type": "Default"
+          },
+          "size": [
+            240,
+            100
+          ],
+          "ink": [
+            1,
+            0,
+            241,
+            100
+          ],
+          "pinWidth": true,
+          "args": {
+            "state": "error"
+          },
+          "status": "shootable"
+        },
+        {
+          "nodeId": "4302:7525",
+          "name": "State=Error, Value Type=Placeholder",
+          "config": {
+            "State": "Error",
+            "Value Type": "Placeholder"
+          },
+          "size": [
+            240,
+            100
+          ],
+          "ink": [
+            1,
+            0,
+            241,
+            100
+          ],
+          "pinWidth": true,
+          "args": {
+            "state": "error",
+            "valueType": "placeholder"
+          },
+          "status": "shootable"
+        },
+        {
+          "nodeId": "4302:7532",
+          "name": "State=Disabled, Value Type=Default",
+          "config": {
+            "State": "Disabled",
+            "Value Type": "Default"
+          },
+          "size": [
+            240,
+            70
+          ],
+          "ink": [
+            1,
+            0,
+            241,
+            71
+          ],
+          "pinWidth": true,
+          "args": {
+            "state": "disabled"
+          },
+          "status": "shootable"
+        },
+        {
+          "nodeId": "4302:7538",
+          "name": "State=Disabled, Value Type=Placeholder",
+          "config": {
+            "State": "Disabled",
+            "Value Type": "Placeholder"
+          },
+          "size": [
+            240,
+            70
+          ],
+          "ink": [
+            1,
+            0,
+            241,
+            71
+          ],
+          "pinWidth": true,
+          "args": {
+            "state": "disabled",
+            "valueType": "placeholder"
+          },
+          "status": "shootable"
+        },
+        {
+          "nodeId": "3118:8675",
+          "name": "State=Hover, Value Type=Default",
+          "config": {
+            "State": "Hover",
+            "Value Type": "Default"
+          },
+          "size": [
+            240,
+            70
+          ],
+          "ink": [
+            1,
+            0,
+            241,
+            71
+          ],
+          "pinWidth": true,
+          "args": {},
+          "status": "deferred-interaction"
+        },
+        {
+          "nodeId": "3118:8685",
+          "name": "State=Hover, Value Type=Placeholder",
+          "config": {
+            "State": "Hover",
+            "Value Type": "Placeholder"
+          },
+          "size": [
+            240,
+            70
+          ],
+          "ink": [
+            1,
+            0,
+            241,
+            71
+          ],
+          "pinWidth": true,
+          "args": {
+            "valueType": "placeholder"
+          },
+          "status": "deferred-interaction"
+        },
+        {
+          "nodeId": "3118:8695",
+          "name": "State=Focus, Value Type=Default",
+          "config": {
+            "State": "Focus",
+            "Value Type": "Default"
+          },
+          "size": [
+            240,
+            70
+          ],
+          "ink": [
+            1,
+            0,
+            242,
+            71
+          ],
+          "pinWidth": true,
+          "args": {},
+          "status": "deferred-interaction"
+        },
+        {
+          "nodeId": "3118:8705",
+          "name": "State=Focus, Value Type=Placeholder",
+          "config": {
+            "State": "Focus",
+            "Value Type": "Placeholder"
+          },
+          "size": [
+            240,
+            70
+          ],
+          "ink": [
+            1,
+            0,
+            242,
+            71
+          ],
+          "pinWidth": true,
+          "args": {
+            "valueType": "placeholder"
+          },
+          "status": "deferred-interaction"
+        }
+      ]
+    },
+    "datePickerField": {
+      "kind": "component",
+      "source": "localSimpleDesignSystem",
+      "fileKey": "YOUR_FIGMA_FILE_KEY",
+      "nodeHash": "b5de0947b5fe99d06d97c3008cb0e01815bffa67a8cecc0540bbbdb793f61cb5",
+      "setNodeId": "4300:6892",
+      "nodeType": "COMPONENT_SET",
+      "pageId": "128:10423",
+      "pageCanvas": "#f5f5f5",
+      "storyTitle": "Date Picker Field",
+      "propMap": {
+        "State": {
+          "prop": "state",
+          "type": "string",
+          "kind": "arg",
+          "default": "default"
+        },
+        "Value Type": {
+          "prop": "valueType",
+          "type": "string",
+          "kind": "arg",
+          "default": "default"
+        }
+      },
+      "unmappedProps": [],
+      "resets": {
+        "label": "Label",
+        "error": "Error",
+        "description": null,
+        "value": "Value"
+      },
+      "children": [
+        {
+          "nodeId": "4300:6893",
+          "name": "State=Default, Value Type=Default",
+          "config": {
+            "State": "Default",
+            "Value Type": "Default"
+          },
+          "size": [
+            120,
+            70
+          ],
+          "ink": [
+            1,
+            0,
+            121,
+            71
+          ],
+          "pinWidth": true,
+          "args": {},
+          "status": "shootable"
+        },
+        {
+          "nodeId": "4300:6911",
+          "name": "State=Default, Value Type=Placeholder",
+          "config": {
+            "State": "Default",
+            "Value Type": "Placeholder"
+          },
+          "size": [
+            120,
+            70
+          ],
+          "ink": [
+            1,
+            0,
+            121,
+            71
+          ],
+          "pinWidth": true,
+          "args": {
+            "valueType": "placeholder"
+          },
+          "status": "shootable"
+        },
+        {
+          "nodeId": "4300:6929",
+          "name": "State=Error, Value Type=Default",
+          "config": {
+            "State": "Error",
+            "Value Type": "Default"
+          },
+          "size": [
+            120,
+            100
+          ],
+          "ink": [
+            1,
+            0,
+            121,
+            100
+          ],
+          "pinWidth": true,
+          "args": {
+            "state": "error"
+          },
+          "status": "shootable"
+        },
+        {
+          "nodeId": "4300:6948",
+          "name": "State=Error, Value Type=Placeholder",
+          "config": {
+            "State": "Error",
+            "Value Type": "Placeholder"
+          },
+          "size": [
+            120,
+            100
+          ],
+          "ink": [
+            1,
+            0,
+            121,
+            100
+          ],
+          "pinWidth": true,
+          "args": {
+            "state": "error",
+            "valueType": "placeholder"
+          },
+          "status": "shootable"
+        },
+        {
+          "nodeId": "4300:6967",
+          "name": "State=Disabled, Value Type=Default",
+          "config": {
+            "State": "Disabled",
+            "Value Type": "Default"
+          },
+          "size": [
+            120,
+            70
+          ],
+          "ink": [
+            1,
+            0,
+            121,
+            71
+          ],
+          "pinWidth": true,
+          "args": {
+            "state": "disabled"
+          },
+          "status": "shootable"
+        },
+        {
+          "nodeId": "4300:6973",
+          "name": "State=Disabled, Value Type=Placeholder",
+          "config": {
+            "State": "Disabled",
+            "Value Type": "Placeholder"
+          },
+          "size": [
+            120,
+            70
+          ],
+          "ink": [
+            1,
+            0,
+            121,
+            71
+          ],
+          "pinWidth": true,
+          "args": {
+            "state": "disabled",
+            "valueType": "placeholder"
+          },
+          "status": "shootable"
+        },
+        {
+          "nodeId": "3108:2765",
+          "name": "State=Hover, Value Type=Default",
+          "config": {
+            "State": "Hover",
+            "Value Type": "Default"
+          },
+          "size": [
+            120,
+            70
+          ],
+          "ink": [
+            1,
+            0,
+            121,
+            71
+          ],
+          "pinWidth": true,
+          "args": {},
+          "status": "deferred-interaction"
+        },
+        {
+          "nodeId": "3108:2772",
+          "name": "State=Hover, Value Type=Placeholder",
+          "config": {
+            "State": "Hover",
+            "Value Type": "Placeholder"
+          },
+          "size": [
+            120,
+            70
+          ],
+          "ink": [
+            1,
+            0,
+            121,
+            71
+          ],
+          "pinWidth": true,
+          "args": {
+            "valueType": "placeholder"
+          },
+          "status": "deferred-interaction"
+        },
+        {
+          "nodeId": "3108:2779",
+          "name": "State=Focus, Value Type=Default",
+          "config": {
+            "State": "Focus",
+            "Value Type": "Default"
+          },
+          "size": [
+            120,
+            70
+          ],
+          "ink": [
+            2,
+            0,
+            124,
+            72
+          ],
+          "pinWidth": true,
+          "args": {},
+          "status": "deferred-interaction"
+        },
+        {
+          "nodeId": "3108:2785",
+          "name": "State=Focus, Value Type=Placeholder",
+          "config": {
+            "State": "Focus",
+            "Value Type": "Placeholder"
+          },
+          "size": [
+            120,
+            70
+          ],
+          "ink": [
+            2,
+            0,
+            124,
+            72
+          ],
+          "pinWidth": true,
+          "args": {
+            "valueType": "placeholder"
+          },
+          "status": "deferred-interaction"
+        }
+      ]
+    },
+    "dialog": {
+      "kind": "component",
+      "source": "localSimpleDesignSystem",
+      "fileKey": "YOUR_FIGMA_FILE_KEY",
+      "nodeHash": "1dd37dacf318b66b5cde4a94552f3c654bda8fc71453f8f612acf04c4e1e4f84",
+      "setNodeId": "192:31534",
+      "nodeType": "COMPONENT",
+      "pageId": "128:10421",
+      "pageCanvas": "#f5f5f5",
+      "storyTitle": "Dialog",
+      "propMap": {},
+      "unmappedProps": [],
+      "resets": {},
+      "children": [
+        {
+          "nodeId": "192:31534",
+          "name": "Dialog",
+          "config": {},
+          "size": [
+            1200,
+            768
+          ],
+          "pinWidth": true,
+          "args": {},
+          "status": "shootable"
+        }
+      ]
+    },
+    "dialogBody": {
+      "kind": "component",
+      "source": "localSimpleDesignSystem",
+      "fileKey": "YOUR_FIGMA_FILE_KEY",
+      "nodeHash": "f5514adfdd512b1006903a76723ce4c3ce640db741f23dde18a9799ba9f38179",
+      "setNodeId": "9762:696",
+      "nodeType": "COMPONENT_SET",
+      "pageId": "128:10421",
+      "pageCanvas": "#f5f5f5",
+      "storyTitle": "Dialog Body",
+      "propMap": {
+        "Type": {
+          "prop": "type",
+          "type": "string",
+          "kind": "arg",
+          "default": "card"
+        }
+      },
+      "unmappedProps": [],
+      "resets": {
+        "dismissible": true,
+        "body": "Body text",
+        "heading": "Text Heading"
+      },
+      "children": [
+        {
+          "nodeId": "9762:697",
+          "name": "Type=Card",
+          "config": {
+            "Type": "Card"
+          },
+          "size": [
+            466,
+            191
+          ],
+          "ink": [
+            28,
+            12,
+            522,
+            247
+          ],
+          "pinWidth": true,
+          "args": {},
+          "status": "shootable"
+        },
+        {
+          "nodeId": "228:12297",
+          "name": "Type=Sheet",
+          "config": {
+            "Type": "Sheet"
+          },
+          "size": [
+            466,
+            288
+          ],
+          "ink": [
+            28,
+            12,
+            522,
+            344
+          ],
+          "pinWidth": true,
+          "args": {
+            "type": "sheet"
+          },
+          "status": "shootable"
+        }
+      ]
+    },
+    "formContact": {
+      "kind": "component",
+      "source": "localSimpleDesignSystem",
+      "fileKey": "YOUR_FIGMA_FILE_KEY",
+      "nodeHash": "1f44241cc616cbaa473bd1a6d0aa80d306015f4c630a307db0eb2bbd0bb64284",
+      "setNodeId": "197:19741",
+      "nodeType": "COMPONENT",
+      "pageId": "370:5433",
+      "pageCanvas": "#f5f5f5",
+      "storyTitle": "Form Contact",
+      "propMap": {},
+      "unmappedProps": [],
+      "resets": {},
+      "children": [
+        {
+          "nodeId": "197:19741",
+          "name": "Form Contact",
+          "config": {},
+          "size": [
+            320,
+            504
+          ],
+          "pinWidth": true,
+          "args": {},
+          "status": "shootable"
+        }
+      ]
+    },
+    "heroForm": {
+      "kind": "component",
+      "source": "localSimpleDesignSystem",
+      "fileKey": "YOUR_FIGMA_FILE_KEY",
+      "nodeHash": "8e8584dd2a5c78f24c152ea8f7b12515e254de04ae34cc6bc8b870c710c9edbb",
+      "setNodeId": "348:15933",
+      "nodeType": "COMPONENT_SET",
+      "pageId": "348:13000",
+      "pageCanvas": "#f5f5f5",
+      "storyTitle": "Hero Form",
+      "propMap": {
+        "Platform": {
+          "prop": "platform",
+          "type": "string",
+          "kind": "arg",
+          "default": "desktop"
+        }
+      },
+      "unmappedProps": [],
+      "resets": {},
+      "children": [
+        {
+          "nodeId": "2143:13799",
+          "name": "Platform=Desktop",
+          "config": {
+            "Platform": "Desktop"
+          },
+          "size": [
+            1200,
+            988
+          ],
+          "pinWidth": true,
+          "args": {},
+          "status": "shootable"
+        },
+        {
+          "nodeId": "348:15934",
+          "name": "Platform=Mobile",
+          "config": {
+            "Platform": "Mobile"
+          },
+          "size": [
+            375,
+            960
+          ],
+          "pinWidth": true,
+          "args": {
+            "platform": "mobile"
+          },
+          "status": "shootable"
+        }
+      ]
+    },
+    "iconButton": {
+      "kind": "component",
+      "source": "localSimpleDesignSystem",
+      "fileKey": "YOUR_FIGMA_FILE_KEY",
+      "nodeHash": "a2336ee48ecaa4f587e092c8c9e32547840d1ddee110d23a8cb4904dbbe26e46",
+      "setNodeId": "11:11508",
+      "nodeType": "COMPONENT_SET",
+      "pageId": "128:10284",
+      "pageCanvas": "#f5f5f5",
+      "storyTitle": "Icon Button",
+      "propMap": {
+        "Variant": {
+          "prop": "variant",
+          "type": "string",
+          "kind": "arg",
+          "default": "primary"
+        },
+        "State": {
+          "prop": "state",
+          "type": "string",
+          "kind": "arg",
+          "default": "default"
+        },
+        "Size": {
+          "prop": "size",
+          "type": "string",
+          "kind": "arg",
+          "default": "medium"
+        }
+      },
+      "unmappedProps": [],
+      "resets": {
+        "icon": "star"
+      },
+      "children": [
+        {
+          "nodeId": "11:11509",
+          "name": "Variant=Primary, State=Default, Size=Medium",
+          "config": {
+            "Variant": "Primary",
+            "State": "Default",
+            "Size": "Medium"
+          },
+          "size": [
+            44,
+            44
+          ],
+          "pinWidth": true,
+          "args": {},
+          "status": "shootable"
+        },
+        {
+          "nodeId": "34:12247",
+          "name": "Variant=Primary, State=Default, Size=Small",
+          "config": {
+            "Variant": "Primary",
+            "State": "Default",
+            "Size": "Small"
+          },
+          "size": [
+            36,
+            36
+          ],
+          "pinWidth": true,
+          "args": {
+            "size": "small"
+          },
+          "status": "shootable"
+        },
+        {
+          "nodeId": "11:11513",
+          "name": "Variant=Neutral, State=Default, Size=Medium",
+          "config": {
+            "Variant": "Neutral",
+            "State": "Default",
+            "Size": "Medium"
+          },
+          "size": [
+            44,
+            44
+          ],
+          "pinWidth": true,
+          "args": {
+            "variant": "neutral"
+          },
+          "status": "shootable"
+        },
+        {
+          "nodeId": "34:12250",
+          "name": "Variant=Neutral, State=Default, Size=Small",
+          "config": {
+            "Variant": "Neutral",
+            "State": "Default",
+            "Size": "Small"
+          },
+          "size": [
+            36,
+            36
+          ],
+          "pinWidth": true,
+          "args": {
+            "variant": "neutral",
+            "size": "small"
+          },
+          "status": "shootable"
+        },
+        {
+          "nodeId": "11:11521",
+          "name": "Variant=Subtle, State=Default, Size=Medium",
+          "config": {
+            "Variant": "Subtle",
+            "State": "Default",
+            "Size": "Medium"
+          },
+          "size": [
+            40,
+            40
+          ],
+          "pinWidth": true,
+          "args": {
+            "variant": "subtle"
+          },
+          "status": "shootable"
+        },
+        {
+          "nodeId": "34:12256",
+          "name": "Variant=Subtle, State=Default, Size=Small",
+          "config": {
+            "Variant": "Subtle",
+            "State": "Default",
+            "Size": "Small"
+          },
+          "size": [
+            36,
+            36
+          ],
+          "pinWidth": true,
+          "args": {
+            "variant": "subtle",
+            "size": "small"
+          },
+          "status": "shootable"
+        },
+        {
+          "nodeId": "11:11525",
+          "name": "Variant=Primary, State=Hover, Size=Medium",
+          "config": {
+            "Variant": "Primary",
+            "State": "Hover",
+            "Size": "Medium"
+          },
+          "size": [
+            44,
+            44
+          ],
+          "pinWidth": true,
+          "args": {},
+          "status": "deferred-interaction"
+        },
+        {
+          "nodeId": "34:12259",
+          "name": "Variant=Primary, State=Hover, Size=Small",
+          "config": {
+            "Variant": "Primary",
+            "State": "Hover",
+            "Size": "Small"
+          },
+          "size": [
+            36,
+            36
+          ],
+          "pinWidth": true,
+          "args": {
+            "size": "small"
+          },
+          "status": "deferred-interaction"
+        },
+        {
+          "nodeId": "11:11529",
+          "name": "Variant=Neutral, State=Hover, Size=Medium",
+          "config": {
+            "Variant": "Neutral",
+            "State": "Hover",
+            "Size": "Medium"
+          },
+          "size": [
+            44,
+            44
+          ],
+          "pinWidth": true,
+          "args": {
+            "variant": "neutral"
+          },
+          "status": "deferred-interaction"
+        },
+        {
+          "nodeId": "34:12262",
+          "name": "Variant=Neutral, State=Hover, Size=Small",
+          "config": {
+            "Variant": "Neutral",
+            "State": "Hover",
+            "Size": "Small"
+          },
+          "size": [
+            36,
+            36
+          ],
+          "pinWidth": true,
+          "args": {
+            "variant": "neutral",
+            "size": "small"
+          },
+          "status": "deferred-interaction"
+        },
+        {
+          "nodeId": "11:11537",
+          "name": "Variant=Subtle, State=Hover, Size=Medium",
+          "config": {
+            "Variant": "Subtle",
+            "State": "Hover",
+            "Size": "Medium"
+          },
+          "size": [
+            40,
+            40
+          ],
+          "pinWidth": true,
+          "args": {
+            "variant": "subtle"
+          },
+          "status": "deferred-interaction"
+        },
+        {
+          "nodeId": "34:12268",
+          "name": "Variant=Subtle, State=Hover, Size=Small",
+          "config": {
+            "Variant": "Subtle",
+            "State": "Hover",
+            "Size": "Small"
+          },
+          "size": [
+            36,
+            36
+          ],
+          "pinWidth": true,
+          "args": {
+            "variant": "subtle",
+            "size": "small"
+          },
+          "status": "deferred-interaction"
+        },
+        {
+          "nodeId": "11:11541",
+          "name": "Variant=Primary, State=Disabled, Size=Medium",
+          "config": {
+            "Variant": "Primary",
+            "State": "Disabled",
+            "Size": "Medium"
+          },
+          "size": [
+            44,
+            44
+          ],
+          "pinWidth": true,
+          "args": {
+            "state": "disabled"
+          },
+          "status": "shootable"
+        },
+        {
+          "nodeId": "34:12271",
+          "name": "Variant=Primary, State=Disabled, Size=Small",
+          "config": {
+            "Variant": "Primary",
+            "State": "Disabled",
+            "Size": "Small"
+          },
+          "size": [
+            36,
+            36
+          ],
+          "pinWidth": true,
+          "args": {
+            "state": "disabled",
+            "size": "small"
+          },
+          "status": "shootable"
+        },
+        {
+          "nodeId": "11:11545",
+          "name": "Variant=Neutral, State=Disabled, Size=Medium",
+          "config": {
+            "Variant": "Neutral",
+            "State": "Disabled",
+            "Size": "Medium"
+          },
+          "size": [
+            44,
+            44
+          ],
+          "pinWidth": true,
+          "args": {
+            "variant": "neutral",
+            "state": "disabled"
+          },
+          "status": "shootable"
+        },
+        {
+          "nodeId": "34:12274",
+          "name": "Variant=Neutral, State=Disabled, Size=Small",
+          "config": {
+            "Variant": "Neutral",
+            "State": "Disabled",
+            "Size": "Small"
+          },
+          "size": [
+            36,
+            36
+          ],
+          "pinWidth": true,
+          "args": {
+            "variant": "neutral",
+            "state": "disabled",
+            "size": "small"
+          },
+          "status": "shootable"
+        },
+        {
+          "nodeId": "11:11553",
+          "name": "Variant=Subtle, State=Disabled, Size=Medium",
+          "config": {
+            "Variant": "Subtle",
+            "State": "Disabled",
+            "Size": "Medium"
+          },
+          "size": [
+            40,
+            40
+          ],
+          "pinWidth": true,
+          "args": {
+            "variant": "subtle",
+            "state": "disabled"
+          },
+          "status": "shootable"
+        },
+        {
+          "nodeId": "34:12280",
+          "name": "Variant=Subtle, State=Disabled, Size=Small",
+          "config": {
+            "Variant": "Subtle",
+            "State": "Disabled",
+            "Size": "Small"
+          },
+          "size": [
+            36,
+            36
+          ],
+          "pinWidth": true,
+          "args": {
+            "variant": "subtle",
+            "state": "disabled",
+            "size": "small"
+          },
+          "status": "shootable"
+        },
+        {
+          "nodeId": "3053:6731",
+          "name": "Variant=Primary, State=Focus, Size=Medium",
+          "config": {
+            "Variant": "Primary",
+            "State": "Focus",
+            "Size": "Medium"
+          },
+          "size": [
+            44,
+            44
+          ],
+          "ink": [
+            2,
+            2,
+            48,
+            48
+          ],
+          "pinWidth": true,
+          "args": {},
+          "status": "deferred-interaction"
+        },
+        {
+          "nodeId": "3053:6733",
+          "name": "Variant=Primary, State=Focus, Size=Small",
+          "config": {
+            "Variant": "Primary",
+            "State": "Focus",
+            "Size": "Small"
+          },
+          "size": [
+            36,
+            36
+          ],
+          "ink": [
+            2,
+            2,
+            40,
+            40
+          ],
+          "pinWidth": true,
+          "args": {
+            "size": "small"
+          },
+          "status": "deferred-interaction"
+        },
+        {
+          "nodeId": "3053:6735",
+          "name": "Variant=Neutral, State=Focus, Size=Medium",
+          "config": {
+            "Variant": "Neutral",
+            "State": "Focus",
+            "Size": "Medium"
+          },
+          "size": [
+            44,
+            44
+          ],
+          "ink": [
+            2,
+            2,
+            48,
+            48
+          ],
+          "pinWidth": true,
+          "args": {
+            "variant": "neutral"
+          },
+          "status": "deferred-interaction"
+        },
+        {
+          "nodeId": "3053:6737",
+          "name": "Variant=Neutral, State=Focus, Size=Small",
+          "config": {
+            "Variant": "Neutral",
+            "State": "Focus",
+            "Size": "Small"
+          },
+          "size": [
+            36,
+            36
+          ],
+          "ink": [
+            2,
+            2,
+            40,
+            40
+          ],
+          "pinWidth": true,
+          "args": {
+            "variant": "neutral",
+            "size": "small"
+          },
+          "status": "deferred-interaction"
+        },
+        {
+          "nodeId": "3053:6739",
+          "name": "Variant=Subtle, State=Focus, Size=Medium",
+          "config": {
+            "Variant": "Subtle",
+            "State": "Focus",
+            "Size": "Medium"
+          },
+          "size": [
+            40,
+            40
+          ],
+          "ink": [
+            2,
+            2,
+            44,
+            44
+          ],
+          "pinWidth": true,
+          "args": {
+            "variant": "subtle"
+          },
+          "status": "deferred-interaction"
+        },
+        {
+          "nodeId": "3053:6741",
+          "name": "Variant=Subtle, State=Focus, Size=Small",
+          "config": {
+            "Variant": "Subtle",
+            "State": "Focus",
+            "Size": "Small"
+          },
+          "size": [
+            36,
+            36
+          ],
+          "ink": [
+            2,
+            2,
+            40,
+            40
+          ],
+          "pinWidth": true,
+          "args": {
+            "variant": "subtle",
+            "size": "small"
+          },
+          "status": "deferred-interaction"
+        }
+      ]
+    },
+    "inputField": {
+      "kind": "component",
+      "source": "localSimpleDesignSystem",
+      "fileKey": "YOUR_FIGMA_FILE_KEY",
+      "nodeHash": "6e4c7ed3b22fb8598561450f94323d0224bd8b03767400dbf32c8493990fbdef",
+      "setNodeId": "2136:2263",
+      "nodeType": "COMPONENT_SET",
+      "pageId": "128:10423",
+      "pageCanvas": "#f5f5f5",
+      "storyTitle": "Input Field",
+      "propMap": {
+        "State": {
+          "prop": "state",
+          "type": "string",
+          "kind": "arg",
+          "default": "default"
+        },
+        "Value Type": {
+          "prop": "valueType",
+          "type": "string",
+          "kind": "arg",
+          "default": "default"
+        }
+      },
+      "unmappedProps": [],
+      "resets": {
+        "label": "Label",
+        "error": null,
+        "description": null,
+        "value": "Value"
+      },
+      "children": [
+        {
+          "nodeId": "2136:2264",
+          "name": "State=Default, Value Type=Placeholder",
+          "config": {
+            "State": "Default",
+            "Value Type": "Placeholder"
+          },
+          "size": [
+            120,
+            70
+          ],
+          "ink": [
+            1,
+            0,
+            121,
+            71
+          ],
+          "pinWidth": true,
+          "args": {
+            "valueType": "placeholder"
+          },
+          "status": "shootable"
+        },
+        {
+          "nodeId": "587:17058",
+          "name": "State=Default, Value Type=Default",
+          "config": {
+            "State": "Default",
+            "Value Type": "Default"
+          },
+          "size": [
+            120,
+            70
+          ],
+          "ink": [
+            1,
+            0,
+            121,
+            71
+          ],
+          "pinWidth": true,
+          "args": {},
+          "status": "shootable"
+        },
+        {
+          "nodeId": "587:17070",
+          "name": "State=Error, Value Type=Placeholder",
+          "config": {
+            "State": "Error",
+            "Value Type": "Placeholder"
+          },
+          "size": [
+            120,
+            70
+          ],
+          "ink": [
+            1,
+            0,
+            121,
+            71
+          ],
+          "pinWidth": true,
+          "args": {
+            "state": "error",
+            "valueType": "placeholder"
+          },
+          "status": "shootable"
+        },
+        {
+          "nodeId": "587:17088",
+          "name": "State=Error, Value Type=Default",
+          "config": {
+            "State": "Error",
+            "Value Type": "Default"
+          },
+          "size": [
+            120,
+            70
+          ],
+          "ink": [
+            1,
+            0,
+            121,
+            71
+          ],
+          "pinWidth": true,
+          "args": {
+            "state": "error"
+          },
+          "status": "shootable"
+        },
+        {
+          "nodeId": "2136:2269",
+          "name": "State=Disabled, Value Type=Placeholder",
+          "config": {
+            "State": "Disabled",
+            "Value Type": "Placeholder"
+          },
+          "size": [
+            120,
+            70
+          ],
+          "ink": [
+            1,
+            0,
+            121,
+            71
+          ],
+          "pinWidth": true,
+          "args": {
+            "state": "disabled",
+            "valueType": "placeholder"
+          },
+          "status": "shootable"
+        },
+        {
+          "nodeId": "589:17386",
+          "name": "State=Disabled, Value Type=Default",
+          "config": {
+            "State": "Disabled",
+            "Value Type": "Default"
+          },
+          "size": [
+            120,
+            70
+          ],
+          "ink": [
+            1,
+            0,
+            121,
+            71
+          ],
+          "pinWidth": true,
+          "args": {
+            "state": "disabled"
+          },
+          "status": "shootable"
+        },
+        {
+          "nodeId": "3065:15737",
+          "name": "State=Hover, Value Type=Default",
+          "config": {
+            "State": "Hover",
+            "Value Type": "Default"
+          },
+          "size": [
+            120,
+            70
+          ],
+          "ink": [
+            1,
+            0,
+            121,
+            71
+          ],
+          "pinWidth": true,
+          "args": {},
+          "status": "deferred-interaction"
+        },
+        {
+          "nodeId": "3065:15743",
+          "name": "State=Hover, Value Type=Placeholder",
+          "config": {
+            "State": "Hover",
+            "Value Type": "Placeholder"
+          },
+          "size": [
+            120,
+            70
+          ],
+          "ink": [
+            1,
+            0,
+            121,
+            71
+          ],
+          "pinWidth": true,
+          "args": {
+            "valueType": "placeholder"
+          },
+          "status": "deferred-interaction"
+        },
+        {
+          "nodeId": "3068:15750",
+          "name": "State=Focus, Value Type=Default",
+          "config": {
+            "State": "Focus",
+            "Value Type": "Default"
+          },
+          "size": [
+            120,
+            70
+          ],
+          "ink": [
+            1,
+            0,
+            122,
+            71
+          ],
+          "pinWidth": true,
+          "args": {},
+          "status": "deferred-interaction"
+        },
+        {
+          "nodeId": "3068:15756",
+          "name": "State=Focus, Value Type=Placeholder",
+          "config": {
+            "State": "Focus",
+            "Value Type": "Placeholder"
+          },
+          "size": [
+            120,
+            70
+          ],
+          "ink": [
+            1,
+            0,
+            122,
+            71
+          ],
+          "pinWidth": true,
+          "args": {
+            "valueType": "placeholder"
+          },
+          "status": "deferred-interaction"
+        }
+      ]
+    },
+    "pageProductResults": {
+      "kind": "component",
+      "source": "localSimpleDesignSystem",
+      "fileKey": "YOUR_FIGMA_FILE_KEY",
+      "nodeHash": "e57d78466d57727b4d62390e89773315b1d76f6f7f10b89aa9031c1bde79ce7a",
+      "setNodeId": "348:13517",
+      "nodeType": "COMPONENT_SET",
+      "pageId": "348:13000",
+      "pageCanvas": "#f5f5f5",
+      "storyTitle": "Page Product Results",
+      "propMap": {
+        "Platform": {
+          "prop": "platform",
+          "type": "string",
+          "kind": "arg",
+          "default": "desktop"
+        }
+      },
+      "unmappedProps": [],
+      "resets": {},
+      "children": [
+        {
+          "nodeId": "2261:25363",
+          "name": "Platform=Desktop",
+          "config": {
+            "Platform": "Desktop"
+          },
+          "size": [
+            1200,
+            870
+          ],
+          "pinWidth": true,
+          "args": {},
+          "status": "shootable"
+        },
+        {
+          "nodeId": "348:13518",
+          "name": "Platform=Mobile",
+          "config": {
+            "Platform": "Mobile"
+          },
+          "size": [
+            375,
+            2374
+          ],
+          "pinWidth": true,
+          "args": {
+            "platform": "mobile"
+          },
+          "status": "shootable"
+        }
+      ]
+    },
+    "radioField": {
+      "kind": "component",
+      "source": "localSimpleDesignSystem",
+      "fileKey": "YOUR_FIGMA_FILE_KEY",
+      "nodeHash": "dc6df6fe15876b3face1477b5df921169526d3a09f5597e282b1b356dfdf18a3",
+      "setNodeId": "9762:1412",
+      "nodeType": "COMPONENT_SET",
+      "pageId": "128:10423",
+      "pageCanvas": "#f5f5f5",
+      "storyTitle": "Radio Field",
+      "propMap": {
+        "State": {
+          "prop": "state",
+          "type": "string",
+          "kind": "arg",
+          "default": "default"
+        },
+        "Value Type": {
+          "prop": "valueType",
+          "type": "string",
+          "kind": "arg",
+          "default": "checked"
+        }
+      },
+      "unmappedProps": [],
+      "resets": {
+        "hasDescription": true,
+        "description": "Description",
+        "label": "Label",
+        "hasError": false,
+        "error": "Error"
+      },
+      "children": [
+        {
+          "nodeId": "9762:1413",
+          "name": "State=Default, Value Type=Checked",
+          "config": {
+            "State": "Default",
+            "Value Type": "Checked"
+          },
+          "size": [
+            120,
+            44
+          ],
+          "pinWidth": true,
+          "args": {},
+          "status": "shootable"
+        },
+        {
+          "nodeId": "587:16950",
+          "name": "State=Default, Value Type=Unchecked",
+          "config": {
+            "State": "Default",
+            "Value Type": "Unchecked"
+          },
+          "size": [
+            120,
+            44
+          ],
+          "pinWidth": true,
+          "args": {
+            "valueType": "unchecked"
+          },
+          "status": "shootable"
+        },
+        {
+          "nodeId": "587:16968",
+          "name": "State=Disabled, Value Type=Unchecked",
+          "config": {
+            "State": "Disabled",
+            "Value Type": "Unchecked"
+          },
+          "size": [
+            120,
+            44
+          ],
+          "pinWidth": true,
+          "args": {
+            "state": "disabled",
+            "valueType": "unchecked"
+          },
+          "status": "shootable"
+        },
+        {
+          "nodeId": "9762:1419",
+          "name": "State=Disabled, Value Type=Checked",
+          "config": {
+            "State": "Disabled",
+            "Value Type": "Checked"
+          },
+          "size": [
+            120,
+            44
+          ],
+          "pinWidth": true,
+          "args": {
+            "state": "disabled"
+          },
+          "status": "shootable"
+        },
+        {
+          "nodeId": "3111:4251",
+          "name": "State=Hover, Value Type=Checked",
+          "config": {
+            "State": "Hover",
+            "Value Type": "Checked"
+          },
+          "size": [
+            120,
+            44
+          ],
+          "pinWidth": true,
+          "args": {},
+          "status": "deferred-interaction"
+        },
+        {
+          "nodeId": "3111:4259",
+          "name": "State=Hover, Value Type=Unchecked",
+          "config": {
+            "State": "Hover",
+            "Value Type": "Unchecked"
+          },
+          "size": [
+            120,
+            44
+          ],
+          "pinWidth": true,
+          "args": {
+            "valueType": "unchecked"
+          },
+          "status": "deferred-interaction"
+        },
+        {
+          "nodeId": "3111:4267",
+          "name": "State=Focus, Value Type=Checked",
+          "config": {
+            "State": "Focus",
+            "Value Type": "Checked"
+          },
+          "size": [
+            120,
+            44
+          ],
+          "pinWidth": true,
+          "args": {},
+          "status": "deferred-interaction"
+        },
+        {
+          "nodeId": "3174:12708",
+          "name": "State=Error, Value Type=Checked",
+          "config": {
+            "State": "Error",
+            "Value Type": "Checked"
+          },
+          "size": [
+            120,
+            44
+          ],
+          "pinWidth": true,
+          "args": {
+            "state": "error"
+          },
+          "status": "shootable"
+        },
+        {
+          "nodeId": "3111:4275",
+          "name": "State=Focus, Value Type=Unchecked",
+          "config": {
+            "State": "Focus",
+            "Value Type": "Unchecked"
+          },
+          "size": [
+            120,
+            44
+          ],
+          "pinWidth": true,
+          "args": {
+            "valueType": "unchecked"
+          },
+          "status": "deferred-interaction"
+        },
+        {
+          "nodeId": "3174:12716",
+          "name": "State=Error, Value Type=Unchecked",
+          "config": {
+            "State": "Error",
+            "Value Type": "Unchecked"
+          },
+          "size": [
+            120,
+            44
+          ],
+          "pinWidth": true,
+          "args": {
+            "state": "error",
+            "valueType": "unchecked"
+          },
+          "status": "shootable"
+        }
+      ]
+    },
+    "search": {
+      "kind": "component",
+      "source": "localSimpleDesignSystem",
+      "fileKey": "YOUR_FIGMA_FILE_KEY",
+      "nodeHash": "77efd36394b68430bcd47a1bc79953f78f7cd123fc0e803079a972c85a7a88d2",
+      "setNodeId": "2236:14989",
+      "nodeType": "COMPONENT_SET",
+      "pageId": "128:10423",
+      "pageCanvas": "#f5f5f5",
+      "storyTitle": "Search",
+      "propMap": {
+        "State": {
+          "prop": "state",
+          "type": "string",
+          "kind": "arg",
+          "default": "default"
+        },
+        "Value Type": {
+          "prop": "valueType",
+          "type": "string",
+          "kind": "arg",
+          "default": "placeholder"
+        }
+      },
+      "unmappedProps": [],
+      "resets": {
+        "value": "Value"
+      },
+      "children": [
+        {
+          "nodeId": "2236:14990",
+          "name": "State=Default, Value Type=Filled",
+          "config": {
+            "State": "Default",
+            "Value Type": "Filled"
+          },
+          "size": [
+            206,
+            40
+          ],
+          "ink": [
+            1,
+            1,
+            207,
+            41
+          ],
+          "pinWidth": true,
+          "args": {
+            "valueType": "filled"
+          },
+          "status": "shootable"
+        },
+        {
+          "nodeId": "2236:14994",
+          "name": "State=Disabled, Value Type=Filled",
+          "config": {
+            "State": "Disabled",
+            "Value Type": "Filled"
+          },
+          "size": [
+            206,
+            40
+          ],
+          "ink": [
+            1,
+            1,
+            207,
+            41
+          ],
+          "pinWidth": true,
+          "args": {
+            "state": "disabled",
+            "valueType": "filled"
+          },
+          "status": "shootable"
+        },
+        {
+          "nodeId": "2236:14996",
+          "name": "State=Default, Value Type=Placeholder",
+          "config": {
+            "State": "Default",
+            "Value Type": "Placeholder"
+          },
+          "size": [
+            206,
+            40
+          ],
+          "ink": [
+            1,
+            1,
+            207,
+            41
+          ],
+          "pinWidth": true,
+          "args": {},
+          "status": "shootable"
+        },
+        {
+          "nodeId": "2236:15000",
+          "name": "State=Disabled, Value Type=Placeholder",
+          "config": {
+            "State": "Disabled",
+            "Value Type": "Placeholder"
+          },
+          "size": [
+            206,
+            40
+          ],
+          "ink": [
+            1,
+            1,
+            207,
+            41
+          ],
+          "pinWidth": true,
+          "args": {
+            "state": "disabled"
+          },
+          "status": "shootable"
+        },
+        {
+          "nodeId": "3112:4692",
+          "name": "State=Hover, Value Type=Filled",
+          "config": {
+            "State": "Hover",
+            "Value Type": "Filled"
+          },
+          "size": [
+            206,
+            40
+          ],
+          "ink": [
+            1,
+            1,
+            207,
+            41
+          ],
+          "pinWidth": true,
+          "args": {
+            "valueType": "filled"
+          },
+          "status": "deferred-interaction"
+        },
+        {
+          "nodeId": "3112:4696",
+          "name": "State=Hover, Value Type=Placeholder",
+          "config": {
+            "State": "Hover",
+            "Value Type": "Placeholder"
+          },
+          "size": [
+            206,
+            40
+          ],
+          "ink": [
+            1,
+            1,
+            207,
+            41
+          ],
+          "pinWidth": true,
+          "args": {},
+          "status": "deferred-interaction"
+        },
+        {
+          "nodeId": "3112:4700",
+          "name": "State=Focus, Value Type=Filled",
+          "config": {
+            "State": "Focus",
+            "Value Type": "Filled"
+          },
+          "size": [
+            206,
+            40
+          ],
+          "ink": [
+            2,
+            2,
+            146,
+            44
+          ],
+          "pinWidth": true,
+          "args": {
+            "valueType": "filled"
+          },
+          "status": "deferred-interaction"
+        },
+        {
+          "nodeId": "3112:4703",
+          "name": "State=Focus, Value Type=Placeholder",
+          "config": {
+            "State": "Focus",
+            "Value Type": "Placeholder"
+          },
+          "size": [
+            206,
+            40
+          ],
+          "ink": [
+            2,
+            2,
+            146,
+            44
+          ],
+          "pinWidth": true,
+          "args": {},
+          "status": "deferred-interaction"
+        }
+      ]
+    },
+    "switchField": {
+      "kind": "component",
+      "source": "localSimpleDesignSystem",
+      "fileKey": "YOUR_FIGMA_FILE_KEY",
+      "nodeHash": "ba9015017c31f9d5ccaa9920a02063d43a7d44812f5244273470a2b8fc8083c7",
+      "setNodeId": "9762:1902",
+      "nodeType": "COMPONENT_SET",
+      "pageId": "128:10423",
+      "pageCanvas": "#f5f5f5",
+      "storyTitle": "Switch Field",
+      "propMap": {
+        "State": {
+          "prop": "state",
+          "type": "string",
+          "kind": "arg",
+          "default": "default"
+        },
+        "Value Type": {
+          "prop": "valueType",
+          "type": "string",
+          "kind": "arg",
+          "default": "checked"
+        }
+      },
+      "unmappedProps": [],
+      "resets": {
+        "description": "Description",
+        "label": "Label"
+      },
+      "children": [
+        {
+          "nodeId": "9762:1903",
+          "name": "State=Default, Value Type=Checked",
+          "config": {
+            "State": "Default",
+            "Value Type": "Checked"
+          },
+          "size": [
+            120,
+            46
+          ],
+          "pinWidth": true,
+          "args": {},
+          "status": "shootable"
+        },
+        {
+          "nodeId": "587:17032",
+          "name": "State=Default, Value Type=Unchecked",
+          "config": {
+            "State": "Default",
+            "Value Type": "Unchecked"
+          },
+          "size": [
+            120,
+            46
+          ],
+          "pinWidth": true,
+          "args": {
+            "valueType": "unchecked"
+          },
+          "status": "shootable"
+        },
+        {
+          "nodeId": "9762:1912",
+          "name": "State=Disabled, Value Type=Checked",
+          "config": {
+            "State": "Disabled",
+            "Value Type": "Checked"
+          },
+          "size": [
+            120,
+            46
+          ],
+          "pinWidth": true,
+          "args": {
+            "state": "disabled"
+          },
+          "status": "shootable"
+        },
+        {
+          "nodeId": "587:17038",
+          "name": "State=Disabled, Value Type=Unchecked",
+          "config": {
+            "State": "Disabled",
+            "Value Type": "Unchecked"
+          },
+          "size": [
+            120,
+            46
+          ],
+          "pinWidth": true,
+          "args": {
+            "state": "disabled",
+            "valueType": "unchecked"
+          },
+          "status": "shootable"
+        },
+        {
+          "nodeId": "3113:5890",
+          "name": "State=Hover, Value Type=Checked",
+          "config": {
+            "State": "Hover",
+            "Value Type": "Checked"
+          },
+          "size": [
+            120,
+            46
+          ],
+          "pinWidth": true,
+          "args": {},
+          "status": "deferred-interaction"
+        },
+        {
+          "nodeId": "3113:5896",
+          "name": "State=Hover, Value Type=Unchecked",
+          "config": {
+            "State": "Hover",
+            "Value Type": "Unchecked"
+          },
+          "size": [
+            120,
+            46
+          ],
+          "pinWidth": true,
+          "args": {
+            "valueType": "unchecked"
+          },
+          "status": "deferred-interaction"
+        },
+        {
+          "nodeId": "3113:5902",
+          "name": "State=Focus, Value Type=Checked",
+          "config": {
+            "State": "Focus",
+            "Value Type": "Checked"
+          },
+          "size": [
+            120,
+            46
+          ],
+          "pinWidth": true,
+          "args": {},
+          "status": "deferred-interaction"
+        },
+        {
+          "nodeId": "3113:5908",
+          "name": "State=Focus, Value Type=Unchecked",
+          "config": {
+            "State": "Focus",
+            "Value Type": "Unchecked"
+          },
+          "size": [
+            120,
+            46
+          ],
+          "pinWidth": true,
+          "args": {
+            "valueType": "unchecked"
+          },
+          "status": "deferred-interaction"
+        }
+      ]
+    },
+    "tag": {
+      "kind": "component",
+      "source": "localSimpleDesignSystem",
+      "fileKey": "YOUR_FIGMA_FILE_KEY",
+      "nodeHash": "189fc707a080cf2387e3754e0ed8d458a2828bb7c5a88c03a98aead6404de891",
+      "setNodeId": "56:8830",
+      "nodeType": "COMPONENT_SET",
+      "pageId": "128:10523",
+      "pageCanvas": "#f5f5f5",
+      "storyTitle": "Tag",
+      "propMap": {
+        "Scheme": {
+          "prop": "scheme",
+          "type": "string",
+          "kind": "arg",
+          "default": "brand"
+        },
+        "State": {
+          "prop": "state",
+          "type": "string",
+          "kind": "arg",
+          "default": "default"
+        },
+        "Variant": {
+          "prop": "variant",
+          "type": "string",
+          "kind": "arg",
+          "default": "primary"
+        }
+      },
+      "unmappedProps": [],
+      "resets": {
+        "removable": true,
+        "label": "Tag"
+      },
+      "children": [
+        {
+          "nodeId": "56:8833",
+          "name": "Scheme=Brand, State=Default, Variant=Primary",
+          "config": {
+            "Scheme": "Brand",
+            "State": "Default",
+            "Variant": "Primary"
+          },
+          "size": [
+            68,
+            32
+          ],
+          "pinWidth": true,
+          "args": {},
+          "status": "shootable"
+        },
+        {
+          "nodeId": "56:8881",
+          "name": "Scheme=Brand, State=Hover, Variant=Primary",
+          "config": {
+            "Scheme": "Brand",
+            "State": "Hover",
+            "Variant": "Primary"
+          },
+          "size": [
+            68,
+            32
+          ],
+          "pinWidth": true,
+          "args": {},
+          "status": "deferred-interaction"
+        },
+        {
+          "nodeId": "56:9873",
+          "name": "Scheme=Brand, State=Default, Variant=Secondary",
+          "config": {
+            "Scheme": "Brand",
+            "State": "Default",
+            "Variant": "Secondary"
+          },
+          "size": [
+            68,
+            32
+          ],
+          "pinWidth": true,
+          "args": {
+            "variant": "secondary"
+          },
+          "status": "shootable"
+        },
+        {
+          "nodeId": "56:9876",
+          "name": "Scheme=Brand, State=Hover, Variant=Secondary",
+          "config": {
+            "Scheme": "Brand",
+            "State": "Hover",
+            "Variant": "Secondary"
+          },
+          "size": [
+            68,
+            32
+          ],
+          "pinWidth": true,
+          "args": {
+            "variant": "secondary"
+          },
+          "status": "deferred-interaction"
+        },
+        {
+          "nodeId": "56:8835",
+          "name": "Scheme=Danger, State=Default, Variant=Primary",
+          "config": {
+            "Scheme": "Danger",
+            "State": "Default",
+            "Variant": "Primary"
+          },
+          "size": [
+            68,
+            32
+          ],
+          "pinWidth": true,
+          "args": {
+            "scheme": "danger"
+          },
+          "status": "shootable"
+        },
+        {
+          "nodeId": "56:8884",
+          "name": "Scheme=Danger, State=Hover, Variant=Primary",
+          "config": {
+            "Scheme": "Danger",
+            "State": "Hover",
+            "Variant": "Primary"
+          },
+          "size": [
+            68,
+            32
+          ],
+          "pinWidth": true,
+          "args": {
+            "scheme": "danger"
+          },
+          "status": "deferred-interaction"
+        },
+        {
+          "nodeId": "56:9879",
+          "name": "Scheme=Danger, State=Default, Variant=Secondary",
+          "config": {
+            "Scheme": "Danger",
+            "State": "Default",
+            "Variant": "Secondary"
+          },
+          "size": [
+            68,
+            32
+          ],
+          "pinWidth": true,
+          "args": {
+            "scheme": "danger",
+            "variant": "secondary"
+          },
+          "status": "shootable"
+        },
+        {
+          "nodeId": "56:9882",
+          "name": "Scheme=Danger, State=Hover, Variant=Secondary",
+          "config": {
+            "Scheme": "Danger",
+            "State": "Hover",
+            "Variant": "Secondary"
+          },
+          "size": [
+            68,
+            32
+          ],
+          "pinWidth": true,
+          "args": {
+            "scheme": "danger",
+            "variant": "secondary"
+          },
+          "status": "deferred-interaction"
+        },
+        {
+          "nodeId": "56:8837",
+          "name": "Scheme=Positive, State=Default, Variant=Primary",
+          "config": {
+            "Scheme": "Positive",
+            "State": "Default",
+            "Variant": "Primary"
+          },
+          "size": [
+            68,
+            32
+          ],
+          "pinWidth": true,
+          "args": {
+            "scheme": "positive"
+          },
+          "status": "shootable"
+        },
+        {
+          "nodeId": "56:8887",
+          "name": "Scheme=Positive, State=Hover, Variant=Primary",
+          "config": {
+            "Scheme": "Positive",
+            "State": "Hover",
+            "Variant": "Primary"
+          },
+          "size": [
+            68,
+            32
+          ],
+          "pinWidth": true,
+          "args": {
+            "scheme": "positive"
+          },
+          "status": "deferred-interaction"
+        },
+        {
+          "nodeId": "56:9885",
+          "name": "Scheme=Positive, State=Default, Variant=Secondary",
+          "config": {
+            "Scheme": "Positive",
+            "State": "Default",
+            "Variant": "Secondary"
+          },
+          "size": [
+            68,
+            32
+          ],
+          "pinWidth": true,
+          "args": {
+            "scheme": "positive",
+            "variant": "secondary"
+          },
+          "status": "shootable"
+        },
+        {
+          "nodeId": "56:9888",
+          "name": "Scheme=Positive, State=Hover, Variant=Secondary",
+          "config": {
+            "Scheme": "Positive",
+            "State": "Hover",
+            "Variant": "Secondary"
+          },
+          "size": [
+            68,
+            32
+          ],
+          "pinWidth": true,
+          "args": {
+            "scheme": "positive",
+            "variant": "secondary"
+          },
+          "status": "deferred-interaction"
+        },
+        {
+          "nodeId": "56:8839",
+          "name": "Scheme=Warning, State=Default, Variant=Primary",
+          "config": {
+            "Scheme": "Warning",
+            "State": "Default",
+            "Variant": "Primary"
+          },
+          "size": [
+            68,
+            32
+          ],
+          "pinWidth": true,
+          "args": {
+            "scheme": "warning"
+          },
+          "status": "shootable"
+        },
+        {
+          "nodeId": "56:8890",
+          "name": "Scheme=Warning, State=Hover, Variant=Primary",
+          "config": {
+            "Scheme": "Warning",
+            "State": "Hover",
+            "Variant": "Primary"
+          },
+          "size": [
+            68,
+            32
+          ],
+          "pinWidth": true,
+          "args": {
+            "scheme": "warning"
+          },
+          "status": "deferred-interaction"
+        },
+        {
+          "nodeId": "56:9891",
+          "name": "Scheme=Warning, State=Default, Variant=Secondary",
+          "config": {
+            "Scheme": "Warning",
+            "State": "Default",
+            "Variant": "Secondary"
+          },
+          "size": [
+            68,
+            32
+          ],
+          "pinWidth": true,
+          "args": {
+            "scheme": "warning",
+            "variant": "secondary"
+          },
+          "status": "shootable"
+        },
+        {
+          "nodeId": "56:9894",
+          "name": "Scheme=Warning, State=Hover, Variant=Secondary",
+          "config": {
+            "Scheme": "Warning",
+            "State": "Hover",
+            "Variant": "Secondary"
+          },
+          "size": [
+            68,
+            32
+          ],
+          "pinWidth": true,
+          "args": {
+            "scheme": "warning",
+            "variant": "secondary"
+          },
+          "status": "deferred-interaction"
+        },
+        {
+          "nodeId": "56:8831",
+          "name": "Scheme=Neutral, State=Default, Variant=Primary",
+          "config": {
+            "Scheme": "Neutral",
+            "State": "Default",
+            "Variant": "Primary"
+          },
+          "size": [
+            68,
+            32
+          ],
+          "pinWidth": true,
+          "args": {
+            "scheme": "neutral"
+          },
+          "status": "shootable"
+        },
+        {
+          "nodeId": "56:8878",
+          "name": "Scheme=Neutral, State=Hover, Variant=Primary",
+          "config": {
+            "Scheme": "Neutral",
+            "State": "Hover",
+            "Variant": "Primary"
+          },
+          "size": [
+            68,
+            32
+          ],
+          "pinWidth": true,
+          "args": {
+            "scheme": "neutral"
+          },
+          "status": "deferred-interaction"
+        },
+        {
+          "nodeId": "56:9867",
+          "name": "Scheme=Neutral, State=Default, Variant=Secondary",
+          "config": {
+            "Scheme": "Neutral",
+            "State": "Default",
+            "Variant": "Secondary"
+          },
+          "size": [
+            68,
+            32
+          ],
+          "pinWidth": true,
+          "args": {
+            "scheme": "neutral",
+            "variant": "secondary"
+          },
+          "status": "shootable"
+        },
+        {
+          "nodeId": "56:9870",
+          "name": "Scheme=Neutral, State=Hover, Variant=Secondary",
+          "config": {
+            "Scheme": "Neutral",
+            "State": "Hover",
+            "Variant": "Secondary"
+          },
+          "size": [
+            68,
+            32
+          ],
+          "pinWidth": true,
+          "args": {
+            "scheme": "neutral",
+            "variant": "secondary"
+          },
+          "status": "deferred-interaction"
+        }
+      ]
+    },
+    "tagToggle": {
+      "kind": "component",
+      "source": "localSimpleDesignSystem",
+      "fileKey": "YOUR_FIGMA_FILE_KEY",
+      "nodeHash": "4ebd867c05a08db761dd475ef2577085fc13859fe33c7a4175ea79e7a85cddbe",
+      "setNodeId": "157:10316",
+      "nodeType": "COMPONENT_SET",
+      "pageId": "128:10523",
+      "pageCanvas": "#f5f5f5",
+      "storyTitle": "Tag Toggle",
+      "propMap": {
+        "State": {
+          "prop": "state",
+          "type": "string",
+          "kind": "arg",
+          "default": "on"
+        }
+      },
+      "unmappedProps": [],
+      "resets": {
+        "icon": "check",
+        "label": "Label"
+      },
+      "children": [
+        {
+          "nodeId": "157:10317",
+          "name": "State=On",
+          "config": {
+            "State": "On"
+          },
+          "size": [
+            82,
+            32
+          ],
+          "pinWidth": true,
+          "args": {},
+          "status": "shootable"
+        },
+        {
+          "nodeId": "157:10319",
+          "name": "State=Off",
+          "config": {
+            "State": "Off"
+          },
+          "size": [
+            58,
+            32
+          ],
+          "pinWidth": true,
+          "args": {
+            "state": "off"
+          },
+          "status": "shootable"
+        }
+      ]
+    },
+    "tagToggleGroup": {
+      "kind": "component",
+      "source": "localSimpleDesignSystem",
+      "fileKey": "YOUR_FIGMA_FILE_KEY",
+      "nodeHash": "78ba4643a4d53297e34e6e85c74f1be7aa1378a070a8eb18854093a7787f8ef5",
+      "setNodeId": "157:10352",
+      "nodeType": "COMPONENT",
+      "pageId": "128:10523",
+      "pageCanvas": "#f5f5f5",
+      "storyTitle": "Tag Toggle Group",
+      "propMap": {},
+      "unmappedProps": [],
+      "resets": {},
+      "children": [
+        {
+          "nodeId": "157:10352",
+          "name": "Tag Toggle Group",
+          "config": {},
+          "size": [
+            478,
+            32
+          ],
+          "pinWidth": true,
+          "args": {},
+          "status": "shootable"
+        }
+      ]
+    },
+    "textContentTitle": {
+      "kind": "component",
+      "source": "localSimpleDesignSystem",
+      "fileKey": "YOUR_FIGMA_FILE_KEY",
+      "nodeHash": "8bbf39985523c04053c15a64660375e4cd18b9c3ee397a5c544a6a010ee771b9",
+      "setNodeId": "2153:7838",
+      "nodeType": "COMPONENT_SET",
+      "pageId": "368:11410",
+      "pageCanvas": "#f5f5f5",
+      "storyTitle": "Text Content Title",
+      "propMap": {
+        "Align": {
+          "prop": "align",
+          "type": "string",
+          "kind": "arg",
+          "default": "start"
+        }
+      },
+      "unmappedProps": [],
+      "resets": {
+        "subtitle": "Subtitle",
+        "title": "Title"
+      },
+      "children": [
+        {
+          "nodeId": "2153:5851",
+          "name": "Align=Start",
+          "config": {
+            "Align": "Start"
+          },
+          "size": [
+            151,
+            132
+          ],
+          "pinWidth": true,
+          "args": {},
+          "status": "shootable"
+        },
+        {
+          "nodeId": "2153:7839",
+          "name": "Align=Center",
+          "config": {
+            "Align": "Center"
+          },
+          "size": [
+            151,
+            132
+          ],
+          "pinWidth": true,
+          "args": {
+            "align": "center"
+          },
+          "status": "shootable"
+        }
+      ]
+    },
+    "textareaField": {
+      "kind": "component",
+      "source": "localSimpleDesignSystem",
+      "fileKey": "YOUR_FIGMA_FILE_KEY",
+      "nodeHash": "1cdeb552f96754635b6b6c4fc2744b4b7e26267aee534b4feab3897f62d7dff9",
+      "setNodeId": "9762:3088",
+      "nodeType": "COMPONENT_SET",
+      "pageId": "128:10423",
+      "pageCanvas": "#f5f5f5",
+      "storyTitle": "Textarea Field",
+      "propMap": {
+        "State": {
+          "prop": "state",
+          "type": "string",
+          "kind": "arg",
+          "default": "default"
+        },
+        "Value Type": {
+          "prop": "valueType",
+          "type": "string",
+          "kind": "arg",
+          "default": "default"
+        }
+      },
+      "unmappedProps": [],
+      "resets": {
+        "label": "Label",
+        "error": null,
+        "description": null,
+        "value": "Value"
+      },
+      "children": [
+        {
+          "nodeId": "9762:3109",
+          "name": "State=Default, Value Type=Placeholder",
+          "config": {
+            "State": "Default",
+            "Value Type": "Placeholder"
+          },
+          "size": [
+            120,
+            110
+          ],
+          "ink": [
+            1,
+            0,
+            121,
+            111
+          ],
+          "pinWidth": true,
+          "args": {
+            "valueType": "placeholder"
+          },
+          "status": "shootable"
+        },
+        {
+          "nodeId": "589:17838",
+          "name": "State=Default, Value Type=Default",
+          "config": {
+            "State": "Default",
+            "Value Type": "Default"
+          },
+          "size": [
+            120,
+            110
+          ],
+          "ink": [
+            1,
+            0,
+            121,
+            111
+          ],
+          "pinWidth": true,
+          "args": {},
+          "status": "shootable"
+        },
+        {
+          "nodeId": "589:17760",
+          "name": "State=Error, Value Type=Placeholder",
+          "config": {
+            "State": "Error",
+            "Value Type": "Placeholder"
+          },
+          "size": [
+            120,
+            110
+          ],
+          "ink": [
+            1,
+            0,
+            121,
+            111
+          ],
+          "pinWidth": true,
+          "args": {
+            "state": "error",
+            "valueType": "placeholder"
+          },
+          "status": "shootable"
+        },
+        {
+          "nodeId": "589:17890",
+          "name": "State=Error, Value Type=Default",
+          "config": {
+            "State": "Error",
+            "Value Type": "Default"
+          },
+          "size": [
+            120,
+            110
+          ],
+          "ink": [
+            1,
+            0,
+            121,
+            111
+          ],
+          "pinWidth": true,
+          "args": {
+            "state": "error"
+          },
+          "status": "shootable"
+        },
+        {
+          "nodeId": "9762:3114",
+          "name": "State=Disabled, Value Type=Default",
+          "config": {
+            "State": "Disabled",
+            "Value Type": "Default"
+          },
+          "size": [
+            120,
+            110
+          ],
+          "ink": [
+            1,
+            0,
+            121,
+            111
+          ],
+          "pinWidth": true,
+          "args": {
+            "state": "disabled"
+          },
+          "status": "shootable"
+        },
+        {
+          "nodeId": "622:21308",
+          "name": "State=Disabled, Value Type=Placeholder",
+          "config": {
+            "State": "Disabled",
+            "Value Type": "Placeholder"
+          },
+          "size": [
+            120,
+            110
+          ],
+          "ink": [
+            1,
+            0,
+            121,
+            111
+          ],
+          "pinWidth": true,
+          "args": {
+            "state": "disabled",
+            "valueType": "placeholder"
+          },
+          "status": "shootable"
+        },
+        {
+          "nodeId": "3114:6344",
+          "name": "State=Hover, Value Type=Placeholder",
+          "config": {
+            "State": "Hover",
+            "Value Type": "Placeholder"
+          },
+          "size": [
+            120,
+            110
+          ],
+          "ink": [
+            1,
+            0,
+            121,
+            111
+          ],
+          "pinWidth": true,
+          "args": {
+            "valueType": "placeholder"
+          },
+          "status": "deferred-interaction"
+        },
+        {
+          "nodeId": "3114:6351",
+          "name": "State=Hover, Value Type=Default",
+          "config": {
+            "State": "Hover",
+            "Value Type": "Default"
+          },
+          "size": [
+            120,
+            110
+          ],
+          "ink": [
+            1,
+            0,
+            121,
+            111
+          ],
+          "pinWidth": true,
+          "args": {},
+          "status": "deferred-interaction"
+        },
+        {
+          "nodeId": "3114:6358",
+          "name": "State=Focus, Value Type=Placeholder",
+          "config": {
+            "State": "Focus",
+            "Value Type": "Placeholder"
+          },
+          "size": [
+            120,
+            110
+          ],
+          "ink": [
+            1,
+            0,
+            122,
+            111
+          ],
+          "pinWidth": true,
+          "args": {
+            "valueType": "placeholder"
+          },
+          "status": "deferred-interaction"
+        },
+        {
+          "nodeId": "3114:6365",
+          "name": "State=Focus, Value Type=Default",
+          "config": {
+            "State": "Focus",
+            "Value Type": "Default"
+          },
+          "size": [
+            120,
+            110
+          ],
+          "ink": [
+            1,
+            0,
+            122,
+            111
+          ],
+          "pinWidth": true,
+          "args": {},
+          "status": "deferred-interaction"
+        }
+      ]
+    }
+  },
+  "compositions": {
+    "dialogCookiesDesktop": {
+      "kind": "composition",
+      "source": "localSimpleDesignSystem",
+      "fileKey": "YOUR_FIGMA_FILE_KEY",
+      "nodeHash": "fa522a0199412f6e4057bf742c291a905b98925ba803792c4580ac686493b6c7",
+      "setNodeId": "321:9427",
+      "nodeType": "FRAME",
+      "pageId": "128:10421",
+      "pageCanvas": "#f5f5f5",
+      "storyTitle": "Dialog Cookies Desktop",
+      "propMap": {},
+      "unmappedProps": [],
+      "resets": {},
+      "children": [
+        {
+          "nodeId": "321:9427",
+          "name": "Dialog Cookies Desktop",
+          "config": {},
+          "size": [
+            768,
+            480
+          ],
+          "ink": [
+            28,
+            12,
+            824,
+            536
+          ],
+          "pinWidth": true,
+          "pinHeight": true,
+          "args": {},
+          "status": "shootable"
+        }
+      ]
+    },
+    "dialogCookiesMobileDark": {
+      "kind": "composition",
+      "source": "localSimpleDesignSystem",
+      "fileKey": "YOUR_FIGMA_FILE_KEY",
+      "nodeHash": "3370d6b95285562e1f91932e19d7600eee3ffd23e98d3d7e98f0237ff3189d8b",
+      "setNodeId": "321:9970",
+      "nodeType": "FRAME",
+      "pageId": "128:10421",
+      "pageCanvas": "#f5f5f5",
+      "storyTitle": "Dialog Cookies Mobile Dark",
+      "propMap": {},
+      "unmappedProps": [],
+      "resets": {},
+      "children": [
+        {
+          "nodeId": "321:9970",
+          "name": "Dialog Cookies Mobile Dark",
+          "config": {},
+          "size": [
+            375,
+            812
+          ],
+          "ink": [
+            28,
+            12,
+            431,
+            868
+          ],
+          "pinWidth": true,
+          "pinHeight": true,
+          "args": {},
+          "status": "shootable"
+        }
+      ]
+    },
+    "dialogCookiesMobileLight": {
+      "kind": "composition",
+      "source": "localSimpleDesignSystem",
+      "fileKey": "YOUR_FIGMA_FILE_KEY",
+      "nodeHash": "6b33166fec121364e0807624671ab21f8abed5e5c8fb86c16d8883cac05b4ff0",
+      "setNodeId": "321:9718",
+      "nodeType": "FRAME",
+      "pageId": "128:10421",
+      "pageCanvas": "#f5f5f5",
+      "storyTitle": "Dialog Cookies Mobile Light",
+      "propMap": {},
+      "unmappedProps": [],
+      "resets": {},
+      "children": [
+        {
+          "nodeId": "321:9718",
+          "name": "Dialog Cookies Mobile Light",
+          "config": {},
+          "size": [
+            375,
+            812
+          ],
+          "ink": [
+            28,
+            12,
+            431,
+            868
+          ],
+          "pinWidth": true,
+          "pinHeight": true,
+          "args": {},
+          "status": "shootable"
+        }
+      ]
+    },
+    "dialogUpgradeDesktopDark": {
+      "kind": "composition",
+      "source": "localSimpleDesignSystem",
+      "fileKey": "YOUR_FIGMA_FILE_KEY",
+      "nodeHash": "88f93894b764c3379b2e77476f63d2223a6e7c09bb6358ce8aaa5a82672d2de7",
+      "setNodeId": "321:9974",
+      "nodeType": "FRAME",
+      "pageId": "128:10421",
+      "pageCanvas": "#f5f5f5",
+      "storyTitle": "Dialog Upgrade Desktop Dark",
+      "propMap": {},
+      "unmappedProps": [],
+      "resets": {},
+      "children": [
+        {
+          "nodeId": "321:9974",
+          "name": "Dialog Upgrade Desktop Dark",
+          "config": {},
+          "size": [
+            768,
+            480
+          ],
+          "ink": [
+            28,
+            12,
+            824,
+            536
+          ],
+          "pinWidth": true,
+          "pinHeight": true,
+          "args": {},
+          "status": "shootable"
+        }
+      ]
+    },
+    "dialogUpgradeDesktopLight": {
+      "kind": "composition",
+      "source": "localSimpleDesignSystem",
+      "fileKey": "YOUR_FIGMA_FILE_KEY",
+      "nodeHash": "39fc2b2b4ef018b7333526d9a2e06933730978a1c013b505ed6f53c51e8da576",
+      "setNodeId": "227:18235",
+      "nodeType": "FRAME",
+      "pageId": "128:10421",
+      "pageCanvas": "#f5f5f5",
+      "storyTitle": "Dialog Upgrade Desktop Light",
+      "propMap": {},
+      "unmappedProps": [],
+      "resets": {},
+      "children": [
+        {
+          "nodeId": "227:18235",
+          "name": "Dialog Upgrade Desktop Light",
+          "config": {},
+          "size": [
+            768,
+            480
+          ],
+          "ink": [
+            28,
+            12,
+            824,
+            536
+          ],
+          "pinWidth": true,
+          "pinHeight": true,
+          "args": {},
+          "status": "shootable"
+        }
+      ]
+    },
+    "dialogUpgradeMobileDark": {
+      "kind": "composition",
+      "source": "localSimpleDesignSystem",
+      "fileKey": "YOUR_FIGMA_FILE_KEY",
+      "nodeHash": "731b3e40be6f3367daf0738b3b01c9bb9c0945139da0674c12f43660e87dbd21",
+      "setNodeId": "321:9967",
+      "nodeType": "FRAME",
+      "pageId": "128:10421",
+      "pageCanvas": "#f5f5f5",
+      "storyTitle": "Dialog Upgrade Mobile Dark",
+      "propMap": {},
+      "unmappedProps": [],
+      "resets": {},
+      "children": [
+        {
+          "nodeId": "321:9967",
+          "name": "Dialog Upgrade Mobile Dark",
+          "config": {},
+          "size": [
+            375,
+            812
+          ],
+          "ink": [
+            28,
+            12,
+            431,
+            868
+          ],
+          "pinWidth": true,
+          "pinHeight": true,
+          "args": {},
+          "status": "shootable"
+        }
+      ]
+    },
+    "dialogUpgradeMobileOverride": {
+      "kind": "composition",
+      "source": "localSimpleDesignSystem",
+      "fileKey": "YOUR_FIGMA_FILE_KEY",
+      "nodeHash": "6c98dc40b2b44cd1cf770d23d027ad58d5f84df9fb2ad8b914995214ae88ccbd",
+      "setNodeId": "315:30280",
+      "nodeType": "FRAME",
+      "pageId": "128:10421",
+      "pageCanvas": "#f5f5f5",
+      "storyTitle": "Dialog Upgrade Mobile Override",
+      "propMap": {},
+      "unmappedProps": [],
+      "resets": {},
+      "children": [
+        {
+          "nodeId": "315:30280",
+          "name": "Dialog Upgrade Mobile Override",
+          "config": {},
+          "size": [
+            375,
+            812
+          ],
+          "ink": [
+            28,
+            12,
+            431,
+            868
+          ],
+          "pinWidth": true,
+          "pinHeight": true,
+          "args": {},
+          "status": "shootable"
+        }
+      ]
+    }
+  }
+}

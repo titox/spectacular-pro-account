@@ -1,0 +1,164 @@
+default:
+  layout:
+    - root:
+        - checkboxAndLabel:
+            - label
+            - switch:
+                - knob
+        - description
+  elements:
+    root:
+      styles:
+        minWidth: 120
+        layoutMode: VERTICAL
+        layoutSizingHorizontal: HUG
+        layoutSizingVertical: HUG
+    checkboxAndLabel:
+      styles:
+        primaryAxisSizingMode: FIXED
+        crossAxisAlignment: CENTER
+        layoutMode: HORIZONTAL
+        layoutSizingHorizontal: FILL
+        layoutSizingVertical: HUG
+        itemSpacing:
+          $token: Size/Space/300
+          $type: dimension
+    label:
+      styles:
+        visible:
+          if:
+            condition:
+              operation: isNull
+              args:
+                value:
+                  $binding: "#/props/label"
+            then: false
+            else: true
+        layoutSizingHorizontal: FILL
+        layoutSizingVertical: HUG
+        textColor:
+          $token: Color/Text/Default/Default
+          $type: color
+        typography:
+          $token: Body Base
+          $type: typography
+      content:
+        $binding: "#/props/label"
+    switch:
+      styles:
+        clipsContent: true
+        cornerRadius:
+          $token: Size/Radius/Full
+          $type: dimension
+        width: 40
+        height: 24
+        strokes:
+          $token: Color/Border/Brand/Default
+          $type: color
+        strokeWeight:
+          $token: Size/Stroke/Border
+          $type: dimension
+        backgroundColor:
+          $token: Color/Background/Brand/Default
+          $type: color
+    knob:
+      styles:
+        width: 18
+        height: 18
+        position: ABSOLUTE
+        start: 19
+        centerVerticalOffset: 0
+    description:
+      styles:
+        visible:
+          if:
+            condition:
+              operation: isNull
+              args:
+                value:
+                  $binding: "#/props/description"
+            then: false
+            else: true
+        layoutSizingHorizontal: FILL
+        layoutSizingVertical: HUG
+        textColor:
+          $token: Color/Text/Default/Secondary
+          $type: color
+        typography:
+          $token: Body Base
+          $type: typography
+      content:
+        $binding: "#/props/description"
+variants:
+  - configuration:
+      valueType: Unchecked
+    elements:
+      switch:
+        styles:
+          strokes:
+            $token: Color/Border/Brand/Tertiary
+            $type: color
+          backgroundColor:
+            $token: Color/Background/Default/Default
+            $type: color
+      knob:
+        styles:
+          start: 3
+  - configuration:
+      state: Disabled
+    elements:
+      label:
+        styles:
+          textColor:
+            $token: Color/Text/Disabled/Default
+            $type: color
+      switch:
+        styles:
+          strokes:
+            $token: Color/Border/Disabled/default
+            $type: color
+          backgroundColor:
+            $token: Color/Background/Disabled/Default
+            $type: color
+      description:
+        styles:
+          textColor:
+            $token: Color/Text/Disabled/Default
+            $type: color
+  - configuration:
+      state: Hover
+    elements:
+      label:
+        styles:
+          visible: true
+        content: Label
+      description:
+        styles:
+          visible: true
+        content: Description
+  - configuration:
+      state: Focus
+    elements:
+      label:
+        styles:
+          visible: true
+        content: Label
+      switch:
+        styles:
+          strokes:
+            $token: Color/Border/Focus/Default
+            $type: color
+          strokeWeight:
+            $token: Size/Stroke/Focus Ring
+            $type: dimension
+      description:
+        styles:
+          visible: true
+        content: Description
+metadata:
+  source:
+    pageId: 128:10423
+    nodeId: 9762:1902
+    nodeType: COMPONENT_SET
+  lastUpdated: 2026-12-07T14:55:08.000Z
+  concern: variants

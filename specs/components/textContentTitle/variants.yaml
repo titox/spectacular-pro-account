@@ -1,0 +1,68 @@
+default:
+  layout:
+    - root:
+        - title
+        - subtitle
+  elements:
+    root:
+      styles:
+        layoutMode: VERTICAL
+        layoutSizingHorizontal: HUG
+        layoutSizingVertical: HUG
+        itemSpacing:
+          $token: Size/Space/200
+          $type: dimension
+    title:
+      styles:
+        layoutSizingHorizontal: FILL
+        layoutSizingVertical: HUG
+        textColor:
+          $token: Color/Text/Default/Default
+          $type: color
+        typography:
+          $token: Title Hero
+          $type: typography
+      content:
+        $binding: "#/props/title"
+    subtitle:
+      styles:
+        visible:
+          if:
+            condition:
+              operation: isNull
+              args:
+                value:
+                  $binding: "#/props/subtitle"
+            then: false
+            else: true
+        layoutSizingHorizontal: FILL
+        layoutSizingVertical: HUG
+        textColor:
+          $token: Color/Text/Default/Secondary
+          $type: color
+        typography:
+          $token: Subtitle
+          $type: typography
+        textAlignVertical: CENTER
+      content:
+        $binding: "#/props/subtitle"
+variants:
+  - configuration:
+      align: Center
+    elements:
+      root:
+        styles:
+          crossAxisAlignment: CENTER
+      title:
+        styles:
+          textAlignHorizontal: CENTER
+      subtitle:
+        styles:
+          textAlignHorizontal: CENTER
+metadata:
+  source:
+    pageId: 368:11410
+    nodeId: 2153:7838
+    nodeType: COMPONENT_SET
+  lastUpdated: 2026-12-07T14:55:08.000Z
+  concern: variants

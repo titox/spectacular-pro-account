@@ -1,0 +1,80 @@
+title: Page Product Results
+anatomy:
+  root:
+    type: container
+  filterMenu:
+    type: container
+    $extensions:
+      com.figma:
+        name: Filter Menu
+  slot:
+    type: slot
+    $extensions:
+      com.figma:
+        name: Slot
+  sectionProductGrid:
+    type: container
+    $extensions:
+      com.figma:
+        name: Section Product Grid
+  filterBar:
+    type: container
+    $extensions:
+      com.figma:
+        name: Filter Bar
+  searchFilter:
+    type: container
+    $extensions:
+      com.figma:
+        name: Search Filter
+  iconButton:
+    type: instance
+    instanceOf: iconButton
+    $extensions:
+      com.figma:
+        name: Icon Button
+  search:
+    type: instance
+    instanceOf: search
+    $extensions:
+      com.figma:
+        name: Search
+  tagToggleGroup:
+    type: instance
+    instanceOf: tagToggleGroup
+    $extensions:
+      com.figma:
+        name: Tag Toggle Group
+  cardGrid:
+    type: slot
+    $extensions:
+      com.figma:
+        name: Card Grid
+props:
+  platform:
+    type: string
+    default: Desktop
+    enum:
+      - Desktop
+      - Mobile
+    nullable: false
+    $extensions:
+      com.figma:
+        name: Platform
+  slot:
+    type: slot
+    $extensions:
+      com.figma:
+        name: Slot
+  cardGrid:
+    type: slot
+    $extensions:
+      com.figma:
+        name: Card Grid
+metadata:
+  source:
+    pageId: 348:13000
+    nodeId: 348:13517
+    nodeType: COMPONENT_SET
+  lastUpdated: 2026-12-07T14:55:08.000Z
+  concern: api

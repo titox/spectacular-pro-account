@@ -1,0 +1,48 @@
+title: Text Content Title
+anatomy:
+  root:
+    type: container
+  title:
+    type: text
+    $extensions:
+      com.figma:
+        name: Title
+  subtitle:
+    type: text
+    $extensions:
+      com.figma:
+        name: Subtitle
+props:
+  align:
+    type: string
+    default: Start
+    enum:
+      - Start
+      - Center
+    nullable: false
+    $extensions:
+      com.figma:
+        name: Align
+  subtitle:
+    type: string
+    examples:
+      - Subtitle
+    nullable: true
+    $extensions:
+      com.figma:
+        visibilityProp: Has Subtitle
+        name: Subtitle
+  title:
+    type: string
+    examples:
+      - Title
+    $extensions:
+      com.figma:
+        name: Title
+metadata:
+  source:
+    pageId: 368:11410
+    nodeId: 2153:7838
+    nodeType: COMPONENT_SET
+  lastUpdated: 2026-12-07T14:55:08.000Z
+  concern: api

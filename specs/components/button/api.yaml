@@ -1,0 +1,80 @@
+title: Button
+anatomy:
+  root:
+    type: container
+  container:
+    type: glyph
+  button:
+    type: text
+    $extensions:
+      com.figma:
+        name: Button
+props:
+  variant:
+    type: string
+    default: Primary
+    enum:
+      - Primary
+      - Neutral
+      - Subtle
+    nullable: false
+    $extensions:
+      com.figma:
+        name: Variant
+  state:
+    type: string
+    default: Default
+    enum:
+      - Default
+      - Hover
+      - Disabled
+      - Focus
+      - Loading
+    nullable: false
+    $extensions:
+      com.figma:
+        name: State
+  size:
+    type: string
+    default: Medium
+    enum:
+      - Medium
+      - Small
+    nullable: false
+    $extensions:
+      com.figma:
+        name: Size
+  label:
+    type: string
+    examples:
+      - Button
+    $extensions:
+      com.figma:
+        name: Label
+  iconEnd:
+    type: string
+    examples:
+      - x
+    nullable: true
+    default: null
+    $extensions:
+      com.figma:
+        visibilityProp: Has Icon End
+        name: Icon End
+  iconStart:
+    type: string
+    examples:
+      - star
+    nullable: true
+    default: null
+    $extensions:
+      com.figma:
+        visibilityProp: Has Icon Start
+        name: Icon Start
+metadata:
+  source:
+    pageId: 128:10284
+    nodeId: 4185:3778
+    nodeType: COMPONENT_SET
+  lastUpdated: 2026-12-07T14:55:08.000Z
+  concern: api

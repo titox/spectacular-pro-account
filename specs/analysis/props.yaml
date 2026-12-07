@@ -1,0 +1,608 @@
+summary:
+  totalProps: 83
+  totalComponents: 18
+  uniquePropNames: 32
+  typeDistribution:
+    enum: 31
+    string: 38
+    boolean: 9
+    slot: 5
+propNameFrequency:
+  - name: state
+    occurrences: 12
+    components:
+      - button
+      - checkboxField
+      - dateInputField
+      - datePickerField
+      - iconButton
+      - inputField
+      - radioField
+      - search
+      - switchField
+      - tag
+      - tagToggle
+      - textareaField
+    types:
+      - string
+  - name: label
+    occurrences: 10
+    components:
+      - button
+      - checkboxField
+      - dateInputField
+      - datePickerField
+      - inputField
+      - radioField
+      - switchField
+      - tag
+      - tagToggle
+      - textareaField
+    types:
+      - string
+  - name: valueType
+    occurrences: 8
+    components:
+      - checkboxField
+      - dateInputField
+      - datePickerField
+      - inputField
+      - radioField
+      - search
+      - switchField
+      - textareaField
+    types:
+      - string
+  - name: description
+    occurrences: 7
+    components:
+      - checkboxField
+      - dateInputField
+      - datePickerField
+      - inputField
+      - radioField
+      - switchField
+      - textareaField
+    types:
+      - string
+  - name: error
+    occurrences: 6
+    components:
+      - checkboxField
+      - dateInputField
+      - datePickerField
+      - inputField
+      - radioField
+      - textareaField
+    types:
+      - string
+  - name: value
+    occurrences: 4
+    components:
+      - datePickerField
+      - inputField
+      - search
+      - textareaField
+    types:
+      - string
+  - name: variant
+    occurrences: 3
+    components:
+      - button
+      - iconButton
+      - tag
+    types:
+      - string
+  - name: slot
+    occurrences: 3
+    components:
+      - dialogBody
+      - pageProductResults
+      - tagToggleGroup
+    types:
+      - slot
+  - name: size
+    occurrences: 2
+    components:
+      - button
+      - iconButton
+    types:
+      - string
+  - name: align
+    occurrences: 2
+    components:
+      - buttonGroup
+      - textContentTitle
+    types:
+      - string
+  - name: hasDescription
+    occurrences: 2
+    components:
+      - checkboxField
+      - radioField
+    types:
+      - boolean
+  - name: hasError
+    occurrences: 2
+    components:
+      - checkboxField
+      - radioField
+    types:
+      - boolean
+  - name: platform
+    occurrences: 2
+    components:
+      - heroForm
+      - pageProductResults
+    types:
+      - string
+  - name: icon
+    occurrences: 2
+    components:
+      - iconButton
+      - tagToggle
+    types:
+      - string
+  - name: iconEnd
+    occurrences: 1
+    components:
+      - button
+    types:
+      - string
+  - name: iconStart
+    occurrences: 1
+    components:
+      - button
+    types:
+      - string
+  - name: buttonStart
+    occurrences: 1
+    components:
+      - buttonGroup
+    types:
+      - boolean
+  - name: buttonEnd
+    occurrences: 1
+    components:
+      - buttonGroup
+    types:
+      - boolean
+  - name: required
+    occurrences: 1
+    components:
+      - checkboxField
+    types:
+      - boolean
+  - name: day
+    occurrences: 1
+    components:
+      - dateInputField
+    types:
+      - string
+  - name: month
+    occurrences: 1
+    components:
+      - dateInputField
+    types:
+      - string
+  - name: year
+    occurrences: 1
+    components:
+      - dateInputField
+    types:
+      - string
+  - name: type
+    occurrences: 1
+    components:
+      - dialogBody
+    types:
+      - string
+  - name: dismissible
+    occurrences: 1
+    components:
+      - dialogBody
+    types:
+      - boolean
+  - name: body
+    occurrences: 1
+    components:
+      - dialogBody
+    types:
+      - string
+  - name: heading
+    occurrences: 1
+    components:
+      - dialogBody
+    types:
+      - string
+  - name: layer
+    occurrences: 1
+    components:
+      - dialogBody
+    types:
+      - slot
+  - name: cardGrid
+    occurrences: 1
+    components:
+      - pageProductResults
+    types:
+      - slot
+  - name: scheme
+    occurrences: 1
+    components:
+      - tag
+    types:
+      - string
+  - name: removable
+    occurrences: 1
+    components:
+      - tag
+    types:
+      - boolean
+  - name: subtitle
+    occurrences: 1
+    components:
+      - textContentTitle
+    types:
+      - string
+  - name: title
+    occurrences: 1
+    components:
+      - textContentTitle
+    types:
+      - string
+propTypes:
+  variant:
+    button: enum
+    iconButton: enum
+    tag: enum
+  state:
+    button: enum
+    checkboxField: enum
+    dateInputField: enum
+    datePickerField: enum
+    iconButton: enum
+    inputField: enum
+    radioField: enum
+    search: enum
+    switchField: enum
+    tag: enum
+    tagToggle: enum
+    textareaField: enum
+  size:
+    button: enum
+    iconButton: enum
+  label:
+    button: string
+    checkboxField: string
+    dateInputField: string
+    datePickerField: string
+    inputField: string
+    radioField: string
+    switchField: string
+    tag: string
+    tagToggle: string
+    textareaField: string
+  iconEnd:
+    button: string
+  iconStart:
+    button: string
+  align:
+    buttonGroup: enum
+    textContentTitle: enum
+  buttonStart:
+    buttonGroup: boolean
+  buttonEnd:
+    buttonGroup: boolean
+  valueType:
+    checkboxField: enum
+    dateInputField: enum
+    datePickerField: enum
+    inputField: enum
+    radioField: enum
+    search: enum
+    switchField: enum
+    textareaField: enum
+  hasDescription:
+    checkboxField: boolean
+    radioField: boolean
+  description:
+    checkboxField: string
+    dateInputField: string
+    datePickerField: string
+    inputField: string
+    radioField: string
+    switchField: string
+    textareaField: string
+  hasError:
+    checkboxField: boolean
+    radioField: boolean
+  error:
+    checkboxField: string
+    dateInputField: string
+    datePickerField: string
+    inputField: string
+    radioField: string
+    textareaField: string
+  required:
+    checkboxField: boolean
+  day:
+    dateInputField: string
+  month:
+    dateInputField: string
+  year:
+    dateInputField: string
+  value:
+    datePickerField: string
+    inputField: string
+    search: string
+    textareaField: string
+  type:
+    dialogBody: enum
+  dismissible:
+    dialogBody: boolean
+  body:
+    dialogBody: string
+  heading:
+    dialogBody: string
+  slot:
+    dialogBody: slot
+    pageProductResults: slot
+    tagToggleGroup: slot
+  layer:
+    dialogBody: slot
+  platform:
+    heroForm: enum
+    pageProductResults: enum
+  icon:
+    iconButton: string
+    tagToggle: string
+  cardGrid:
+    pageProductResults: slot
+  scheme:
+    tag: enum
+  removable:
+    tag: boolean
+  subtitle:
+    textContentTitle: string
+  title:
+    textContentTitle: string
+typeDiscordance: []
+enumDiscordance:
+  - propName: variant
+    type: string
+    valueSets:
+      - values:
+          - Primary
+          - Neutral
+          - Subtle
+        components:
+          - button
+          - iconButton
+      - values:
+          - Primary
+          - Secondary
+        components:
+          - tag
+  - propName: state
+    type: string
+    valueSets:
+      - values:
+          - Default
+          - Hover
+          - Disabled
+          - Focus
+          - Loading
+        components:
+          - button
+      - values:
+          - Default
+          - Disabled
+          - Hover
+          - Focus
+          - Error
+          - Pressed
+        components:
+          - checkboxField
+      - values:
+          - Default
+          - Error
+          - Disabled
+          - Hover
+          - Focus
+        components:
+          - dateInputField
+          - datePickerField
+          - inputField
+          - radioField
+          - textareaField
+      - values:
+          - Default
+          - Hover
+          - Disabled
+          - Focus
+        components:
+          - iconButton
+          - search
+          - switchField
+      - values:
+          - Default
+          - Hover
+        components:
+          - tag
+      - values:
+          - Off
+          - On
+        components:
+          - tagToggle
+  - propName: align
+    type: string
+    valueSets:
+      - values:
+          - Justify
+          - Start
+          - End
+          - Center
+          - Stack
+        components:
+          - buttonGroup
+      - values:
+          - Start
+          - Center
+        components:
+          - textContentTitle
+  - propName: valueType
+    type: string
+    valueSets:
+      - values:
+          - Unchecked
+          - Checked
+          - Indeterminate
+        components:
+          - checkboxField
+      - values:
+          - Default
+          - Placeholder
+        components:
+          - dateInputField
+          - datePickerField
+          - inputField
+          - textareaField
+      - values:
+          - Unchecked
+          - Checked
+        components:
+          - radioField
+          - switchField
+      - values:
+          - Filled
+          - Placeholder
+        components:
+          - search
+booleanNamingPatterns:
+  isPrefix: 0
+  hasPrefix: 4
+  canPrefix: 0
+  bare: 5
+apiSurface:
+  - component: checkboxField
+    props: 8
+    enumValues: 9
+    slots: 0
+    booleans: 3
+  - component: dateInputField
+    props: 8
+    enumValues: 7
+    slots: 0
+    booleans: 0
+  - component: radioField
+    props: 7
+    enumValues: 7
+    slots: 0
+    booleans: 2
+  - component: button
+    props: 6
+    enumValues: 10
+    slots: 0
+    booleans: 0
+  - component: datePickerField
+    props: 6
+    enumValues: 7
+    slots: 0
+    booleans: 0
+  - component: dialogBody
+    props: 6
+    enumValues: 2
+    slots: 2
+    booleans: 1
+  - component: inputField
+    props: 6
+    enumValues: 7
+    slots: 0
+    booleans: 0
+  - component: textareaField
+    props: 6
+    enumValues: 7
+    slots: 0
+    booleans: 0
+  - component: tag
+    props: 5
+    enumValues: 9
+    slots: 0
+    booleans: 1
+  - component: iconButton
+    props: 4
+    enumValues: 9
+    slots: 0
+    booleans: 0
+  - component: switchField
+    props: 4
+    enumValues: 6
+    slots: 0
+    booleans: 0
+  - component: buttonGroup
+    props: 3
+    enumValues: 5
+    slots: 0
+    booleans: 2
+  - component: pageProductResults
+    props: 3
+    enumValues: 2
+    slots: 2
+    booleans: 0
+  - component: search
+    props: 3
+    enumValues: 6
+    slots: 0
+    booleans: 0
+  - component: tagToggle
+    props: 3
+    enumValues: 2
+    slots: 0
+    booleans: 0
+  - component: textContentTitle
+    props: 3
+    enumValues: 2
+    slots: 0
+    booleans: 0
+  - component: heroForm
+    props: 1
+    enumValues: 2
+    slots: 0
+    booleans: 0
+  - component: tagToggleGroup
+    props: 1
+    enumValues: 0
+    slots: 1
+    booleans: 0
+slots:
+  - component: dialogBody
+    name: slot
+    anyOf: null
+    minItems: null
+    maxItems: null
+    nullable: true
+  - component: dialogBody
+    name: layer
+    anyOf: null
+    minItems: null
+    maxItems: null
+    nullable: true
+  - component: pageProductResults
+    name: slot
+    anyOf: null
+    minItems: null
+    maxItems: null
+    nullable: true
+  - component: pageProductResults
+    name: cardGrid
+    anyOf: null
+    minItems: null
+    maxItems: null
+    nullable: true
+  - component: tagToggleGroup
+    name: slot
+    anyOf: null
+    minItems: null
+    maxItems: null
+    nullable: true

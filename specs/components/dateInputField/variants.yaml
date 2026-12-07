@@ -1,0 +1,275 @@
+default:
+  layout:
+    - root:
+        - label
+        - description
+        - inputs:
+            - input:
+                - dD
+            - input:
+                - mM
+            - input:
+                - yYYY
+  elements:
+    root:
+      styles:
+        layoutMode: VERTICAL
+        layoutSizingHorizontal: HUG
+        layoutSizingVertical: HUG
+        itemSpacing:
+          $token: Size/Space/200
+          $type: dimension
+    label:
+      styles:
+        visible:
+          if:
+            condition:
+              operation: isNull
+              args:
+                value:
+                  $binding: "#/props/label"
+            then: false
+            else: true
+        layoutSizingHorizontal: FILL
+        layoutSizingVertical: HUG
+        textColor:
+          $token: Color/Text/Default/Default
+          $type: color
+        typography:
+          $token: Body Base
+          $type: typography
+      content:
+        $binding: "#/props/label"
+    description:
+      styles:
+        visible:
+          if:
+            condition:
+              operation: isNull
+              args:
+                value:
+                  $binding: "#/props/description"
+            then: false
+            else: true
+        width: 240
+        height: 22
+        textColor:
+          $token: Color/Text/Default/Secondary
+          $type: color
+        typography:
+          $token: Body Base
+          $type: typography
+      content:
+        $binding: "#/props/description"
+    inputs:
+      styles:
+        minWidth: 240
+        primaryAxisSizingMode: FIXED
+        layoutMode: HORIZONTAL
+        layoutSizingHorizontal: FILL
+        layoutSizingVertical: HUG
+        itemSpacing:
+          $token: Size/Space/200
+          $type: dimension
+    input:
+      styles:
+        cornerRadius:
+          $token: Size/Radius/200
+          $type: dimension
+        height: 40
+        primaryAxisSizingMode: FIXED
+        crossAxisAlignment: CENTER
+        layoutMode: HORIZONTAL
+        layoutSizingHorizontal: FILL
+        strokes:
+          $token: Color/Border/Default/Default
+          $type: color
+        strokeAlign: CENTER
+        strokeWeight:
+          $token: Size/Stroke/Border
+          $type: dimension
+        itemSpacing:
+          $token: Size/Space/200
+          $type: dimension
+        padding:
+          top:
+            $token: Size/Space/300
+            $type: dimension
+          bottom:
+            $token: Size/Space/300
+            $type: dimension
+          start:
+            $token: Size/Space/400
+            $type: dimension
+          end:
+            $token: Size/Space/400
+            $type: dimension
+        backgroundColor:
+          $token: Color/Background/Default/Default
+          $type: color
+    dD:
+      styles:
+        layoutSizingHorizontal: HUG
+        layoutSizingVertical: HUG
+        textColor:
+          $token: Color/Text/Default/Default
+          $type: color
+        typography:
+          $token: Single Line/Body Base
+          $type: typography
+      content:
+        $binding: "#/props/day"
+    mM:
+      styles:
+        layoutSizingHorizontal: HUG
+        layoutSizingVertical: HUG
+        textColor:
+          $token: Color/Text/Default/Default
+          $type: color
+        typography:
+          $token: Single Line/Body Base
+          $type: typography
+      content:
+        $binding: "#/props/month"
+    yYYY:
+      styles:
+        layoutSizingHorizontal: HUG
+        layoutSizingVertical: HUG
+        textColor:
+          $token: Color/Text/Default/Default
+          $type: color
+        typography:
+          $token: Single Line/Body Base
+          $type: typography
+      content:
+        $binding: "#/props/year"
+    error:
+      styles:
+        visible:
+          $binding: "#/props/hasError"
+        layoutSizingHorizontal: FILL
+        layoutSizingVertical: HUG
+        textColor:
+          $token: Color/Text/Danger/Default
+          $type: color
+        typography:
+          $token: Body Base
+          $type: typography
+      content:
+        $binding: "#/props/error"
+variants:
+  - configuration:
+      valueType: Placeholder
+    elements:
+      dD:
+        styles:
+          textColor:
+            $token: Color/Text/Default/Tertiary
+            $type: color
+      mM:
+        styles:
+          textColor:
+            $token: Color/Text/Default/Tertiary
+            $type: color
+      yYYY:
+        styles:
+          textColor:
+            $token: Color/Text/Default/Tertiary
+            $type: color
+  - configuration:
+      state: Error
+    layout:
+      - root:
+          - label
+          - description
+          - inputs:
+              - input:
+                  - dD
+              - input:
+                  - mM
+              - input:
+                  - yYYY
+          - error
+    elements:
+      input:
+        styles:
+          strokes:
+            $token: Color/Border/Danger/Default
+            $type: color
+  - configuration:
+      state: Disabled
+    elements:
+      label:
+        styles:
+          textColor:
+            $token: Color/Text/Disabled/Default
+            $type: color
+      description:
+        styles:
+          textColor:
+            $token: Color/Text/Disabled/Default
+            $type: color
+      input:
+        styles:
+          strokes:
+            $token: Color/Border/Disabled/default
+            $type: color
+          backgroundColor:
+            $token: Color/Background/Disabled/Default
+            $type: color
+      dD:
+        styles:
+          textColor:
+            $token: Color/Text/Disabled/Default
+            $type: color
+      mM:
+        styles:
+          textColor:
+            $token: Color/Text/Disabled/Default
+            $type: color
+      yYYY:
+        styles:
+          textColor:
+            $token: Color/Text/Disabled/Default
+            $type: color
+  - configuration:
+      state: Hover
+    elements:
+      label:
+        styles:
+          visible: true
+        content: Label
+      description:
+        styles:
+          visible: false
+        content: Description
+      dD:
+        content: DD
+      mM:
+        content: MM
+      yYYY:
+        content: YYYY
+  - configuration:
+      state: Focus
+    elements:
+      label:
+        styles:
+          visible: true
+        content: Label
+      description:
+        styles:
+          visible: false
+        content: Description
+      dD:
+        content: DD
+      mM:
+        content: MM
+      yYYY:
+        content: YYYY
+metadata:
+  source:
+    pageId: 128:10423
+    nodeId: 4302:7505
+    nodeType: COMPONENT_SET
+  lastUpdated: 2026-12-07T14:55:08.000Z
+  concern: variants

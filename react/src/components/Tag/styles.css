@@ -1,0 +1,216 @@
+/* Generated. Do not edit — regenerate with `specs react`. */
+
+@layer specs {
+
+.tag, .tag * {
+  box-sizing: border-box;
+}
+
+.tag {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  gap: var(--size-space-200);
+  width: fit-content;
+  height: fit-content;
+  background: var(--color-background-brand-default);
+  border-radius: var(--size-radius-200);
+  padding: var(--size-space-200);
+}
+
+.tag__tag {
+  height: fit-content;
+  flex-shrink: 0;
+  color: var(--color-text-brand-on-brand);
+  font: var(--single-line-body-base);
+  letter-spacing: var(--single-line-body-base-letter-spacing, normal);
+  display: inline-block;
+}
+
+.tag__x {
+  flex-shrink: 0;
+  background-color: var(--color-icon-brand-on-brand);
+  width: 16px;
+  height: 16px;
+  mask: var(--glyph, none) no-repeat center / contain;
+  -webkit-mask: var(--glyph, none) no-repeat center / contain;
+  display: block;
+}
+
+/* Variant: variant=Secondary */
+.tag[data-variant="secondary"] {
+  background: var(--color-background-brand-tertiary);
+}
+
+/* Variant: variant=Secondary — tag */
+.tag[data-variant="secondary"] .tag__tag {
+  color: var(--color-text-brand-on-brand-tertiary);
+}
+
+/* Variant: variant=Secondary — x */
+.tag[data-variant="secondary"] .tag__x {
+  background-color: var(--color-icon-brand-on-brand-tertiary);
+}
+
+/* Variant: state=Hover */
+.tag:hover:not(:disabled):not([aria-disabled="true"]) {
+  background: var(--color-background-brand-hover);
+}
+
+/* Variant: scheme=Neutral */
+.tag[data-scheme="neutral"] {
+  background: var(--color-background-default-tertiary);
+}
+
+/* Variant: scheme=Neutral — tag */
+.tag[data-scheme="neutral"] .tag__tag {
+  color: var(--color-text-default-default);
+}
+
+/* Variant: scheme=Neutral — x */
+.tag[data-scheme="neutral"] .tag__x {
+  background-color: var(--color-icon-default-default);
+}
+
+/* Variant: scheme=Positive */
+.tag[data-scheme="positive"] {
+  background: var(--color-background-positive-default);
+}
+
+/* Variant: scheme=Positive — tag */
+.tag[data-scheme="positive"] .tag__tag {
+  color: var(--color-text-positive-on-positive);
+}
+
+/* Variant: scheme=Positive — x */
+.tag[data-scheme="positive"] .tag__x {
+  background-color: var(--color-icon-positive-on-positive);
+}
+
+/* Variant: scheme=Danger */
+.tag[data-scheme="danger"] {
+  background: var(--color-background-danger-default);
+}
+
+/* Variant: scheme=Danger — tag */
+.tag[data-scheme="danger"] .tag__tag {
+  color: var(--color-text-danger-on-danger);
+}
+
+/* Variant: scheme=Danger — x */
+.tag[data-scheme="danger"] .tag__x {
+  background-color: var(--color-icon-danger-on-danger);
+}
+
+/* Variant: scheme=Warning */
+.tag[data-scheme="warning"] {
+  background: var(--color-background-warning-default);
+}
+
+/* Variant: scheme=Warning — tag */
+.tag[data-scheme="warning"] .tag__tag {
+  color: var(--color-text-warning-on-warning);
+}
+
+/* Variant: scheme=Warning — x */
+.tag[data-scheme="warning"] .tag__x {
+  background-color: var(--color-icon-warning-on-warning);
+}
+
+/* Variant: state=Hover, variant=Secondary */
+.tag[data-variant="secondary"]:hover:not(:disabled):not([aria-disabled="true"]) {
+  background: var(--color-background-brand-tertiary-hover);
+}
+
+/* Variant: scheme=Neutral, variant=Secondary */
+.tag[data-scheme="neutral"][data-variant="secondary"] {
+  background: var(--color-background-default-secondary);
+}
+
+/* Variant: scheme=Neutral, state=Hover */
+.tag[data-scheme="neutral"]:hover:not(:disabled):not([aria-disabled="true"]) {
+  background: var(--color-background-default-tertiary-hover);
+}
+
+/* Variant: scheme=Positive, variant=Secondary */
+.tag[data-scheme="positive"][data-variant="secondary"] {
+  background: var(--color-background-positive-secondary);
+}
+
+/* Variant: scheme=Positive, variant=Secondary — tag */
+.tag[data-scheme="positive"][data-variant="secondary"] .tag__tag {
+  color: var(--color-text-positive-on-positive-secondary);
+}
+
+/* Variant: scheme=Positive, variant=Secondary — x */
+.tag[data-scheme="positive"][data-variant="secondary"] .tag__x {
+  background-color: var(--color-icon-positive-on-positive-secondary);
+}
+
+/* Variant: scheme=Positive, state=Hover */
+.tag[data-scheme="positive"]:hover:not(:disabled):not([aria-disabled="true"]) {
+  background: var(--color-background-positive-hover);
+}
+
+/* Variant: scheme=Danger, variant=Secondary */
+.tag[data-scheme="danger"][data-variant="secondary"] {
+  background: var(--color-background-danger-secondary);
+}
+
+/* Variant: scheme=Danger, variant=Secondary — tag */
+.tag[data-scheme="danger"][data-variant="secondary"] .tag__tag {
+  color: var(--color-text-danger-on-danger-secondary);
+}
+
+/* Variant: scheme=Danger, variant=Secondary — x */
+.tag[data-scheme="danger"][data-variant="secondary"] .tag__x {
+  background-color: var(--color-icon-danger-on-danger-secondary);
+}
+
+/* Variant: scheme=Danger, state=Hover */
+.tag[data-scheme="danger"]:hover:not(:disabled):not([aria-disabled="true"]) {
+  background: var(--color-background-danger-hover);
+}
+
+/* Variant: scheme=Warning, variant=Secondary */
+.tag[data-scheme="warning"][data-variant="secondary"] {
+  background: var(--color-background-warning-secondary);
+}
+
+/* Variant: scheme=Warning, variant=Secondary — tag */
+.tag[data-scheme="warning"][data-variant="secondary"] .tag__tag {
+  color: var(--color-text-warning-on-warning-secondary);
+}
+
+/* Variant: scheme=Warning, variant=Secondary — x */
+.tag[data-scheme="warning"][data-variant="secondary"] .tag__x {
+  background-color: var(--color-icon-warning-on-warning-secondary);
+}
+
+/* Variant: scheme=Warning, state=Hover */
+.tag[data-scheme="warning"]:hover:not(:disabled):not([aria-disabled="true"]) {
+  background: var(--color-background-warning-hover);
+}
+
+/* Variant: scheme=Neutral, state=Hover, variant=Secondary */
+.tag[data-scheme="neutral"][data-variant="secondary"]:hover:not(:disabled):not([aria-disabled="true"]) {
+  background: var(--color-background-default-secondary-hover);
+}
+
+/* Variant: scheme=Positive, state=Hover, variant=Secondary */
+.tag[data-scheme="positive"][data-variant="secondary"]:hover:not(:disabled):not([aria-disabled="true"]) {
+  background: var(--color-background-positive-secondary-hover);
+}
+
+/* Variant: scheme=Danger, state=Hover, variant=Secondary */
+.tag[data-scheme="danger"][data-variant="secondary"]:hover:not(:disabled):not([aria-disabled="true"]) {
+  background: var(--color-background-danger-secondary-hover);
+}
+
+/* Variant: scheme=Warning, state=Hover, variant=Secondary */
+.tag[data-scheme="warning"][data-variant="secondary"]:hover:not(:disabled):not([aria-disabled="true"]) {
+  background: var(--color-background-warning-secondary-hover);
+}
+
+}

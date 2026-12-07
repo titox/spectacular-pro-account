@@ -1,0 +1,68 @@
+title: Tag
+anatomy:
+  root:
+    type: container
+  tag:
+    type: text
+    $extensions:
+      com.figma:
+        name: Tag
+  x:
+    type: glyph
+    $extensions:
+      com.figma:
+        name: X
+props:
+  scheme:
+    type: string
+    default: Brand
+    enum:
+      - Brand
+      - Neutral
+      - Positive
+      - Danger
+      - Warning
+    nullable: false
+    $extensions:
+      com.figma:
+        name: Scheme
+  state:
+    type: string
+    default: Default
+    enum:
+      - Default
+      - Hover
+    nullable: false
+    $extensions:
+      com.figma:
+        name: State
+  variant:
+    type: string
+    default: Primary
+    enum:
+      - Primary
+      - Secondary
+    nullable: false
+    $extensions:
+      com.figma:
+        name: Variant
+  removable:
+    type: boolean
+    default: true
+    $extensions:
+      com.figma:
+        name: Removable
+  label:
+    type: string
+    examples:
+      - Tag
+    $extensions:
+      com.figma:
+        name: Label
+metadata:
+  source:
+    pageId: 128:10523
+    nodeId: 56:8830
+    nodeType: COMPONENT_SET
+  lastUpdated: 2026-12-07T14:55:08.000Z
+  concern: api

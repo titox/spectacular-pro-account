@@ -1,0 +1,12 @@
+summary:
+  namingConvention: null
+  measured: false
+  totalComponents: 20
+  componentsWithDivergence: 0
+  totalNames: 185
+  divergentNames: 0
+  detections: 0
+  causeDistribution: {}
+byComponent: {}
+byCause: []
+byName: []

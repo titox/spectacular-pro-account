@@ -1,0 +1,46 @@
+/* Generated. Do not edit — regenerate with `specs react`. */
+
+@layer specs {
+
+.text-content-title, .text-content-title * {
+  box-sizing: border-box;
+}
+
+.text-content-title {
+  display: flex;
+  flex-direction: column;
+  gap: var(--size-space-200);
+  width: fit-content;
+  height: fit-content;
+}
+
+.text-content-title__title {
+  flex-shrink: 0;
+  color: var(--color-text-default-default);
+  font: var(--title-hero);
+  letter-spacing: var(--title-hero-letter-spacing, normal);
+}
+
+.text-content-title__subtitle {
+  flex-shrink: 0;
+  color: var(--color-text-default-secondary);
+  font: var(--subtitle);
+  letter-spacing: var(--subtitle-letter-spacing, normal);
+}
+
+/* Variant: align=Center */
+.text-content-title[data-align="center"] {
+  align-items: center;
+}
+
+/* Variant: align=Center — title */
+.text-content-title[data-align="center"] .text-content-title__title {
+  text-align: center;
+}
+
+/* Variant: align=Center — subtitle */
+.text-content-title[data-align="center"] .text-content-title__subtitle {
+  text-align: center;
+}
+
+}

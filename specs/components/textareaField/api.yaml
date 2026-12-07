@@ -1,0 +1,106 @@
+title: Textarea Field
+anatomy:
+  root:
+    type: container
+  label:
+    type: text
+    role: label
+    $extensions:
+      com.figma:
+        name: Label
+  description:
+    type: text
+    role: description
+    $extensions:
+      com.figma:
+        name: Description
+  textarea:
+    type: container
+    $extensions:
+      com.figma:
+        name: Textarea
+  value:
+    type: text
+    role: value
+    $extensions:
+      com.figma:
+        name: Value
+  drag:
+    type: vector
+    role: decoration
+    $extensions:
+      com.figma:
+        name: Drag
+  hint:
+    type: text
+    role: errormessage
+    $extensions:
+      com.figma:
+        name: Hint
+props:
+  state:
+    type: string
+    default: Default
+    enum:
+      - Default
+      - Error
+      - Disabled
+      - Hover
+      - Focus
+    nullable: false
+    $extensions:
+      com.figma:
+        name: State
+  valueType:
+    type: string
+    default: Default
+    enum:
+      - Default
+      - Placeholder
+    nullable: false
+    $extensions:
+      com.figma:
+        name: Value Type
+  label:
+    type: string
+    examples:
+      - Label
+    nullable: true
+    $extensions:
+      com.figma:
+        visibilityProp: Has Label
+        name: Label
+  error:
+    type: string
+    examples:
+      - Hint
+    nullable: true
+    default: null
+    $extensions:
+      com.figma:
+        visibilityProp: Has Error
+        name: Error
+  description:
+    type: string
+    examples:
+      - Description
+    nullable: true
+    default: null
+    $extensions:
+      com.figma:
+        visibilityProp: Has Description
+        name: Description
+  value:
+    type: string
+    examples:
+      - Value
+    $extensions:
+      com.figma:
+        name: Value
+metadata:
+  source:
+    pageId: 128:10423
+    nodeId: 9762:3088
+    nodeType: COMPONENT_SET
+  lastUpdated: 2026-12-07T14:55:08.000Z
+  concern: api

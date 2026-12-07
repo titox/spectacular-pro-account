@@ -1,0 +1,20 @@
+title: Tag Toggle Group
+anatomy:
+  root:
+    type: container
+    $extensions:
+      com.figma:
+        name: Slot
+props:
+  slot:
+    type: slot
+    $extensions:
+      com.figma:
+        name: Slot
+metadata:
+  source:
+    pageId: 128:10523
+    nodeId: 157:10352
+    nodeType: COMPONENT
+  lastUpdated: 2026-12-07T14:55:08.000Z
+  concern: api

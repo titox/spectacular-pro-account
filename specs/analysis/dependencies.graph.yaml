@@ -1,0 +1,710 @@
+summary:
+  components: 27
+  externals: 6
+  edges:
+    instance: 25
+    slot: 0
+    example: 10
+  roots:
+    - dialogCookiesDesktop
+    - dialogCookiesMobileDark
+    - dialogCookiesMobileLight
+    - dialogUpgradeDesktopDark
+    - dialogUpgradeDesktopLight
+    - dialogUpgradeMobileDark
+    - dialogUpgradeMobileOverride
+  leaves:
+    - button
+    - checkboxField
+    - iconButton
+    - inputField
+    - search
+    - tag
+    - tagToggle
+    - textareaField
+    - textContentTitle
+  isolated:
+    - dateInputField
+    - datePickerField
+    - radioField
+    - switchField
+  cycles: []
+nodes:
+  button:
+    external: false
+    dependsOn: 0
+    dependedOnBy: 1
+    byKind:
+      instance:
+        dependsOn: 0
+        dependedOnBy: 1
+      slot:
+        dependsOn: 0
+        dependedOnBy: 0
+      example:
+        dependsOn: 0
+        dependedOnBy: 0
+  buttonGroup:
+    external: false
+    dependsOn: 1
+    dependedOnBy: 2
+    byKind:
+      instance:
+        dependsOn: 1
+        dependedOnBy: 1
+      slot:
+        dependsOn: 0
+        dependedOnBy: 0
+      example:
+        dependsOn: 0
+        dependedOnBy: 1
+  checkboxField:
+    external: false
+    dependsOn: 0
+    dependedOnBy: 1
+    byKind:
+      instance:
+        dependsOn: 0
+        dependedOnBy: 0
+      slot:
+        dependsOn: 0
+        dependedOnBy: 0
+      example:
+        dependsOn: 0
+        dependedOnBy: 1
+  checkboxGroup:
+    external: true
+    dependsOn: 0
+    dependedOnBy: 1
+    byKind:
+      instance:
+        dependsOn: 0
+        dependedOnBy: 0
+      slot:
+        dependsOn: 0
+        dependedOnBy: 0
+      example:
+        dependsOn: 0
+        dependedOnBy: 1
+  dateInputField:
+    external: false
+    dependsOn: 0
+    dependedOnBy: 0
+    byKind:
+      instance:
+        dependsOn: 0
+        dependedOnBy: 0
+      slot:
+        dependsOn: 0
+        dependedOnBy: 0
+      example:
+        dependsOn: 0
+        dependedOnBy: 0
+  datePickerField:
+    external: false
+    dependsOn: 0
+    dependedOnBy: 0
+    byKind:
+      instance:
+        dependsOn: 0
+        dependedOnBy: 0
+      slot:
+        dependsOn: 0
+        dependedOnBy: 0
+      example:
+        dependsOn: 0
+        dependedOnBy: 0
+  dialog:
+    external: false
+    dependsOn: 1
+    dependedOnBy: 7
+    byKind:
+      instance:
+        dependsOn: 1
+        dependedOnBy: 7
+      slot:
+        dependsOn: 0
+        dependedOnBy: 0
+      example:
+        dependsOn: 0
+        dependedOnBy: 0
+  dialogBody:
+    external: false
+    dependsOn: 2
+    dependedOnBy: 1
+    byKind:
+      instance:
+        dependsOn: 1
+        dependedOnBy: 1
+      slot:
+        dependsOn: 0
+        dependedOnBy: 0
+      example:
+        dependsOn: 1
+        dependedOnBy: 0
+  dialogCookiesDesktop:
+    external: false
+    dependsOn: 2
+    dependedOnBy: 0
+    byKind:
+      instance:
+        dependsOn: 2
+        dependedOnBy: 0
+      slot:
+        dependsOn: 0
+        dependedOnBy: 0
+      example:
+        dependsOn: 0
+        dependedOnBy: 0
+  dialogCookiesMobileDark:
+    external: false
+    dependsOn: 2
+    dependedOnBy: 0
+    byKind:
+      instance:
+        dependsOn: 2
+        dependedOnBy: 0
+      slot:
+        dependsOn: 0
+        dependedOnBy: 0
+      example:
+        dependsOn: 0
+        dependedOnBy: 0
+  dialogCookiesMobileLight:
+    external: false
+    dependsOn: 2
+    dependedOnBy: 0
+    byKind:
+      instance:
+        dependsOn: 2
+        dependedOnBy: 0
+      slot:
+        dependsOn: 0
+        dependedOnBy: 0
+      example:
+        dependsOn: 0
+        dependedOnBy: 0
+  dialogUpgradeDesktopDark:
+    external: false
+    dependsOn: 2
+    dependedOnBy: 0
+    byKind:
+      instance:
+        dependsOn: 2
+        dependedOnBy: 0
+      slot:
+        dependsOn: 0
+        dependedOnBy: 0
+      example:
+        dependsOn: 0
+        dependedOnBy: 0
+  dialogUpgradeDesktopLight:
+    external: false
+    dependsOn: 2
+    dependedOnBy: 0
+    byKind:
+      instance:
+        dependsOn: 2
+        dependedOnBy: 0
+      slot:
+        dependsOn: 0
+        dependedOnBy: 0
+      example:
+        dependsOn: 0
+        dependedOnBy: 0
+  dialogUpgradeMobileDark:
+    external: false
+    dependsOn: 2
+    dependedOnBy: 0
+    byKind:
+      instance:
+        dependsOn: 2
+        dependedOnBy: 0
+      slot:
+        dependsOn: 0
+        dependedOnBy: 0
+      example:
+        dependsOn: 0
+        dependedOnBy: 0
+  dialogUpgradeMobileOverride:
+    external: false
+    dependsOn: 2
+    dependedOnBy: 0
+    byKind:
+      instance:
+        dependsOn: 2
+        dependedOnBy: 0
+      slot:
+        dependsOn: 0
+        dependedOnBy: 0
+      example:
+        dependsOn: 0
+        dependedOnBy: 0
+  formContact:
+    external: false
+    dependsOn: 3
+    dependedOnBy: 1
+    byKind:
+      instance:
+        dependsOn: 3
+        dependedOnBy: 1
+      slot:
+        dependsOn: 0
+        dependedOnBy: 0
+      example:
+        dependsOn: 0
+        dependedOnBy: 0
+  heroForm:
+    external: false
+    dependsOn: 2
+    dependedOnBy: 2
+    byKind:
+      instance:
+        dependsOn: 2
+        dependedOnBy: 2
+      slot:
+        dependsOn: 0
+        dependedOnBy: 0
+      example:
+        dependsOn: 0
+        dependedOnBy: 0
+  iconButton:
+    external: false
+    dependsOn: 0
+    dependedOnBy: 2
+    byKind:
+      instance:
+        dependsOn: 0
+        dependedOnBy: 2
+      slot:
+        dependsOn: 0
+        dependedOnBy: 0
+      example:
+        dependsOn: 0
+        dependedOnBy: 0
+  inputField:
+    external: false
+    dependsOn: 0
+    dependedOnBy: 1
+    byKind:
+      instance:
+        dependsOn: 0
+        dependedOnBy: 1
+      slot:
+        dependsOn: 0
+        dependedOnBy: 0
+      example:
+        dependsOn: 0
+        dependedOnBy: 0
+  pageProductResults:
+    external: false
+    dependsOn: 11
+    dependedOnBy: 5
+    byKind:
+      instance:
+        dependsOn: 3
+        dependedOnBy: 5
+      slot:
+        dependsOn: 0
+        dependedOnBy: 0
+      example:
+        dependsOn: 8
+        dependedOnBy: 0
+  productInfoCard:
+    external: true
+    dependsOn: 0
+    dependedOnBy: 1
+    byKind:
+      instance:
+        dependsOn: 0
+        dependedOnBy: 0
+      slot:
+        dependsOn: 0
+        dependedOnBy: 0
+      example:
+        dependsOn: 0
+        dependedOnBy: 1
+  radioField:
+    external: false
+    dependsOn: 0
+    dependedOnBy: 0
+    byKind:
+      instance:
+        dependsOn: 0
+        dependedOnBy: 0
+      slot:
+        dependsOn: 0
+        dependedOnBy: 0
+      example:
+        dependsOn: 0
+        dependedOnBy: 0
+  search:
+    external: false
+    dependsOn: 0
+    dependedOnBy: 1
+    byKind:
+      instance:
+        dependsOn: 0
+        dependedOnBy: 1
+      slot:
+        dependsOn: 0
+        dependedOnBy: 0
+      example:
+        dependsOn: 0
+        dependedOnBy: 0
+  sliderField:
+    external: true
+    dependsOn: 0
+    dependedOnBy: 1
+    byKind:
+      instance:
+        dependsOn: 0
+        dependedOnBy: 0
+      slot:
+        dependsOn: 0
+        dependedOnBy: 0
+      example:
+        dependsOn: 0
+        dependedOnBy: 1
+  switchField:
+    external: false
+    dependsOn: 0
+    dependedOnBy: 0
+    byKind:
+      instance:
+        dependsOn: 0
+        dependedOnBy: 0
+      slot:
+        dependsOn: 0
+        dependedOnBy: 0
+      example:
+        dependsOn: 0
+        dependedOnBy: 0
+  tag:
+    external: false
+    dependsOn: 0
+    dependedOnBy: 1
+    byKind:
+      instance:
+        dependsOn: 0
+        dependedOnBy: 0
+      slot:
+        dependsOn: 0
+        dependedOnBy: 0
+      example:
+        dependsOn: 0
+        dependedOnBy: 1
+  tagToggle:
+    external: false
+    dependsOn: 0
+    dependedOnBy: 1
+    byKind:
+      instance:
+        dependsOn: 0
+        dependedOnBy: 0
+      slot:
+        dependsOn: 0
+        dependedOnBy: 0
+      example:
+        dependsOn: 0
+        dependedOnBy: 1
+  tagToggleGroup:
+    external: false
+    dependsOn: 1
+    dependedOnBy: 1
+    byKind:
+      instance:
+        dependsOn: 0
+        dependedOnBy: 1
+      slot:
+        dependsOn: 0
+        dependedOnBy: 0
+      example:
+        dependsOn: 1
+        dependedOnBy: 0
+  text:
+    external: true
+    dependsOn: 0
+    dependedOnBy: 1
+    byKind:
+      instance:
+        dependsOn: 0
+        dependedOnBy: 0
+      slot:
+        dependsOn: 0
+        dependedOnBy: 0
+      example:
+        dependsOn: 0
+        dependedOnBy: 1
+  textareaField:
+    external: false
+    dependsOn: 0
+    dependedOnBy: 1
+    byKind:
+      instance:
+        dependsOn: 0
+        dependedOnBy: 1
+      slot:
+        dependsOn: 0
+        dependedOnBy: 0
+      example:
+        dependsOn: 0
+        dependedOnBy: 0
+  textContentTitle:
+    external: false
+    dependsOn: 0
+    dependedOnBy: 1
+    byKind:
+      instance:
+        dependsOn: 0
+        dependedOnBy: 1
+      slot:
+        dependsOn: 0
+        dependedOnBy: 0
+      example:
+        dependsOn: 0
+        dependedOnBy: 0
+  textSmall:
+    external: true
+    dependsOn: 0
+    dependedOnBy: 1
+    byKind:
+      instance:
+        dependsOn: 0
+        dependedOnBy: 0
+      slot:
+        dependsOn: 0
+        dependedOnBy: 0
+      example:
+        dependsOn: 0
+        dependedOnBy: 1
+  textStrong:
+    external: true
+    dependsOn: 0
+    dependedOnBy: 1
+    byKind:
+      instance:
+        dependsOn: 0
+        dependedOnBy: 0
+      slot:
+        dependsOn: 0
+        dependedOnBy: 0
+      example:
+        dependsOn: 0
+        dependedOnBy: 1
+edges:
+  - from: buttonGroup
+    to: button
+    kind: instance
+    elements:
+      - button
+    count: 1
+  - from: dialog
+    to: dialogBody
+    kind: instance
+    elements:
+      - dialogBody
+    count: 1
+  - from: dialogBody
+    to: buttonGroup
+    kind: example
+    examples:
+      - dialogBody__layer__sheet
+      - dialogBody__slot__default
+    count: 2
+  - from: dialogBody
+    to: iconButton
+    kind: instance
+    elements:
+      - iconButton
+    count: 1
+  - from: dialogCookiesDesktop
+    to: dialog
+    kind: instance
+    elements:
+      - dialog
+    count: 1
+  - from: dialogCookiesDesktop
+    to: pageProductResults
+    kind: instance
+    elements:
+      - pageProductResults
+    count: 1
+  - from: dialogCookiesMobileDark
+    to: dialog
+    kind: instance
+    elements:
+      - dialog
+    count: 1
+  - from: dialogCookiesMobileDark
+    to: pageProductResults
+    kind: instance
+    elements:
+      - pageProductResults
+    count: 1
+  - from: dialogCookiesMobileLight
+    to: dialog
+    kind: instance
+    elements:
+      - dialog
+    count: 1
+  - from: dialogCookiesMobileLight
+    to: pageProductResults
+    kind: instance
+    elements:
+      - pageProductResults
+    count: 1
+  - from: dialogUpgradeDesktopDark
+    to: dialog
+    kind: instance
+    elements:
+      - dialog
+    count: 1
+  - from: dialogUpgradeDesktopDark
+    to: pageProductResults
+    kind: instance
+    elements:
+      - pageProductResults
+    count: 1
+  - from: dialogUpgradeDesktopLight
+    to: dialog
+    kind: instance
+    elements:
+      - dialog
+    count: 1
+  - from: dialogUpgradeDesktopLight
+    to: pageProductResults
+    kind: instance
+    elements:
+      - pageProductResults
+    count: 1
+  - from: dialogUpgradeMobileDark
+    to: dialog
+    kind: instance
+    elements:
+      - dialog
+    count: 1
+  - from: dialogUpgradeMobileDark
+    to: heroForm
+    kind: instance
+    elements:
+      - heroForm
+    count: 1
+  - from: dialogUpgradeMobileOverride
+    to: dialog
+    kind: instance
+    elements:
+      - dialog
+    count: 1
+  - from: dialogUpgradeMobileOverride
+    to: heroForm
+    kind: instance
+    elements:
+      - heroForm
+    count: 1
+  - from: formContact
+    to: buttonGroup
+    kind: instance
+    elements:
+      - buttonGroup
+    count: 1
+  - from: formContact
+    to: inputField
+    kind: instance
+    elements:
+      - inputField
+    count: 1
+  - from: formContact
+    to: textareaField
+    kind: instance
+    elements:
+      - textareaField
+    count: 1
+  - from: heroForm
+    to: formContact
+    kind: instance
+    elements:
+      - formContact
+    count: 1
+  - from: heroForm
+    to: textContentTitle
+    kind: instance
+    elements:
+      - textContentTitle
+    count: 1
+  - from: pageProductResults
+    to: checkboxField
+    kind: example
+    examples:
+      - pageProductResults__slot__mobile
+    count: 1
+  - from: pageProductResults
+    to: checkboxGroup
+    kind: example
+    examples:
+      - pageProductResults__slot__default
+    count: 1
+  - from: pageProductResults
+    to: iconButton
+    kind: instance
+    elements:
+      - iconButton
+    count: 1
+  - from: pageProductResults
+    to: productInfoCard
+    kind: example
+    examples:
+      - pageProductResults__cardGrid__default
+    count: 1
+  - from: pageProductResults
+    to: search
+    kind: instance
+    elements:
+      - search
+    count: 1
+  - from: pageProductResults
+    to: sliderField
+    kind: example
+    examples:
+      - pageProductResults__slot__default
+      - pageProductResults__slot__mobile
+    count: 2
+  - from: pageProductResults
+    to: tag
+    kind: example
+    examples:
+      - pageProductResults__slot__default
+      - pageProductResults__slot__mobile
+    count: 2
+  - from: pageProductResults
+    to: tagToggleGroup
+    kind: instance
+    elements:
+      - tagToggleGroup
+    count: 1
+  - from: pageProductResults
+    to: text
+    kind: example
+    examples:
+      - pageProductResults__slot__default
+      - pageProductResults__slot__mobile
+      - productInfoCard__body__default
+    count: 3
+  - from: pageProductResults
+    to: textSmall
+    kind: example
+    examples:
+      - productInfoCard__body__default
+    count: 1
+  - from: pageProductResults
+    to: textStrong
+    kind: example
+    examples:
+      - productInfoCard__body__default
+    count: 1
+  - from: tagToggleGroup
+    to: tagToggle
+    kind: example
+    examples:
+      - tagToggleGroup__slot__default
+    count: 1

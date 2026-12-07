@@ -1,0 +1,6 @@
+# Per-run outputs, rebuilt on demand.
+node_modules/
+render/
+diff/
+# Figma baselines: durable but large, reproducible via `specs testing visual baseline`.
+figma/

@@ -1,0 +1,71 @@
+default:
+  layout:
+    - root:
+        - button
+        - button
+  elements:
+    root:
+      styles:
+        width: 240
+        primaryAxisSizingMode: FIXED
+        crossAxisAlignment: CENTER
+        layoutMode: HORIZONTAL
+        layoutSizingVertical: HUG
+        itemSpacing:
+          $token: Size/Space/400
+          $type: dimension
+    button:
+      styles:
+        visible:
+          $binding: "#/props/buttonEnd"
+        layoutSizingHorizontal: FILL
+        layoutSizingVertical: HUG
+      propConfigurations:
+        iconEnd: null
+        iconStart: null
+        label: Button
+        variant: Primary
+        state: Default
+        size: Medium
+      instanceOf: button
+variants:
+  - configuration:
+      align: Start
+    elements:
+      button:
+        styles:
+          layoutSizingHorizontal: HUG
+  - configuration:
+      align: End
+    elements:
+      root:
+        styles:
+          mainAxisAlignment: END
+      button:
+        styles:
+          layoutSizingHorizontal: HUG
+  - configuration:
+      align: Center
+    elements:
+      root:
+        styles:
+          mainAxisAlignment: CENTER
+      button:
+        styles:
+          layoutSizingHorizontal: HUG
+  - configuration:
+      align: Stack
+    elements:
+      root:
+        styles:
+          mainAxisAlignment: CENTER
+          primaryAxisSizingMode: AUTO
+          crossAxisAlignment: START
+          layoutMode: VERTICAL
+metadata:
+  source:
+    pageId: 128:10284
+    nodeId: 2072:9432
+    nodeType: COMPONENT_SET
+  lastUpdated: 2026-12-07T14:55:08.000Z
+  concern: variants

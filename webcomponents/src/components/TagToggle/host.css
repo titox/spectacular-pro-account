@@ -1,0 +1,41 @@
+/* Generated. Do not edit — regenerate with `specs webcomponents`. */
+
+@layer specs {
+
+:host, :host * {
+  box-sizing: border-box;
+}
+
+:host {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  gap: var(--size-space-200);
+  width: fit-content;
+  height: fit-content;
+  background: var(--color-background-brand-default);
+  border-radius: var(--size-radius-200);
+  padding: var(--size-space-200);
+}
+
+.tag-toggle__check {
+  flex-shrink: 0;
+  background-color: var(--color-icon-brand-on-brand);
+  width: 16px;
+  height: 16px;
+  mask: var(--glyph, none) no-repeat center / contain;
+  -webkit-mask: var(--glyph, none) no-repeat center / contain;
+  display: block;
+}
+
+.tag-toggle__title {
+  height: fit-content;
+  flex-shrink: 0;
+  color: var(--color-text-brand-on-brand);
+  font: var(--single-line-body-base);
+  letter-spacing: var(--single-line-body-base-letter-spacing, normal);
+  display: inline-block;
+}
+
+}

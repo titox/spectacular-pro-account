@@ -1,0 +1,726 @@
+$type: dimension
+tokens:
+  - $token: Responsive/Device Width
+    $type: dimension
+    source: variable
+    defaultValue: 1200
+    platformNames:
+      - web
+  - $token: Responsive/Root Font Size
+    $type: dimension
+    source: variable
+    aliasOf: Typography Primitives/Scale 03
+    defaultValue: 16
+    platformNames:
+      - web
+  - $token: Responsive/Scale
+    $type: dimension
+    source: variable
+    defaultValue: 1
+    platformNames:
+      - web
+  - $token: Size/Blur/100
+    $type: dimension
+    source: variable
+    defaultValue: 4
+    platformNames:
+      - web
+  - $token: Size/Depth/0
+    $type: dimension
+    source: variable
+    defaultValue: 0
+    platformNames:
+      - web
+  - $token: Size/Depth/025
+    $type: dimension
+    source: variable
+    defaultValue: 1
+    platformNames:
+      - web
+  - $token: Size/Depth/100
+    $type: dimension
+    source: variable
+    defaultValue: 4
+    platformNames:
+      - web
+  - $token: Size/Depth/1200
+    $type: dimension
+    source: variable
+    defaultValue: 48
+    platformNames:
+      - web
+  - $token: Size/Depth/200
+    $type: dimension
+    source: variable
+    defaultValue: 8
+    platformNames:
+      - web
+  - $token: Size/Depth/400
+    $type: dimension
+    source: variable
+    defaultValue: 16
+    platformNames:
+      - web
+  - $token: Size/Depth/800
+    $type: dimension
+    source: variable
+    defaultValue: 32
+    platformNames:
+      - web
+  - $token: Size/Depth/Negative 025
+    $type: dimension
+    source: variable
+    defaultValue: -1
+    platformNames:
+      - web
+  - $token: Size/Depth/Negative 100
+    $type: dimension
+    source: variable
+    defaultValue: -4
+    platformNames:
+      - web
+  - $token: Size/Depth/Negative 1200
+    $type: dimension
+    source: variable
+    defaultValue: -48
+    platformNames:
+      - web
+  - $token: Size/Depth/Negative 200
+    $type: dimension
+    source: variable
+    defaultValue: -8
+    platformNames:
+      - web
+  - $token: Size/Depth/Negative 400
+    $type: dimension
+    source: variable
+    defaultValue: -16
+    platformNames:
+      - web
+  - $token: Size/Depth/Negative 800
+    $type: dimension
+    source: variable
+    defaultValue: -32
+    platformNames:
+      - web
+  - $token: Size/Icon/Large
+    $type: dimension
+    source: variable
+    defaultValue: 40
+    platformNames:
+      - web
+  - $token: Size/Icon/Medium
+    $type: dimension
+    source: variable
+    defaultValue: 32
+    platformNames:
+      - web
+  - $token: Size/Icon/Small
+    $type: dimension
+    source: variable
+    defaultValue: 24
+    platformNames:
+      - web
+  - $token: Size/Radius/100
+    $type: dimension
+    source: variable
+    defaultValue: 4
+    platformNames:
+      - web
+  - $token: Size/Radius/200
+    $type: dimension
+    source: variable
+    defaultValue: 8
+    platformNames:
+      - web
+  - $token: Size/Radius/400
+    $type: dimension
+    source: variable
+    defaultValue: 16
+    platformNames:
+      - web
+  - $token: Size/Radius/Full
+    $type: dimension
+    source: variable
+    defaultValue: 9999
+    platformNames:
+      - web
+  - $token: Size/Space/0
+    $type: dimension
+    source: variable
+    defaultValue: 0
+    platformNames:
+      - web
+  - $token: Size/Space/050
+    $type: dimension
+    source: variable
+    defaultValue: 2
+    platformNames:
+      - web
+  - $token: Size/Space/100
+    $type: dimension
+    source: variable
+    defaultValue: 4
+    platformNames:
+      - web
+  - $token: Size/Space/1200
+    $type: dimension
+    source: variable
+    defaultValue: 48
+    platformNames:
+      - web
+  - $token: Size/Space/150
+    $type: dimension
+    source: variable
+    defaultValue: 6
+    platformNames:
+      - web
+  - $token: Size/Space/1600
+    $type: dimension
+    source: variable
+    defaultValue: 64
+    platformNames:
+      - web
+  - $token: Size/Space/200
+    $type: dimension
+    source: variable
+    defaultValue: 8
+    platformNames:
+      - web
+  - $token: Size/Space/2400
+    $type: dimension
+    source: variable
+    defaultValue: 96
+    platformNames:
+      - web
+  - $token: Size/Space/300
+    $type: dimension
+    source: variable
+    defaultValue: 12
+    platformNames:
+      - web
+  - $token: Size/Space/400
+    $type: dimension
+    source: variable
+    defaultValue: 16
+    platformNames:
+      - web
+  - $token: Size/Space/4000
+    $type: dimension
+    source: variable
+    defaultValue: 160
+    platformNames:
+      - web
+  - $token: Size/Space/600
+    $type: dimension
+    source: variable
+    defaultValue: 24
+    platformNames:
+      - web
+  - $token: Size/Space/800
+    $type: dimension
+    source: variable
+    defaultValue: 32
+    platformNames:
+      - web
+  - $token: Size/Space/Negative 100
+    $type: dimension
+    source: variable
+    defaultValue: -4
+    platformNames:
+      - web
+  - $token: Size/Space/Negative 200
+    $type: dimension
+    source: variable
+    defaultValue: -8
+    platformNames:
+      - web
+  - $token: Size/Space/Negative 300
+    $type: dimension
+    source: variable
+    defaultValue: -12
+    platformNames:
+      - web
+  - $token: Size/Space/Negative 400
+    $type: dimension
+    source: variable
+    defaultValue: -16
+    platformNames:
+      - web
+  - $token: Size/Space/Negative 600
+    $type: dimension
+    source: variable
+    defaultValue: -24
+    platformNames:
+      - web
+  - $token: Size/Stroke/Border
+    $type: dimension
+    source: variable
+    defaultValue: 1
+    platformNames:
+      - web
+  - $token: Size/Stroke/Focus Ring
+    $type: dimension
+    source: variable
+    defaultValue: 2
+    platformNames:
+      - web
+  - $token: Spectacular Layout/Attribute/Horizontal/itemSpacing
+    $type: dimension
+    source: variable
+    defaultValue: 0
+  - $token: Spectacular Layout/Attribute/Layer/itemSpacing
+    $type: dimension
+    source: variable
+    defaultValue: 4
+  - $token: Spectacular Layout/Attribute/Layer/paddingVertical
+    $type: dimension
+    source: variable
+    defaultValue: 4
+  - $token: Spectacular Layout/Attribute/Style/itemSpacing
+    $type: dimension
+    source: variable
+    defaultValue: 6
+  - $token: Spectacular Layout/Attribute/Style/paddingHorizontal
+    $type: dimension
+    source: variable
+    defaultValue: 9
+  - $token: Spectacular Layout/Attribute/Style/paddingVertical
+    $type: dimension
+    source: variable
+    defaultValue: 4
+  - $token: Spectacular Layout/Attribute/Token Studio/itemSpacing
+    $type: dimension
+    source: variable
+    defaultValue: 6
+  - $token: Spectacular Layout/Attribute/Token Studio/paddingLeft
+    $type: dimension
+    source: variable
+    defaultValue: 6
+  - $token: Spectacular Layout/Attribute/Token Studio/paddingRight
+    $type: dimension
+    source: variable
+    defaultValue: 8
+  - $token: Spectacular Layout/Attribute/Variable/Color/paddingLeft
+    $type: dimension
+    source: variable
+    defaultValue: 4
+  - $token: Spectacular Layout/Attribute/Variable/itemSpacing
+    $type: dimension
+    source: variable
+    defaultValue: 4
+  - $token: Spectacular Layout/Attribute/Variable/paddingHorizontal
+    $type: dimension
+    source: variable
+    defaultValue: 6
+  - $token: Spectacular Layout/Attribute/Variable/paddingVertical
+    $type: dimension
+    source: variable
+    defaultValue: 3.5
+  - $token: Spectacular Layout/Attribute/Vertical/itemSpacing
+    $type: dimension
+    source: variable
+    defaultValue: 4
+  - $token: Spectacular Layout/Element/Anatomy/paddingLeft
+    $type: dimension
+    source: variable
+    defaultValue: 28
+  - $token: Spectacular Layout/Element/Horizontal/itemSpacing
+    $type: dimension
+    source: variable
+    defaultValue: 32
+  - $token: Spectacular Layout/Element/Name/itemSpacing
+    $type: dimension
+    source: variable
+    defaultValue: 6
+  - $token: Spectacular Layout/Element/Vertical/itemSpacing
+    $type: dimension
+    source: variable
+    defaultValue: 8
+  - $token: Spectacular Layout/Exhibit/Anatomy/itemSpacing
+    $type: dimension
+    source: variable
+    defaultValue: 40
+  - $token: Spectacular Layout/Exhibit/Content/itemSpacing
+    $type: dimension
+    source: variable
+    defaultValue: 24
+  - $token: Spectacular Layout/Exhibit/Horizontal/itemSpacing
+    $type: dimension
+    source: variable
+    defaultValue: 64
+  - $token: Spectacular Layout/Exhibit/Vertical/itemSpacing
+    $type: dimension
+    source: variable
+    defaultValue: 16
+  - $token: Spectacular Layout/Exhibit/Vertical/paddingBottom
+    $type: dimension
+    source: variable
+    defaultValue: 40
+  - $token: Spectacular Layout/Exhibit/Vertical/Table/itemSpacing
+    $type: dimension
+    source: variable
+    defaultValue: 32
+  - $token: Spectacular Layout/Option/itemSpacing
+    $type: dimension
+    source: variable
+    defaultValue: 8
+  - $token: Spectacular Layout/Option/Label/itemSpacing
+    $type: dimension
+    source: variable
+    defaultValue: 4
+  - $token: Spectacular Layout/Resources/itemSpacing
+    $type: dimension
+    source: variable
+    defaultValue: 0
+  - $token: Spectacular Layout/Section/itemSpacing
+    $type: dimension
+    source: variable
+    defaultValue: 64
+  - $token: Spectacular Layout/Section/padding
+    $type: dimension
+    source: variable
+    defaultValue: 64
+  - $token: Spectacular Layout/Spec/itemSpacing
+    $type: dimension
+    source: variable
+    defaultValue: 48
+  - $token: Spectacular Layout/Spectacular/itemSpacing
+    $type: dimension
+    source: variable
+    defaultValue: 128
+  - $token: Spectacular Layout/Subsection/Exhibits/itemSpacing
+    $type: dimension
+    source: variable
+    defaultValue: 40
+  - $token: Spectacular Layout/Subsection/itemSpacing
+    $type: dimension
+    source: variable
+    defaultValue: 40
+  - $token: Spectacular Layout/Subsection/Title/itemSpacing
+    $type: dimension
+    source: variable
+    defaultValue: 16
+  - $token: Spectacular Layout/Table/Column Header/itemSpacing
+    $type: dimension
+    source: variable
+    defaultValue: 32
+  - $token: Spectacular Layout/Table/itemSpacing
+    $type: dimension
+    source: variable
+    defaultValue: 16
+  - $token: Spectacular Layout/Table/Row/itemSpacing
+    $type: dimension
+    source: variable
+    defaultValue: 32
+  - $token: Spectacular Layout/Title/itemSpacing
+    $type: dimension
+    source: variable
+    defaultValue: 48
+  - $token: Spectacular Layout/Title/padding
+    $type: dimension
+    source: variable
+    defaultValue: 64
+  - $token: Typography Primitives/Scale 01
+    $type: dimension
+    source: variable
+    defaultValue: 12
+    platformNames:
+      - web
+  - $token: Typography Primitives/Scale 02
+    $type: dimension
+    source: variable
+    defaultValue: 14
+    platformNames:
+      - web
+  - $token: Typography Primitives/Scale 03
+    $type: dimension
+    source: variable
+    defaultValue: 16
+    platformNames:
+      - web
+  - $token: Typography Primitives/Scale 04
+    $type: dimension
+    source: variable
+    defaultValue: 20
+    platformNames:
+      - web
+  - $token: Typography Primitives/Scale 05
+    $type: dimension
+    source: variable
+    defaultValue: 24
+    platformNames:
+      - web
+  - $token: Typography Primitives/Scale 06
+    $type: dimension
+    source: variable
+    defaultValue: 32
+    platformNames:
+      - web
+  - $token: Typography Primitives/Scale 07
+    $type: dimension
+    source: variable
+    defaultValue: 40
+    platformNames:
+      - web
+  - $token: Typography Primitives/Scale 08
+    $type: dimension
+    source: variable
+    defaultValue: 48
+    platformNames:
+      - web
+  - $token: Typography Primitives/Scale 09
+    $type: dimension
+    source: variable
+    defaultValue: 64
+    platformNames:
+      - web
+  - $token: Typography Primitives/Scale 10
+    $type: dimension
+    source: variable
+    defaultValue: 72
+    platformNames:
+      - web
+  - $token: Typography Primitives/Weight Black
+    $type: dimension
+    source: variable
+    defaultValue: 900
+    platformNames:
+      - web
+  - $token: Typography Primitives/Weight Bold
+    $type: dimension
+    source: variable
+    defaultValue: 700
+    platformNames:
+      - web
+  - $token: Typography Primitives/Weight Extra Bold
+    $type: dimension
+    source: variable
+    defaultValue: 800
+    platformNames:
+      - web
+  - $token: Typography Primitives/Weight Extra Light
+    $type: dimension
+    source: variable
+    defaultValue: 200
+    platformNames:
+      - web
+  - $token: Typography Primitives/Weight Light
+    $type: dimension
+    source: variable
+    defaultValue: 300
+    platformNames:
+      - web
+  - $token: Typography Primitives/Weight Medium
+    $type: dimension
+    source: variable
+    defaultValue: 500
+    platformNames:
+      - web
+  - $token: Typography Primitives/Weight Regular
+    $type: dimension
+    source: variable
+    defaultValue: 400
+    platformNames:
+      - web
+  - $token: Typography Primitives/Weight Semibold
+    $type: dimension
+    source: variable
+    defaultValue: 600
+    platformNames:
+      - web
+  - $token: Typography Primitives/Weight Thin
+    $type: dimension
+    source: variable
+    defaultValue: 100
+    platformNames:
+      - web
+  - $token: Typography/Body/Font Weight Regular
+    $type: dimension
+    source: variable
+    aliasOf: Typography Primitives/Weight Regular
+    defaultValue: 400
+    platformNames:
+      - web
+  - $token: Typography/Body/Font Weight Strong
+    $type: dimension
+    source: variable
+    aliasOf: Typography Primitives/Weight Semibold
+    defaultValue: 600
+    platformNames:
+      - web
+  - $token: Typography/Body/Size Large
+    $type: dimension
+    source: variable
+    aliasOf: Typography Primitives/Scale 04
+    defaultValue: 20
+    platformNames:
+      - web
+  - $token: Typography/Body/Size Medium
+    $type: dimension
+    source: variable
+    aliasOf: Typography Primitives/Scale 03
+    defaultValue: 16
+    platformNames:
+      - web
+  - $token: Typography/Body/Size Small
+    $type: dimension
+    source: variable
+    aliasOf: Typography Primitives/Scale 02
+    defaultValue: 14
+    platformNames:
+      - web
+  - $token: Typography/Code/Font Weight
+    $type: dimension
+    source: variable
+    aliasOf: Typography/Body/Font Weight Regular
+    defaultValue: 400
+    platformNames:
+      - web
+  - $token: Typography/Code/Size Base
+    $type: dimension
+    source: variable
+    aliasOf: Typography/Body/Size Medium
+    defaultValue: 16
+    platformNames:
+      - web
+  - $token: Typography/Code/Size Large
+    $type: dimension
+    source: variable
+    aliasOf: Typography/Body/Size Large
+    defaultValue: 20
+    platformNames:
+      - web
+  - $token: Typography/Code/Size Small
+    $type: dimension
+    source: variable
+    aliasOf: Typography/Body/Size Small
+    defaultValue: 14
+    platformNames:
+      - web
+  - $token: Typography/Heading/Font Weight
+    $type: dimension
+    source: variable
+    aliasOf: Typography Primitives/Weight Semibold
+    defaultValue: 600
+    platformNames:
+      - web
+  - $token: Typography/Heading/Size Base
+    $type: dimension
+    source: variable
+    aliasOf: Typography Primitives/Scale 05
+    defaultValue: 24
+    platformNames:
+      - web
+  - $token: Typography/Heading/Size Large
+    $type: dimension
+    source: variable
+    aliasOf: Typography Primitives/Scale 06
+    defaultValue: 32
+    platformNames:
+      - web
+  - $token: Typography/Heading/Size Small
+    $type: dimension
+    source: variable
+    aliasOf: Typography Primitives/Scale 04
+    defaultValue: 20
+    platformNames:
+      - web
+  - $token: Typography/Subheading/Font Weight
+    $type: dimension
+    source: variable
+    aliasOf: Typography Primitives/Weight Regular
+    defaultValue: 400
+    platformNames:
+      - web
+  - $token: Typography/Subheading/Size Large
+    $type: dimension
+    source: variable
+    aliasOf: Typography Primitives/Scale 05
+    defaultValue: 24
+    platformNames:
+      - web
+  - $token: Typography/Subheading/Size Medium
+    $type: dimension
+    source: variable
+    aliasOf: Typography Primitives/Scale 04
+    defaultValue: 20
+    platformNames:
+      - web
+  - $token: Typography/Subheading/Size Small
+    $type: dimension
+    source: variable
+    aliasOf: Typography Primitives/Scale 03
+    defaultValue: 16
+    platformNames:
+      - web
+  - $token: Typography/Subtitle/Font Weight
+    $type: dimension
+    source: variable
+    aliasOf: Typography Primitives/Weight Regular
+    defaultValue: 400
+    platformNames:
+      - web
+  - $token: Typography/Subtitle/Size Base
+    $type: dimension
+    source: variable
+    aliasOf: Typography Primitives/Scale 06
+    defaultValue: 32
+    platformNames:
+      - web
+  - $token: Typography/Subtitle/Size Large
+    $type: dimension
+    source: variable
+    aliasOf: Typography Primitives/Scale 07
+    defaultValue: 40
+    platformNames:
+      - web
+  - $token: Typography/Subtitle/Size Small
+    $type: dimension
+    source: variable
+    aliasOf: Typography Primitives/Scale 05
+    defaultValue: 24
+    platformNames:
+      - web
+  - $token: Typography/Title Hero/Font Weight
+    $type: dimension
+    source: variable
+    aliasOf: Typography Primitives/Weight Bold
+    defaultValue: 700
+    platformNames:
+      - web
+  - $token: Typography/Title Hero/Size
+    $type: dimension
+    source: variable
+    aliasOf: Typography Primitives/Scale 10
+    defaultValue: 72
+    platformNames:
+      - web
+  - $token: Typography/Title Page/Font Weight
+    $type: dimension
+    source: variable
+    aliasOf: Typography Primitives/Weight Bold
+    defaultValue: 700
+    platformNames:
+      - web
+  - $token: Typography/Title Page/Size Base
+    $type: dimension
+    source: variable
+    aliasOf: Typography Primitives/Scale 08
+    defaultValue: 48
+    platformNames:
+      - web
+  - $token: Typography/Title Page/Size Large
+    $type: dimension
+    source: variable
+    aliasOf: Typography Primitives/Scale 09
+    defaultValue: 64
+    platformNames:
+      - web
+  - $token: Typography/Title Page/Size Small
+    $type: dimension
+    source: variable
+    aliasOf: Typography Primitives/Scale 07
+    defaultValue: 40
+    platformNames:
+      - web

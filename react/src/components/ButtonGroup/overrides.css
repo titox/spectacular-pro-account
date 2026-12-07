@@ -1,0 +1,6 @@
+/* Hand-written: in the stack layout the buttons fill the width, as in Figma. */
+.button-group[data-align="stack"] .button-group__button.button-group__button {
+  align-self: stretch;
+  flex: 0 0 auto;
+  width: auto;
+}

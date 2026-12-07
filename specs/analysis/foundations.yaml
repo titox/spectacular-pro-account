@@ -1,0 +1,48 @@
+summary:
+  tokens:
+    color: 285
+    gradient: 0
+    colorStack: 1
+    dimension: 129
+    string: 21
+    boolean: 0
+    typography: 41
+    effects: 15
+    icons: 287
+collections:
+  - collection: Color
+    modes:
+      - SDS Light
+      - SDS Dark
+  - collection: Color Primitives
+    modes:
+      - Value
+  - collection: Responsive
+    modes:
+      - Desktop
+      - Mobile
+      - Tablet
+  - collection: Size
+    modes:
+      - Default
+  - collection: Spectacular
+    modes:
+      - Light
+      - Dark
+  - collection: Spectacular Layout
+    modes:
+      - Default
+  - collection: Typography
+    modes:
+      - Mode 1
+  - collection: Typography Primitives
+    modes:
+      - Default
+files:
+  color: foundations/color.yaml
+  colorStack: foundations/colorStack.yaml
+  dimension: foundations/dimension.yaml
+  string: foundations/string.yaml
+  typography: foundations/typography.yaml
+  effects: foundations/effects.yaml
+  icons: foundations/icons.yaml

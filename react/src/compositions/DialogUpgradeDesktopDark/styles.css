@@ -1,0 +1,35 @@
+/* Generated. Do not edit — regenerate with `specs react`. */
+
+@layer specs {
+
+.dialog-upgrade-desktop-dark, .dialog-upgrade-desktop-dark * {
+  box-sizing: border-box;
+}
+
+.dialog-upgrade-desktop-dark {
+  border-radius: var(--size-radius-400);
+  box-shadow: var(--drop-shadow-400-shadows, none) /* effects */;
+  filter: var(--drop-shadow-400-layer-blur, none) /* effects */;
+  backdrop-filter: var(--drop-shadow-400-background-blur, none) /* effects */;
+  width: var(--responsive-device-width);
+  height: 480px;
+  overflow: hidden;
+  position: relative;
+}
+
+.dialog-upgrade-desktop-dark__page-product-results.dialog-upgrade-desktop-dark__page-product-results {
+  width: var(--responsive-device-width);
+  position: absolute;
+  inset-block-start: -230px;
+  inset-inline-start: 0;
+}
+
+.dialog-upgrade-desktop-dark__dialog.dialog-upgrade-desktop-dark__dialog {
+  width: var(--responsive-device-width);
+  height: 480px;
+  position: absolute;
+  inset-block-start: 0;
+  inset-inline-start: 0;
+}
+
+}

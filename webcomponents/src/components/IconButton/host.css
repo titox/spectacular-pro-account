@@ -1,0 +1,155 @@
+/* Generated. Do not edit — regenerate with `specs webcomponents`. */
+
+@layer specs {
+
+:host, :host * {
+  box-sizing: border-box;
+}
+
+:host {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  gap: var(--size-space-200);
+  width: fit-content;
+  height: fit-content;
+  background: var(--color-background-brand-default);
+  outline-color: var(--color-border-brand-default);
+  outline-style: solid;
+  outline-width: var(--size-stroke-border);
+  outline-offset: calc(-1 * var(--size-stroke-border));
+  border-radius: var(--typography-primitives-scale-06);
+  padding: var(--size-space-300);
+  overflow: hidden;
+}
+
+.icon-button__container {
+  flex-shrink: 0;
+  background-color: var(--color-icon-brand-on-brand);
+  width: 20px;
+  height: 20px;
+  mask: var(--glyph, none) no-repeat center / contain;
+  -webkit-mask: var(--glyph, none) no-repeat center / contain;
+  display: block;
+}
+
+/* Variant: size=Small */
+:host([size="small"]) {
+  gap: 0;
+  padding: var(--size-space-200);
+}
+
+/* Variant: state=Hover */
+:host(:hover:not([aria-disabled="true"])) {
+  background: var(--color-background-brand-hover);
+}
+
+/* Variant: state=Disabled */
+:host([aria-disabled="true"]) {
+  background: var(--color-background-disabled-default);
+  outline-color: var(--color-border-disabled-default);
+  outline-style: solid;
+}
+
+/* Variant: state=Disabled — container */
+:host([aria-disabled="true"]) .icon-button__container {
+  background-color: var(--color-icon-disabled-on-disabled);
+}
+
+/* Variant: state=Focus */
+:host(:focus-within) {
+  outline-color: var(--color-icon-danger-tertiary);
+  outline-style: solid;
+  outline-width: var(--size-stroke-focus-ring);
+}
+
+/* Variant: variant=Neutral */
+:host([variant="neutral"]) {
+  background: var(--color-background-default-secondary);
+  outline-color: var(--color-border-default-default);
+  outline-style: solid;
+}
+
+/* Variant: variant=Neutral — container */
+:host([variant="neutral"]) .icon-button__container {
+  background-color: var(--color-icon-default-default);
+}
+
+/* Variant: variant=Subtle */
+:host([variant="subtle"]) {
+  background: transparent;
+  border-color: transparent;
+  outline-style: none;
+  border-width: 0;
+  outline-width: 0;
+  width: var(--typography-primitives-scale-07);
+  height: var(--typography-primitives-scale-07);
+}
+
+/* Variant: variant=Subtle — container */
+:host([variant="subtle"]) .icon-button__container {
+  background-color: var(--color-icon-default-default);
+}
+
+/* Variant: variant=Neutral, state=Hover */
+:host([variant="neutral"]:hover:not([aria-disabled="true"])) {
+  background: var(--color-background-default-secondary-hover);
+}
+
+/* Variant: variant=Neutral, state=Disabled */
+:host([variant="neutral"][aria-disabled="true"]) {
+  background: var(--color-background-disabled-default);
+  outline-color: var(--color-border-disabled-default);
+  outline-style: solid;
+}
+
+/* Variant: variant=Neutral, state=Disabled — container */
+:host([variant="neutral"][aria-disabled="true"]) .icon-button__container {
+  background-color: var(--color-icon-disabled-on-disabled);
+}
+
+/* Variant: variant=Neutral, state=Focus */
+:host([variant="neutral"]:focus-within) {
+  outline-color: var(--color-icon-danger-tertiary);
+  outline-style: solid;
+}
+
+/* Variant: variant=Subtle, size=Small */
+:host([variant="subtle"][size="small"]) {
+  width: fit-content;
+  height: fit-content;
+}
+
+/* Variant: variant=Subtle, state=Hover */
+:host([variant="subtle"]:hover:not([aria-disabled="true"])) {
+  background: var(--color-background-default-default-hover);
+}
+
+/* Variant: variant=Subtle, state=Disabled */
+:host([variant="subtle"][aria-disabled="true"]) {
+  background: var(--color-background-disabled-default);
+  outline-color: var(--color-border-disabled-default);
+  outline-style: solid;
+  outline-width: var(--size-stroke-border);
+  outline-offset: calc(-1 * var(--size-stroke-border));
+}
+
+/* Variant: variant=Subtle, state=Disabled — container */
+:host([variant="subtle"][aria-disabled="true"]) .icon-button__container {
+  background-color: var(--color-icon-disabled-on-disabled);
+}
+
+/* Variant: variant=Subtle, state=Focus */
+:host([variant="subtle"]:focus-within) {
+  outline-color: var(--color-icon-danger-tertiary);
+  outline-style: solid;
+  outline-width: var(--size-stroke-focus-ring);
+}
+
+/* Disabled affordance: the states convention names a disabled concept. */
+:host([aria-disabled="true"]) {
+  cursor: not-allowed;
+}
+
+}

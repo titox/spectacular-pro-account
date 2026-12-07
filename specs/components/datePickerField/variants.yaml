@@ -1,0 +1,239 @@
+default:
+  layout:
+    - root:
+        - label
+        - description
+        - input:
+            - textbox:
+                - value
+            - calendar
+  elements:
+    root:
+      styles:
+        layoutMode: VERTICAL
+        layoutSizingHorizontal: HUG
+        layoutSizingVertical: HUG
+        itemSpacing:
+          $token: Size/Space/200
+          $type: dimension
+    label:
+      styles:
+        visible:
+          if:
+            condition:
+              operation: isNull
+              args:
+                value:
+                  $binding: "#/props/label"
+            then: false
+            else: true
+        layoutSizingHorizontal: FILL
+        layoutSizingVertical: HUG
+        textColor:
+          $token: Color/Text/Default/Default
+          $type: color
+        typography:
+          $token: Body Base
+          $type: typography
+      content:
+        $binding: "#/props/label"
+    description:
+      styles:
+        visible:
+          if:
+            condition:
+              operation: isNull
+              args:
+                value:
+                  $binding: "#/props/description"
+            then: false
+            else: true
+        width: 240
+        height: 22
+        textColor:
+          $token: Color/Text/Default/Secondary
+          $type: color
+        typography:
+          $token: Body Base
+          $type: typography
+      content:
+        $binding: "#/props/description"
+    input:
+      styles:
+        cornerRadius:
+          $token: Size/Radius/200
+          $type: dimension
+        height: 40
+        minWidth: 120
+        primaryAxisSizingMode: FIXED
+        crossAxisAlignment: CENTER
+        layoutMode: HORIZONTAL
+        layoutSizingHorizontal: FILL
+        strokes:
+          $token: Color/Border/Default/Default
+          $type: color
+        strokeAlign: CENTER
+        strokeWeight:
+          $token: Size/Stroke/Border
+          $type: dimension
+        itemSpacing:
+          $token: Size/Space/200
+          $type: dimension
+        padding:
+          top:
+            $token: Size/Space/300
+            $type: dimension
+          bottom:
+            $token: Size/Space/300
+            $type: dimension
+          start:
+            $token: Size/Space/400
+            $type: dimension
+          end:
+            $token: Size/Space/400
+            $type: dimension
+        backgroundColor:
+          $token: Color/Background/Default/Default
+          $type: color
+    textbox:
+      styles:
+        primaryAxisSizingMode: FIXED
+        crossAxisAlignment: CENTER
+        layoutMode: HORIZONTAL
+        layoutSizingHorizontal: FILL
+        layoutSizingVertical: HUG
+    value:
+      styles:
+        layoutSizingHorizontal: FILL
+        layoutSizingVertical: HUG
+        textColor:
+          $token: Color/Text/Default/Default
+          $type: color
+        typography:
+          $token: Single Line/Body Base
+          $type: typography
+      content:
+        $binding: "#/props/value"
+    calendar:
+      styles:
+        width: 16
+        height: 16
+        fillColor:
+          $token: Color/Icon/Default/Default
+          $type: color
+      content: calendar
+    error:
+      styles:
+        visible:
+          $binding: "#/props/hasError"
+        layoutSizingHorizontal: FILL
+        layoutSizingVertical: HUG
+        textColor:
+          $token: Color/Text/Danger/Default
+          $type: color
+        typography:
+          $token: Body Base
+          $type: typography
+      content:
+        $binding: "#/props/error"
+variants:
+  - configuration:
+      valueType: Placeholder
+    elements:
+      value:
+        styles:
+          textColor:
+            $token: Color/Text/Default/Tertiary
+            $type: color
+  - configuration:
+      state: Error
+    layout:
+      - root:
+          - label
+          - description
+          - input:
+              - textbox:
+                  - value
+              - calendar
+          - error
+    elements:
+      input:
+        styles:
+          strokes:
+            $token: Color/Border/Danger/Default
+            $type: color
+  - configuration:
+      state: Disabled
+    elements:
+      label:
+        styles:
+          textColor:
+            $token: Color/Text/Disabled/Default
+            $type: color
+      description:
+        styles:
+          textColor:
+            $token: Color/Text/Disabled/Default
+            $type: color
+      input:
+        styles:
+          strokes:
+            $token: Color/Border/Neutral/tertiary
+            $type: color
+          backgroundColor:
+            $token: Color/Background/Disabled/Default
+            $type: color
+      value:
+        styles:
+          textColor:
+            $token: Color/Text/Disabled/Default
+            $type: color
+      calendar:
+        styles:
+          fillColor:
+            $token: Color/Icon/Disabled/On Disabled
+            $type: color
+  - configuration:
+      state: Hover
+    elements:
+      label:
+        styles:
+          visible: true
+        content: Label
+      description:
+        styles:
+          visible: false
+        content: Description
+      value:
+        content: Value
+  - configuration:
+      state: Focus
+    elements:
+      label:
+        styles:
+          visible: true
+        content: Label
+      description:
+        styles:
+          visible: false
+        content: Description
+      input:
+        styles:
+          strokes:
+            - $token: Color/Border/Default/Default
+              $type: color
+            - $token: Color/Border/Focus/Default
+              $type: color
+          strokeAlign: OUTSIDE
+          strokeWeight:
+            $token: Size/Stroke/Focus Ring
+            $type: dimension
+      value:
+        content: Value
+metadata:
+  source:
+    pageId: 128:10423
+    nodeId: 4300:6892
+    nodeType: COMPONENT_SET
+  lastUpdated: 2026-12-07T14:55:08.000Z
+  concern: variants

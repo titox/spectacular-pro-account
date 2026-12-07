@@ -1,0 +1,136 @@
+$type: string
+tokens:
+  - $token: Responsive/Device
+    $type: string
+    source: variable
+    defaultValue: desktop
+    platformNames:
+      - web
+  - $token: Typography Primitives/Family Mono
+    $type: string
+    source: variable
+    defaultValue: Roboto Mono
+    platformNames:
+      - web
+  - $token: Typography Primitives/Family Sans
+    $type: string
+    source: variable
+    defaultValue: Inter
+    platformNames:
+      - web
+  - $token: Typography Primitives/Family Serif
+    $type: string
+    source: variable
+    defaultValue: Noto Serif
+    platformNames:
+      - web
+  - $token: Typography Primitives/Weight Black Italic
+    $type: string
+    source: variable
+    defaultValue: Black Italic
+    platformNames:
+      - web
+  - $token: Typography Primitives/Weight Bold Italic
+    $type: string
+    source: variable
+    defaultValue: Bold Italic
+    platformNames:
+      - web
+  - $token: Typography Primitives/Weight Extra Bold Italic
+    $type: string
+    source: variable
+    defaultValue: Extra Bold Italic
+    platformNames:
+      - web
+  - $token: Typography Primitives/Weight Extralight Italic
+    $type: string
+    source: variable
+    defaultValue: Extra Light Italic
+    platformNames:
+      - web
+  - $token: Typography Primitives/Weight Light Italic
+    $type: string
+    source: variable
+    defaultValue: Light Italic
+    platformNames:
+      - web
+  - $token: Typography Primitives/Weight Medium Italic
+    $type: string
+    source: variable
+    defaultValue: Medium Italic
+    platformNames:
+      - web
+  - $token: Typography Primitives/Weight Regular Italic
+    $type: string
+    source: variable
+    defaultValue: Italic
+    platformNames:
+      - web
+  - $token: Typography Primitives/Weight Semibold Italic
+    $type: string
+    source: variable
+    defaultValue: Semi Bold Italic
+    platformNames:
+      - web
+  - $token: Typography Primitives/Weight Thin Italic
+    $type: string
+    source: variable
+    defaultValue: Thin Italic
+    platformNames:
+      - web
+  - $token: Typography/Body/Font Family
+    $type: string
+    source: variable
+    aliasOf: Typography Primitives/Family Sans
+    defaultValue: Inter
+    platformNames:
+      - web
+  - $token: Typography/Body/Font Style Italic
+    $type: string
+    source: variable
+    aliasOf: Typography Primitives/Weight Regular Italic
+    defaultValue: Italic
+    platformNames:
+      - web
+  - $token: Typography/Code/Font Family
+    $type: string
+    source: variable
+    aliasOf: Typography Primitives/Family Mono
+    defaultValue: Roboto Mono
+    platformNames:
+      - web
+  - $token: Typography/Heading/Font Family
+    $type: string
+    source: variable
+    aliasOf: Typography Primitives/Family Sans
+    defaultValue: Inter
+    platformNames:
+      - web
+  - $token: Typography/Subheading/Font Family
+    $type: string
+    source: variable
+    aliasOf: Typography Primitives/Family Sans
+    defaultValue: Inter
+    platformNames:
+      - web
+  - $token: Typography/Subtitle/Font Family
+    $type: string
+    source: variable
+    aliasOf: Typography Primitives/Family Sans
+    defaultValue: Inter
+    platformNames:
+      - web
+  - $token: Typography/Title Hero/Font Family
+    $type: string
+    source: variable
+    aliasOf: Typography Primitives/Family Sans
+    defaultValue: Inter
+    platformNames:
+      - web
+  - $token: Typography/Title Page/Font Family
+    $type: string
+    source: variable
+    aliasOf: Typography Primitives/Family Sans
+    defaultValue: Inter
+    platformNames:
+      - web

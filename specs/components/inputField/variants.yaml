@@ -1,0 +1,196 @@
+default:
+  layout:
+    - root:
+        - label
+        - input:
+            - value
+        - description
+        - error
+  elements:
+    root:
+      styles:
+        layoutMode: VERTICAL
+        layoutSizingHorizontal: HUG
+        layoutSizingVertical: HUG
+        itemSpacing:
+          $token: Size/Space/200
+          $type: dimension
+    label:
+      styles:
+        visible:
+          if:
+            condition:
+              operation: isNull
+              args:
+                value:
+                  $binding: "#/props/label"
+            then: false
+            else: true
+        layoutSizingHorizontal: FILL
+        layoutSizingVertical: HUG
+        textColor:
+          $token: Color/Text/Default/Default
+          $type: color
+        typography:
+          $token: Body Base
+          $type: typography
+      content:
+        $binding: "#/props/label"
+    input:
+      styles:
+        clipsContent: true
+        cornerRadius:
+          $token: Size/Radius/200
+          $type: dimension
+        minWidth: 120
+        primaryAxisSizingMode: FIXED
+        crossAxisAlignment: CENTER
+        layoutMode: HORIZONTAL
+        layoutSizingHorizontal: FILL
+        layoutSizingVertical: HUG
+        strokes:
+          $token: Color/Border/Default/Default
+          $type: color
+        strokeAlign: CENTER
+        strokeWeight:
+          $token: Size/Stroke/Border
+          $type: dimension
+        padding:
+          top:
+            $token: Size/Space/300
+            $type: dimension
+          bottom:
+            $token: Size/Space/300
+            $type: dimension
+          start:
+            $token: Size/Space/400
+            $type: dimension
+          end:
+            $token: Size/Space/400
+            $type: dimension
+        backgroundColor:
+          $token: Color/Background/Default/Default
+          $type: color
+    value:
+      styles:
+        layoutSizingHorizontal: FILL
+        layoutSizingVertical: HUG
+        textColor:
+          $token: Color/Text/Default/Default
+          $type: color
+        typography:
+          $token: Single Line/Body Base
+          $type: typography
+      content:
+        $binding: "#/props/value"
+    description:
+      styles:
+        visible:
+          if:
+            condition:
+              operation: isNull
+              args:
+                value:
+                  $binding: "#/props/description"
+            then: false
+            else: true
+        width: 240
+        height: 22
+        textColor:
+          $token: Color/Text/Default/Secondary
+          $type: color
+        typography:
+          $token: Body Base
+          $type: typography
+      content:
+        $binding: "#/props/description"
+    error:
+      styles:
+        visible:
+          if:
+            condition:
+              operation: isNull
+              args:
+                value:
+                  $binding: "#/props/error"
+            then: false
+            else: true
+        width: 37
+        height: 22
+        textColor:
+          $token: Color/Text/Default/Default
+          $type: color
+        typography:
+          $token: Body Base
+          $type: typography
+      content:
+        $binding: "#/props/error"
+variants:
+  - configuration:
+      valueType: Placeholder
+    elements:
+      value:
+        styles:
+          textColor:
+            $token: Color/Text/Default/Tertiary
+            $type: color
+  - configuration:
+      state: Disabled
+    elements:
+      label:
+        styles:
+          textColor:
+            $token: Color/Text/Disabled/Default
+            $type: color
+      input:
+        styles:
+          strokes:
+            $token: Color/Border/Disabled/default
+            $type: color
+          backgroundColor:
+            $token: Color/Background/Disabled/Default
+            $type: color
+      value:
+        styles:
+          textColor:
+            $token: Color/Text/Disabled/On Disabled
+            $type: color
+  - configuration:
+      state: Error
+    elements:
+      input:
+        styles:
+          strokes:
+            $token: Color/Border/Danger/Default
+            $type: color
+      error:
+        styles:
+          textColor:
+            $token: Color/Text/Danger/Default
+            $type: color
+  - configuration:
+      state: Hover
+    elements:
+      input:
+        styles:
+          strokes:
+            $token: Color/Border/Default/Secondary
+            $type: color
+  - configuration:
+      state: Focus
+    elements:
+      input:
+        styles:
+          strokes:
+            $token: Color/Border/Focus/Default
+            $type: color
+          strokeWeight:
+            $token: Size/Stroke/Focus Ring
+            $type: dimension
+metadata:
+  source:
+    pageId: 128:10423
+    nodeId: 2136:2263
+    nodeType: COMPONENT_SET
+  lastUpdated: 2026-12-07T14:55:08.000Z
+  concern: variants

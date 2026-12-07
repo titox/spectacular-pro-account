@@ -1,0 +1,1698 @@
+button:
+  variables:
+    - name: Color/Background/Brand/Default
+      type: color
+      appliedAs: backgroundColor
+      appliedTo:
+        root: 1
+    - name: Color/Background/Brand/Hover
+      type: color
+      appliedAs: backgroundColor
+      appliedTo:
+        root: 1
+    - name: Color/Background/Disabled/Default
+      type: color
+      appliedAs: backgroundColor
+      appliedTo:
+        root: 3
+    - name: Color/Background/Neutral/Tertiary
+      type: color
+      appliedAs: backgroundColor
+      appliedTo:
+        root: 1
+    - name: Color/Background/Neutral/Tertiary Hover
+      type: color
+      appliedAs: backgroundColor
+      appliedTo:
+        root: 1
+    - name: Color/Border/Brand/Default
+      type: color
+      appliedAs: strokes
+      appliedTo:
+        root: 1
+    - name: Color/Border/Default/Default
+      type: color
+      appliedAs: strokes
+      appliedTo:
+        root: 1
+    - name: Color/Border/Disabled/default
+      type: color
+      appliedAs: strokes
+      appliedTo:
+        root: 3
+    - name: Color/Border/Focus/Default
+      type: color
+      appliedAs: strokes
+      appliedTo:
+        root: 3
+    - name: Color/Border/Neutral/Secondary
+      type: color
+      appliedAs: strokes
+      appliedTo:
+        root: 1
+    - name: Color/Icon/Brand/On Brand
+      type: color
+      appliedAs: fillColor
+      appliedTo:
+        container: 1
+    - name: Color/Icon/Default/Default
+      type: color
+      appliedAs: fillColor
+      appliedTo:
+        container: 2
+    - name: Color/Icon/Disabled/On Disabled
+      type: color
+      appliedAs: fillColor
+      appliedTo:
+        container: 3
+    - name: Color/Text/Brand/On Brand
+      type: color
+      appliedAs: textColor
+      appliedTo:
+        button: 1
+    - name: Color/Text/Default/Default
+      type: color
+      appliedAs: textColor
+      appliedTo:
+        button: 2
+    - name: Color/Text/Disabled/On Disabled
+      type: color
+      appliedAs: textColor
+      appliedTo:
+        button: 3
+    - name: Color/Text/Neutral/Default
+      type: color
+      appliedAs: textColor
+      appliedTo:
+        button: 1
+    - name: Size/Radius/200
+      type: dimension
+      appliedAs: cornerRadius
+      appliedTo:
+        root: 1
+    - name: Size/Space/200
+      type: dimension
+      appliedAs: itemSpacing
+      appliedTo:
+        root: 1
+    - name: Size/Space/200
+      type: dimension
+      appliedAs: padding
+      appliedTo:
+        root: 1
+    - name: Size/Space/300
+      type: dimension
+      appliedAs: padding
+      appliedTo:
+        root: 1
+    - name: Size/Stroke/Border
+      type: dimension
+      appliedAs: strokeWeight
+      appliedTo:
+        root: 3
+    - name: Size/Stroke/Focus Ring
+      type: dimension
+      appliedAs: strokeWeight
+      appliedTo:
+        root: 2
+  colorStyles: []
+  textStyles:
+    - name: Single Line/Body Base
+      type: typography
+      appliedAs: typography
+      appliedTo:
+        button: 1
+  effectStyles: []
+buttonGroup:
+  variables:
+    - name: Size/Space/400
+      type: dimension
+      appliedAs: itemSpacing
+      appliedTo:
+        root: 1
+  colorStyles: []
+  textStyles: []
+  effectStyles: []
+checkboxField:
+  variables:
+    - name: Color/Background/Brand/Default
+      type: color
+      appliedAs: backgroundColor
+      appliedTo:
+        checkbox: 1
+    - name: Color/Background/Brand/Hover
+      type: color
+      appliedAs: backgroundColor
+      appliedTo:
+        checkbox: 1
+    - name: Color/Background/Default/Default
+      type: color
+      appliedAs: backgroundColor
+      appliedTo:
+        checkbox: 1
+    - name: Color/Background/Default/Default Hover
+      type: color
+      appliedAs: backgroundColor
+      appliedTo:
+        checkbox: 1
+    - name: Color/Background/Disabled/Default
+      type: color
+      appliedAs: backgroundColor
+      appliedTo:
+        checkbox: 1
+    - name: Color/Border/Brand/Tertiary
+      type: color
+      appliedAs: strokes
+      appliedTo:
+        checkbox: 1
+    - name: Color/Border/Danger/Default
+      type: color
+      appliedAs: strokes
+      appliedTo:
+        checkbox: 1
+    - name: Color/Border/Disabled/default
+      type: color
+      appliedAs: strokes
+      appliedTo:
+        checkbox: 1
+    - name: Color/Border/Focus/Default
+      type: color
+      appliedAs: strokes
+      appliedTo:
+        checkbox: 1
+    - name: Color/Icon/Brand/Default
+      type: color
+      appliedAs: fillColor
+      appliedTo:
+        check: 1
+    - name: Color/Icon/Brand/On Brand
+      type: color
+      appliedAs: fillColor
+      appliedTo:
+        check: 1
+        minus: 1
+    - name: Color/Icon/Disabled/On Disabled
+      type: color
+      appliedAs: fillColor
+      appliedTo:
+        check: 1
+        minus: 1
+    - name: Color/Text/Danger/Default
+      type: color
+      appliedAs: textColor
+      appliedTo:
+        error: 1
+    - name: Color/Text/Default/Default
+      type: color
+      appliedAs: textColor
+      appliedTo:
+        label: 1
+    - name: Color/Text/Default/Secondary
+      type: color
+      appliedAs: textColor
+      appliedTo:
+        description: 1
+    - name: Color/Text/Disabled/Default
+      type: color
+      appliedAs: textColor
+      appliedTo:
+        label: 1
+    - name: Size/Radius/100
+      type: dimension
+      appliedAs: cornerRadius
+      appliedTo:
+        checkbox: 1
+    - name: Size/Space/300
+      type: dimension
+      appliedAs: itemSpacing
+      appliedTo:
+        checkboxAndLabel: 1
+        descriptionRow: 1
+        errorRow: 1
+    - name: Size/Stroke/Border
+      type: dimension
+      appliedAs: strokeWeight
+      appliedTo:
+        checkbox: 3
+    - name: Size/Stroke/Focus Ring
+      type: dimension
+      appliedAs: strokeWeight
+      appliedTo:
+        checkbox: 1
+  colorStyles: []
+  textStyles:
+    - name: Body Base
+      type: typography
+      appliedAs: typography
+      appliedTo:
+        description: 1
+        error: 1
+        label: 1
+  effectStyles: []
+dateInputField:
+  variables:
+    - name: Color/Background/Default/Default
+      type: color
+      appliedAs: backgroundColor
+      appliedTo:
+        input: 1
+    - name: Color/Background/Disabled/Default
+      type: color
+      appliedAs: backgroundColor
+      appliedTo:
+        input: 1
+    - name: Color/Border/Danger/Default
+      type: color
+      appliedAs: strokes
+      appliedTo:
+        input: 1
+    - name: Color/Border/Default/Default
+      type: color
+      appliedAs: strokes
+      appliedTo:
+        input: 1
+    - name: Color/Border/Disabled/default
+      type: color
+      appliedAs: strokes
+      appliedTo:
+        input: 1
+    - name: Color/Text/Danger/Default
+      type: color
+      appliedAs: textColor
+      appliedTo:
+        error: 1
+    - name: Color/Text/Default/Default
+      type: color
+      appliedAs: textColor
+      appliedTo:
+        dD: 1
+        label: 1
+        mM: 1
+        yYYY: 1
+    - name: Color/Text/Default/Secondary
+      type: color
+      appliedAs: textColor
+      appliedTo:
+        description: 1
+    - name: Color/Text/Default/Tertiary
+      type: color
+      appliedAs: textColor
+      appliedTo:
+        dD: 1
+        mM: 1
+        yYYY: 1
+    - name: Color/Text/Disabled/Default
+      type: color
+      appliedAs: textColor
+      appliedTo:
+        dD: 1
+        description: 1
+        label: 1
+        mM: 1
+        yYYY: 1
+    - name: Size/Radius/200
+      type: dimension
+      appliedAs: cornerRadius
+      appliedTo:
+        input: 1
+    - name: Size/Space/200
+      type: dimension
+      appliedAs: itemSpacing
+      appliedTo:
+        input: 1
+        inputs: 1
+        root: 1
+    - name: Size/Space/300
+      type: dimension
+      appliedAs: padding.bottom
+      appliedTo:
+        input: 1
+    - name: Size/Space/300
+      type: dimension
+      appliedAs: padding.top
+      appliedTo:
+        input: 1
+    - name: Size/Space/400
+      type: dimension
+      appliedAs: padding.end
+      appliedTo:
+        input: 1
+    - name: Size/Space/400
+      type: dimension
+      appliedAs: padding.start
+      appliedTo:
+        input: 1
+    - name: Size/Stroke/Border
+      type: dimension
+      appliedAs: strokeWeight
+      appliedTo:
+        input: 1
+  colorStyles: []
+  textStyles:
+    - name: Body Base
+      type: typography
+      appliedAs: typography
+      appliedTo:
+        description: 1
+        error: 1
+        label: 1
+    - name: Single Line/Body Base
+      type: typography
+      appliedAs: typography
+      appliedTo:
+        dD: 1
+        mM: 1
+        yYYY: 1
+  effectStyles: []
+datePickerField:
+  variables:
+    - name: Color/Background/Default/Default
+      type: color
+      appliedAs: backgroundColor
+      appliedTo:
+        input: 1
+    - name: Color/Background/Disabled/Default
+      type: color
+      appliedAs: backgroundColor
+      appliedTo:
+        input: 1
+    - name: Color/Border/Danger/Default
+      type: color
+      appliedAs: strokes
+      appliedTo:
+        input: 1
+    - name: Color/Border/Default/Default
+      type: color
+      appliedAs: strokes
+      appliedTo:
+        input: 2
+    - name: Color/Border/Focus/Default
+      type: color
+      appliedAs: strokes
+      appliedTo:
+        input: 1
+    - name: Color/Border/Neutral/tertiary
+      type: color
+      appliedAs: strokes
+      appliedTo:
+        input: 1
+    - name: Color/Icon/Default/Default
+      type: color
+      appliedAs: fillColor
+      appliedTo:
+        calendar: 1
+    - name: Color/Icon/Disabled/On Disabled
+      type: color
+      appliedAs: fillColor
+      appliedTo:
+        calendar: 1
+    - name: Color/Text/Danger/Default
+      type: color
+      appliedAs: textColor
+      appliedTo:
+        error: 1
+    - name: Color/Text/Default/Default
+      type: color
+      appliedAs: textColor
+      appliedTo:
+        label: 1
+        value: 1
+    - name: Color/Text/Default/Secondary
+      type: color
+      appliedAs: textColor
+      appliedTo:
+        description: 1
+    - name: Color/Text/Default/Tertiary
+      type: color
+      appliedAs: textColor
+      appliedTo:
+        value: 1
+    - name: Color/Text/Disabled/Default
+      type: color
+      appliedAs: textColor
+      appliedTo:
+        description: 1
+        label: 1
+        value: 1
+    - name: Size/Radius/200
+      type: dimension
+      appliedAs: cornerRadius
+      appliedTo:
+        input: 1
+    - name: Size/Space/200
+      type: dimension
+      appliedAs: itemSpacing
+      appliedTo:
+        input: 1
+        root: 1
+    - name: Size/Space/300
+      type: dimension
+      appliedAs: padding.bottom
+      appliedTo:
+        input: 1
+    - name: Size/Space/300
+      type: dimension
+      appliedAs: padding.top
+      appliedTo:
+        input: 1
+    - name: Size/Space/400
+      type: dimension
+      appliedAs: padding.end
+      appliedTo:
+        input: 1
+    - name: Size/Space/400
+      type: dimension
+      appliedAs: padding.start
+      appliedTo:
+        input: 1
+    - name: Size/Stroke/Border
+      type: dimension
+      appliedAs: strokeWeight
+      appliedTo:
+        input: 1
+    - name: Size/Stroke/Focus Ring
+      type: dimension
+      appliedAs: strokeWeight
+      appliedTo:
+        input: 1
+  colorStyles: []
+  textStyles:
+    - name: Body Base
+      type: typography
+      appliedAs: typography
+      appliedTo:
+        description: 1
+        error: 1
+        label: 1
+    - name: Single Line/Body Base
+      type: typography
+      appliedAs: typography
+      appliedTo:
+        value: 1
+  effectStyles: []
+dialog:
+  variables:
+    - name: Color/Background/Utilities/Scrim
+      type: color
+      appliedAs: backgroundColor
+      appliedTo:
+        root: 1
+    - name: Responsive/Device Width
+      type: dimension
+      appliedAs: width
+      appliedTo:
+        root: 1
+  colorStyles: []
+  textStyles: []
+  effectStyles:
+    - name: Blur/Overlay
+      type: effects
+      appliedAs: effects
+      appliedTo:
+        root: 1
+dialogBody:
+  variables:
+    - name: Color/Background/Default/Default
+      type: color
+      appliedAs: backgroundColor
+      appliedTo:
+        root: 1
+    - name: Color/Border/Default/Default
+      type: color
+      appliedAs: strokes
+      appliedTo:
+        root: 1
+    - name: Size/Radius/200
+      type: dimension
+      appliedAs: cornerRadius
+      appliedTo:
+        root: 1
+    - name: Size/Space/600
+      type: dimension
+      appliedAs: itemSpacing
+      appliedTo:
+        root: 1
+    - name: Size/Space/800
+      type: dimension
+      appliedAs: padding
+      appliedTo:
+        root: 1
+    - name: Size/Stroke/Border
+      type: dimension
+      appliedAs: strokeWeight
+      appliedTo:
+        root: 1
+    - name: Size/Stroke/Border
+      type: dimension
+      appliedAs: strokeWeight.top
+      appliedTo:
+        root: 1
+    - name: Typography Primitives/Scale 05
+      type: dimension
+      appliedAs: itemSpacing
+      appliedTo:
+        layer: 1
+        slot: 1
+  colorStyles: []
+  textStyles: []
+  effectStyles:
+    - name: Drop Shadow/400
+      type: effects
+      appliedAs: effects
+      appliedTo:
+        root: 1
+dialogCookiesDesktop:
+  variables: []
+  colorStyles: []
+  textStyles: []
+  effectStyles: []
+dialogCookiesMobileDark:
+  variables: []
+  colorStyles: []
+  textStyles: []
+  effectStyles: []
+dialogCookiesMobileLight:
+  variables: []
+  colorStyles: []
+  textStyles: []
+  effectStyles: []
+dialogUpgradeDesktopDark:
+  variables: []
+  colorStyles: []
+  textStyles: []
+  effectStyles: []
+dialogUpgradeDesktopLight:
+  variables: []
+  colorStyles: []
+  textStyles: []
+  effectStyles: []
+dialogUpgradeMobileDark:
+  variables: []
+  colorStyles: []
+  textStyles: []
+  effectStyles: []
+dialogUpgradeMobileOverride:
+  variables: []
+  colorStyles: []
+  textStyles: []
+  effectStyles: []
+formContact:
+  variables:
+    - name: Color/Background/Default/Default
+      type: color
+      appliedAs: backgroundColor
+      appliedTo:
+        root: 1
+    - name: Color/Border/Default/Default
+      type: color
+      appliedAs: strokes
+      appliedTo:
+        root: 1
+    - name: Size/Radius/200
+      type: dimension
+      appliedAs: cornerRadius
+      appliedTo:
+        root: 1
+    - name: Size/Space/600
+      type: dimension
+      appliedAs: itemSpacing
+      appliedTo:
+        root: 1
+    - name: Size/Space/600
+      type: dimension
+      appliedAs: padding
+      appliedTo:
+        root: 1
+    - name: Size/Stroke/Border
+      type: dimension
+      appliedAs: strokeWeight
+      appliedTo:
+        root: 1
+  colorStyles: []
+  textStyles: []
+  effectStyles: []
+heroForm:
+  variables:
+    - name: Color/Background/Default/Secondary
+      type: color
+      appliedAs: backgroundColor
+      appliedTo:
+        root: 1
+    - name: Responsive/Device Width
+      type: dimension
+      appliedAs: width
+      appliedTo:
+        root: 1
+    - name: Size/Space/4000
+      type: dimension
+      appliedAs: padding.bottom
+      appliedTo:
+        root: 1
+    - name: Size/Space/4000
+      type: dimension
+      appliedAs: padding.top
+      appliedTo:
+        root: 1
+    - name: Size/Space/600
+      type: dimension
+      appliedAs: padding.end
+      appliedTo:
+        root: 1
+    - name: Size/Space/600
+      type: dimension
+      appliedAs: padding.start
+      appliedTo:
+        root: 1
+    - name: Size/Space/800
+      type: dimension
+      appliedAs: itemSpacing
+      appliedTo:
+        root: 1
+  colorStyles: []
+  textStyles: []
+  effectStyles: []
+iconButton:
+  variables:
+    - name: Color/Background/Brand/Default
+      type: color
+      appliedAs: backgroundColor
+      appliedTo:
+        root: 1
+    - name: Color/Background/Brand/Hover
+      type: color
+      appliedAs: backgroundColor
+      appliedTo:
+        root: 1
+    - name: Color/Background/Default/Default Hover
+      type: color
+      appliedAs: backgroundColor
+      appliedTo:
+        root: 1
+    - name: Color/Background/Default/Secondary
+      type: color
+      appliedAs: backgroundColor
+      appliedTo:
+        root: 1
+    - name: Color/Background/Default/Secondary Hover
+      type: color
+      appliedAs: backgroundColor
+      appliedTo:
+        root: 1
+    - name: Color/Background/Disabled/Default
+      type: color
+      appliedAs: backgroundColor
+      appliedTo:
+        root: 3
+    - name: Color/Border/Brand/Default
+      type: color
+      appliedAs: strokes
+      appliedTo:
+        root: 1
+    - name: Color/Border/Default/Default
+      type: color
+      appliedAs: strokes
+      appliedTo:
+        root: 1
+    - name: Color/Border/Disabled/default
+      type: color
+      appliedAs: strokes
+      appliedTo:
+        root: 3
+    - name: Color/Icon/Brand/On Brand
+      type: color
+      appliedAs: fillColor
+      appliedTo:
+        container: 1
+    - name: Color/Icon/Danger/Tertiary
+      type: color
+      appliedAs: strokes
+      appliedTo:
+        root: 3
+    - name: Color/Icon/Default/Default
+      type: color
+      appliedAs: fillColor
+      appliedTo:
+        container: 2
+    - name: Color/Icon/Disabled/On Disabled
+      type: color
+      appliedAs: fillColor
+      appliedTo:
+        container: 3
+    - name: Size/Space/200
+      type: dimension
+      appliedAs: itemSpacing
+      appliedTo:
+        root: 1
+    - name: Size/Space/200
+      type: dimension
+      appliedAs: padding
+      appliedTo:
+        root: 1
+    - name: Size/Space/300
+      type: dimension
+      appliedAs: padding
+      appliedTo:
+        root: 1
+    - name: Size/Stroke/Border
+      type: dimension
+      appliedAs: strokeWeight
+      appliedTo:
+        root: 2
+    - name: Size/Stroke/Focus Ring
+      type: dimension
+      appliedAs: strokeWeight
+      appliedTo:
+        root: 2
+    - name: Typography Primitives/Scale 06
+      type: dimension
+      appliedAs: cornerRadius
+      appliedTo:
+        root: 1
+    - name: Typography Primitives/Scale 07
+      type: dimension
+      appliedAs: height
+      appliedTo:
+        root: 1
+    - name: Typography Primitives/Scale 07
+      type: dimension
+      appliedAs: width
+      appliedTo:
+        root: 1
+  colorStyles: []
+  textStyles: []
+  effectStyles: []
+inputField:
+  variables:
+    - name: Color/Background/Default/Default
+      type: color
+      appliedAs: backgroundColor
+      appliedTo:
+        input: 1
+    - name: Color/Background/Disabled/Default
+      type: color
+      appliedAs: backgroundColor
+      appliedTo:
+        input: 1
+    - name: Color/Border/Danger/Default
+      type: color
+      appliedAs: strokes
+      appliedTo:
+        input: 1
+    - name: Color/Border/Default/Default
+      type: color
+      appliedAs: strokes
+      appliedTo:
+        input: 1
+    - name: Color/Border/Default/Secondary
+      type: color
+      appliedAs: strokes
+      appliedTo:
+        input: 1
+    - name: Color/Border/Disabled/default
+      type: color
+      appliedAs: strokes
+      appliedTo:
+        input: 1
+    - name: Color/Border/Focus/Default
+      type: color
+      appliedAs: strokes
+      appliedTo:
+        input: 1
+    - name: Color/Text/Danger/Default
+      type: color
+      appliedAs: textColor
+      appliedTo:
+        error: 1
+    - name: Color/Text/Default/Default
+      type: color
+      appliedAs: textColor
+      appliedTo:
+        error: 1
+        label: 1
+        value: 1
+    - name: Color/Text/Default/Secondary
+      type: color
+      appliedAs: textColor
+      appliedTo:
+        description: 1
+    - name: Color/Text/Default/Tertiary
+      type: color
+      appliedAs: textColor
+      appliedTo:
+        value: 1
+    - name: Color/Text/Disabled/Default
+      type: color
+      appliedAs: textColor
+      appliedTo:
+        label: 1
+    - name: Color/Text/Disabled/On Disabled
+      type: color
+      appliedAs: textColor
+      appliedTo:
+        value: 1
+    - name: Size/Radius/200
+      type: dimension
+      appliedAs: cornerRadius
+      appliedTo:
+        input: 1
+    - name: Size/Space/200
+      type: dimension
+      appliedAs: itemSpacing
+      appliedTo:
+        root: 1
+    - name: Size/Space/300
+      type: dimension
+      appliedAs: padding.bottom
+      appliedTo:
+        input: 1
+    - name: Size/Space/300
+      type: dimension
+      appliedAs: padding.top
+      appliedTo:
+        input: 1
+    - name: Size/Space/400
+      type: dimension
+      appliedAs: padding.end
+      appliedTo:
+        input: 1
+    - name: Size/Space/400
+      type: dimension
+      appliedAs: padding.start
+      appliedTo:
+        input: 1
+    - name: Size/Stroke/Border
+      type: dimension
+      appliedAs: strokeWeight
+      appliedTo:
+        input: 1
+    - name: Size/Stroke/Focus Ring
+      type: dimension
+      appliedAs: strokeWeight
+      appliedTo:
+        input: 1
+  colorStyles: []
+  textStyles:
+    - name: Body Base
+      type: typography
+      appliedAs: typography
+      appliedTo:
+        description: 1
+        error: 1
+        label: 1
+    - name: Single Line/Body Base
+      type: typography
+      appliedAs: typography
+      appliedTo:
+        value: 1
+  effectStyles: []
+pageProductResults:
+  variables:
+    - name: "[collection-name-unresolved]/Unavailable variable"
+      type: dimension
+      appliedAs: padding
+      appliedTo:
+        filterMenu: 1
+    - name: Color/Background/Default/Default
+      type: color
+      appliedAs: backgroundColor
+      appliedTo:
+        filterMenu: 1
+        root: 1
+    - name: Color/Border/Default/Default
+      type: color
+      appliedAs: strokes
+      appliedTo:
+        filterMenu: 1
+    - name: Responsive/Device Width
+      type: dimension
+      appliedAs: width
+      appliedTo:
+        root: 1
+    - name: Size/Radius/200
+      type: dimension
+      appliedAs: cornerRadius
+      appliedTo:
+        filterMenu: 1
+        sectionProductGrid: 1
+    - name: Size/Space/1200
+      type: dimension
+      appliedAs: itemSpacing
+      appliedTo:
+        sectionProductGrid: 1
+    - name: Size/Space/1600
+      type: dimension
+      appliedAs: itemSpacing
+      appliedTo:
+        root: 1
+    - name: Size/Space/400
+      type: dimension
+      appliedAs: padding
+      appliedTo:
+        filterMenu: 1
+    - name: Size/Space/600
+      type: dimension
+      appliedAs: itemSpacing
+      appliedTo:
+        filterBar: 1
+        filterMenu: 1
+        root: 1
+        sectionProductGrid: 1
+    - name: Size/Space/600
+      type: dimension
+      appliedAs: itemSpacing.horizontal
+      appliedTo:
+        cardGrid: 1
+    - name: Size/Space/600
+      type: dimension
+      appliedAs: itemSpacing.vertical
+      appliedTo:
+        cardGrid: 1
+    - name: Size/Space/600
+      type: dimension
+      appliedAs: padding
+      appliedTo:
+        root: 1
+    - name: Size/Space/800
+      type: dimension
+      appliedAs: padding
+      appliedTo:
+        root: 1
+    - name: Size/Stroke/Border
+      type: dimension
+      appliedAs: strokeWeight
+      appliedTo:
+        filterMenu: 1
+  colorStyles: []
+  textStyles: []
+  effectStyles: []
+radioField:
+  variables:
+    - name: Color/Background/Brand/Secondary
+      type: color
+      appliedAs: backgroundColor
+      appliedTo:
+        radio: 1
+    - name: Color/Background/Brand/Secondary Hover
+      type: color
+      appliedAs: backgroundColor
+      appliedTo:
+        radio: 1
+    - name: Color/Background/Default/Default
+      type: color
+      appliedAs: backgroundColor
+      appliedTo:
+        radio: 1
+    - name: Color/Background/Default/Default Hover
+      type: color
+      appliedAs: backgroundColor
+      appliedTo:
+        radio: 1
+    - name: Color/Background/Disabled/Default
+      type: color
+      appliedAs: backgroundColor
+      appliedTo:
+        radio: 1
+    - name: Color/Border/Brand/Default
+      type: color
+      appliedAs: strokes
+      appliedTo:
+        radio: 1
+    - name: Color/Border/Brand/Tertiary
+      type: color
+      appliedAs: strokes
+      appliedTo:
+        radio: 1
+    - name: Color/Border/Danger/Default
+      type: color
+      appliedAs: strokes
+      appliedTo:
+        radio: 1
+    - name: Color/Border/Disabled/default
+      type: color
+      appliedAs: strokes
+      appliedTo:
+        radio: 1
+    - name: Color/Border/Focus/Default
+      type: color
+      appliedAs: strokes
+      appliedTo:
+        radio: 1
+    - name: Color/Text/Danger/Default
+      type: color
+      appliedAs: textColor
+      appliedTo:
+        error: 1
+    - name: Color/Text/Default/Default
+      type: color
+      appliedAs: textColor
+      appliedTo:
+        label: 1
+    - name: Color/Text/Default/Secondary
+      type: color
+      appliedAs: textColor
+      appliedTo:
+        description: 1
+    - name: Color/Text/Disabled/Default
+      type: color
+      appliedAs: textColor
+      appliedTo:
+        description: 1
+        label: 1
+    - name: Size/Radius/Full
+      type: dimension
+      appliedAs: cornerRadius
+      appliedTo:
+        radio: 1
+    - name: Size/Space/300
+      type: dimension
+      appliedAs: itemSpacing
+      appliedTo:
+        checkboxAndLabel: 1
+        descriptionRow: 1
+        errorRow: 1
+    - name: Size/Stroke/Border
+      type: dimension
+      appliedAs: strokeWeight
+      appliedTo:
+        radio: 1
+    - name: Size/Stroke/Focus Ring
+      type: dimension
+      appliedAs: strokeWeight
+      appliedTo:
+        radio: 1
+  colorStyles: []
+  textStyles:
+    - name: Body Base
+      type: typography
+      appliedAs: typography
+      appliedTo:
+        description: 1
+        error: 1
+        label: 1
+  effectStyles: []
+search:
+  variables:
+    - name: Color/Background/Default/Default
+      type: color
+      appliedAs: backgroundColor
+      appliedTo:
+        root: 1
+    - name: Color/Background/Disabled/Default
+      type: color
+      appliedAs: backgroundColor
+      appliedTo:
+        root: 1
+    - name: Color/Border/Default/Default
+      type: color
+      appliedAs: strokes
+      appliedTo:
+        root: 1
+    - name: Color/Border/Disabled/default
+      type: color
+      appliedAs: strokes
+      appliedTo:
+        root: 1
+    - name: Color/Border/Focus/Default
+      type: color
+      appliedAs: strokes
+      appliedTo:
+        root: 1
+    - name: Color/Icon/Default/Default
+      type: color
+      appliedAs: fillColor
+      appliedTo:
+        clear: 1
+        search: 1
+    - name: Color/Icon/Disabled/On Disabled
+      type: color
+      appliedAs: fillColor
+      appliedTo:
+        clear: 1
+        search: 1
+    - name: Color/Text/Default/Default
+      type: color
+      appliedAs: textColor
+      appliedTo:
+        value: 1
+    - name: Color/Text/Default/Tertiary
+      type: color
+      appliedAs: textColor
+      appliedTo:
+        value: 1
+    - name: Color/Text/Disabled/On Disabled
+      type: color
+      appliedAs: textColor
+      appliedTo:
+        value: 1
+    - name: Size/Radius/Full
+      type: dimension
+      appliedAs: cornerRadius
+      appliedTo:
+        root: 1
+    - name: Size/Space/200
+      type: dimension
+      appliedAs: itemSpacing
+      appliedTo:
+        root: 1
+    - name: Size/Space/300
+      type: dimension
+      appliedAs: padding.bottom
+      appliedTo:
+        root: 1
+    - name: Size/Space/300
+      type: dimension
+      appliedAs: padding.top
+      appliedTo:
+        root: 1
+    - name: Size/Space/400
+      type: dimension
+      appliedAs: padding.end
+      appliedTo:
+        root: 1
+    - name: Size/Space/400
+      type: dimension
+      appliedAs: padding.start
+      appliedTo:
+        root: 1
+    - name: Size/Stroke/Border
+      type: dimension
+      appliedAs: strokeWeight
+      appliedTo:
+        root: 1
+    - name: Size/Stroke/Focus Ring
+      type: dimension
+      appliedAs: strokeWeight
+      appliedTo:
+        root: 1
+  colorStyles: []
+  textStyles:
+    - name: Single Line/Body Base
+      type: typography
+      appliedAs: typography
+      appliedTo:
+        value: 1
+  effectStyles: []
+switchField:
+  variables:
+    - name: Color/Background/Brand/Default
+      type: color
+      appliedAs: backgroundColor
+      appliedTo:
+        switch: 1
+    - name: Color/Background/Default/Default
+      type: color
+      appliedAs: backgroundColor
+      appliedTo:
+        switch: 1
+    - name: Color/Background/Disabled/Default
+      type: color
+      appliedAs: backgroundColor
+      appliedTo:
+        switch: 1
+    - name: Color/Border/Brand/Default
+      type: color
+      appliedAs: strokes
+      appliedTo:
+        switch: 1
+    - name: Color/Border/Brand/Tertiary
+      type: color
+      appliedAs: strokes
+      appliedTo:
+        switch: 1
+    - name: Color/Border/Disabled/default
+      type: color
+      appliedAs: strokes
+      appliedTo:
+        switch: 1
+    - name: Color/Border/Focus/Default
+      type: color
+      appliedAs: strokes
+      appliedTo:
+        switch: 1
+    - name: Color/Text/Default/Default
+      type: color
+      appliedAs: textColor
+      appliedTo:
+        label: 1
+    - name: Color/Text/Default/Secondary
+      type: color
+      appliedAs: textColor
+      appliedTo:
+        description: 1
+    - name: Color/Text/Disabled/Default
+      type: color
+      appliedAs: textColor
+      appliedTo:
+        description: 1
+        label: 1
+    - name: Size/Radius/Full
+      type: dimension
+      appliedAs: cornerRadius
+      appliedTo:
+        switch: 1
+    - name: Size/Space/300
+      type: dimension
+      appliedAs: itemSpacing
+      appliedTo:
+        checkboxAndLabel: 1
+    - name: Size/Stroke/Border
+      type: dimension
+      appliedAs: strokeWeight
+      appliedTo:
+        switch: 1
+    - name: Size/Stroke/Focus Ring
+      type: dimension
+      appliedAs: strokeWeight
+      appliedTo:
+        switch: 1
+  colorStyles: []
+  textStyles:
+    - name: Body Base
+      type: typography
+      appliedAs: typography
+      appliedTo:
+        description: 1
+        label: 1
+  effectStyles: []
+tag:
+  variables:
+    - name: Color/Background/Brand/Default
+      type: color
+      appliedAs: backgroundColor
+      appliedTo:
+        root: 1
+    - name: Color/Background/Brand/Hover
+      type: color
+      appliedAs: backgroundColor
+      appliedTo:
+        root: 1
+    - name: Color/Background/Brand/Tertiary
+      type: color
+      appliedAs: backgroundColor
+      appliedTo:
+        root: 1
+    - name: Color/Background/Brand/Tertiary Hover
+      type: color
+      appliedAs: backgroundColor
+      appliedTo:
+        root: 1
+    - name: Color/Background/Danger/Default
+      type: color
+      appliedAs: backgroundColor
+      appliedTo:
+        root: 1
+    - name: Color/Background/Danger/Hover
+      type: color
+      appliedAs: backgroundColor
+      appliedTo:
+        root: 1
+    - name: Color/Background/Danger/Secondary
+      type: color
+      appliedAs: backgroundColor
+      appliedTo:
+        root: 1
+    - name: Color/Background/Danger/Secondary Hover
+      type: color
+      appliedAs: backgroundColor
+      appliedTo:
+        root: 1
+    - name: Color/Background/Default/Secondary
+      type: color
+      appliedAs: backgroundColor
+      appliedTo:
+        root: 1
+    - name: Color/Background/Default/Secondary Hover
+      type: color
+      appliedAs: backgroundColor
+      appliedTo:
+        root: 1
+    - name: Color/Background/Default/Tertiary
+      type: color
+      appliedAs: backgroundColor
+      appliedTo:
+        root: 1
+    - name: Color/Background/Default/Tertiary Hover
+      type: color
+      appliedAs: backgroundColor
+      appliedTo:
+        root: 1
+    - name: Color/Background/Positive/Default
+      type: color
+      appliedAs: backgroundColor
+      appliedTo:
+        root: 1
+    - name: Color/Background/Positive/Hover
+      type: color
+      appliedAs: backgroundColor
+      appliedTo:
+        root: 1
+    - name: Color/Background/Positive/Secondary
+      type: color
+      appliedAs: backgroundColor
+      appliedTo:
+        root: 1
+    - name: Color/Background/Positive/Secondary Hover
+      type: color
+      appliedAs: backgroundColor
+      appliedTo:
+        root: 1
+    - name: Color/Background/Warning/Default
+      type: color
+      appliedAs: backgroundColor
+      appliedTo:
+        root: 1
+    - name: Color/Background/Warning/Hover
+      type: color
+      appliedAs: backgroundColor
+      appliedTo:
+        root: 1
+    - name: Color/Background/Warning/Secondary
+      type: color
+      appliedAs: backgroundColor
+      appliedTo:
+        root: 1
+    - name: Color/Background/Warning/Secondary Hover
+      type: color
+      appliedAs: backgroundColor
+      appliedTo:
+        root: 1
+    - name: Color/Icon/Brand/On Brand
+      type: color
+      appliedAs: fillColor
+      appliedTo:
+        x: 1
+    - name: Color/Icon/Brand/On Brand Tertiary
+      type: color
+      appliedAs: fillColor
+      appliedTo:
+        x: 1
+    - name: Color/Icon/Danger/On Danger
+      type: color
+      appliedAs: fillColor
+      appliedTo:
+        x: 1
+    - name: Color/Icon/Danger/On Danger Secondary
+      type: color
+      appliedAs: fillColor
+      appliedTo:
+        x: 1
+    - name: Color/Icon/Default/Default
+      type: color
+      appliedAs: fillColor
+      appliedTo:
+        x: 1
+    - name: Color/Icon/Positive/On Positive
+      type: color
+      appliedAs: fillColor
+      appliedTo:
+        x: 1
+    - name: Color/Icon/Positive/On Positive Secondary
+      type: color
+      appliedAs: fillColor
+      appliedTo:
+        x: 1
+    - name: Color/Icon/Warning/On Warning
+      type: color
+      appliedAs: fillColor
+      appliedTo:
+        x: 1
+    - name: Color/Icon/Warning/On Warning Secondary
+      type: color
+      appliedAs: fillColor
+      appliedTo:
+        x: 1
+    - name: Color/Text/Brand/On Brand
+      type: color
+      appliedAs: textColor
+      appliedTo:
+        tag: 1
+    - name: Color/Text/Brand/On Brand Tertiary
+      type: color
+      appliedAs: textColor
+      appliedTo:
+        tag: 1
+    - name: Color/Text/Danger/On Danger
+      type: color
+      appliedAs: textColor
+      appliedTo:
+        tag: 1
+    - name: Color/Text/Danger/On Danger Secondary
+      type: color
+      appliedAs: textColor
+      appliedTo:
+        tag: 1
+    - name: Color/Text/Default/Default
+      type: color
+      appliedAs: textColor
+      appliedTo:
+        tag: 1
+    - name: Color/Text/Positive/On Positive
+      type: color
+      appliedAs: textColor
+      appliedTo:
+        tag: 1
+    - name: Color/Text/Positive/On Positive Secondary
+      type: color
+      appliedAs: textColor
+      appliedTo:
+        tag: 1
+    - name: Color/Text/Warning/On Warning
+      type: color
+      appliedAs: textColor
+      appliedTo:
+        tag: 1
+    - name: Color/Text/Warning/On Warning Secondary
+      type: color
+      appliedAs: textColor
+      appliedTo:
+        tag: 1
+    - name: Size/Radius/200
+      type: dimension
+      appliedAs: cornerRadius
+      appliedTo:
+        root: 1
+    - name: Size/Space/200
+      type: dimension
+      appliedAs: itemSpacing
+      appliedTo:
+        root: 1
+    - name: Size/Space/200
+      type: dimension
+      appliedAs: padding
+      appliedTo:
+        root: 1
+  colorStyles: []
+  textStyles:
+    - name: Single Line/Body Base
+      type: typography
+      appliedAs: typography
+      appliedTo:
+        tag: 1
+  effectStyles: []
+tagToggle:
+  variables:
+    - name: Color/Background/Brand/Default
+      type: color
+      appliedAs: backgroundColor
+      appliedTo:
+        root: 1
+    - name: Color/Background/Brand/Tertiary
+      type: color
+      appliedAs: backgroundColor
+      appliedTo:
+        root: 1
+    - name: Color/Icon/Brand/On Brand
+      type: color
+      appliedAs: fillColor
+      appliedTo:
+        check: 1
+    - name: Color/Text/Brand/On Brand
+      type: color
+      appliedAs: textColor
+      appliedTo:
+        title: 1
+    - name: Color/Text/Brand/Tertiary
+      type: color
+      appliedAs: textColor
+      appliedTo:
+        title: 1
+    - name: Size/Radius/200
+      type: dimension
+      appliedAs: cornerRadius
+      appliedTo:
+        root: 1
+    - name: Size/Space/200
+      type: dimension
+      appliedAs: itemSpacing
+      appliedTo:
+        root: 1
+    - name: Size/Space/200
+      type: dimension
+      appliedAs: padding
+      appliedTo:
+        root: 1
+  colorStyles: []
+  textStyles:
+    - name: Single Line/Body Base
+      type: typography
+      appliedAs: typography
+      appliedTo:
+        title: 1
+  effectStyles: []
+tagToggleGroup:
+  variables: []
+  colorStyles: []
+  textStyles: []
+  effectStyles: []
+textareaField:
+  variables:
+    - name: Color/Background/Default/Default
+      type: color
+      appliedAs: backgroundColor
+      appliedTo:
+        textarea: 1
+    - name: Color/Background/Disabled/Default
+      type: color
+      appliedAs: backgroundColor
+      appliedTo:
+        textarea: 1
+    - name: Color/Border/Danger/Default
+      type: color
+      appliedAs: strokes
+      appliedTo:
+        textarea: 1
+    - name: Color/Border/Default/Default
+      type: color
+      appliedAs: strokes
+      appliedTo:
+        textarea: 1
+    - name: Color/Border/Disabled/default
+      type: color
+      appliedAs: strokes
+      appliedTo:
+        textarea: 1
+    - name: Color/Border/Focus/Default
+      type: color
+      appliedAs: strokes
+      appliedTo:
+        textarea: 1
+    - name: Color/Icon/Default/Tertiary
+      type: color
+      appliedAs: fillColor
+      appliedTo:
+        drag: 1
+    - name: Color/Icon/Default/Tertiary
+      type: color
+      appliedAs: strokes
+      appliedTo:
+        drag: 1
+    - name: Color/Text/Danger/Default
+      type: color
+      appliedAs: textColor
+      appliedTo:
+        hint: 1
+    - name: Color/Text/Default/Default
+      type: color
+      appliedAs: textColor
+      appliedTo:
+        label: 1
+        value: 1
+    - name: Color/Text/Default/Secondary
+      type: color
+      appliedAs: textColor
+      appliedTo:
+        description: 1
+        hint: 1
+    - name: Color/Text/Default/Tertiary
+      type: color
+      appliedAs: textColor
+      appliedTo:
+        value: 1
+    - name: Color/Text/Disabled/Default
+      type: color
+      appliedAs: textColor
+      appliedTo:
+        hint: 1
+        label: 1
+        value: 1
+    - name: Size/Radius/200
+      type: dimension
+      appliedAs: cornerRadius
+      appliedTo:
+        textarea: 1
+    - name: Size/Space/200
+      type: dimension
+      appliedAs: itemSpacing
+      appliedTo:
+        root: 1
+    - name: Size/Space/300
+      type: dimension
+      appliedAs: padding.bottom
+      appliedTo:
+        textarea: 1
+    - name: Size/Space/300
+      type: dimension
+      appliedAs: padding.top
+      appliedTo:
+        textarea: 1
+    - name: Size/Space/400
+      type: dimension
+      appliedAs: padding.end
+      appliedTo:
+        textarea: 1
+    - name: Size/Space/400
+      type: dimension
+      appliedAs: padding.start
+      appliedTo:
+        textarea: 1
+    - name: Size/Stroke/Border
+      type: dimension
+      appliedAs: strokeWeight
+      appliedTo:
+        textarea: 1
+    - name: Size/Stroke/Focus Ring
+      type: dimension
+      appliedAs: strokeWeight
+      appliedTo:
+        textarea: 1
+  colorStyles: []
+  textStyles:
+    - name: Body Base
+      type: typography
+      appliedAs: typography
+      appliedTo:
+        description: 1
+        hint: 1
+        label: 1
+        value: 1
+  effectStyles: []
+textContentTitle:
+  variables:
+    - name: Color/Text/Default/Default
+      type: color
+      appliedAs: textColor
+      appliedTo:
+        title: 1
+    - name: Color/Text/Default/Secondary
+      type: color
+      appliedAs: textColor
+      appliedTo:
+        subtitle: 1
+    - name: Size/Space/200
+      type: dimension
+      appliedAs: itemSpacing
+      appliedTo:
+        root: 1
+  colorStyles: []
+  textStyles:
+    - name: Subtitle
+      type: typography
+      appliedAs: typography
+      appliedTo:
+        subtitle: 1
+    - name: Title Hero
+      type: typography
+      appliedAs: typography
+      appliedTo:
+        title: 1
+  effectStyles: []

@@ -1,0 +1,39 @@
+default:
+  layout:
+    - root:
+        - dialogBody
+  elements:
+    root:
+      styles:
+        width:
+          $token: Responsive/Device Width
+          $type: dimension
+        height: 768
+        mainAxisAlignment: CENTER
+        primaryAxisSizingMode: FIXED
+        crossAxisAlignment: CENTER
+        layoutMode: VERTICAL
+        effects:
+          $token: Blur/Overlay
+          $type: effects
+        backgroundColor:
+          $token: Color/Background/Utilities/Scrim
+          $type: color
+    dialogBody:
+      styles:
+        layoutSizingHorizontal: FILL
+        layoutSizingVertical: HUG
+      propConfigurations:
+        body: Body text
+        heading: Text Heading
+        dismissible: true
+        type: Card
+      instanceOf: dialogBody
+variants: []
+metadata:
+  source:
+    pageId: 128:10421
+    nodeId: 192:31534
+    nodeType: COMPONENT
+  lastUpdated: 2026-12-07T14:55:08.000Z
+  concern: variants

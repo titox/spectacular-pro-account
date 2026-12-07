@@ -1,0 +1,101 @@
+title: Input Field
+anatomy:
+  root:
+    type: container
+  label:
+    type: text
+    role: label
+    $extensions:
+      com.figma:
+        name: Label
+  input:
+    type: container
+    role: textbox
+    $extensions:
+      com.figma:
+        name: Input
+  value:
+    type: text
+    role: value
+    $extensions:
+      com.figma:
+        name: Value
+  description:
+    type: text
+    role: description
+    $extensions:
+      com.figma:
+        name: Description
+  error:
+    type: text
+    role: errormessage
+    $extensions:
+      com.figma:
+        name: Error
+props:
+  state:
+    type: string
+    default: Default
+    enum:
+      - Disabled
+      - Default
+      - Error
+      - Hover
+      - Focus
+    nullable: false
+    $extensions:
+      com.figma:
+        name: State
+  valueType:
+    type: string
+    default: Default
+    enum:
+      - Default
+      - Placeholder
+    nullable: false
+    $extensions:
+      com.figma:
+        name: Value Type
+  label:
+    type: string
+    examples:
+      - Label
+    nullable: true
+    $extensions:
+      com.figma:
+        visibilityProp: Has Label
+        name: Label
+  error:
+    type: string
+    examples:
+      - Error
+    nullable: true
+    default: null
+    $extensions:
+      com.figma:
+        visibilityProp: Has Error
+        name: Error
+  description:
+    type: string
+    examples:
+      - Description
+    nullable: true
+    default: null
+    $extensions:
+      com.figma:
+        visibilityProp: Has Description
+        name: Description
+  value:
+    type: string
+    examples:
+      - Value
+    $extensions:
+      com.figma:
+        name: Value
+metadata:
+  source:
+    pageId: 128:10423
+    nodeId: 2136:2263
+    nodeType: COMPONENT_SET
+  lastUpdated: 2026-12-07T14:55:08.000Z
+  concern: api

@@ -1,0 +1,216 @@
+default:
+  layout:
+    - root:
+        - filterMenu:
+            - slot
+        - sectionProductGrid:
+            - filterBar:
+                - searchFilter:
+                    - iconButton
+                    - search
+                - tagToggleGroup
+            - cardGrid
+  elements:
+    root:
+      styles:
+        width:
+          $token: Responsive/Device Width
+          $type: dimension
+        primaryAxisSizingMode: FIXED
+        layoutMode: HORIZONTAL
+        layoutSizingVertical: HUG
+        itemSpacing:
+          $token: Size/Space/1600
+          $type: dimension
+        padding:
+          $token: Size/Space/800
+          $type: dimension
+        backgroundColor:
+          $token: Color/Background/Default/Default
+          $type: color
+    filterMenu:
+      styles:
+        clipsContent: true
+        cornerRadius:
+          $token: Size/Radius/200
+          $type: dimension
+        width: 240
+        layoutMode: VERTICAL
+        layoutSizingVertical: HUG
+        strokes:
+          $token: Color/Border/Default/Default
+          $type: color
+        strokeWeight:
+          $token: Size/Stroke/Border
+          $type: dimension
+        itemSpacing:
+          $token: Size/Space/600
+          $type: dimension
+        padding:
+          $token: Size/Space/400
+          $type: dimension
+        backgroundColor:
+          $token: Color/Background/Default/Default
+          $type: color
+    slot:
+      children:
+        $binding: "#/props/slot"
+        examples:
+          - $slotContent: "#/components/pageProductResults/slotContentExamples/pageProductResults__slot__default"
+      styles:
+        layoutMode: VERTICAL
+        layoutSizingHorizontal: FILL
+        layoutSizingVertical: HUG
+        itemSpacing: 24
+    sectionProductGrid:
+      styles:
+        cornerRadius:
+          $token: Size/Radius/200
+          $type: dimension
+        layoutMode: VERTICAL
+        layoutSizingHorizontal: FILL
+        layoutSizingVertical: HUG
+        itemSpacing:
+          $token: Size/Space/1200
+          $type: dimension
+    filterBar:
+      styles:
+        mainAxisAlignment: SPACE_BETWEEN
+        primaryAxisSizingMode: FIXED
+        crossAxisAlignment: CENTER
+        layoutMode: HORIZONTAL
+        layoutSizingHorizontal: FILL
+        layoutSizingVertical: HUG
+        itemSpacing: 48
+    searchFilter:
+      styles:
+        width: 327
+        primaryAxisSizingMode: FIXED
+        crossAxisAlignment: CENTER
+        layoutMode: HORIZONTAL
+        layoutSizingVertical: HUG
+        itemSpacing: 24
+    iconButton:
+      styles:
+        visible: false
+        layoutSizingHorizontal: HUG
+        layoutSizingVertical: HUG
+      propConfigurations:
+        icon: menu
+        variant: Primary
+        state: Default
+        size: Medium
+      instanceOf: iconButton
+    search:
+      styles:
+        layoutSizingHorizontal: HUG
+        layoutSizingVertical: HUG
+      propConfigurations:
+        value: Search
+        state: Default
+        valueType: Placeholder
+      instanceOf: search
+    tagToggleGroup:
+      styles:
+        layoutSizingHorizontal: HUG
+        layoutSizingVertical: HUG
+      instanceOf: tagToggleGroup
+    cardGrid:
+      children:
+        $binding: "#/props/cardGrid"
+        examples:
+          - $slotContent: "#/components/pageProductResults/slotContentExamples/pageProductResults__cardGrid__default"
+      styles:
+        primaryAxisSizingMode: FIXED
+        crossAxisAlignment: CENTER
+        layoutMode: HORIZONTAL
+        wrap: true
+        layoutSizingHorizontal: FILL
+        layoutSizingVertical: HUG
+        itemSpacing:
+          horizontal:
+            $token: Size/Space/600
+            $type: dimension
+          vertical:
+            $token: Size/Space/600
+            $type: dimension
+variants:
+  - configuration:
+      platform: Mobile
+    layout:
+      - root:
+          - sectionProductGrid:
+              - filterBar:
+                  - searchFilter:
+                      - iconButton
+                      - search
+                  - tagToggleGroup
+              - cardGrid
+          - filterMenu:
+              - slot
+    elements:
+      root:
+        styles:
+          primaryAxisSizingMode: AUTO
+          layoutMode: VERTICAL
+          itemSpacing:
+            $token: Size/Space/600
+            $type: dimension
+          padding:
+            $token: Size/Space/600
+            $type: dimension
+      sectionProductGrid:
+        styles:
+          clipsContent: true
+          mainAxisAlignment: CENTER
+          itemSpacing:
+            $token: Size/Space/600
+            $type: dimension
+      filterBar:
+        styles:
+          mainAxisAlignment: START
+          primaryAxisSizingMode: AUTO
+          crossAxisAlignment: START
+          layoutMode: VERTICAL
+          itemSpacing:
+            $token: Size/Space/600
+            $type: dimension
+      searchFilter:
+        styles:
+          width: null
+          layoutSizingHorizontal: FILL
+      iconButton:
+        styles:
+          visible: true
+        propConfigurations:
+          icon: sliders
+      search:
+        styles:
+          layoutSizingHorizontal: FILL
+      tagToggleGroup:
+        styles:
+          layoutSizingHorizontal: FILL
+      filterMenu:
+        styles:
+          visible: false
+          width: 327
+          padding:
+            $token: "[collection-name-unresolved]/Unavailable variable"
+            $type: dimension
+            $extensions:
+              com.figma:
+                id: VariableID:9:11271
+                rawValue: 16
+                name: Unavailable variable
+      slot:
+        children:
+          $binding: "#/props/slot"
+          examples:
+            - $slotContent: "#/components/pageProductResults/slotContentExamples/pageProductResults__slot__mobile"
+metadata:
+  source:
+    pageId: 348:13000
+    nodeId: 348:13517
+    nodeType: COMPONENT_SET
+  lastUpdated: 2026-12-07T14:55:08.000Z
+  concern: variants

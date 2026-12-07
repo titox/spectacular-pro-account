@@ -1,0 +1,215 @@
+tag:
+  variables:
+    - name: Color/Background/Brand/Default
+      type: color
+      appliedAs: backgroundColor
+      appliedTo:
+        root: 1
+    - name: Color/Background/Brand/Hover
+      type: color
+      appliedAs: backgroundColor
+      appliedTo:
+        root: 1
+    - name: Color/Background/Brand/Tertiary
+      type: color
+      appliedAs: backgroundColor
+      appliedTo:
+        root: 1
+    - name: Color/Background/Brand/Tertiary Hover
+      type: color
+      appliedAs: backgroundColor
+      appliedTo:
+        root: 1
+    - name: Color/Background/Danger/Default
+      type: color
+      appliedAs: backgroundColor
+      appliedTo:
+        root: 1
+    - name: Color/Background/Danger/Hover
+      type: color
+      appliedAs: backgroundColor
+      appliedTo:
+        root: 1
+    - name: Color/Background/Danger/Secondary
+      type: color
+      appliedAs: backgroundColor
+      appliedTo:
+        root: 1
+    - name: Color/Background/Danger/Secondary Hover
+      type: color
+      appliedAs: backgroundColor
+      appliedTo:
+        root: 1
+    - name: Color/Background/Default/Secondary
+      type: color
+      appliedAs: backgroundColor
+      appliedTo:
+        root: 1
+    - name: Color/Background/Default/Secondary Hover
+      type: color
+      appliedAs: backgroundColor
+      appliedTo:
+        root: 1
+    - name: Color/Background/Default/Tertiary
+      type: color
+      appliedAs: backgroundColor
+      appliedTo:
+        root: 1
+    - name: Color/Background/Default/Tertiary Hover
+      type: color
+      appliedAs: backgroundColor
+      appliedTo:
+        root: 1
+    - name: Color/Background/Positive/Default
+      type: color
+      appliedAs: backgroundColor
+      appliedTo:
+        root: 1
+    - name: Color/Background/Positive/Hover
+      type: color
+      appliedAs: backgroundColor
+      appliedTo:
+        root: 1
+    - name: Color/Background/Positive/Secondary
+      type: color
+      appliedAs: backgroundColor
+      appliedTo:
+        root: 1
+    - name: Color/Background/Positive/Secondary Hover
+      type: color
+      appliedAs: backgroundColor
+      appliedTo:
+        root: 1
+    - name: Color/Background/Warning/Default
+      type: color
+      appliedAs: backgroundColor
+      appliedTo:
+        root: 1
+    - name: Color/Background/Warning/Hover
+      type: color
+      appliedAs: backgroundColor
+      appliedTo:
+        root: 1
+    - name: Color/Background/Warning/Secondary
+      type: color
+      appliedAs: backgroundColor
+      appliedTo:
+        root: 1
+    - name: Color/Background/Warning/Secondary Hover
+      type: color
+      appliedAs: backgroundColor
+      appliedTo:
+        root: 1
+    - name: Color/Icon/Brand/On Brand
+      type: color
+      appliedAs: fillColor
+      appliedTo:
+        x: 1
+    - name: Color/Icon/Brand/On Brand Tertiary
+      type: color
+      appliedAs: fillColor
+      appliedTo:
+        x: 1
+    - name: Color/Icon/Danger/On Danger
+      type: color
+      appliedAs: fillColor
+      appliedTo:
+        x: 1
+    - name: Color/Icon/Danger/On Danger Secondary
+      type: color
+      appliedAs: fillColor
+      appliedTo:
+        x: 1
+    - name: Color/Icon/Default/Default
+      type: color
+      appliedAs: fillColor
+      appliedTo:
+        x: 1
+    - name: Color/Icon/Positive/On Positive
+      type: color
+      appliedAs: fillColor
+      appliedTo:
+        x: 1
+    - name: Color/Icon/Positive/On Positive Secondary
+      type: color
+      appliedAs: fillColor
+      appliedTo:
+        x: 1
+    - name: Color/Icon/Warning/On Warning
+      type: color
+      appliedAs: fillColor
+      appliedTo:
+        x: 1
+    - name: Color/Icon/Warning/On Warning Secondary
+      type: color
+      appliedAs: fillColor
+      appliedTo:
+        x: 1
+    - name: Color/Text/Brand/On Brand
+      type: color
+      appliedAs: textColor
+      appliedTo:
+        tag: 1
+    - name: Color/Text/Brand/On Brand Tertiary
+      type: color
+      appliedAs: textColor
+      appliedTo:
+        tag: 1
+    - name: Color/Text/Danger/On Danger
+      type: color
+      appliedAs: textColor
+      appliedTo:
+        tag: 1
+    - name: Color/Text/Danger/On Danger Secondary
+      type: color
+      appliedAs: textColor
+      appliedTo:
+        tag: 1
+    - name: Color/Text/Default/Default
+      type: color
+      appliedAs: textColor
+      appliedTo:
+        tag: 1
+    - name: Color/Text/Positive/On Positive
+      type: color
+      appliedAs: textColor
+      appliedTo:
+        tag: 1
+    - name: Color/Text/Positive/On Positive Secondary
+      type: color
+      appliedAs: textColor
+      appliedTo:
+        tag: 1
+    - name: Color/Text/Warning/On Warning
+      type: color
+      appliedAs: textColor
+      appliedTo:
+        tag: 1
+    - name: Color/Text/Warning/On Warning Secondary
+      type: color
+      appliedAs: textColor
+      appliedTo:
+        tag: 1
+    - name: Size/Radius/200
+      type: dimension
+      appliedAs: cornerRadius
+      appliedTo:
+        root: 1
+    - name: Size/Space/200
+      type: dimension
+      appliedAs: itemSpacing
+      appliedTo:
+        root: 1
+    - name: Size/Space/200
+      type: dimension
+      appliedAs: padding
+      appliedTo:
+        root: 1
+  colorStyles: []
+  textStyles:
+    - name: Single Line/Body Base
+      type: typography
+      appliedAs: typography
+      appliedTo:
+        tag: 1
+  effectStyles: []

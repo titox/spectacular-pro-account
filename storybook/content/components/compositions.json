@@ -1,0 +1,72 @@
+{
+  "compositions": [
+    {
+      "key": "dialogCookiesDesktop",
+      "title": "Dialog Cookies Desktop",
+      "composes": [
+        "buttonGroup",
+        "dialog",
+        "pageProductResults",
+        "tag"
+      ]
+    },
+    {
+      "key": "dialogCookiesMobileDark",
+      "title": "Dialog Cookies Mobile Dark",
+      "composes": [
+        "buttonGroup",
+        "dialog",
+        "pageProductResults",
+        "tag"
+      ]
+    },
+    {
+      "key": "dialogCookiesMobileLight",
+      "title": "Dialog Cookies Mobile Light",
+      "composes": [
+        "buttonGroup",
+        "dialog",
+        "pageProductResults",
+        "tag"
+      ]
+    },
+    {
+      "key": "dialogUpgradeDesktopDark",
+      "title": "Dialog Upgrade Desktop Dark",
+      "composes": [
+        "buttonGroup",
+        "dialog",
+        "pageProductResults",
+        "tag"
+      ]
+    },
+    {
+      "key": "dialogUpgradeDesktopLight",
+      "title": "Dialog Upgrade Desktop Light",
+      "composes": [
+        "buttonGroup",
+        "dialog",
+        "pageProductResults",
+        "tag"
+      ]
+    },
+    {
+      "key": "dialogUpgradeMobileDark",
+      "title": "Dialog Upgrade Mobile Dark",
+      "composes": [
+        "buttonGroup",
+        "dialog",
+        "heroForm"
+      ]
+    },
+    {
+      "key": "dialogUpgradeMobileOverride",
+      "title": "Dialog Upgrade Mobile Override",
+      "composes": [
+        "buttonGroup",
+        "dialog",
+        "heroForm"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+/* Hand-written. Emit never overwrites this file. Imported by component.tsx.
+   Input Field: the textbox role folds the Value text into a real <input>, and the
+   emitter keeps only the default value styling on it. Restate the one-line height,
+   the Disabled colour and the Placeholder colour (Text/Default/Tertiary). */
+.input-field__input {
+  height: calc(var(--size-space-300) * 2 + 16px);
+}
+
+.input-field[data-state="disabled"] .input-field__input {
+  color: var(--color-text-disabled-on-disabled);
+}
+
+.input-field[data-value-type="placeholder"] .input-field__input {
+  color: var(--color-text-default-tertiary);
+}

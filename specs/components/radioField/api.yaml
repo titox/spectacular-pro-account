@@ -1,0 +1,116 @@
+title: Radio Field
+anatomy:
+  root:
+    type: container
+  checkboxAndLabel:
+    type: container
+    $extensions:
+      com.figma:
+        name: Checkbox and Label
+  radio:
+    type: container
+    $extensions:
+      com.figma:
+        name: Radio
+  selected:
+    type: ellipse
+    $extensions:
+      com.figma:
+        name: Selected
+  label:
+    type: text
+    role: label
+    $extensions:
+      com.figma:
+        name: Label
+  descriptionRow:
+    type: container
+    $extensions:
+      com.figma:
+        name: Description Row
+  space:
+    type: container
+    $extensions:
+      com.figma:
+        name: Space
+  description:
+    type: text
+    role: description
+    $extensions:
+      com.figma:
+        name: Description
+  errorRow:
+    type: container
+    $extensions:
+      com.figma:
+        name: Error Row
+  error:
+    type: text
+    role: errormessage
+    $extensions:
+      com.figma:
+        name: Error
+props:
+  state:
+    type: string
+    default: Default
+    enum:
+      - Default
+      - Disabled
+      - Hover
+      - Focus
+      - Error
+    nullable: false
+    $extensions:
+      com.figma:
+        name: State
+  valueType:
+    type: string
+    default: Checked
+    enum:
+      - Unchecked
+      - Checked
+    nullable: false
+    $extensions:
+      com.figma:
+        name: Value Type
+  hasDescription:
+    type: boolean
+    default: true
+    $extensions:
+      com.figma:
+        name: Has Description
+  description:
+    type: string
+    examples:
+      - Description
+    $extensions:
+      com.figma:
+        name: Description
+  label:
+    type: string
+    examples:
+      - Label
+    $extensions:
+      com.figma:
+        name: Label
+  hasError:
+    type: boolean
+    default: false
+    $extensions:
+      com.figma:
+        name: Has Error
+  error:
+    type: string
+    examples:
+      - Error
+    $extensions:
+      com.figma:
+        name: Error
+metadata:
+  source:
+    pageId: 128:10423
+    nodeId: 9762:1412
+    nodeType: COMPONENT_SET
+  lastUpdated: 2026-12-07T14:55:08.000Z
+  concern: api

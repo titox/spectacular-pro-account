@@ -1,0 +1,79 @@
+metadata:
+  source:
+    pageId: 128:10421
+    nodeId: 315:30280
+    nodeType: FRAME
+  lastUpdated: 2026-12-07T14:55:08.000Z
+  concern: examples
+slotContent:
+  dialogBody__slot__default:
+    anatomy:
+      containerTextHeading:
+        type: container
+        $extensions:
+          com.figma:
+            name: container-text-heading
+      textHeading:
+        type: text
+        $extensions:
+          com.figma:
+            name: Text Heading
+      bodyText:
+        type: text
+        $extensions:
+          com.figma:
+            name: Body text
+      buttonGroup:
+        type: instance
+        instanceOf: buttonGroup
+        $extensions:
+          com.figma:
+            name: Button Group
+    elements:
+      containerTextHeading:
+        styles:
+          layoutMode: VERTICAL
+          layoutSizingHorizontal: FILL
+          layoutSizingVertical: HUG
+          itemSpacing:
+            $token: Size/Space/300
+            $type: dimension
+      textHeading:
+        styles:
+          layoutSizingHorizontal: FILL
+          layoutSizingVertical: HUG
+          textColor:
+            $token: Color/Text/Default/Default
+            $type: color
+          typography:
+            $token: Heading
+            $type: typography
+        content: Would you like to upgrade?
+      bodyText:
+        styles:
+          layoutSizingHorizontal: FILL
+          layoutSizingVertical: HUG
+          textColor:
+            $token: Color/Text/Default/Default
+            $type: color
+          typography:
+            $token: Body Base
+            $type: typography
+        content: |-
+          We just released version 3.0 of the Simple Design System, would you like to update?
+
+          If you’d prefer to wait, automatic updates are scheduled for 23:00 on the last Wednesday of every month.
+      buttonGroup:
+        styles:
+          layoutSizingHorizontal: FILL
+          layoutSizingVertical: HUG
+        propConfigurations:
+          buttonEnd: true
+          buttonStart: true
+          align: Stack
+        instanceOf: buttonGroup
+    layout:
+      - containerTextHeading:
+          - textHeading
+          - bodyText
+      - buttonGroup

@@ -1,0 +1,1657 @@
+variables:
+  "[collection-name-unresolved]/Unavailable variable":
+    - component: pageProductResults
+      type: dimension
+      appliedAs: padding
+      appliedTo:
+        filterMenu: 1
+  Color/Background/Brand/Default:
+    - component: button
+      type: color
+      appliedAs: backgroundColor
+      appliedTo:
+        root: 1
+    - component: checkboxField
+      type: color
+      appliedAs: backgroundColor
+      appliedTo:
+        checkbox: 1
+    - component: iconButton
+      type: color
+      appliedAs: backgroundColor
+      appliedTo:
+        root: 1
+    - component: switchField
+      type: color
+      appliedAs: backgroundColor
+      appliedTo:
+        switch: 1
+    - component: tag
+      type: color
+      appliedAs: backgroundColor
+      appliedTo:
+        root: 1
+    - component: tagToggle
+      type: color
+      appliedAs: backgroundColor
+      appliedTo:
+        root: 1
+  Color/Background/Brand/Hover:
+    - component: button
+      type: color
+      appliedAs: backgroundColor
+      appliedTo:
+        root: 1
+    - component: checkboxField
+      type: color
+      appliedAs: backgroundColor
+      appliedTo:
+        checkbox: 1
+    - component: iconButton
+      type: color
+      appliedAs: backgroundColor
+      appliedTo:
+        root: 1
+    - component: tag
+      type: color
+      appliedAs: backgroundColor
+      appliedTo:
+        root: 1
+  Color/Background/Brand/Secondary:
+    - component: radioField
+      type: color
+      appliedAs: backgroundColor
+      appliedTo:
+        radio: 1
+  Color/Background/Brand/Secondary Hover:
+    - component: radioField
+      type: color
+      appliedAs: backgroundColor
+      appliedTo:
+        radio: 1
+  Color/Background/Brand/Tertiary:
+    - component: tag
+      type: color
+      appliedAs: backgroundColor
+      appliedTo:
+        root: 1
+    - component: tagToggle
+      type: color
+      appliedAs: backgroundColor
+      appliedTo:
+        root: 1
+  Color/Background/Brand/Tertiary Hover:
+    - component: tag
+      type: color
+      appliedAs: backgroundColor
+      appliedTo:
+        root: 1
+  Color/Background/Danger/Default:
+    - component: tag
+      type: color
+      appliedAs: backgroundColor
+      appliedTo:
+        root: 1
+  Color/Background/Danger/Hover:
+    - component: tag
+      type: color
+      appliedAs: backgroundColor
+      appliedTo:
+        root: 1
+  Color/Background/Danger/Secondary:
+    - component: tag
+      type: color
+      appliedAs: backgroundColor
+      appliedTo:
+        root: 1
+  Color/Background/Danger/Secondary Hover:
+    - component: tag
+      type: color
+      appliedAs: backgroundColor
+      appliedTo:
+        root: 1
+  Color/Background/Default/Default:
+    - component: checkboxField
+      type: color
+      appliedAs: backgroundColor
+      appliedTo:
+        checkbox: 1
+    - component: dateInputField
+      type: color
+      appliedAs: backgroundColor
+      appliedTo:
+        input: 1
+    - component: datePickerField
+      type: color
+      appliedAs: backgroundColor
+      appliedTo:
+        input: 1
+    - component: dialogBody
+      type: color
+      appliedAs: backgroundColor
+      appliedTo:
+        root: 1
+    - component: formContact
+      type: color
+      appliedAs: backgroundColor
+      appliedTo:
+        root: 1
+    - component: inputField
+      type: color
+      appliedAs: backgroundColor
+      appliedTo:
+        input: 1
+    - component: pageProductResults
+      type: color
+      appliedAs: backgroundColor
+      appliedTo:
+        filterMenu: 1
+        root: 1
+    - component: radioField
+      type: color
+      appliedAs: backgroundColor
+      appliedTo:
+        radio: 1
+    - component: search
+      type: color
+      appliedAs: backgroundColor
+      appliedTo:
+        root: 1
+    - component: switchField
+      type: color
+      appliedAs: backgroundColor
+      appliedTo:
+        switch: 1
+    - component: textareaField
+      type: color
+      appliedAs: backgroundColor
+      appliedTo:
+        textarea: 1
+  Color/Background/Default/Default Hover:
+    - component: checkboxField
+      type: color
+      appliedAs: backgroundColor
+      appliedTo:
+        checkbox: 1
+    - component: iconButton
+      type: color
+      appliedAs: backgroundColor
+      appliedTo:
+        root: 1
+    - component: radioField
+      type: color
+      appliedAs: backgroundColor
+      appliedTo:
+        radio: 1
+  Color/Background/Default/Secondary:
+    - component: heroForm
+      type: color
+      appliedAs: backgroundColor
+      appliedTo:
+        root: 1
+    - component: iconButton
+      type: color
+      appliedAs: backgroundColor
+      appliedTo:
+        root: 1
+    - component: tag
+      type: color
+      appliedAs: backgroundColor
+      appliedTo:
+        root: 1
+  Color/Background/Default/Secondary Hover:
+    - component: iconButton
+      type: color
+      appliedAs: backgroundColor
+      appliedTo:
+        root: 1
+    - component: tag
+      type: color
+      appliedAs: backgroundColor
+      appliedTo:
+        root: 1
+  Color/Background/Default/Tertiary:
+    - component: tag
+      type: color
+      appliedAs: backgroundColor
+      appliedTo:
+        root: 1
+  Color/Background/Default/Tertiary Hover:
+    - component: tag
+      type: color
+      appliedAs: backgroundColor
+      appliedTo:
+        root: 1
+  Color/Background/Disabled/Default:
+    - component: button
+      type: color
+      appliedAs: backgroundColor
+      appliedTo:
+        root: 3
+    - component: checkboxField
+      type: color
+      appliedAs: backgroundColor
+      appliedTo:
+        checkbox: 1
+    - component: dateInputField
+      type: color
+      appliedAs: backgroundColor
+      appliedTo:
+        input: 1
+    - component: datePickerField
+      type: color
+      appliedAs: backgroundColor
+      appliedTo:
+        input: 1
+    - component: iconButton
+      type: color
+      appliedAs: backgroundColor
+      appliedTo:
+        root: 3
+    - component: inputField
+      type: color
+      appliedAs: backgroundColor
+      appliedTo:
+        input: 1
+    - component: radioField
+      type: color
+      appliedAs: backgroundColor
+      appliedTo:
+        radio: 1
+    - component: search
+      type: color
+      appliedAs: backgroundColor
+      appliedTo:
+        root: 1
+    - component: switchField
+      type: color
+      appliedAs: backgroundColor
+      appliedTo:
+        switch: 1
+    - component: textareaField
+      type: color
+      appliedAs: backgroundColor
+      appliedTo:
+        textarea: 1
+  Color/Background/Neutral/Tertiary:
+    - component: button
+      type: color
+      appliedAs: backgroundColor
+      appliedTo:
+        root: 1
+  Color/Background/Neutral/Tertiary Hover:
+    - component: button
+      type: color
+      appliedAs: backgroundColor
+      appliedTo:
+        root: 1
+  Color/Background/Positive/Default:
+    - component: tag
+      type: color
+      appliedAs: backgroundColor
+      appliedTo:
+        root: 1
+  Color/Background/Positive/Hover:
+    - component: tag
+      type: color
+      appliedAs: backgroundColor
+      appliedTo:
+        root: 1
+  Color/Background/Positive/Secondary:
+    - component: tag
+      type: color
+      appliedAs: backgroundColor
+      appliedTo:
+        root: 1
+  Color/Background/Positive/Secondary Hover:
+    - component: tag
+      type: color
+      appliedAs: backgroundColor
+      appliedTo:
+        root: 1
+  Color/Background/Utilities/Scrim:
+    - component: dialog
+      type: color
+      appliedAs: backgroundColor
+      appliedTo:
+        root: 1
+  Color/Background/Warning/Default:
+    - component: tag
+      type: color
+      appliedAs: backgroundColor
+      appliedTo:
+        root: 1
+  Color/Background/Warning/Hover:
+    - component: tag
+      type: color
+      appliedAs: backgroundColor
+      appliedTo:
+        root: 1
+  Color/Background/Warning/Secondary:
+    - component: tag
+      type: color
+      appliedAs: backgroundColor
+      appliedTo:
+        root: 1
+  Color/Background/Warning/Secondary Hover:
+    - component: tag
+      type: color
+      appliedAs: backgroundColor
+      appliedTo:
+        root: 1
+  Color/Border/Brand/Default:
+    - component: button
+      type: color
+      appliedAs: strokes
+      appliedTo:
+        root: 1
+    - component: iconButton
+      type: color
+      appliedAs: strokes
+      appliedTo:
+        root: 1
+    - component: radioField
+      type: color
+      appliedAs: strokes
+      appliedTo:
+        radio: 1
+    - component: switchField
+      type: color
+      appliedAs: strokes
+      appliedTo:
+        switch: 1
+  Color/Border/Brand/Tertiary:
+    - component: checkboxField
+      type: color
+      appliedAs: strokes
+      appliedTo:
+        checkbox: 1
+    - component: radioField
+      type: color
+      appliedAs: strokes
+      appliedTo:
+        radio: 1
+    - component: switchField
+      type: color
+      appliedAs: strokes
+      appliedTo:
+        switch: 1
+  Color/Border/Danger/Default:
+    - component: checkboxField
+      type: color
+      appliedAs: strokes
+      appliedTo:
+        checkbox: 1
+    - component: dateInputField
+      type: color
+      appliedAs: strokes
+      appliedTo:
+        input: 1
+    - component: datePickerField
+      type: color
+      appliedAs: strokes
+      appliedTo:
+        input: 1
+    - component: inputField
+      type: color
+      appliedAs: strokes
+      appliedTo:
+        input: 1
+    - component: radioField
+      type: color
+      appliedAs: strokes
+      appliedTo:
+        radio: 1
+    - component: textareaField
+      type: color
+      appliedAs: strokes
+      appliedTo:
+        textarea: 1
+  Color/Border/Default/Default:
+    - component: button
+      type: color
+      appliedAs: strokes
+      appliedTo:
+        root: 1
+    - component: dateInputField
+      type: color
+      appliedAs: strokes
+      appliedTo:
+        input: 1
+    - component: datePickerField
+      type: color
+      appliedAs: strokes
+      appliedTo:
+        input: 2
+    - component: dialogBody
+      type: color
+      appliedAs: strokes
+      appliedTo:
+        root: 1
+    - component: formContact
+      type: color
+      appliedAs: strokes
+      appliedTo:
+        root: 1
+    - component: iconButton
+      type: color
+      appliedAs: strokes
+      appliedTo:
+        root: 1
+    - component: inputField
+      type: color
+      appliedAs: strokes
+      appliedTo:
+        input: 1
+    - component: pageProductResults
+      type: color
+      appliedAs: strokes
+      appliedTo:
+        filterMenu: 1
+    - component: search
+      type: color
+      appliedAs: strokes
+      appliedTo:
+        root: 1
+    - component: textareaField
+      type: color
+      appliedAs: strokes
+      appliedTo:
+        textarea: 1
+  Color/Border/Default/Secondary:
+    - component: inputField
+      type: color
+      appliedAs: strokes
+      appliedTo:
+        input: 1
+  Color/Border/Disabled/default:
+    - component: button
+      type: color
+      appliedAs: strokes
+      appliedTo:
+        root: 3
+    - component: checkboxField
+      type: color
+      appliedAs: strokes
+      appliedTo:
+        checkbox: 1
+    - component: dateInputField
+      type: color
+      appliedAs: strokes
+      appliedTo:
+        input: 1
+    - component: iconButton
+      type: color
+      appliedAs: strokes
+      appliedTo:
+        root: 3
+    - component: inputField
+      type: color
+      appliedAs: strokes
+      appliedTo:
+        input: 1
+    - component: radioField
+      type: color
+      appliedAs: strokes
+      appliedTo:
+        radio: 1
+    - component: search
+      type: color
+      appliedAs: strokes
+      appliedTo:
+        root: 1
+    - component: switchField
+      type: color
+      appliedAs: strokes
+      appliedTo:
+        switch: 1
+    - component: textareaField
+      type: color
+      appliedAs: strokes
+      appliedTo:
+        textarea: 1
+  Color/Border/Focus/Default:
+    - component: button
+      type: color
+      appliedAs: strokes
+      appliedTo:
+        root: 3
+    - component: checkboxField
+      type: color
+      appliedAs: strokes
+      appliedTo:
+        checkbox: 1
+    - component: datePickerField
+      type: color
+      appliedAs: strokes
+      appliedTo:
+        input: 1
+    - component: inputField
+      type: color
+      appliedAs: strokes
+      appliedTo:
+        input: 1
+    - component: radioField
+      type: color
+      appliedAs: strokes
+      appliedTo:
+        radio: 1
+    - component: search
+      type: color
+      appliedAs: strokes
+      appliedTo:
+        root: 1
+    - component: switchField
+      type: color
+      appliedAs: strokes
+      appliedTo:
+        switch: 1
+    - component: textareaField
+      type: color
+      appliedAs: strokes
+      appliedTo:
+        textarea: 1
+  Color/Border/Neutral/Secondary:
+    - component: button
+      type: color
+      appliedAs: strokes
+      appliedTo:
+        root: 1
+  Color/Border/Neutral/tertiary:
+    - component: datePickerField
+      type: color
+      appliedAs: strokes
+      appliedTo:
+        input: 1
+  Color/Icon/Brand/Default:
+    - component: checkboxField
+      type: color
+      appliedAs: fillColor
+      appliedTo:
+        check: 1
+  Color/Icon/Brand/On Brand:
+    - component: button
+      type: color
+      appliedAs: fillColor
+      appliedTo:
+        container: 1
+    - component: checkboxField
+      type: color
+      appliedAs: fillColor
+      appliedTo:
+        check: 1
+        minus: 1
+    - component: iconButton
+      type: color
+      appliedAs: fillColor
+      appliedTo:
+        container: 1
+    - component: tag
+      type: color
+      appliedAs: fillColor
+      appliedTo:
+        x: 1
+    - component: tagToggle
+      type: color
+      appliedAs: fillColor
+      appliedTo:
+        check: 1
+  Color/Icon/Brand/On Brand Tertiary:
+    - component: tag
+      type: color
+      appliedAs: fillColor
+      appliedTo:
+        x: 1
+  Color/Icon/Danger/On Danger:
+    - component: tag
+      type: color
+      appliedAs: fillColor
+      appliedTo:
+        x: 1
+  Color/Icon/Danger/On Danger Secondary:
+    - component: tag
+      type: color
+      appliedAs: fillColor
+      appliedTo:
+        x: 1
+  Color/Icon/Danger/Tertiary:
+    - component: iconButton
+      type: color
+      appliedAs: strokes
+      appliedTo:
+        root: 3
+  Color/Icon/Default/Default:
+    - component: button
+      type: color
+      appliedAs: fillColor
+      appliedTo:
+        container: 2
+    - component: datePickerField
+      type: color
+      appliedAs: fillColor
+      appliedTo:
+        calendar: 1
+    - component: iconButton
+      type: color
+      appliedAs: fillColor
+      appliedTo:
+        container: 2
+    - component: search
+      type: color
+      appliedAs: fillColor
+      appliedTo:
+        clear: 1
+        search: 1
+    - component: tag
+      type: color
+      appliedAs: fillColor
+      appliedTo:
+        x: 1
+  Color/Icon/Default/Tertiary:
+    - component: textareaField
+      type: color
+      appliedAs: fillColor
+      appliedTo:
+        drag: 1
+    - component: textareaField
+      type: color
+      appliedAs: strokes
+      appliedTo:
+        drag: 1
+  Color/Icon/Disabled/On Disabled:
+    - component: button
+      type: color
+      appliedAs: fillColor
+      appliedTo:
+        container: 3
+    - component: checkboxField
+      type: color
+      appliedAs: fillColor
+      appliedTo:
+        check: 1
+        minus: 1
+    - component: datePickerField
+      type: color
+      appliedAs: fillColor
+      appliedTo:
+        calendar: 1
+    - component: iconButton
+      type: color
+      appliedAs: fillColor
+      appliedTo:
+        container: 3
+    - component: search
+      type: color
+      appliedAs: fillColor
+      appliedTo:
+        clear: 1
+        search: 1
+  Color/Icon/Positive/On Positive:
+    - component: tag
+      type: color
+      appliedAs: fillColor
+      appliedTo:
+        x: 1
+  Color/Icon/Positive/On Positive Secondary:
+    - component: tag
+      type: color
+      appliedAs: fillColor
+      appliedTo:
+        x: 1
+  Color/Icon/Warning/On Warning:
+    - component: tag
+      type: color
+      appliedAs: fillColor
+      appliedTo:
+        x: 1
+  Color/Icon/Warning/On Warning Secondary:
+    - component: tag
+      type: color
+      appliedAs: fillColor
+      appliedTo:
+        x: 1
+  Color/Text/Brand/On Brand:
+    - component: button
+      type: color
+      appliedAs: textColor
+      appliedTo:
+        button: 1
+    - component: tag
+      type: color
+      appliedAs: textColor
+      appliedTo:
+        tag: 1
+    - component: tagToggle
+      type: color
+      appliedAs: textColor
+      appliedTo:
+        title: 1
+  Color/Text/Brand/On Brand Tertiary:
+    - component: tag
+      type: color
+      appliedAs: textColor
+      appliedTo:
+        tag: 1
+  Color/Text/Brand/Tertiary:
+    - component: tagToggle
+      type: color
+      appliedAs: textColor
+      appliedTo:
+        title: 1
+  Color/Text/Danger/Default:
+    - component: checkboxField
+      type: color
+      appliedAs: textColor
+      appliedTo:
+        error: 1
+    - component: dateInputField
+      type: color
+      appliedAs: textColor
+      appliedTo:
+        error: 1
+    - component: datePickerField
+      type: color
+      appliedAs: textColor
+      appliedTo:
+        error: 1
+    - component: inputField
+      type: color
+      appliedAs: textColor
+      appliedTo:
+        error: 1
+    - component: radioField
+      type: color
+      appliedAs: textColor
+      appliedTo:
+        error: 1
+    - component: textareaField
+      type: color
+      appliedAs: textColor
+      appliedTo:
+        hint: 1
+  Color/Text/Danger/On Danger:
+    - component: tag
+      type: color
+      appliedAs: textColor
+      appliedTo:
+        tag: 1
+  Color/Text/Danger/On Danger Secondary:
+    - component: tag
+      type: color
+      appliedAs: textColor
+      appliedTo:
+        tag: 1
+  Color/Text/Default/Default:
+    - component: button
+      type: color
+      appliedAs: textColor
+      appliedTo:
+        button: 2
+    - component: checkboxField
+      type: color
+      appliedAs: textColor
+      appliedTo:
+        label: 1
+    - component: dateInputField
+      type: color
+      appliedAs: textColor
+      appliedTo:
+        dD: 1
+        label: 1
+        mM: 1
+        yYYY: 1
+    - component: datePickerField
+      type: color
+      appliedAs: textColor
+      appliedTo:
+        label: 1
+        value: 1
+    - component: inputField
+      type: color
+      appliedAs: textColor
+      appliedTo:
+        error: 1
+        label: 1
+        value: 1
+    - component: radioField
+      type: color
+      appliedAs: textColor
+      appliedTo:
+        label: 1
+    - component: search
+      type: color
+      appliedAs: textColor
+      appliedTo:
+        value: 1
+    - component: switchField
+      type: color
+      appliedAs: textColor
+      appliedTo:
+        label: 1
+    - component: tag
+      type: color
+      appliedAs: textColor
+      appliedTo:
+        tag: 1
+    - component: textareaField
+      type: color
+      appliedAs: textColor
+      appliedTo:
+        label: 1
+        value: 1
+    - component: textContentTitle
+      type: color
+      appliedAs: textColor
+      appliedTo:
+        title: 1
+  Color/Text/Default/Secondary:
+    - component: checkboxField
+      type: color
+      appliedAs: textColor
+      appliedTo:
+        description: 1
+    - component: dateInputField
+      type: color
+      appliedAs: textColor
+      appliedTo:
+        description: 1
+    - component: datePickerField
+      type: color
+      appliedAs: textColor
+      appliedTo:
+        description: 1
+    - component: inputField
+      type: color
+      appliedAs: textColor
+      appliedTo:
+        description: 1
+    - component: radioField
+      type: color
+      appliedAs: textColor
+      appliedTo:
+        description: 1
+    - component: switchField
+      type: color
+      appliedAs: textColor
+      appliedTo:
+        description: 1
+    - component: textareaField
+      type: color
+      appliedAs: textColor
+      appliedTo:
+        description: 1
+        hint: 1
+    - component: textContentTitle
+      type: color
+      appliedAs: textColor
+      appliedTo:
+        subtitle: 1
+  Color/Text/Default/Tertiary:
+    - component: dateInputField
+      type: color
+      appliedAs: textColor
+      appliedTo:
+        dD: 1
+        mM: 1
+        yYYY: 1
+    - component: datePickerField
+      type: color
+      appliedAs: textColor
+      appliedTo:
+        value: 1
+    - component: inputField
+      type: color
+      appliedAs: textColor
+      appliedTo:
+        value: 1
+    - component: search
+      type: color
+      appliedAs: textColor
+      appliedTo:
+        value: 1
+    - component: textareaField
+      type: color
+      appliedAs: textColor
+      appliedTo:
+        value: 1
+  Color/Text/Disabled/Default:
+    - component: checkboxField
+      type: color
+      appliedAs: textColor
+      appliedTo:
+        label: 1
+    - component: dateInputField
+      type: color
+      appliedAs: textColor
+      appliedTo:
+        dD: 1
+        description: 1
+        label: 1
+        mM: 1
+        yYYY: 1
+    - component: datePickerField
+      type: color
+      appliedAs: textColor
+      appliedTo:
+        description: 1
+        label: 1
+        value: 1
+    - component: inputField
+      type: color
+      appliedAs: textColor
+      appliedTo:
+        label: 1
+    - component: radioField
+      type: color
+      appliedAs: textColor
+      appliedTo:
+        description: 1
+        label: 1
+    - component: switchField
+      type: color
+      appliedAs: textColor
+      appliedTo:
+        description: 1
+        label: 1
+    - component: textareaField
+      type: color
+      appliedAs: textColor
+      appliedTo:
+        hint: 1
+        label: 1
+        value: 1
+  Color/Text/Disabled/On Disabled:
+    - component: button
+      type: color
+      appliedAs: textColor
+      appliedTo:
+        button: 3
+    - component: inputField
+      type: color
+      appliedAs: textColor
+      appliedTo:
+        value: 1
+    - component: search
+      type: color
+      appliedAs: textColor
+      appliedTo:
+        value: 1
+  Color/Text/Neutral/Default:
+    - component: button
+      type: color
+      appliedAs: textColor
+      appliedTo:
+        button: 1
+  Color/Text/Positive/On Positive:
+    - component: tag
+      type: color
+      appliedAs: textColor
+      appliedTo:
+        tag: 1
+  Color/Text/Positive/On Positive Secondary:
+    - component: tag
+      type: color
+      appliedAs: textColor
+      appliedTo:
+        tag: 1
+  Color/Text/Warning/On Warning:
+    - component: tag
+      type: color
+      appliedAs: textColor
+      appliedTo:
+        tag: 1
+  Color/Text/Warning/On Warning Secondary:
+    - component: tag
+      type: color
+      appliedAs: textColor
+      appliedTo:
+        tag: 1
+  Responsive/Device Width:
+    - component: dialog
+      type: dimension
+      appliedAs: width
+      appliedTo:
+        root: 1
+    - component: heroForm
+      type: dimension
+      appliedAs: width
+      appliedTo:
+        root: 1
+    - component: pageProductResults
+      type: dimension
+      appliedAs: width
+      appliedTo:
+        root: 1
+  Size/Radius/100:
+    - component: checkboxField
+      type: dimension
+      appliedAs: cornerRadius
+      appliedTo:
+        checkbox: 1
+  Size/Radius/200:
+    - component: button
+      type: dimension
+      appliedAs: cornerRadius
+      appliedTo:
+        root: 1
+    - component: dateInputField
+      type: dimension
+      appliedAs: cornerRadius
+      appliedTo:
+        input: 1
+    - component: datePickerField
+      type: dimension
+      appliedAs: cornerRadius
+      appliedTo:
+        input: 1
+    - component: dialogBody
+      type: dimension
+      appliedAs: cornerRadius
+      appliedTo:
+        root: 1
+    - component: formContact
+      type: dimension
+      appliedAs: cornerRadius
+      appliedTo:
+        root: 1
+    - component: inputField
+      type: dimension
+      appliedAs: cornerRadius
+      appliedTo:
+        input: 1
+    - component: pageProductResults
+      type: dimension
+      appliedAs: cornerRadius
+      appliedTo:
+        filterMenu: 1
+        sectionProductGrid: 1
+    - component: tag
+      type: dimension
+      appliedAs: cornerRadius
+      appliedTo:
+        root: 1
+    - component: tagToggle
+      type: dimension
+      appliedAs: cornerRadius
+      appliedTo:
+        root: 1
+    - component: textareaField
+      type: dimension
+      appliedAs: cornerRadius
+      appliedTo:
+        textarea: 1
+  Size/Radius/Full:
+    - component: radioField
+      type: dimension
+      appliedAs: cornerRadius
+      appliedTo:
+        radio: 1
+    - component: search
+      type: dimension
+      appliedAs: cornerRadius
+      appliedTo:
+        root: 1
+    - component: switchField
+      type: dimension
+      appliedAs: cornerRadius
+      appliedTo:
+        switch: 1
+  Size/Space/1200:
+    - component: pageProductResults
+      type: dimension
+      appliedAs: itemSpacing
+      appliedTo:
+        sectionProductGrid: 1
+  Size/Space/1600:
+    - component: pageProductResults
+      type: dimension
+      appliedAs: itemSpacing
+      appliedTo:
+        root: 1
+  Size/Space/200:
+    - component: button
+      type: dimension
+      appliedAs: itemSpacing
+      appliedTo:
+        root: 1
+    - component: button
+      type: dimension
+      appliedAs: padding
+      appliedTo:
+        root: 1
+    - component: dateInputField
+      type: dimension
+      appliedAs: itemSpacing
+      appliedTo:
+        input: 1
+        inputs: 1
+        root: 1
+    - component: datePickerField
+      type: dimension
+      appliedAs: itemSpacing
+      appliedTo:
+        input: 1
+        root: 1
+    - component: iconButton
+      type: dimension
+      appliedAs: itemSpacing
+      appliedTo:
+        root: 1
+    - component: iconButton
+      type: dimension
+      appliedAs: padding
+      appliedTo:
+        root: 1
+    - component: inputField
+      type: dimension
+      appliedAs: itemSpacing
+      appliedTo:
+        root: 1
+    - component: search
+      type: dimension
+      appliedAs: itemSpacing
+      appliedTo:
+        root: 1
+    - component: tag
+      type: dimension
+      appliedAs: itemSpacing
+      appliedTo:
+        root: 1
+    - component: tag
+      type: dimension
+      appliedAs: padding
+      appliedTo:
+        root: 1
+    - component: tagToggle
+      type: dimension
+      appliedAs: itemSpacing
+      appliedTo:
+        root: 1
+    - component: tagToggle
+      type: dimension
+      appliedAs: padding
+      appliedTo:
+        root: 1
+    - component: textareaField
+      type: dimension
+      appliedAs: itemSpacing
+      appliedTo:
+        root: 1
+    - component: textContentTitle
+      type: dimension
+      appliedAs: itemSpacing
+      appliedTo:
+        root: 1
+  Size/Space/300:
+    - component: button
+      type: dimension
+      appliedAs: padding
+      appliedTo:
+        root: 1
+    - component: checkboxField
+      type: dimension
+      appliedAs: itemSpacing
+      appliedTo:
+        checkboxAndLabel: 1
+        descriptionRow: 1
+        errorRow: 1
+    - component: dateInputField
+      type: dimension
+      appliedAs: padding.bottom
+      appliedTo:
+        input: 1
+    - component: dateInputField
+      type: dimension
+      appliedAs: padding.top
+      appliedTo:
+        input: 1
+    - component: datePickerField
+      type: dimension
+      appliedAs: padding.bottom
+      appliedTo:
+        input: 1
+    - component: datePickerField
+      type: dimension
+      appliedAs: padding.top
+      appliedTo:
+        input: 1
+    - component: iconButton
+      type: dimension
+      appliedAs: padding
+      appliedTo:
+        root: 1
+    - component: inputField
+      type: dimension
+      appliedAs: padding.bottom
+      appliedTo:
+        input: 1
+    - component: inputField
+      type: dimension
+      appliedAs: padding.top
+      appliedTo:
+        input: 1
+    - component: radioField
+      type: dimension
+      appliedAs: itemSpacing
+      appliedTo:
+        checkboxAndLabel: 1
+        descriptionRow: 1
+        errorRow: 1
+    - component: search
+      type: dimension
+      appliedAs: padding.bottom
+      appliedTo:
+        root: 1
+    - component: search
+      type: dimension
+      appliedAs: padding.top
+      appliedTo:
+        root: 1
+    - component: switchField
+      type: dimension
+      appliedAs: itemSpacing
+      appliedTo:
+        checkboxAndLabel: 1
+    - component: textareaField
+      type: dimension
+      appliedAs: padding.bottom
+      appliedTo:
+        textarea: 1
+    - component: textareaField
+      type: dimension
+      appliedAs: padding.top
+      appliedTo:
+        textarea: 1
+  Size/Space/400:
+    - component: buttonGroup
+      type: dimension
+      appliedAs: itemSpacing
+      appliedTo:
+        root: 1
+    - component: dateInputField
+      type: dimension
+      appliedAs: padding.end
+      appliedTo:
+        input: 1
+    - component: dateInputField
+      type: dimension
+      appliedAs: padding.start
+      appliedTo:
+        input: 1
+    - component: datePickerField
+      type: dimension
+      appliedAs: padding.end
+      appliedTo:
+        input: 1
+    - component: datePickerField
+      type: dimension
+      appliedAs: padding.start
+      appliedTo:
+        input: 1
+    - component: inputField
+      type: dimension
+      appliedAs: padding.end
+      appliedTo:
+        input: 1
+    - component: inputField
+      type: dimension
+      appliedAs: padding.start
+      appliedTo:
+        input: 1
+    - component: pageProductResults
+      type: dimension
+      appliedAs: padding
+      appliedTo:
+        filterMenu: 1
+    - component: search
+      type: dimension
+      appliedAs: padding.end
+      appliedTo:
+        root: 1
+    - component: search
+      type: dimension
+      appliedAs: padding.start
+      appliedTo:
+        root: 1
+    - component: textareaField
+      type: dimension
+      appliedAs: padding.end
+      appliedTo:
+        textarea: 1
+    - component: textareaField
+      type: dimension
+      appliedAs: padding.start
+      appliedTo:
+        textarea: 1
+  Size/Space/4000:
+    - component: heroForm
+      type: dimension
+      appliedAs: padding.bottom
+      appliedTo:
+        root: 1
+    - component: heroForm
+      type: dimension
+      appliedAs: padding.top
+      appliedTo:
+        root: 1
+  Size/Space/600:
+    - component: dialogBody
+      type: dimension
+      appliedAs: itemSpacing
+      appliedTo:
+        root: 1
+    - component: formContact
+      type: dimension
+      appliedAs: itemSpacing
+      appliedTo:
+        root: 1
+    - component: formContact
+      type: dimension
+      appliedAs: padding
+      appliedTo:
+        root: 1
+    - component: heroForm
+      type: dimension
+      appliedAs: padding.end
+      appliedTo:
+        root: 1
+    - component: heroForm
+      type: dimension
+      appliedAs: padding.start
+      appliedTo:
+        root: 1
+    - component: pageProductResults
+      type: dimension
+      appliedAs: itemSpacing
+      appliedTo:
+        filterBar: 1
+        filterMenu: 1
+        root: 1
+        sectionProductGrid: 1
+    - component: pageProductResults
+      type: dimension
+      appliedAs: itemSpacing.horizontal
+      appliedTo:
+        cardGrid: 1
+    - component: pageProductResults
+      type: dimension
+      appliedAs: itemSpacing.vertical
+      appliedTo:
+        cardGrid: 1
+    - component: pageProductResults
+      type: dimension
+      appliedAs: padding
+      appliedTo:
+        root: 1
+  Size/Space/800:
+    - component: dialogBody
+      type: dimension
+      appliedAs: padding
+      appliedTo:
+        root: 1
+    - component: heroForm
+      type: dimension
+      appliedAs: itemSpacing
+      appliedTo:
+        root: 1
+    - component: pageProductResults
+      type: dimension
+      appliedAs: padding
+      appliedTo:
+        root: 1
+  Size/Stroke/Border:
+    - component: button
+      type: dimension
+      appliedAs: strokeWeight
+      appliedTo:
+        root: 3
+    - component: checkboxField
+      type: dimension
+      appliedAs: strokeWeight
+      appliedTo:
+        checkbox: 3
+    - component: dateInputField
+      type: dimension
+      appliedAs: strokeWeight
+      appliedTo:
+        input: 1
+    - component: datePickerField
+      type: dimension
+      appliedAs: strokeWeight
+      appliedTo:
+        input: 1
+    - component: dialogBody
+      type: dimension
+      appliedAs: strokeWeight
+      appliedTo:
+        root: 1
+    - component: dialogBody
+      type: dimension
+      appliedAs: strokeWeight.top
+      appliedTo:
+        root: 1
+    - component: formContact
+      type: dimension
+      appliedAs: strokeWeight
+      appliedTo:
+        root: 1
+    - component: iconButton
+      type: dimension
+      appliedAs: strokeWeight
+      appliedTo:
+        root: 2
+    - component: inputField
+      type: dimension
+      appliedAs: strokeWeight
+      appliedTo:
+        input: 1
+    - component: pageProductResults
+      type: dimension
+      appliedAs: strokeWeight
+      appliedTo:
+        filterMenu: 1
+    - component: radioField
+      type: dimension
+      appliedAs: strokeWeight
+      appliedTo:
+        radio: 1
+    - component: search
+      type: dimension
+      appliedAs: strokeWeight
+      appliedTo:
+        root: 1
+    - component: switchField
+      type: dimension
+      appliedAs: strokeWeight
+      appliedTo:
+        switch: 1
+    - component: textareaField
+      type: dimension
+      appliedAs: strokeWeight
+      appliedTo:
+        textarea: 1
+  Size/Stroke/Focus Ring:
+    - component: button
+      type: dimension
+      appliedAs: strokeWeight
+      appliedTo:
+        root: 2
+    - component: checkboxField
+      type: dimension
+      appliedAs: strokeWeight
+      appliedTo:
+        checkbox: 1
+    - component: datePickerField
+      type: dimension
+      appliedAs: strokeWeight
+      appliedTo:
+        input: 1
+    - component: iconButton
+      type: dimension
+      appliedAs: strokeWeight
+      appliedTo:
+        root: 2
+    - component: inputField
+      type: dimension
+      appliedAs: strokeWeight
+      appliedTo:
+        input: 1
+    - component: radioField
+      type: dimension
+      appliedAs: strokeWeight
+      appliedTo:
+        radio: 1
+    - component: search
+      type: dimension
+      appliedAs: strokeWeight
+      appliedTo:
+        root: 1
+    - component: switchField
+      type: dimension
+      appliedAs: strokeWeight
+      appliedTo:
+        switch: 1
+    - component: textareaField
+      type: dimension
+      appliedAs: strokeWeight
+      appliedTo:
+        textarea: 1
+  Typography Primitives/Scale 05:
+    - component: dialogBody
+      type: dimension
+      appliedAs: itemSpacing
+      appliedTo:
+        layer: 1
+        slot: 1
+  Typography Primitives/Scale 06:
+    - component: iconButton
+      type: dimension
+      appliedAs: cornerRadius
+      appliedTo:
+        root: 1
+  Typography Primitives/Scale 07:
+    - component: iconButton
+      type: dimension
+      appliedAs: height
+      appliedTo:
+        root: 1
+    - component: iconButton
+      type: dimension
+      appliedAs: width
+      appliedTo:
+        root: 1
+colorStyles: {}
+textStyles:
+  Body Base:
+    - component: checkboxField
+      type: typography
+      appliedAs: typography
+      appliedTo:
+        description: 1
+        error: 1
+        label: 1
+    - component: dateInputField
+      type: typography
+      appliedAs: typography
+      appliedTo:
+        description: 1
+        error: 1
+        label: 1
+    - component: datePickerField
+      type: typography
+      appliedAs: typography
+      appliedTo:
+        description: 1
+        error: 1
+        label: 1
+    - component: inputField
+      type: typography
+      appliedAs: typography
+      appliedTo:
+        description: 1
+        error: 1
+        label: 1
+    - component: radioField
+      type: typography
+      appliedAs: typography
+      appliedTo:
+        description: 1
+        error: 1
+        label: 1
+    - component: switchField
+      type: typography
+      appliedAs: typography
+      appliedTo:
+        description: 1
+        label: 1
+    - component: textareaField
+      type: typography
+      appliedAs: typography
+      appliedTo:
+        description: 1
+        hint: 1
+        label: 1
+        value: 1
+  Single Line/Body Base:
+    - component: button
+      type: typography
+      appliedAs: typography
+      appliedTo:
+        button: 1
+    - component: dateInputField
+      type: typography
+      appliedAs: typography
+      appliedTo:
+        dD: 1
+        mM: 1
+        yYYY: 1
+    - component: datePickerField
+      type: typography
+      appliedAs: typography
+      appliedTo:
+        value: 1
+    - component: inputField
+      type: typography
+      appliedAs: typography
+      appliedTo:
+        value: 1
+    - component: search
+      type: typography
+      appliedAs: typography
+      appliedTo:
+        value: 1
+    - component: tag
+      type: typography
+      appliedAs: typography
+      appliedTo:
+        tag: 1
+    - component: tagToggle
+      type: typography
+      appliedAs: typography
+      appliedTo:
+        title: 1
+  Subtitle:
+    - component: textContentTitle
+      type: typography
+      appliedAs: typography
+      appliedTo:
+        subtitle: 1
+  Title Hero:
+    - component: textContentTitle
+      type: typography
+      appliedAs: typography
+      appliedTo:
+        title: 1
+effectStyles:
+  Blur/Overlay:
+    - component: dialog
+      type: effects
+      appliedAs: effects
+      appliedTo:
+        root: 1
+  Drop Shadow/400:
+    - component: dialogBody
+      type: effects
+      appliedAs: effects
+      appliedTo:
+        root: 1

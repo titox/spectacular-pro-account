@@ -1,0 +1,75 @@
+author: Designer
+lastUpdated: 2026-12-07T22:06:02.912Z
+generator:
+  name: "@directededges/specs-cli"
+  version: 0.41.0
+  url: https://www.npmjs.com/package/@directededges/specs-cli
+  license:
+    status: active
+    level: PRO
+schema:
+  url: https://raw.githubusercontent.com/DirectedEdges/spectacular/specs-schema@0.42.0/packages/schema/schema/component.schema.json
+  version: 0.42.0
+  latest: https://raw.githubusercontent.com/DirectedEdges/spectacular/main/packages/schema/schema/component.schema.json
+conventions:
+  platforms:
+    figma:
+      naming: NONE
+      slotConstraints: false
+      inferNumberProps: false
+      slotPrimitives: true
+      glyphs:
+        structure:
+          children:
+            - type: VECTOR
+              name: Icon
+        colorProperty: strokes
+      subcomponents:
+        scope: NESTED
+        match:
+          - "{C} / _ / {S}"
+  specs:
+    states:
+      hover:
+        prop: state
+        value: Hover
+      focus:
+        prop: state
+        value: Focus
+      disabled:
+        prop: state
+        value: Disabled
+      invalid:
+        prop: state
+        value: Error
+      active:
+        prop: state
+        value: Pressed
+      indeterminate:
+        prop: valueType
+        value: Indeterminate
+      required:
+        prop: required
+      checked:
+        prop: valueType
+        value: Checked
+settings:
+  spec:
+    format: YAML
+    keys: CAMEL
+    layout: LAYOUT
+    tokens: TOKEN
+    color: HEXA
+    variantDepth: 9999
+    details: LAYERED
+    collapsePrimitiveWrapper: true
+    promotePrimitives: true
+    roles: true
+    roleValidation: warn
+    invalidVariants: false
+    invalidCombinations: true
+    emptyVariants: false
+    defaultSlotContent: true
+    splitComponents: true
+    splitConcerns: true
+    useSubfolders: true

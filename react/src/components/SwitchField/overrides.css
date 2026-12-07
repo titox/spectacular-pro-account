@@ -1,0 +1,35 @@
+/* Hand-written. Emit never overwrites this file. Imported by component.tsx.
+   Switch Field: the knob is a plain vector in Figma, not an icon, so draw it as a
+   circle; and restate the Unchecked variant the emitter drops, keyed off the real
+   input so it follows clicks. Colours follow the Figma knob fills per variant. */
+.switch-field__knob {
+  mask: none;
+  -webkit-mask: none;
+  border-radius: 50%;
+  background-color: var(--color-icon-brand-on-brand);
+}
+
+.switch-field:has(.switch-field__switch-input:not(:checked)) .switch-field__knob {
+  background-color: var(--color-icon-brand-tertiary);
+  inset-inline-start: 3px;
+}
+
+.switch-field[data-state="disabled"] .switch-field__knob {
+  background-color: var(--color-icon-disabled-default);
+}
+
+.switch-field:has(.switch-field__switch-input:not(:checked)) .switch-field__switch {
+  background: var(--color-background-default-default);
+  outline-color: var(--color-border-brand-tertiary);
+  outline-style: solid;
+}
+
+.switch-field[data-state="disabled"]:has(.switch-field__switch-input:not(:checked)) .switch-field__switch {
+  background: var(--color-background-disabled-default);
+  outline-color: var(--color-border-disabled-default);
+}
+
+/* The unchecked knob rule above out-ranks the plain disabled one, so restate it. */
+.switch-field[data-state="disabled"]:has(.switch-field__switch-input:not(:checked)) .switch-field__knob {
+  background-color: var(--color-icon-disabled-default);
+}

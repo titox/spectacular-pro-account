@@ -1,0 +1,28 @@
+/* Hand-written: text and actions inside the dialog body slots. */
+.dialog-body__slot,
+.dialog-body__layer {
+  gap: var(--size-space-600);
+  width: 100%;
+}
+.dialog-body[data-type="sheet"] .dialog-body__layer {
+  display: flex;
+}
+.dialog-body__text {
+  display: flex;
+  flex-direction: column;
+  gap: var(--size-space-300);
+  width: 100%;
+}
+.dialog-body__heading,
+.dialog-body__body {
+  margin: 0;
+  color: var(--color-text-default-default);
+  white-space: pre-line;
+}
+.dialog-body__heading {
+  font: var(--heading);
+  letter-spacing: var(--heading-letter-spacing);
+}
+.dialog-body__body {
+  font: var(--body-base);
+}

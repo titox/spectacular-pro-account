@@ -1,0 +1,128 @@
+/* Generated. Do not edit — regenerate with `specs react`. */
+
+@layer specs {
+
+.input-field, .input-field * {
+  box-sizing: border-box;
+}
+
+/* textbox role: neutralize user-agent styling for the emitted element. */
+.input-field__input {
+  appearance: none;
+  -webkit-appearance: none;
+  background: none;
+  border: 0;
+  margin: 0;
+  padding: 0;
+  font: inherit;
+  color: inherit;
+  text-align: inherit;
+}
+
+.input-field {
+  display: flex;
+  flex-direction: column;
+  gap: var(--size-space-200);
+  width: fit-content;
+  height: fit-content;
+}
+
+.input-field__label {
+  flex-shrink: 0;
+  color: var(--color-text-default-default);
+  font: var(--body-base);
+  letter-spacing: var(--body-base-letter-spacing, normal);
+}
+
+.input-field__input {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  height: fit-content;
+  flex-shrink: 0;
+  background: var(--color-background-default-default);
+  outline-color: var(--color-border-default-default);
+  outline-style: solid;
+  outline-width: var(--size-stroke-border);
+  border-radius: var(--size-radius-200);
+  min-width: 120px;
+  padding-block: var(--size-space-300);
+  padding-inline: var(--size-space-400);
+  overflow: hidden;
+}
+
+.input-field__description {
+  flex-shrink: 0;
+  color: var(--color-text-default-secondary);
+  width: 240px;
+  height: 22px;
+  font: var(--body-base);
+  letter-spacing: var(--body-base-letter-spacing, normal);
+  display: inline-block;
+}
+
+.input-field__error {
+  flex-shrink: 0;
+  color: var(--color-text-default-default);
+  width: 37px;
+  height: 22px;
+  font: var(--body-base);
+  letter-spacing: var(--body-base-letter-spacing, normal);
+  display: inline-block;
+}
+
+/* textbox role: text styling from the consumed value element. */
+.input-field__input {
+  color: var(--color-text-default-default);
+  font: var(--single-line-body-base);
+  letter-spacing: var(--single-line-body-base-letter-spacing, normal);
+}
+
+/* Variant: state=Disabled — label */
+.input-field[data-state="disabled"] .input-field__label {
+  color: var(--color-text-disabled-default);
+}
+
+/* Variant: state=Disabled — input */
+.input-field[data-state="disabled"] .input-field__input {
+  background: var(--color-background-disabled-default);
+  outline-color: var(--color-border-disabled-default);
+  outline-style: solid;
+}
+
+/* Variant: state=Disabled — value */
+.input-field[data-state="disabled"] .input-field__value {
+  color: var(--color-text-disabled-on-disabled);
+}
+
+/* Variant: state=Error — input */
+.input-field[data-state="error"] .input-field__input {
+  outline-color: var(--color-border-danger-default);
+  outline-style: solid;
+}
+
+/* Variant: state=Error — error */
+.input-field[data-state="error"] .input-field__error {
+  color: var(--color-text-danger-default);
+}
+
+/* Variant: state=Hover — input */
+.input-field:hover:not(:disabled):not([aria-disabled="true"]) .input-field__input {
+  outline-color: var(--color-border-default-secondary);
+  outline-style: solid;
+}
+
+/* Variant: state=Focus — input */
+.input-field:has(:focus-visible) .input-field__input {
+  outline-color: var(--color-border-focus-default);
+  outline-style: solid;
+  outline-width: var(--size-stroke-focus-ring);
+  outline-offset: calc(-1 * var(--size-stroke-focus-ring));
+}
+
+/* Disabled affordance: the states convention names a disabled concept. */
+.input-field[data-state="disabled"] {
+  cursor: not-allowed;
+}
+
+}

@@ -1,0 +1,66 @@
+title: Search
+anatomy:
+  root:
+    type: container
+  input:
+    type: container
+    role: searchbox
+    $extensions:
+      com.figma:
+        name: Input
+  value:
+    type: text
+    role: value
+    $extensions:
+      com.figma:
+        name: Value
+  search:
+    type: glyph
+    role: decoration
+    $extensions:
+      com.figma:
+        name: Search
+  clear:
+    type: glyph
+    detectedIn: State=Default, Value Type=Filled
+    role: button
+    $extensions:
+      com.figma:
+        name: Clear
+props:
+  state:
+    type: string
+    default: Default
+    enum:
+      - Default
+      - Disabled
+      - Hover
+      - Focus
+    nullable: false
+    $extensions:
+      com.figma:
+        name: State
+  valueType:
+    type: string
+    default: Placeholder
+    enum:
+      - Filled
+      - Placeholder
+    nullable: false
+    $extensions:
+      com.figma:
+        name: Value Type
+  value:
+    type: string
+    examples:
+      - Value
+    $extensions:
+      com.figma:
+        name: Value
+metadata:
+  source:
+    pageId: 128:10423
+    nodeId: 2236:14989
+    nodeType: COMPONENT_SET
+  lastUpdated: 2026-12-07T14:55:08.000Z
+  concern: api

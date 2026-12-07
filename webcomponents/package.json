@@ -1,0 +1,13 @@
+{
+  "name": "spectacular-pro-account-webcomponents",
+  "version": "0.0.0",
+  "type": "module",
+  "peerDependencies": {
+    "lit": "^3"
+  },
+  "devDependencies": {
+    "@storybook/react": "^10",
+    "typescript": "^5",
+    "vite": "^5"
+  }
+}

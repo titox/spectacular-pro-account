@@ -1,0 +1,63 @@
+title: Dialog Body
+anatomy:
+  root:
+    type: container
+  slot:
+    type: slot
+    $extensions:
+      com.figma:
+        name: Slot
+  iconButton:
+    type: instance
+    instanceOf: iconButton
+    $extensions:
+      com.figma:
+        name: Icon Button
+  layer:
+    type: slot
+    detectedIn: Type=Sheet
+props:
+  type:
+    type: string
+    default: Card
+    enum:
+      - Card
+      - Sheet
+    nullable: false
+    $extensions:
+      com.figma:
+        name: Type
+  dismissible:
+    type: boolean
+    default: true
+    $extensions:
+      com.figma:
+        name: Dismissible
+  body:
+    type: string
+    examples:
+      - Body text
+    $extensions:
+      com.figma:
+        name: Body
+  heading:
+    type: string
+    examples:
+      - Text Heading
+    $extensions:
+      com.figma:
+        name: Heading
+  slot:
+    type: slot
+    $extensions:
+      com.figma:
+        name: Slot
+  layer:
+    type: slot
+metadata:
+  source:
+    pageId: 128:10421
+    nodeId: 9762:696
+    nodeType: COMPONENT_SET
+  lastUpdated: 2026-12-07T14:55:08.000Z
+  concern: api

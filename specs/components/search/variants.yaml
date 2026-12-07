@@ -1,0 +1,149 @@
+default:
+  layout:
+    - root:
+        - input:
+            - value
+        - search
+  elements:
+    root:
+      styles:
+        clipsContent: true
+        cornerRadius:
+          $token: Size/Radius/Full
+          $type: dimension
+        minWidth: 120
+        crossAxisAlignment: CENTER
+        layoutMode: HORIZONTAL
+        layoutSizingHorizontal: HUG
+        layoutSizingVertical: HUG
+        strokes:
+          $token: Color/Border/Default/Default
+          $type: color
+        strokeAlign: CENTER
+        strokeWeight:
+          $token: Size/Stroke/Border
+          $type: dimension
+        itemSpacing:
+          $token: Size/Space/200
+          $type: dimension
+        padding:
+          top:
+            $token: Size/Space/300
+            $type: dimension
+          bottom:
+            $token: Size/Space/300
+            $type: dimension
+          start:
+            $token: Size/Space/400
+            $type: dimension
+          end:
+            $token: Size/Space/400
+            $type: dimension
+        backgroundColor:
+          $token: Color/Background/Default/Default
+          $type: color
+    input:
+      styles:
+        primaryAxisSizingMode: FIXED
+        crossAxisAlignment: CENTER
+        layoutMode: HORIZONTAL
+        layoutSizingHorizontal: FILL
+        layoutSizingVertical: HUG
+    value:
+      styles:
+        layoutSizingHorizontal: FILL
+        layoutSizingVertical: HUG
+        textColor:
+          $token: Color/Text/Default/Tertiary
+          $type: color
+        typography:
+          $token: Single Line/Body Base
+          $type: typography
+      content:
+        $binding: "#/props/value"
+    search:
+      styles:
+        width: 16
+        height: 16
+        fillColor:
+          $token: Color/Icon/Default/Default
+          $type: color
+      content: search
+    clear:
+      styles:
+        width: 16
+        height: 16
+        fillColor:
+          $token: Color/Icon/Default/Default
+          $type: color
+      content: x
+variants:
+  - configuration:
+      valueType: Filled
+    layout:
+      - root:
+          - input:
+              - value
+          - clear
+    elements:
+      value:
+        styles:
+          textColor:
+            $token: Color/Text/Default/Default
+            $type: color
+  - configuration:
+      state: Disabled
+    elements:
+      root:
+        styles:
+          strokes:
+            $token: Color/Border/Disabled/default
+            $type: color
+          backgroundColor:
+            $token: Color/Background/Disabled/Default
+            $type: color
+      value:
+        styles:
+          textColor:
+            $token: Color/Text/Disabled/On Disabled
+            $type: color
+      search:
+        styles:
+          fillColor:
+            $token: Color/Icon/Disabled/On Disabled
+            $type: color
+  - configuration:
+      state: Hover
+    elements:
+      value:
+        content: Value
+  - configuration:
+      state: Focus
+    elements:
+      root:
+        styles:
+          strokes:
+            $token: Color/Border/Focus/Default
+            $type: color
+          strokeAlign: OUTSIDE
+          strokeWeight:
+            $token: Size/Stroke/Focus Ring
+            $type: dimension
+      value:
+        content: Value
+  - configuration:
+      state: Disabled
+      valueType: Filled
+    elements:
+      clear:
+        styles:
+          fillColor:
+            $token: Color/Icon/Disabled/On Disabled
+            $type: color
+metadata:
+  source:
+    pageId: 128:10423
+    nodeId: 2236:14989
+    nodeType: COMPONENT_SET
+  lastUpdated: 2026-12-07T14:55:08.000Z
+  concern: variants

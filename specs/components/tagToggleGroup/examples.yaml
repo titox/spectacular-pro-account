@@ -1,0 +1,124 @@
+metadata:
+  source:
+    pageId: 128:10523
+    nodeId: 157:10352
+    nodeType: COMPONENT
+  lastUpdated: 2026-12-07T14:55:08.000Z
+  concern: examples
+slotContentExamples:
+  tagToggleGroup__slot__default:
+    anatomy:
+      tagToggle:
+        type: instance
+        instanceOf: tagToggle
+        $extensions:
+          com.figma:
+            name: Tag Toggle
+      tagToggle2:
+        type: instance
+        instanceOf: tagToggle
+        $extensions:
+          com.figma:
+            name: Tag Toggle__2
+      tagToggle3:
+        type: instance
+        instanceOf: tagToggle
+        $extensions:
+          com.figma:
+            name: Tag Toggle__3
+      tagToggle4:
+        type: instance
+        instanceOf: tagToggle
+        $extensions:
+          com.figma:
+            name: Tag Toggle__4
+      tagToggle5:
+        type: instance
+        instanceOf: tagToggle
+        $extensions:
+          com.figma:
+            name: Tag Toggle__5
+      tagToggle6:
+        type: instance
+        instanceOf: tagToggle
+        $extensions:
+          com.figma:
+            name: Tag Toggle__6
+      tagToggle7:
+        type: instance
+        instanceOf: tagToggle
+        $extensions:
+          com.figma:
+            name: Tag Toggle__7
+    elements:
+      tagToggle:
+        styles:
+          layoutSizingHorizontal: HUG
+          layoutSizingVertical: HUG
+        propConfigurations:
+          icon: check
+          label: Label
+          state: On
+        instanceOf: tagToggle
+      tagToggle2:
+        styles:
+          layoutSizingHorizontal: HUG
+          layoutSizingVertical: HUG
+        propConfigurations:
+          icon: check
+          label: Label
+          state: Off
+        instanceOf: tagToggle
+      tagToggle3:
+        styles:
+          layoutSizingHorizontal: HUG
+          layoutSizingVertical: HUG
+        propConfigurations:
+          icon: check
+          label: Label
+          state: Off
+        instanceOf: tagToggle
+      tagToggle4:
+        styles:
+          layoutSizingHorizontal: HUG
+          layoutSizingVertical: HUG
+        propConfigurations:
+          icon: check
+          label: Label
+          state: Off
+        instanceOf: tagToggle
+      tagToggle5:
+        styles:
+          layoutSizingHorizontal: HUG
+          layoutSizingVertical: HUG
+        propConfigurations:
+          icon: check
+          label: Label
+          state: Off
+        instanceOf: tagToggle
+      tagToggle6:
+        styles:
+          layoutSizingHorizontal: HUG
+          layoutSizingVertical: HUG
+        propConfigurations:
+          icon: check
+          label: Label
+          state: Off
+        instanceOf: tagToggle
+      tagToggle7:
+        styles:
+          layoutSizingHorizontal: HUG
+          layoutSizingVertical: HUG
+        propConfigurations:
+          icon: check
+          label: Label
+          state: Off
+        instanceOf: tagToggle
+    layout:
+      - tagToggle
+      - tagToggle2
+      - tagToggle3
+      - tagToggle4
+      - tagToggle5
+      - tagToggle6
+      - tagToggle7

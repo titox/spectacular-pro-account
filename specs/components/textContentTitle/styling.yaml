@@ -1,0 +1,30 @@
+textContentTitle:
+  variables:
+    - name: Color/Text/Default/Default
+      type: color
+      appliedAs: textColor
+      appliedTo:
+        title: 1
+    - name: Color/Text/Default/Secondary
+      type: color
+      appliedAs: textColor
+      appliedTo:
+        subtitle: 1
+    - name: Size/Space/200
+      type: dimension
+      appliedAs: itemSpacing
+      appliedTo:
+        root: 1
+  colorStyles: []
+  textStyles:
+    - name: Subtitle
+      type: typography
+      appliedAs: typography
+      appliedTo:
+        subtitle: 1
+    - name: Title Hero
+      type: typography
+      appliedAs: typography
+      appliedTo:
+        title: 1
+  effectStyles: []

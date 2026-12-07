@@ -1,0 +1,79 @@
+{
+  "analyses": [
+    {
+      "id": "dependencies",
+      "title": "Dependencies",
+      "files": [
+        "dependencies.byComponent.yaml",
+        "dependencies.graph.yaml"
+      ]
+    },
+    {
+      "id": "foundations",
+      "title": "Foundations",
+      "files": [
+        "foundations.yaml",
+        "foundations/color.yaml",
+        "foundations/colorStack.yaml",
+        "foundations/dimension.yaml",
+        "foundations/effects.yaml",
+        "foundations/icons.yaml",
+        "foundations/string.yaml",
+        "foundations/typography.yaml"
+      ]
+    },
+    {
+      "id": "guidelines",
+      "title": "Guidelines",
+      "files": [
+        "guidelines.yaml"
+      ]
+    },
+    {
+      "id": "keys",
+      "title": "Keys",
+      "files": [
+        "keys.yaml"
+      ]
+    },
+    {
+      "id": "props",
+      "title": "Props",
+      "files": [
+        "props.yaml"
+      ]
+    },
+    {
+      "id": "roles",
+      "title": "Roles",
+      "files": [
+        "roles.yaml"
+      ]
+    },
+    {
+      "id": "styling",
+      "title": "Styling",
+      "files": [
+        "styling.byComponent.yaml",
+        "styling.byToken.yaml",
+        "styling.unused.yaml"
+      ]
+    },
+    {
+      "id": "supplemental",
+      "title": "Supplemental",
+      "files": [
+        "supplemental.yaml"
+      ]
+    },
+    {
+      "id": "themes",
+      "title": "Themes",
+      "files": [
+        "themes.byComponent.yaml",
+        "themes.byTheme.yaml",
+        "themes.unused.yaml"
+      ]
+    }
+  ]
+}

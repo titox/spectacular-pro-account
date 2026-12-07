@@ -1,0 +1,29 @@
+/* Hand-written. Not generated, so `specs run` never overwrites it.
+   Storybook-only rules. The Switch Field and Input Field fixes now live beside
+   the emitted components, in react/src/components/<Component>/overrides.css. */
+
+/* Placeholder value text: Figma uses Text/Default/Tertiary. Keyed off the attribute
+   set on <html> in preview.tsx, since the emitted DOM carries no valueType. */
+[data-sb-value-type="placeholder"] [data-element="input"],
+[data-sb-value-type="placeholder"] [data-element="value"] {
+  color: var(--color-text-default-tertiary);
+}
+
+/* Fonts the design system uses, loaded from assets/fonts so Storybook does not
+   depend on what is installed on the viewing computer. Inter is the copy
+   installed on this Mac; Roboto Mono is @fontsource-variable/roboto-mono (Latin). */
+@font-face {
+  font-family: "Inter";
+  src: url("../../assets/fonts/Inter-3.19-Variable.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Roboto Mono";
+  src: url("../../assets/fonts/RobotoMono-Variable.woff2") format("woff2");
+  font-weight: 100 700;
+  font-style: normal;
+  font-display: swap;
+}
+

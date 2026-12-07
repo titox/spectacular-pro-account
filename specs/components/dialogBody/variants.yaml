@@ -1,0 +1,99 @@
+default:
+  layout:
+    - root:
+        - slot
+        - iconButton
+  elements:
+    root:
+      styles:
+        cornerRadius:
+          $token: Size/Radius/200
+          $type: dimension
+        width: 466
+        maxWidth: 600
+        layoutMode: VERTICAL
+        layoutSizingVertical: HUG
+        strokes:
+          $token: Color/Border/Default/Default
+          $type: color
+        strokeWeight:
+          $token: Size/Stroke/Border
+          $type: dimension
+        itemSpacing:
+          $token: Size/Space/600
+          $type: dimension
+        padding:
+          $token: Size/Space/800
+          $type: dimension
+        effects:
+          $token: Drop Shadow/400
+          $type: effects
+        backgroundColor:
+          $token: Color/Background/Default/Default
+          $type: color
+    slot:
+      children:
+        $binding: "#/props/slot"
+        examples:
+          - $slotContent: "#/components/dialogBody/slotContentExamples/dialogBody__slot__default"
+      styles:
+        layoutMode: VERTICAL
+        layoutSizingHorizontal: FILL
+        layoutSizingVertical: HUG
+        itemSpacing:
+          $token: Typography Primitives/Scale 05
+          $type: dimension
+    iconButton:
+      styles:
+        visible:
+          $binding: "#/props/dismissible"
+        position: ABSOLUTE
+        top: 8
+        end: 8
+      propConfigurations:
+        icon: x
+        variant: Subtle
+        state: Default
+        size: Small
+      instanceOf: iconButton
+    layer:
+      children:
+        $binding: "#/props/layer"
+      styles:
+        layoutMode: VERTICAL
+        layoutSizingHorizontal: FILL
+        layoutSizingVertical: HUG
+        itemSpacing:
+          $token: Typography Primitives/Scale 05
+          $type: dimension
+variants:
+  - configuration:
+      type: Sheet
+    layout:
+      - root:
+          - layer
+          - iconButton
+    elements:
+      root:
+        styles:
+          cornerRadius: 0
+          maxWidth: null
+          strokeWeight:
+            top:
+              $token: Size/Stroke/Border
+              $type: dimension
+            bottom: 0
+            start: 0
+            end: 0
+      layer:
+        children:
+          $binding: "#/props/layer"
+          examples:
+            - $slotContent: "#/components/dialogBody/slotContentExamples/dialogBody__layer__sheet"
+metadata:
+  source:
+    pageId: 128:10421
+    nodeId: 9762:696
+    nodeType: COMPONENT_SET
+  lastUpdated: 2026-12-07T14:55:08.000Z
+  concern: variants

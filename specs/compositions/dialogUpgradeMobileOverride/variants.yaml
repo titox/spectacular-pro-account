@@ -1,0 +1,50 @@
+elements:
+  root:
+    styles:
+      clipsContent: true
+      cornerRadius:
+        $token: Size/Radius/400
+        $type: dimension
+      width: 375
+      height: 812
+      effects:
+        $token: Drop Shadow/400
+        $type: effects
+  heroForm:
+    styles:
+      position: ABSOLUTE
+      start: 0
+      centerVerticalOffset: -8
+      width:
+        $token: Responsive/Device Width
+        $type: dimension
+    propConfigurations:
+      platform: Desktop
+    instanceOf: heroForm
+  dialog:
+    styles:
+      height: 812
+      position: ABSOLUTE
+      centerHorizontalOffset: 0
+      centerVerticalOffset: 0
+      width:
+        $token: Responsive/Device Width
+        $type: dimension
+    propConfigurations:
+      $nested:
+        - path:
+            - dialogBody
+          slot:
+            $slotContent: "#/compositions/dialogUpgradeMobileOverride/slotContent/dialogBody__slot__default"
+    instanceOf: dialog
+layout:
+  - root:
+      - heroForm
+      - dialog
+metadata:
+  source:
+    pageId: 128:10421
+    nodeId: 315:30280
+    nodeType: FRAME
+  lastUpdated: 2026-12-07T14:55:08.000Z
+  concern: variants

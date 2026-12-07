@@ -1,0 +1,80 @@
+/* Generated. Do not edit — regenerate with `specs webcomponents`. */
+
+@layer specs {
+
+:host, :host * {
+  box-sizing: border-box;
+}
+
+:host {
+  display: flex;
+  flex-direction: column;
+  gap: var(--size-space-600);
+  height: fit-content;
+  background: var(--color-background-default-default);
+  outline-color: var(--color-border-default-default);
+  outline-style: solid;
+  outline-width: var(--size-stroke-border);
+  outline-offset: calc(-1 * var(--size-stroke-border));
+  border-radius: var(--size-radius-200);
+  box-shadow: var(--drop-shadow-400-shadows, none) /* effects */;
+  filter: var(--drop-shadow-400-layer-blur, none) /* effects */;
+  backdrop-filter: var(--drop-shadow-400-background-blur, none) /* effects */;
+  width: 466px;
+  max-width: 600px;
+  padding: var(--size-space-800);
+  position: relative;
+}
+
+.dialog-body__slot {
+  display: flex;
+  flex-direction: column;
+  gap: var(--typography-primitives-scale-05);
+  flex-shrink: 0;
+  position: relative;
+}
+
+.dialog-body__slot:empty,
+.dialog-body__slot[data-empty] {
+  display: none;
+}
+
+.dialog-body__icon-button.dialog-body__icon-button {
+  flex-shrink: 0;
+  position: absolute;
+  inset-block-start: 8px;
+  inset-inline-end: 8px;
+}
+
+.dialog-body__layer {
+  display: flex;
+  flex-direction: column;
+  gap: var(--typography-primitives-scale-05);
+  flex-shrink: 0;
+  position: relative;
+  display: none;
+}
+
+.dialog-body__layer:empty,
+.dialog-body__layer[data-empty] {
+  display: none;
+}
+
+/* Variant: type=Sheet */
+:host([type="sheet"]) {
+  border-block-width: var(--size-stroke-border) 0;
+  border-inline-width: 0;
+  border-radius: 0;
+}
+
+/* Variant: type=Sheet — layer */
+:host([type="sheet"]) .dialog-body__layer {
+  display: flex;
+}
+
+/* Variant: type=Sheet — slot */
+:host([type="sheet"]) .dialog-body__slot {
+  display: none;
+}
+
+}

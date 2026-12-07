@@ -1,0 +1,163 @@
+/* Generated. Do not edit — regenerate with `specs react`. */
+
+@layer specs {
+
+.date-input-field, .date-input-field * {
+  box-sizing: border-box;
+}
+
+.date-input-field {
+  display: flex;
+  flex-direction: column;
+  gap: var(--size-space-200);
+  width: fit-content;
+  height: fit-content;
+}
+
+.date-input-field__label {
+  flex-shrink: 0;
+  color: var(--color-text-default-default);
+  font: var(--body-base);
+  letter-spacing: var(--body-base-letter-spacing, normal);
+}
+
+.date-input-field__description {
+  flex-shrink: 0;
+  color: var(--color-text-default-secondary);
+  width: 240px;
+  height: 22px;
+  font: var(--body-base);
+  letter-spacing: var(--body-base-letter-spacing, normal);
+  display: inline-block;
+}
+
+.date-input-field__inputs {
+  display: flex;
+  flex-direction: row;
+  gap: var(--size-space-200);
+  flex-shrink: 0;
+  min-width: 240px;
+}
+
+.date-input-field__input {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: var(--size-space-200);
+  flex: 1 0 0;
+  background: var(--color-background-default-default);
+  outline-color: var(--color-border-default-default);
+  outline-style: solid;
+  outline-width: var(--size-stroke-border);
+  border-radius: var(--size-radius-200);
+  height: 40px;
+  padding-block: var(--size-space-300);
+  padding-inline: var(--size-space-400);
+}
+
+.date-input-field__d-d {
+  height: fit-content;
+  flex-shrink: 0;
+  color: var(--color-text-default-default);
+  font: var(--single-line-body-base);
+  letter-spacing: var(--single-line-body-base-letter-spacing, normal);
+  display: inline-block;
+}
+
+.date-input-field__m-m {
+  height: fit-content;
+  flex-shrink: 0;
+  color: var(--color-text-default-default);
+  font: var(--single-line-body-base);
+  letter-spacing: var(--single-line-body-base-letter-spacing, normal);
+  display: inline-block;
+}
+
+.date-input-field__y-y-y-y {
+  height: fit-content;
+  flex-shrink: 0;
+  color: var(--color-text-default-default);
+  font: var(--single-line-body-base);
+  letter-spacing: var(--single-line-body-base-letter-spacing, normal);
+  display: inline-block;
+}
+
+.date-input-field__error {
+  flex-shrink: 0;
+  color: var(--color-text-danger-default);
+  font: var(--body-base);
+  letter-spacing: var(--body-base-letter-spacing, normal);
+  display: none;
+}
+
+/* Variant: state=Error — input */
+.date-input-field[aria-invalid="true"] .date-input-field__input {
+  outline-color: var(--color-border-danger-default);
+  outline-style: solid;
+}
+
+/* Variant: state=Error — error */
+.date-input-field[aria-invalid="true"] .date-input-field__error {
+  display: block;
+}
+
+/* Variant: state=Error — inputs */
+.date-input-field[aria-invalid="true"] .date-input-field__inputs {
+  flex-direction: row-reverse;
+}
+
+/* Variant: state=Disabled — label */
+.date-input-field:disabled .date-input-field__label,
+.date-input-field[aria-disabled="true"] .date-input-field__label {
+  color: var(--color-text-disabled-default);
+}
+
+/* Variant: state=Disabled — description */
+.date-input-field:disabled .date-input-field__description,
+.date-input-field[aria-disabled="true"] .date-input-field__description {
+  color: var(--color-text-disabled-default);
+}
+
+/* Variant: state=Disabled — input */
+.date-input-field:disabled .date-input-field__input,
+.date-input-field[aria-disabled="true"] .date-input-field__input {
+  background: var(--color-background-disabled-default);
+  outline-color: var(--color-border-disabled-default);
+  outline-style: solid;
+}
+
+/* Variant: state=Disabled — dD */
+.date-input-field:disabled .date-input-field__d-d,
+.date-input-field[aria-disabled="true"] .date-input-field__d-d {
+  color: var(--color-text-disabled-default);
+}
+
+/* Variant: state=Disabled — mM */
+.date-input-field:disabled .date-input-field__m-m,
+.date-input-field[aria-disabled="true"] .date-input-field__m-m {
+  color: var(--color-text-disabled-default);
+}
+
+/* Variant: state=Disabled — yYYY */
+.date-input-field:disabled .date-input-field__y-y-y-y,
+.date-input-field[aria-disabled="true"] .date-input-field__y-y-y-y {
+  color: var(--color-text-disabled-default);
+}
+
+/* Variant: state=Hover — description */
+.date-input-field:hover:not(:disabled):not([aria-disabled="true"]) .date-input-field__description {
+  display: none;
+}
+
+/* Variant: state=Focus — description */
+.date-input-field:has(:focus-visible) .date-input-field__description {
+  display: none;
+}
+
+/* Disabled affordance: the states convention names a disabled concept. */
+.date-input-field:disabled,
+.date-input-field[aria-disabled="true"] {
+  cursor: not-allowed;
+}
+
+}

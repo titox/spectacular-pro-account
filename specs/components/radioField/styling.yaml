@@ -1,0 +1,105 @@
+radioField:
+  variables:
+    - name: Color/Background/Brand/Secondary
+      type: color
+      appliedAs: backgroundColor
+      appliedTo:
+        radio: 1
+    - name: Color/Background/Brand/Secondary Hover
+      type: color
+      appliedAs: backgroundColor
+      appliedTo:
+        radio: 1
+    - name: Color/Background/Default/Default
+      type: color
+      appliedAs: backgroundColor
+      appliedTo:
+        radio: 1
+    - name: Color/Background/Default/Default Hover
+      type: color
+      appliedAs: backgroundColor
+      appliedTo:
+        radio: 1
+    - name: Color/Background/Disabled/Default
+      type: color
+      appliedAs: backgroundColor
+      appliedTo:
+        radio: 1
+    - name: Color/Border/Brand/Default
+      type: color
+      appliedAs: strokes
+      appliedTo:
+        radio: 1
+    - name: Color/Border/Brand/Tertiary
+      type: color
+      appliedAs: strokes
+      appliedTo:
+        radio: 1
+    - name: Color/Border/Danger/Default
+      type: color
+      appliedAs: strokes
+      appliedTo:
+        radio: 1
+    - name: Color/Border/Disabled/default
+      type: color
+      appliedAs: strokes
+      appliedTo:
+        radio: 1
+    - name: Color/Border/Focus/Default
+      type: color
+      appliedAs: strokes
+      appliedTo:
+        radio: 1
+    - name: Color/Text/Danger/Default
+      type: color
+      appliedAs: textColor
+      appliedTo:
+        error: 1
+    - name: Color/Text/Default/Default
+      type: color
+      appliedAs: textColor
+      appliedTo:
+        label: 1
+    - name: Color/Text/Default/Secondary
+      type: color
+      appliedAs: textColor
+      appliedTo:
+        description: 1
+    - name: Color/Text/Disabled/Default
+      type: color
+      appliedAs: textColor
+      appliedTo:
+        description: 1
+        label: 1
+    - name: Size/Radius/Full
+      type: dimension
+      appliedAs: cornerRadius
+      appliedTo:
+        radio: 1
+    - name: Size/Space/300
+      type: dimension
+      appliedAs: itemSpacing
+      appliedTo:
+        checkboxAndLabel: 1
+        descriptionRow: 1
+        errorRow: 1
+    - name: Size/Stroke/Border
+      type: dimension
+      appliedAs: strokeWeight
+      appliedTo:
+        radio: 1
+    - name: Size/Stroke/Focus Ring
+      type: dimension
+      appliedAs: strokeWeight
+      appliedTo:
+        radio: 1
+  colorStyles: []
+  textStyles:
+    - name: Body Base
+      type: typography
+      appliedAs: typography
+      appliedTo:
+        description: 1
+        error: 1
+        label: 1
+  effectStyles: []

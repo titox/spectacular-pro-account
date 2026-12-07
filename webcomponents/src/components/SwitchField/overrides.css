@@ -1,0 +1,36 @@
+/* Hand-written. Emit never overwrites this file. Imported by component.ts.
+   Switch Field: the knob is a plain vector in Figma, not an icon, so draw it as a
+   circle on the exposed `switch` part, and restate the Unchecked variant the emitter
+   drops. These are light-DOM rules reaching in through ::part, which outrank the
+   shadow stylesheet. Colours follow the Figma knob fills per variant. */
+switch-field::part(switch)::before {
+  content: '';
+  position: absolute;
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  inset-inline-start: 19px;
+  inset-block-start: 50%;
+  translate: 0 -50%;
+  background-color: var(--color-icon-brand-on-brand);
+}
+
+switch-field[data-value-type="unchecked"]::part(switch) {
+  background: var(--color-background-default-default);
+  outline-color: var(--color-border-brand-tertiary);
+  outline-style: solid;
+}
+
+switch-field[data-value-type="unchecked"]::part(switch)::before {
+  inset-inline-start: 3px;
+  background-color: var(--color-icon-brand-tertiary);
+}
+
+switch-field[data-state="disabled"]::part(switch)::before {
+  background-color: var(--color-icon-disabled-default);
+}
+
+switch-field[data-state="disabled"][data-value-type="unchecked"]::part(switch) {
+  background: var(--color-background-disabled-default);
+  outline-color: var(--color-border-disabled-default);
+}

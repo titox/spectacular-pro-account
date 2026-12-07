@@ -1,0 +1,80 @@
+default:
+  layout:
+    - root:
+        - check
+        - title
+  elements:
+    root:
+      styles:
+        cornerRadius:
+          $token: Size/Radius/200
+          $type: dimension
+        mainAxisAlignment: CENTER
+        crossAxisAlignment: CENTER
+        layoutMode: HORIZONTAL
+        layoutSizingHorizontal: HUG
+        layoutSizingVertical: HUG
+        itemSpacing:
+          $token: Size/Space/200
+          $type: dimension
+        padding:
+          $token: Size/Space/200
+          $type: dimension
+        backgroundColor:
+          $token: Color/Background/Brand/Default
+          $type: color
+    check:
+      styles:
+        visible:
+          if:
+            condition:
+              operation: isNull
+              args:
+                value:
+                  $binding: "#/props/icon"
+            then: false
+            else: true
+        width: 16
+        height: 16
+        fillColor:
+          $token: Color/Icon/Brand/On Brand
+          $type: color
+      content:
+        $binding: "#/props/icon"
+    title:
+      styles:
+        layoutSizingHorizontal: HUG
+        layoutSizingVertical: HUG
+        textColor:
+          $token: Color/Text/Brand/On Brand
+          $type: color
+        typography:
+          $token: Single Line/Body Base
+          $type: typography
+        textAlignVertical: CENTER
+      content:
+        $binding: "#/props/label"
+variants:
+  - configuration:
+      state: Off
+    layout:
+      - root:
+          - title
+    elements:
+      root:
+        styles:
+          backgroundColor:
+            $token: Color/Background/Brand/Tertiary
+            $type: color
+      title:
+        styles:
+          textColor:
+            $token: Color/Text/Brand/Tertiary
+            $type: color
+metadata:
+  source:
+    pageId: 128:10523
+    nodeId: 157:10316
+    nodeType: COMPONENT_SET
+  lastUpdated: 2026-12-07T14:55:08.000Z
+  concern: variants

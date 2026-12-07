@@ -1,0 +1,125 @@
+button:
+  variables:
+    - name: Color/Background/Brand/Default
+      type: color
+      appliedAs: backgroundColor
+      appliedTo:
+        root: 1
+    - name: Color/Background/Brand/Hover
+      type: color
+      appliedAs: backgroundColor
+      appliedTo:
+        root: 1
+    - name: Color/Background/Disabled/Default
+      type: color
+      appliedAs: backgroundColor
+      appliedTo:
+        root: 3
+    - name: Color/Background/Neutral/Tertiary
+      type: color
+      appliedAs: backgroundColor
+      appliedTo:
+        root: 1
+    - name: Color/Background/Neutral/Tertiary Hover
+      type: color
+      appliedAs: backgroundColor
+      appliedTo:
+        root: 1
+    - name: Color/Border/Brand/Default
+      type: color
+      appliedAs: strokes
+      appliedTo:
+        root: 1
+    - name: Color/Border/Default/Default
+      type: color
+      appliedAs: strokes
+      appliedTo:
+        root: 1
+    - name: Color/Border/Disabled/default
+      type: color
+      appliedAs: strokes
+      appliedTo:
+        root: 3
+    - name: Color/Border/Focus/Default
+      type: color
+      appliedAs: strokes
+      appliedTo:
+        root: 3
+    - name: Color/Border/Neutral/Secondary
+      type: color
+      appliedAs: strokes
+      appliedTo:
+        root: 1
+    - name: Color/Icon/Brand/On Brand
+      type: color
+      appliedAs: fillColor
+      appliedTo:
+        container: 1
+    - name: Color/Icon/Default/Default
+      type: color
+      appliedAs: fillColor
+      appliedTo:
+        container: 2
+    - name: Color/Icon/Disabled/On Disabled
+      type: color
+      appliedAs: fillColor
+      appliedTo:
+        container: 3
+    - name: Color/Text/Brand/On Brand
+      type: color
+      appliedAs: textColor
+      appliedTo:
+        button: 1
+    - name: Color/Text/Default/Default
+      type: color
+      appliedAs: textColor
+      appliedTo:
+        button: 2
+    - name: Color/Text/Disabled/On Disabled
+      type: color
+      appliedAs: textColor
+      appliedTo:
+        button: 3
+    - name: Color/Text/Neutral/Default
+      type: color
+      appliedAs: textColor
+      appliedTo:
+        button: 1
+    - name: Size/Radius/200
+      type: dimension
+      appliedAs: cornerRadius
+      appliedTo:
+        root: 1
+    - name: Size/Space/200
+      type: dimension
+      appliedAs: itemSpacing
+      appliedTo:
+        root: 1
+    - name: Size/Space/200
+      type: dimension
+      appliedAs: padding
+      appliedTo:
+        root: 1
+    - name: Size/Space/300
+      type: dimension
+      appliedAs: padding
+      appliedTo:
+        root: 1
+    - name: Size/Stroke/Border
+      type: dimension
+      appliedAs: strokeWeight
+      appliedTo:
+        root: 3
+    - name: Size/Stroke/Focus Ring
+      type: dimension
+      appliedAs: strokeWeight
+      appliedTo:
+        root: 2
+  colorStyles: []
+  textStyles:
+    - name: Single Line/Body Base
+      type: typography
+      appliedAs: typography
+      appliedTo:
+        button: 1
+  effectStyles: []

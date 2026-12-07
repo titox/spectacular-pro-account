@@ -1,0 +1,37 @@
+/* Generated. Do not edit — regenerate with `specs react`. */
+
+@layer specs {
+
+.dialog-upgrade-mobile-dark, .dialog-upgrade-mobile-dark * {
+  box-sizing: border-box;
+}
+
+.dialog-upgrade-mobile-dark {
+  border-radius: var(--size-radius-400);
+  box-shadow: var(--drop-shadow-400-shadows, none) /* effects */;
+  filter: var(--drop-shadow-400-layer-blur, none) /* effects */;
+  backdrop-filter: var(--drop-shadow-400-background-blur, none) /* effects */;
+  width: 375px;
+  height: 812px;
+  overflow: hidden;
+  position: relative;
+}
+
+.dialog-upgrade-mobile-dark__hero-form.dialog-upgrade-mobile-dark__hero-form {
+  width: var(--responsive-device-width);
+  position: absolute;
+  inset-inline-start: 0;
+  inset-block-start: calc(50% + -8px);
+  translate: 0 -50%;
+}
+
+.dialog-upgrade-mobile-dark__dialog.dialog-upgrade-mobile-dark__dialog {
+  width: var(--responsive-device-width);
+  height: 812px;
+  position: absolute;
+  inset-inline-start: 50%;
+  inset-block-start: 50%;
+  translate: -50% -50%;
+}
+
+}

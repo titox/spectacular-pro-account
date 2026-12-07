@@ -1,0 +1,125 @@
+$type: typography
+tokens:
+  - $token: .Utilities/Component notes/Bold
+    $type: typography
+    source: style
+  - $token: .Utilities/Component notes/Regular
+    $type: typography
+    source: style
+  - $token: Body Base
+    $type: typography
+    source: style
+  - $token: Body Code
+    $type: typography
+    source: style
+  - $token: Body Emphasis
+    $type: typography
+    source: style
+  - $token: Body Link
+    $type: typography
+    source: style
+  - $token: Body Small
+    $type: typography
+    source: style
+  - $token: Body Small Strong
+    $type: typography
+    source: style
+  - $token: Body Strong
+    $type: typography
+    source: style
+  - $token: Heading
+    $type: typography
+    source: style
+  - $token: Single Line/Body Base
+    $type: typography
+    source: style
+  - $token: Single Line/Body Small Strong
+    $type: typography
+    source: style
+  - $token: Spectacular/Annotations/Marker
+    $type: typography
+    source: style
+  - $token: Spectacular/Annotations/Marker small
+    $type: typography
+    source: style
+  - $token: Spectacular/Annotations/Space pill
+    $type: typography
+    source: style
+  - $token: Spectacular/Annotations/Space size
+    $type: typography
+    source: style
+  - $token: Spectacular/Body/Medium
+    $type: typography
+    source: style
+  - $token: Spectacular/Code/Primary
+    $type: typography
+    source: style
+  - $token: Spectacular/Heading/Section
+    $type: typography
+    source: style
+  - $token: Spectacular/Heading/Subsection
+    $type: typography
+    source: style
+  - $token: Spectacular/Heading/SubsectionMetadata
+    $type: typography
+    source: style
+  - $token: Spectacular/Heading/Title
+    $type: typography
+    source: style
+  - $token: Spectacular/Table/Column header
+    $type: typography
+    source: style
+  - $token: Spectacular/Text/Attribute property
+    $type: typography
+    source: style
+  - $token: Spectacular/Text/Attribute value
+    $type: typography
+    source: style
+  - $token: Spectacular/Text/Dependency value
+    $type: typography
+    source: style
+  - $token: Spectacular/Text/Element
+    $type: typography
+    source: style
+  - $token: Spectacular/Text/Element type
+    $type: typography
+    source: style
+  - $token: Spectacular/Text/Label
+    $type: typography
+    source: style
+  - $token: Spectacular/Text/Label metadata
+    $type: typography
+    source: style
+  - $token: Spectacular/Text/Message
+    $type: typography
+    source: style
+  - $token: Spectacular/Text/Property key
+    $type: typography
+    source: style
+  - $token: Spectacular/Text/Style value
+    $type: typography
+    source: style
+  - $token: Spectacular/Text/Token value
+    $type: typography
+    source: style
+  - $token: Spectacular/Text/Variable collection value
+    $type: typography
+    source: style
+  - $token: Spectacular/Text/Variable value
+    $type: typography
+    source: style
+  - $token: Subheading
+    $type: typography
+    source: style
+  - $token: Subtitle
+    $type: typography
+    source: style
+  - $token: Text/Extra Small
+    $type: typography
+    source: style
+  - $token: Title Hero
+    $type: typography
+    source: style
+  - $token: Title Page
+    $type: typography
+    source: style

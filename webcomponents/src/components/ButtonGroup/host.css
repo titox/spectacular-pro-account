@@ -1,0 +1,59 @@
+/* Generated. Do not edit — regenerate with `specs webcomponents`. */
+
+@layer specs {
+
+:host, :host * {
+  box-sizing: border-box;
+}
+
+:host {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: var(--size-space-400);
+  height: fit-content;
+  width: 240px;
+}
+
+.button-group__button.button-group__button {
+  flex: 1 0 0;
+  height: fit-content;
+}
+
+/* Variant: align=Start — button */
+:host([align="start"]) .button-group__button.button-group__button {
+  width: fit-content;
+  flex-shrink: 0;
+}
+
+/* Variant: align=End */
+:host([align="end"]) {
+  justify-content: flex-end;
+}
+
+/* Variant: align=End — button */
+:host([align="end"]) .button-group__button.button-group__button {
+  width: fit-content;
+  flex-shrink: 0;
+}
+
+/* Variant: align=Center */
+:host([align="center"]) {
+  justify-content: center;
+}
+
+/* Variant: align=Center — button */
+:host([align="center"]) .button-group__button.button-group__button {
+  width: fit-content;
+  flex-shrink: 0;
+}
+
+/* Variant: align=Stack */
+:host([align="stack"]) {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+}
+
+}

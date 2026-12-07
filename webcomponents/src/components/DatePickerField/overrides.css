@@ -1,0 +1,6 @@
+/* Hand-written. Placeholder value colour (Text/Default/Tertiary), reaching the
+   input through the exposed `textbox` part. Disabled keeps its own colour. */
+date-picker-field[value-type="placeholder"]:not([state="disabled"])::part(textbox),
+date-picker-field[data-value-type="placeholder"]:not([state="disabled"])::part(textbox) {
+  color: var(--color-text-default-tertiary);
+}

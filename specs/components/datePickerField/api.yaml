@@ -1,0 +1,112 @@
+title: Date Picker Field
+anatomy:
+  root:
+    type: container
+  label:
+    type: text
+    role: label
+    $extensions:
+      com.figma:
+        name: Label
+  description:
+    type: text
+    role: description
+    $extensions:
+      com.figma:
+        name: Description
+  input:
+    type: container
+    $extensions:
+      com.figma:
+        name: Input
+  textbox:
+    type: container
+    role: textbox
+    $extensions:
+      com.figma:
+        name: Textbox
+  value:
+    type: text
+    role: value
+    $extensions:
+      com.figma:
+        name: Value
+  calendar:
+    type: glyph
+    role: button
+    $extensions:
+      com.figma:
+        name: Calendar
+  error:
+    type: text
+    detectedIn: State=Error, Value Type=Default
+    role: errormessage
+    $extensions:
+      com.figma:
+        name: Error
+props:
+  state:
+    type: string
+    default: Default
+    enum:
+      - Default
+      - Error
+      - Disabled
+      - Hover
+      - Focus
+    nullable: false
+    $extensions:
+      com.figma:
+        name: State
+  valueType:
+    type: string
+    default: Default
+    enum:
+      - Default
+      - Placeholder
+    nullable: false
+    $extensions:
+      com.figma:
+        name: Value Type
+  label:
+    type: string
+    examples:
+      - Label
+    nullable: true
+    $extensions:
+      com.figma:
+        visibilityProp: Has Label
+        name: Label
+  error:
+    type: string
+    examples:
+      - Error
+    nullable: true
+    $extensions:
+      com.figma:
+        visibilityProp: Has Error
+        name: Error
+  description:
+    type: string
+    examples:
+      - Description
+    nullable: true
+    default: null
+    $extensions:
+      com.figma:
+        visibilityProp: Has Description
+        name: Description
+  value:
+    type: string
+    examples:
+      - Value
+    $extensions:
+      com.figma:
+        name: Value
+metadata:
+  source:
+    pageId: 128:10423
+    nodeId: 4300:6892
+    nodeType: COMPONENT_SET
+  lastUpdated: 2026-12-07T14:55:08.000Z
+  concern: api

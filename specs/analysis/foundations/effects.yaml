@@ -1,0 +1,47 @@
+$type: effects
+tokens:
+  - $token: Blur/Glass
+    $type: effects
+    source: style
+  - $token: Blur/Layer
+    $type: effects
+    source: style
+  - $token: Blur/Overlay
+    $type: effects
+    source: style
+  - $token: Drop Shadow/100
+    $type: effects
+    source: style
+  - $token: Drop Shadow/200
+    $type: effects
+    source: style
+  - $token: Drop Shadow/300
+    $type: effects
+    source: style
+  - $token: Drop Shadow/400
+    $type: effects
+    source: style
+  - $token: Drop Shadow/500
+    $type: effects
+    source: style
+  - $token: Drop Shadow/600
+    $type: effects
+    source: style
+  - $token: Inner Shadow/100
+    $type: effects
+    source: style
+  - $token: Inner Shadow/200
+    $type: effects
+    source: style
+  - $token: Inner Shadow/300
+    $type: effects
+    source: style
+  - $token: Inner Shadow/400
+    $type: effects
+    source: style
+  - $token: Inner Shadow/500
+    $type: effects
+    source: style
+  - $token: Inner Shadow/600
+    $type: effects
+    source: style

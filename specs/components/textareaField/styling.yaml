@@ -1,0 +1,122 @@
+textareaField:
+  variables:
+    - name: Color/Background/Default/Default
+      type: color
+      appliedAs: backgroundColor
+      appliedTo:
+        textarea: 1
+    - name: Color/Background/Disabled/Default
+      type: color
+      appliedAs: backgroundColor
+      appliedTo:
+        textarea: 1
+    - name: Color/Border/Danger/Default
+      type: color
+      appliedAs: strokes
+      appliedTo:
+        textarea: 1
+    - name: Color/Border/Default/Default
+      type: color
+      appliedAs: strokes
+      appliedTo:
+        textarea: 1
+    - name: Color/Border/Disabled/default
+      type: color
+      appliedAs: strokes
+      appliedTo:
+        textarea: 1
+    - name: Color/Border/Focus/Default
+      type: color
+      appliedAs: strokes
+      appliedTo:
+        textarea: 1
+    - name: Color/Icon/Default/Tertiary
+      type: color
+      appliedAs: fillColor
+      appliedTo:
+        drag: 1
+    - name: Color/Icon/Default/Tertiary
+      type: color
+      appliedAs: strokes
+      appliedTo:
+        drag: 1
+    - name: Color/Text/Danger/Default
+      type: color
+      appliedAs: textColor
+      appliedTo:
+        hint: 1
+    - name: Color/Text/Default/Default
+      type: color
+      appliedAs: textColor
+      appliedTo:
+        label: 1
+        value: 1
+    - name: Color/Text/Default/Secondary
+      type: color
+      appliedAs: textColor
+      appliedTo:
+        description: 1
+        hint: 1
+    - name: Color/Text/Default/Tertiary
+      type: color
+      appliedAs: textColor
+      appliedTo:
+        value: 1
+    - name: Color/Text/Disabled/Default
+      type: color
+      appliedAs: textColor
+      appliedTo:
+        hint: 1
+        label: 1
+        value: 1
+    - name: Size/Radius/200
+      type: dimension
+      appliedAs: cornerRadius
+      appliedTo:
+        textarea: 1
+    - name: Size/Space/200
+      type: dimension
+      appliedAs: itemSpacing
+      appliedTo:
+        root: 1
+    - name: Size/Space/300
+      type: dimension
+      appliedAs: padding.bottom
+      appliedTo:
+        textarea: 1
+    - name: Size/Space/300
+      type: dimension
+      appliedAs: padding.top
+      appliedTo:
+        textarea: 1
+    - name: Size/Space/400
+      type: dimension
+      appliedAs: padding.end
+      appliedTo:
+        textarea: 1
+    - name: Size/Space/400
+      type: dimension
+      appliedAs: padding.start
+      appliedTo:
+        textarea: 1
+    - name: Size/Stroke/Border
+      type: dimension
+      appliedAs: strokeWeight
+      appliedTo:
+        textarea: 1
+    - name: Size/Stroke/Focus Ring
+      type: dimension
+      appliedAs: strokeWeight
+      appliedTo:
+        textarea: 1
+  colorStyles: []
+  textStyles:
+    - name: Body Base
+      type: typography
+      appliedAs: typography
+      appliedTo:
+        description: 1
+        hint: 1
+        label: 1
+        value: 1
+  effectStyles: []

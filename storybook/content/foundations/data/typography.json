@@ -1,0 +1,603 @@
+{
+  "styles": [
+    {
+      "id": "2104:22311",
+      "name": "Title Hero",
+      "description": "",
+      "source": "localSimpleDesignSystem",
+      "remote": false,
+      "style": {
+        "fontFamily": "Inter",
+        "fontStyle": "Bold",
+        "fontWeight": 700,
+        "fontSize": 72,
+        "letterSpacing": -2.16,
+        "lineHeightPx": 86.4000015258789,
+        "lineHeightPercent": 99.15493774414062,
+        "lineHeightUnit": "FONT_SIZE_%"
+      }
+    },
+    {
+      "id": "2104:22312",
+      "name": "Title Page",
+      "description": "",
+      "source": "localSimpleDesignSystem",
+      "remote": false,
+      "style": {
+        "fontFamily": "Inter",
+        "fontStyle": "Bold",
+        "fontWeight": 700,
+        "fontSize": 48,
+        "letterSpacing": -0.96,
+        "lineHeightPx": 57.60000228881836,
+        "lineHeightPercent": 99.15493774414062,
+        "lineHeightUnit": "FONT_SIZE_%"
+      }
+    },
+    {
+      "id": "66:14578",
+      "name": "Subtitle",
+      "description": "",
+      "source": "localSimpleDesignSystem",
+      "remote": false,
+      "style": {
+        "fontFamily": "Inter",
+        "fontStyle": "Regular",
+        "fontWeight": 400,
+        "fontSize": 32,
+        "letterSpacing": 0,
+        "lineHeightPx": 38.400001525878906,
+        "lineHeightPercent": 99.15493774414062,
+        "lineHeightUnit": "FONT_SIZE_%"
+      }
+    },
+    {
+      "id": "3613:22653",
+      "name": "Heading",
+      "description": "",
+      "source": "localSimpleDesignSystem",
+      "remote": false,
+      "style": {
+        "fontFamily": "Inter",
+        "fontStyle": "Semi Bold",
+        "fontWeight": 600,
+        "fontSize": 24,
+        "letterSpacing": -0.48,
+        "lineHeightPx": 28.80000114440918,
+        "lineHeightPercent": 99.15493774414062,
+        "lineHeightUnit": "FONT_SIZE_%"
+      }
+    },
+    {
+      "id": "66:14577",
+      "name": "Subheading",
+      "description": "",
+      "source": "localSimpleDesignSystem",
+      "remote": false,
+      "style": {
+        "fontFamily": "Inter",
+        "fontStyle": "Regular",
+        "fontWeight": 400,
+        "fontSize": 20,
+        "letterSpacing": 0,
+        "lineHeightPx": 24,
+        "lineHeightPercent": 99.15493774414062,
+        "lineHeightUnit": "FONT_SIZE_%"
+      }
+    },
+    {
+      "id": "7782:32227",
+      "name": "Body Base",
+      "description": "",
+      "source": "localSimpleDesignSystem",
+      "remote": false,
+      "style": {
+        "fontFamily": "Inter",
+        "fontStyle": "Regular",
+        "fontWeight": 400,
+        "fontSize": 16,
+        "letterSpacing": 0,
+        "lineHeightPx": 22.399999618530273,
+        "lineHeightPercent": 115.68075561523438,
+        "lineHeightUnit": "FONT_SIZE_%"
+      }
+    },
+    {
+      "id": "66:14843",
+      "name": "Body Strong",
+      "description": "",
+      "source": "localSimpleDesignSystem",
+      "remote": false,
+      "style": {
+        "fontFamily": "Inter",
+        "fontStyle": "Semi Bold",
+        "fontWeight": 600,
+        "fontSize": 16,
+        "letterSpacing": 0,
+        "lineHeightPx": 22.399999618530273,
+        "lineHeightPercent": 115.68075561523438,
+        "lineHeightUnit": "FONT_SIZE_%"
+      }
+    },
+    {
+      "id": "95:10985",
+      "name": "Body Emphasis",
+      "description": "",
+      "source": "localSimpleDesignSystem",
+      "remote": false,
+      "style": {
+        "fontFamily": "Inter",
+        "fontStyle": "Italic",
+        "fontWeight": 400,
+        "fontSize": 16,
+        "letterSpacing": 0,
+        "lineHeightPx": 22.399999618530273,
+        "lineHeightPercent": 115.68075561523438,
+        "lineHeightUnit": "FONT_SIZE_%"
+      }
+    },
+    {
+      "id": "89:14548",
+      "name": "Body Link",
+      "description": "",
+      "source": "localSimpleDesignSystem",
+      "remote": false,
+      "style": {
+        "fontFamily": "Inter",
+        "fontStyle": "Regular",
+        "fontWeight": 400,
+        "fontSize": 16,
+        "letterSpacing": 0,
+        "lineHeightPx": 22.399999618530273,
+        "lineHeightPercent": 115.68075561523438,
+        "lineHeightUnit": "FONT_SIZE_%",
+        "textDecoration": "UNDERLINE"
+      }
+    },
+    {
+      "id": "66:14840",
+      "name": "Body Small",
+      "description": "",
+      "source": "localSimpleDesignSystem",
+      "remote": false,
+      "style": {
+        "fontFamily": "Inter",
+        "fontStyle": "Regular",
+        "fontWeight": 400,
+        "fontSize": 14,
+        "letterSpacing": 0,
+        "lineHeightPx": 19.600000381469727,
+        "lineHeightPercent": 115.68075561523438,
+        "lineHeightUnit": "FONT_SIZE_%"
+      }
+    },
+    {
+      "id": "514:10965",
+      "name": "Body Small Strong",
+      "description": "",
+      "source": "localSimpleDesignSystem",
+      "remote": false,
+      "style": {
+        "fontFamily": "Inter",
+        "fontStyle": "Semi Bold",
+        "fontWeight": 600,
+        "fontSize": 14,
+        "letterSpacing": 0,
+        "lineHeightPx": 19.600000381469727,
+        "lineHeightPercent": 115.68075561523438,
+        "lineHeightUnit": "FONT_SIZE_%"
+      }
+    },
+    {
+      "id": "56:9001",
+      "name": "Single Line/Body Base",
+      "description": "Used for any text element where you need 100% line height. For example, an input field, a label.",
+      "source": "localSimpleDesignSystem",
+      "remote": false,
+      "style": {
+        "fontFamily": "Inter",
+        "fontStyle": "Regular",
+        "fontWeight": 400,
+        "fontSize": 16,
+        "letterSpacing": 0,
+        "lineHeightPx": 16,
+        "lineHeightPercent": 82.62911224365234,
+        "lineHeightUnit": "FONT_SIZE_%"
+      }
+    },
+    {
+      "id": "56:8534",
+      "name": "Body Code",
+      "description": "",
+      "source": "localSimpleDesignSystem",
+      "remote": false,
+      "style": {
+        "fontFamily": "Roboto Mono",
+        "fontStyle": "Regular",
+        "fontWeight": 400,
+        "fontSize": 16,
+        "letterSpacing": 0,
+        "lineHeightPx": 20.799999237060547,
+        "lineHeightPercent": 98.5708999633789,
+        "lineHeightUnit": "FONT_SIZE_%"
+      }
+    },
+    {
+      "id": "715:11954",
+      "name": "Single Line/Body Small Strong",
+      "description": "",
+      "source": "localSimpleDesignSystem",
+      "remote": false,
+      "style": {
+        "fontFamily": "Inter",
+        "fontStyle": "Semi Bold",
+        "fontWeight": 600,
+        "fontSize": 14,
+        "letterSpacing": 0,
+        "lineHeightPx": 14,
+        "lineHeightPercent": 82.62911224365234,
+        "lineHeightUnit": "FONT_SIZE_%"
+      }
+    },
+    {
+      "id": "7806:43490",
+      "name": ".Utilities/Component notes/Regular",
+      "description": "",
+      "source": "localSimpleDesignSystem",
+      "remote": false,
+      "style": {
+        "fontFamily": "Roboto Mono",
+        "fontStyle": "Regular",
+        "fontWeight": 400,
+        "fontSize": 16,
+        "letterSpacing": 0,
+        "lineHeightPx": 22.399999618530273,
+        "lineHeightPercent": 106.15327453613281,
+        "lineHeightUnit": "FONT_SIZE_%"
+      }
+    },
+    {
+      "id": "159:9829",
+      "name": ".Utilities/Component notes/Bold",
+      "description": "",
+      "source": "localSimpleDesignSystem",
+      "remote": false,
+      "style": {
+        "fontFamily": "Roboto Mono",
+        "fontStyle": "Bold",
+        "fontWeight": 700,
+        "fontSize": 16,
+        "letterSpacing": 0,
+        "lineHeightPx": 22.399999618530273,
+        "lineHeightPercent": 106.15327453613281,
+        "lineHeightUnit": "FONT_SIZE_%"
+      }
+    },
+    {
+      "id": "7006:886",
+      "name": "Spectacular/Heading/Title",
+      "description": "",
+      "source": "localSimpleDesignSystem",
+      "remote": false,
+      "style": {
+        "fontFamily": "Inter",
+        "fontStyle": "Bold",
+        "fontWeight": 700,
+        "fontSize": 64,
+        "letterSpacing": 0,
+        "lineHeightPx": 77.45454406738281,
+        "lineHeightPercent": 100,
+        "lineHeightUnit": "INTRINSIC_%"
+      }
+    },
+    {
+      "id": "7006:887",
+      "name": "Spectacular/Heading/Section",
+      "description": "",
+      "source": "localSimpleDesignSystem",
+      "remote": false,
+      "style": {
+        "fontFamily": "Inter",
+        "fontStyle": "Bold",
+        "fontWeight": 700,
+        "fontSize": 48,
+        "letterSpacing": 0,
+        "lineHeightPx": 58.09090805053711,
+        "lineHeightPercent": 100,
+        "lineHeightUnit": "INTRINSIC_%"
+      }
+    },
+    {
+      "id": "7006:883",
+      "name": "Spectacular/Annotations/Marker small",
+      "description": "",
+      "source": "localSimpleDesignSystem",
+      "remote": false,
+      "style": {
+        "fontFamily": "Inter",
+        "fontStyle": "Bold",
+        "fontWeight": 700,
+        "fontSize": 12,
+        "letterSpacing": 0,
+        "lineHeightPx": 14.522727012634277,
+        "lineHeightPercent": 100,
+        "lineHeightUnit": "INTRINSIC_%"
+      }
+    },
+    {
+      "id": "7006:893",
+      "name": "Spectacular/Text/Element",
+      "description": "",
+      "source": "localSimpleDesignSystem",
+      "remote": false,
+      "style": {
+        "fontFamily": "Inter",
+        "fontStyle": "Bold",
+        "fontWeight": 700,
+        "fontSize": 16,
+        "letterSpacing": 0,
+        "lineHeightPx": 19.363636016845703,
+        "lineHeightPercent": 100,
+        "lineHeightUnit": "INTRINSIC_%"
+      }
+    },
+    {
+      "id": "7006:895",
+      "name": "Spectacular/Text/Attribute property",
+      "description": "",
+      "source": "localSimpleDesignSystem",
+      "remote": false,
+      "style": {
+        "fontFamily": "Inter",
+        "fontStyle": "Regular",
+        "fontWeight": 400,
+        "fontSize": 12,
+        "letterSpacing": 0,
+        "lineHeightPx": 14.522727012634277,
+        "lineHeightPercent": 100,
+        "lineHeightUnit": "INTRINSIC_%"
+      }
+    },
+    {
+      "id": "7006:896",
+      "name": "Spectacular/Text/Attribute value",
+      "description": "",
+      "source": "localSimpleDesignSystem",
+      "remote": false,
+      "style": {
+        "fontFamily": "Inter",
+        "fontStyle": "Regular",
+        "fontWeight": 400,
+        "fontSize": 12,
+        "letterSpacing": 0,
+        "lineHeightPx": 14.522727012634277,
+        "lineHeightPercent": 100,
+        "lineHeightUnit": "INTRINSIC_%"
+      }
+    },
+    {
+      "id": "7006:897",
+      "name": "Spectacular/Text/Property key",
+      "description": "",
+      "source": "localSimpleDesignSystem",
+      "remote": false,
+      "style": {
+        "fontFamily": "Roboto Mono",
+        "fontStyle": "Medium",
+        "fontWeight": 500,
+        "fontSize": 12,
+        "letterSpacing": 0,
+        "lineHeightPx": 15.826171875,
+        "lineHeightPercent": 100,
+        "lineHeightUnit": "INTRINSIC_%"
+      }
+    },
+    {
+      "id": "7006:891",
+      "name": "Spectacular/Table/Column header",
+      "description": "",
+      "source": "localSimpleDesignSystem",
+      "remote": false,
+      "style": {
+        "fontFamily": "Inter",
+        "fontStyle": "Bold",
+        "fontWeight": 700,
+        "fontSize": 12,
+        "letterSpacing": 0,
+        "lineHeightPx": 14.522727012634277,
+        "lineHeightPercent": 100,
+        "lineHeightUnit": "INTRINSIC_%"
+      }
+    },
+    {
+      "id": "7006:888",
+      "name": "Spectacular/Heading/Subsection",
+      "description": "",
+      "source": "localSimpleDesignSystem",
+      "remote": false,
+      "style": {
+        "fontFamily": "Inter",
+        "fontStyle": "Bold",
+        "fontWeight": 700,
+        "fontSize": 36,
+        "letterSpacing": 0,
+        "lineHeightPx": 43.568180084228516,
+        "lineHeightPercent": 100,
+        "lineHeightUnit": "INTRINSIC_%"
+      }
+    },
+    {
+      "id": "7006:892",
+      "name": "Spectacular/Text/Label",
+      "description": "",
+      "source": "localSimpleDesignSystem",
+      "remote": false,
+      "style": {
+        "fontFamily": "Inter",
+        "fontStyle": "Bold",
+        "fontWeight": 700,
+        "fontSize": 24,
+        "letterSpacing": 0,
+        "lineHeightPx": 29.045454025268555,
+        "lineHeightPercent": 100,
+        "lineHeightUnit": "INTRINSIC_%"
+      }
+    },
+    {
+      "id": "7006:890",
+      "name": "Spectacular/Body/Medium",
+      "description": "",
+      "source": "localSimpleDesignSystem",
+      "remote": false,
+      "style": {
+        "fontFamily": "Inter",
+        "fontStyle": "Regular",
+        "fontWeight": 400,
+        "fontSize": 12,
+        "letterSpacing": 0,
+        "lineHeightPx": 14.522727012634277,
+        "lineHeightPercent": 100,
+        "lineHeightUnit": "INTRINSIC_%"
+      }
+    },
+    {
+      "id": "7006:905",
+      "name": "Spectacular/Code/Primary",
+      "description": "",
+      "source": "localSimpleDesignSystem",
+      "remote": false,
+      "style": {
+        "fontFamily": "Roboto Mono",
+        "fontStyle": "Medium",
+        "fontWeight": 500,
+        "fontSize": 12,
+        "letterSpacing": 0,
+        "lineHeightPx": 15.826171875,
+        "lineHeightPercent": 100,
+        "lineHeightUnit": "INTRINSIC_%"
+      }
+    },
+    {
+      "id": "4333:9247",
+      "name": "Text/Extra Small",
+      "description": "",
+      "source": "localSimpleDesignSystem",
+      "remote": true,
+      "style": {
+        "fontFamily": "Geist",
+        "fontStyle": "Regular",
+        "fontWeight": 400,
+        "fontSize": 12,
+        "letterSpacing": 0,
+        "lineHeightPx": 20,
+        "lineHeightPercent": 128.20513916015625,
+        "lineHeightUnit": "PIXELS"
+      }
+    },
+    {
+      "id": "7006:885",
+      "name": "Spectacular/Annotations/Space pill",
+      "description": "",
+      "source": "localSimpleDesignSystem",
+      "remote": false,
+      "style": {
+        "fontFamily": "Inter",
+        "fontStyle": "Regular",
+        "fontWeight": 400,
+        "fontSize": 11,
+        "letterSpacing": 0,
+        "lineHeightPx": 13.3125,
+        "lineHeightPercent": 100,
+        "lineHeightUnit": "INTRINSIC_%"
+      }
+    },
+    {
+      "id": "7006:882",
+      "name": "Spectacular/Annotations/Marker",
+      "description": "",
+      "source": "localSimpleDesignSystem",
+      "remote": false,
+      "style": null
+    },
+    {
+      "id": "7006:884",
+      "name": "Spectacular/Annotations/Space size",
+      "description": "",
+      "source": "localSimpleDesignSystem",
+      "remote": false,
+      "style": null
+    },
+    {
+      "id": "7006:889",
+      "name": "Spectacular/Heading/SubsectionMetadata",
+      "description": "",
+      "source": "localSimpleDesignSystem",
+      "remote": false,
+      "style": null
+    },
+    {
+      "id": "7006:894",
+      "name": "Spectacular/Text/Element type",
+      "description": "",
+      "source": "localSimpleDesignSystem",
+      "remote": false,
+      "style": null
+    },
+    {
+      "id": "7006:898",
+      "name": "Spectacular/Text/Token value",
+      "description": "",
+      "source": "localSimpleDesignSystem",
+      "remote": false,
+      "style": null
+    },
+    {
+      "id": "7006:899",
+      "name": "Spectacular/Text/Style value",
+      "description": "",
+      "source": "localSimpleDesignSystem",
+      "remote": false,
+      "style": null
+    },
+    {
+      "id": "7006:900",
+      "name": "Spectacular/Text/Variable value",
+      "description": "",
+      "source": "localSimpleDesignSystem",
+      "remote": false,
+      "style": null
+    },
+    {
+      "id": "7006:901",
+      "name": "Spectacular/Text/Variable collection value",
+      "description": "",
+      "source": "localSimpleDesignSystem",
+      "remote": false,
+      "style": null
+    },
+    {
+      "id": "7006:902",
+      "name": "Spectacular/Text/Dependency value",
+      "description": "",
+      "source": "localSimpleDesignSystem",
+      "remote": false,
+      "style": null
+    },
+    {
+      "id": "7006:903",
+      "name": "Spectacular/Text/Message",
+      "description": "",
+      "source": "localSimpleDesignSystem",
+      "remote": false,
+      "style": null
+    },
+    {
+      "id": "7006:904",
+      "name": "Spectacular/Text/Label metadata",
+      "description": "",
+      "source": "localSimpleDesignSystem",
+      "remote": false,
+      "style": null
+    }
+  ]
+}

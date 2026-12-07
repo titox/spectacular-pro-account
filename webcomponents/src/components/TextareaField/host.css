@@ -1,0 +1,155 @@
+/* Generated. Do not edit — regenerate with `specs webcomponents`. */
+
+@layer specs {
+
+:host, :host * {
+  box-sizing: border-box;
+}
+
+:host {
+  display: flex;
+  flex-direction: column;
+  gap: var(--size-space-200);
+  width: fit-content;
+  height: fit-content;
+}
+
+.textarea-field__label {
+  flex-shrink: 0;
+  color: var(--color-text-default-default);
+  font: var(--body-base);
+  letter-spacing: var(--body-base-letter-spacing, normal);
+}
+
+.textarea-field__description {
+  flex-shrink: 0;
+  color: var(--color-text-default-secondary);
+  width: 240px;
+  height: 22px;
+  font: var(--body-base);
+  letter-spacing: var(--body-base-letter-spacing, normal);
+  display: inline-block;
+}
+
+.textarea-field__textarea {
+  display: flex;
+  flex-direction: row;
+  height: fit-content;
+  flex-shrink: 0;
+  background: var(--color-background-default-default);
+  outline-color: var(--color-border-default-default);
+  outline-style: solid;
+  outline-width: var(--size-stroke-border);
+  border-radius: var(--size-radius-200);
+  min-width: 120px;
+  min-height: 80px;
+  padding-block: var(--size-space-300);
+  padding-inline: var(--size-space-400);
+  overflow: hidden;
+  position: relative;
+}
+
+.textarea-field__value {
+  flex: 1 0 0;
+  height: fit-content;
+  color: var(--color-text-default-default);
+  font: var(--body-base);
+  letter-spacing: var(--body-base-letter-spacing, normal);
+  display: inline-block;
+  position: relative;
+}
+
+.textarea-field__drag {
+  flex-shrink: 0;
+  background-color: var(--color-icon-default-tertiary);
+  outline-color: var(--color-icon-default-tertiary);
+  outline-style: solid;
+  outline-width: 1px;
+  width: 6.63px;
+  height: 6.63px;
+  position: absolute;
+  inset-block-end: 6.02px;
+  inset-inline-end: 5.02px;
+  pointer-events: none;
+  mask: var(--glyph, none) no-repeat center / contain;
+  -webkit-mask: var(--glyph, none) no-repeat center / contain;
+  display: block;
+}
+
+.textarea-field__hint {
+  flex-shrink: 0;
+  color: var(--color-text-default-secondary);
+  width: 240px;
+  height: 22px;
+  font: var(--body-base);
+  letter-spacing: var(--body-base-letter-spacing, normal);
+  display: inline-block;
+}
+
+/* Variant: state=Error — textarea */
+:host([aria-invalid="true"]) .textarea-field__textarea {
+  outline-color: var(--color-border-danger-default);
+  outline-style: solid;
+}
+
+/* Variant: state=Error — hint */
+:host([aria-invalid="true"]) .textarea-field__hint {
+  color: var(--color-text-danger-default);
+}
+
+/* Variant: state=Disabled — label */
+:host([aria-disabled="true"]) .textarea-field__label {
+  color: var(--color-text-disabled-default);
+}
+
+/* Variant: state=Disabled — textarea */
+:host([aria-disabled="true"]) .textarea-field__textarea {
+  background: var(--color-background-disabled-default);
+  outline-color: var(--color-border-disabled-default);
+  outline-style: solid;
+}
+
+/* Variant: state=Disabled — value */
+:host([aria-disabled="true"]) .textarea-field__value {
+  color: var(--color-text-disabled-default);
+}
+
+/* Variant: state=Disabled — hint */
+:host([aria-disabled="true"]) .textarea-field__hint {
+  color: var(--color-text-disabled-default);
+}
+
+/* Variant: state=Hover — description */
+:host(:hover:not([aria-disabled="true"])) .textarea-field__description {
+  display: none;
+}
+
+/* Variant: state=Hover — hint */
+:host(:hover:not([aria-disabled="true"])) .textarea-field__hint {
+  display: none;
+}
+
+/* Variant: state=Focus — description */
+:host(:focus-within) .textarea-field__description {
+  display: none;
+}
+
+/* Variant: state=Focus — textarea */
+:host(:focus-within) .textarea-field__textarea {
+  outline-color: #00000033;
+  outline-style: solid;
+  outline-width: var(--size-stroke-focus-ring);
+  outline-offset: calc(-1 * var(--size-stroke-focus-ring));
+}
+
+/* Variant: state=Focus — hint */
+:host(:focus-within) .textarea-field__hint {
+  display: none;
+}
+
+/* Disabled affordance: the states convention names a disabled concept. */
+:host([aria-disabled="true"]) {
+  cursor: not-allowed;
+}
+
+}

@@ -1,0 +1,363 @@
+summary:
+  variables:
+    total: 425
+    used: 83
+    unused: 342
+  colorStyles:
+    total: 0
+    used: 0
+    unused: 0
+  textStyles:
+    total: 0
+    used: 0
+    unused: 0
+  effectStyles:
+    total: 0
+    used: 0
+    unused: 0
+variables:
+  - Color Primitives/Black/100
+  - Color Primitives/Black/1000
+  - Color Primitives/Black/200
+  - Color Primitives/Black/300
+  - Color Primitives/Black/400
+  - Color Primitives/Black/500
+  - Color Primitives/Black/600
+  - Color Primitives/Black/700
+  - Color Primitives/Black/800
+  - Color Primitives/Black/900
+  - Color Primitives/Blue/100
+  - Color Primitives/Blue/1000
+  - Color Primitives/Blue/200
+  - Color Primitives/Blue/300
+  - Color Primitives/Blue/400
+  - Color Primitives/Blue/500
+  - Color Primitives/Blue/600
+  - Color Primitives/Blue/700
+  - Color Primitives/Blue/800
+  - Color Primitives/Blue/900
+  - Color Primitives/Brand/100
+  - Color Primitives/Brand/1000
+  - Color Primitives/Brand/200
+  - Color Primitives/Brand/300
+  - Color Primitives/Brand/400
+  - Color Primitives/Brand/500
+  - Color Primitives/Brand/600
+  - Color Primitives/Brand/700
+  - Color Primitives/Brand/800
+  - Color Primitives/Brand/900
+  - Color Primitives/Gray/100
+  - Color Primitives/Gray/1000
+  - Color Primitives/Gray/200
+  - Color Primitives/Gray/300
+  - Color Primitives/Gray/400
+  - Color Primitives/Gray/500
+  - Color Primitives/Gray/600
+  - Color Primitives/Gray/700
+  - Color Primitives/Gray/800
+  - Color Primitives/Gray/900
+  - Color Primitives/Green/100
+  - Color Primitives/Green/1000
+  - Color Primitives/Green/200
+  - Color Primitives/Green/300
+  - Color Primitives/Green/400
+  - Color Primitives/Green/500
+  - Color Primitives/Green/600
+  - Color Primitives/Green/700
+  - Color Primitives/Green/800
+  - Color Primitives/Green/900
+  - Color Primitives/Pink/100
+  - Color Primitives/Pink/1000
+  - Color Primitives/Pink/200
+  - Color Primitives/Pink/300
+  - Color Primitives/Pink/400
+  - Color Primitives/Pink/500
+  - Color Primitives/Pink/600
+  - Color Primitives/Pink/700
+  - Color Primitives/Pink/800
+  - Color Primitives/Pink/900
+  - Color Primitives/Red/100
+  - Color Primitives/Red/1000
+  - Color Primitives/Red/200
+  - Color Primitives/Red/300
+  - Color Primitives/Red/400
+  - Color Primitives/Red/500
+  - Color Primitives/Red/600
+  - Color Primitives/Red/700
+  - Color Primitives/Red/800
+  - Color Primitives/Red/900
+  - Color Primitives/Slate/100
+  - Color Primitives/Slate/1000
+  - Color Primitives/Slate/200
+  - Color Primitives/Slate/300
+  - Color Primitives/Slate/400
+  - Color Primitives/Slate/500
+  - Color Primitives/Slate/600
+  - Color Primitives/Slate/700
+  - Color Primitives/Slate/800
+  - Color Primitives/Slate/900
+  - Color Primitives/White/100
+  - Color Primitives/White/1000
+  - Color Primitives/White/200
+  - Color Primitives/White/300
+  - Color Primitives/White/400
+  - Color Primitives/White/500
+  - Color Primitives/White/600
+  - Color Primitives/White/700
+  - Color Primitives/White/800
+  - Color Primitives/White/900
+  - Color Primitives/Yellow/100
+  - Color Primitives/Yellow/1000
+  - Color Primitives/Yellow/200
+  - Color Primitives/Yellow/300
+  - Color Primitives/Yellow/400
+  - Color Primitives/Yellow/500
+  - Color Primitives/Yellow/600
+  - Color Primitives/Yellow/700
+  - Color Primitives/Yellow/800
+  - Color Primitives/Yellow/900
+  - Color/Background/Danger/Tertiary
+  - Color/Background/Danger/Tertiary Hover
+  - Color/Background/Neutral/Default
+  - Color/Background/Neutral/Hover
+  - Color/Background/Neutral/Secondary
+  - Color/Background/Neutral/Secondary Hover
+  - Color/Background/Positive/Tertiary
+  - Color/Background/Positive/Tertiary Hover
+  - Color/Background/Utilities/Blanket
+  - Color/Background/Utilities/Measurement
+  - Color/Background/Utilities/Overlay
+  - Color/Background/Warning/Tertiary
+  - Color/Background/Warning/Tertiary Hover
+  - Color/Border/Brand/Secondary
+  - Color/Border/Danger/Secondary
+  - Color/Border/Danger/Tertiary
+  - Color/Border/Default/tertiary
+  - Color/Border/Neutral/Default
+  - Color/Border/Positive/Default
+  - Color/Border/Positive/Secondary
+  - Color/Border/Positive/tertiary
+  - Color/Border/Utilities/Measurement
+  - Color/Border/Utilities/Swatch
+  - Color/Border/Warning/Default
+  - Color/Border/Warning/Secondary
+  - Color/Border/Warning/tertiary
+  - Color/Icon/Brand/On Brand Secondary
+  - Color/Icon/Brand/Secondary
+  - Color/Icon/Brand/Tertiary
+  - Color/Icon/Danger/Default
+  - Color/Icon/Danger/On Danger Tertiary
+  - Color/Icon/Danger/Secondary
+  - Color/Icon/Default/Secondary
+  - Color/Icon/Disabled/Default
+  - Color/Icon/Neutral/Default
+  - Color/Icon/Neutral/On Neutral
+  - Color/Icon/Neutral/On Neutral Secondary
+  - Color/Icon/Neutral/On Neutral Tertiary
+  - Color/Icon/Neutral/Secondary
+  - Color/Icon/Neutral/Tertiary
+  - Color/Icon/Positive/Default
+  - Color/Icon/Positive/On Positive Tertiary
+  - Color/Icon/Positive/Secondary
+  - Color/Icon/Positive/Tertiary
+  - Color/Icon/Utilities/Icon
+  - Color/Icon/Utilities/Icon On Measurement
+  - Color/Icon/Warning/Default
+  - Color/Icon/Warning/On Warning Tertiary
+  - Color/Icon/Warning/Secondary
+  - Color/Icon/Warning/Tertiary
+  - Color/Text/Brand/Default
+  - Color/Text/Brand/On Brand Secondary
+  - Color/Text/Brand/Secondary
+  - Color/Text/Danger/On Danger Tertiary
+  - Color/Text/Danger/Secondary
+  - Color/Text/Danger/Tertiary
+  - Color/Text/Neutral/On Neutral
+  - Color/Text/Neutral/On Neutral Secondary
+  - Color/Text/Neutral/On Neutral Tertiary
+  - Color/Text/Neutral/Secondary
+  - Color/Text/Neutral/Tertiary
+  - Color/Text/Positive/Default
+  - Color/Text/Positive/On Positive Tertiary
+  - Color/Text/Positive/Secondary
+  - Color/Text/Positive/Tertiary
+  - Color/Text/Utilities/Text On Measurement
+  - Color/Text/Utilities/Text On Overlay
+  - Color/Text/Warning/Default
+  - Color/Text/Warning/On Warning Tertiary
+  - Color/Text/Warning/Secondary
+  - Color/Text/Warning/Tertiary
+  - Responsive/Device
+  - Responsive/Root Font Size
+  - Responsive/Scale
+  - Size/Blur/100
+  - Size/Depth/0
+  - Size/Depth/025
+  - Size/Depth/100
+  - Size/Depth/1200
+  - Size/Depth/200
+  - Size/Depth/400
+  - Size/Depth/800
+  - Size/Depth/Negative 025
+  - Size/Depth/Negative 100
+  - Size/Depth/Negative 1200
+  - Size/Depth/Negative 200
+  - Size/Depth/Negative 400
+  - Size/Depth/Negative 800
+  - Size/Icon/Large
+  - Size/Icon/Medium
+  - Size/Icon/Small
+  - Size/Radius/400
+  - Size/Space/0
+  - Size/Space/050
+  - Size/Space/100
+  - Size/Space/150
+  - Size/Space/2400
+  - Size/Space/Negative 100
+  - Size/Space/Negative 200
+  - Size/Space/Negative 300
+  - Size/Space/Negative 400
+  - Size/Space/Negative 600
+  - Spectacular Layout/Attribute/Horizontal/itemSpacing
+  - Spectacular Layout/Attribute/Layer/itemSpacing
+  - Spectacular Layout/Attribute/Layer/paddingVertical
+  - Spectacular Layout/Attribute/Style/itemSpacing
+  - Spectacular Layout/Attribute/Style/paddingHorizontal
+  - Spectacular Layout/Attribute/Style/paddingVertical
+  - Spectacular Layout/Attribute/Token Studio/itemSpacing
+  - Spectacular Layout/Attribute/Token Studio/paddingLeft
+  - Spectacular Layout/Attribute/Token Studio/paddingRight
+  - Spectacular Layout/Attribute/Variable/Color/paddingLeft
+  - Spectacular Layout/Attribute/Variable/itemSpacing
+  - Spectacular Layout/Attribute/Variable/paddingHorizontal
+  - Spectacular Layout/Attribute/Variable/paddingVertical
+  - Spectacular Layout/Attribute/Vertical/itemSpacing
+  - Spectacular Layout/Element/Anatomy/paddingLeft
+  - Spectacular Layout/Element/Horizontal/itemSpacing
+  - Spectacular Layout/Element/Name/itemSpacing
+  - Spectacular Layout/Element/Vertical/itemSpacing
+  - Spectacular Layout/Exhibit/Anatomy/itemSpacing
+  - Spectacular Layout/Exhibit/Content/itemSpacing
+  - Spectacular Layout/Exhibit/Horizontal/itemSpacing
+  - Spectacular Layout/Exhibit/Vertical/itemSpacing
+  - Spectacular Layout/Exhibit/Vertical/paddingBottom
+  - Spectacular Layout/Exhibit/Vertical/Table/itemSpacing
+  - Spectacular Layout/Option/itemSpacing
+  - Spectacular Layout/Option/Label/itemSpacing
+  - Spectacular Layout/Resources/itemSpacing
+  - Spectacular Layout/Section/itemSpacing
+  - Spectacular Layout/Section/padding
+  - Spectacular Layout/Spec/itemSpacing
+  - Spectacular Layout/Spectacular/itemSpacing
+  - Spectacular Layout/Subsection/Exhibits/itemSpacing
+  - Spectacular Layout/Subsection/itemSpacing
+  - Spectacular Layout/Subsection/Title/itemSpacing
+  - Spectacular Layout/Table/Column Header/itemSpacing
+  - Spectacular Layout/Table/itemSpacing
+  - Spectacular Layout/Table/Row/itemSpacing
+  - Spectacular Layout/Title/itemSpacing
+  - Spectacular Layout/Title/padding
+  - Spectacular/Annotation/Alignment grid
+  - Spectacular/Annotation/Direction arrow
+  - Spectacular/Annotation/Element outline
+  - Spectacular/Annotation/Element overlay
+  - Spectacular/Annotation/Element slot outline
+  - Spectacular/Annotation/Gap pill background
+  - Spectacular/Annotation/Item size
+  - Spectacular/Annotation/Item spacing line
+  - Spectacular/Annotation/Item spacing overlay
+  - Spectacular/Annotation/Marker fill
+  - Spectacular/Annotation/Marker text
+  - Spectacular/Annotation/Padding line
+  - Spectacular/Annotation/Padding overlay
+  - Spectacular/Annotation/Padding pill background
+  - Spectacular/Annotation/Padding size
+  - Spectacular/Annotation/Spacer pill text
+  - Spectacular/Artwork background
+  - Spectacular/Artwork stroke
+  - Spectacular/Attributes/Dependency fill
+  - Spectacular/Attributes/Dependency stroke
+  - Spectacular/Attributes/Dependency text
+  - Spectacular/Attributes/Icon stroke
+  - Spectacular/Attributes/Raw value text
+  - Spectacular/Attributes/Style fill
+  - Spectacular/Attributes/Style stroke
+  - Spectacular/Attributes/Style text
+  - Spectacular/Attributes/Token fill
+  - Spectacular/Attributes/Token text
+  - Spectacular/Attributes/Variable fill
+  - Spectacular/Attributes/Variable icon
+  - Spectacular/Attributes/Variable stroke
+  - Spectacular/Attributes/Variable text
+  - Spectacular/Background
+  - Spectacular/Change/Addition
+  - Spectacular/Change/Removal
+  - Spectacular/Change/Update
+  - Spectacular/Text/Primary
+  - Spectacular/Text/Secondary
+  - Typography Primitives/Family Mono
+  - Typography Primitives/Family Sans
+  - Typography Primitives/Family Serif
+  - Typography Primitives/Scale 01
+  - Typography Primitives/Scale 02
+  - Typography Primitives/Scale 03
+  - Typography Primitives/Scale 04
+  - Typography Primitives/Scale 08
+  - Typography Primitives/Scale 09
+  - Typography Primitives/Scale 10
+  - Typography Primitives/Weight Black
+  - Typography Primitives/Weight Black Italic
+  - Typography Primitives/Weight Bold
+  - Typography Primitives/Weight Bold Italic
+  - Typography Primitives/Weight Extra Bold
+  - Typography Primitives/Weight Extra Bold Italic
+  - Typography Primitives/Weight Extra Light
+  - Typography Primitives/Weight Extralight Italic
+  - Typography Primitives/Weight Light
+  - Typography Primitives/Weight Light Italic
+  - Typography Primitives/Weight Medium
+  - Typography Primitives/Weight Medium Italic
+  - Typography Primitives/Weight Regular
+  - Typography Primitives/Weight Regular Italic
+  - Typography Primitives/Weight Semibold
+  - Typography Primitives/Weight Semibold Italic
+  - Typography Primitives/Weight Thin
+  - Typography Primitives/Weight Thin Italic
+  - Typography/Body/Font Family
+  - Typography/Body/Font Style Italic
+  - Typography/Body/Font Weight Regular
+  - Typography/Body/Font Weight Strong
+  - Typography/Body/Size Large
+  - Typography/Body/Size Medium
+  - Typography/Body/Size Small
+  - Typography/Code/Font Family
+  - Typography/Code/Font Weight
+  - Typography/Code/Size Base
+  - Typography/Code/Size Large
+  - Typography/Code/Size Small
+  - Typography/Heading/Font Family
+  - Typography/Heading/Font Weight
+  - Typography/Heading/Size Base
+  - Typography/Heading/Size Large
+  - Typography/Heading/Size Small
+  - Typography/Subheading/Font Family
+  - Typography/Subheading/Font Weight
+  - Typography/Subheading/Size Large
+  - Typography/Subheading/Size Medium
+  - Typography/Subheading/Size Small
+  - Typography/Subtitle/Font Family
+  - Typography/Subtitle/Font Weight
+  - Typography/Subtitle/Size Base
+  - Typography/Subtitle/Size Large
+  - Typography/Subtitle/Size Small
+  - Typography/Title Hero/Font Family
+  - Typography/Title Hero/Font Weight
+  - Typography/Title Hero/Size
+  - Typography/Title Page/Font Family
+  - Typography/Title Page/Font Weight
+  - Typography/Title Page/Size Base
+  - Typography/Title Page/Size Large
+  - Typography/Title Page/Size Small
+colorStyles: []
+textStyles: []
+effectStyles: []

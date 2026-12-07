@@ -1,0 +1,18 @@
+title: Dialog
+anatomy:
+  root:
+    type: container
+  dialogBody:
+    type: instance
+    instanceOf: dialogBody
+    $extensions:
+      com.figma:
+        name: Dialog Body
+props: {}
+metadata:
+  source:
+    pageId: 128:10421
+    nodeId: 192:31534
+    nodeType: COMPONENT
+  lastUpdated: 2026-12-07T14:55:08.000Z
+  concern: api

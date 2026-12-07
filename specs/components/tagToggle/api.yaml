@@ -1,0 +1,48 @@
+title: Tag Toggle
+anatomy:
+  root:
+    type: container
+  check:
+    type: glyph
+    $extensions:
+      com.figma:
+        name: Check
+  title:
+    type: text
+    $extensions:
+      com.figma:
+        name: Title
+props:
+  state:
+    type: string
+    default: On
+    enum:
+      - Off
+      - On
+    nullable: false
+    $extensions:
+      com.figma:
+        name: State
+  icon:
+    type: string
+    examples:
+      - check
+    nullable: true
+    $extensions:
+      com.figma:
+        visibilityProp: Show Icon
+        name: Icon
+  label:
+    type: string
+    examples:
+      - Label
+    $extensions:
+      com.figma:
+        name: Label
+metadata:
+  source:
+    pageId: 128:10523
+    nodeId: 157:10316
+    nodeType: COMPONENT_SET
+  lastUpdated: 2026-12-07T14:55:08.000Z
+  concern: api

@@ -1,0 +1,1122 @@
+button:
+  directDependents:
+    - buttonGroup
+  transitiveDependents:
+    formContact: 2
+    heroForm: 3
+    dialogUpgradeMobileDark: 4
+    dialogUpgradeMobileOverride: 4
+  directDependencies: []
+  transitiveDependencies: {}
+  contractDependents: []
+  contractDependencies: []
+  propUsage:
+    iconEnd:
+      configuredBy: 0
+      consumers: {}
+      values: {}
+    iconStart:
+      configuredBy: 0
+      consumers: {}
+      values: {}
+    label:
+      configuredBy: 1
+      consumers:
+        buttonGroup:
+          default: 1
+          variants: 0
+          examples: 0
+          values:
+            Button: 1
+      values:
+        Button:
+          - buttonGroup
+    size:
+      configuredBy: 1
+      consumers:
+        buttonGroup:
+          default: 1
+          variants: 0
+          examples: 0
+          values:
+            Medium: 1
+      values:
+        Medium:
+          - buttonGroup
+    state:
+      configuredBy: 1
+      consumers:
+        buttonGroup:
+          default: 1
+          variants: 0
+          examples: 0
+          values:
+            Default: 1
+      values:
+        Default:
+          - buttonGroup
+    variant:
+      configuredBy: 1
+      consumers:
+        buttonGroup:
+          default: 1
+          variants: 0
+          examples: 0
+          values:
+            Primary: 1
+      values:
+        Primary:
+          - buttonGroup
+buttonGroup:
+  directDependents:
+    - formContact
+  transitiveDependents:
+    heroForm: 2
+    dialogUpgradeMobileDark: 3
+    dialogUpgradeMobileOverride: 3
+  directDependencies:
+    - button
+  transitiveDependencies: {}
+  contractDependents:
+    - dialogBody
+  contractDependencies: []
+  propUsage:
+    align:
+      configuredBy: 3
+      consumers:
+        dialogBody:
+          default: 0
+          variants: 0
+          examples: 2
+          values:
+            End: 2
+        formContact:
+          default: 1
+          variants: 0
+          examples: 0
+          values:
+            Justify: 1
+      values:
+        End:
+          - dialogBody
+        Justify:
+          - formContact
+    buttonEnd:
+      configuredBy: 3
+      consumers:
+        dialogBody:
+          default: 0
+          variants: 0
+          examples: 2
+          values:
+            "true": 2
+        formContact:
+          default: 1
+          variants: 0
+          examples: 0
+          values:
+            "true": 1
+      values:
+        "true":
+          - dialogBody
+          - formContact
+    buttonStart:
+      configuredBy: 3
+      consumers:
+        dialogBody:
+          default: 0
+          variants: 0
+          examples: 2
+          values:
+            "true": 2
+        formContact:
+          default: 1
+          variants: 0
+          examples: 0
+          values:
+            "false": 1
+      values:
+        "false":
+          - formContact
+        "true":
+          - dialogBody
+checkboxField:
+  directDependents: []
+  transitiveDependents: {}
+  directDependencies: []
+  transitiveDependencies: {}
+  contractDependents:
+    - pageProductResults
+  contractDependencies: []
+  propUsage:
+    description:
+      configuredBy: 11
+      consumers:
+        pageProductResults:
+          default: 0
+          variants: 0
+          examples: 11
+          values:
+            Description: 11
+      values:
+        Description:
+          - pageProductResults
+    error:
+      configuredBy: 11
+      consumers:
+        pageProductResults:
+          default: 0
+          variants: 0
+          examples: 11
+          values:
+            Error: 11
+      values:
+        Error:
+          - pageProductResults
+    hasDescription:
+      configuredBy: 11
+      consumers:
+        pageProductResults:
+          default: 0
+          variants: 0
+          examples: 11
+          values:
+            "false": 11
+      values:
+        "false":
+          - pageProductResults
+    hasError:
+      configuredBy: 11
+      consumers:
+        pageProductResults:
+          default: 0
+          variants: 0
+          examples: 11
+          values:
+            "false": 11
+      values:
+        "false":
+          - pageProductResults
+    label:
+      configuredBy: 11
+      consumers:
+        pageProductResults:
+          default: 0
+          variants: 0
+          examples: 11
+          values:
+            Label: 11
+      values:
+        Label:
+          - pageProductResults
+    required:
+      configuredBy: 11
+      consumers:
+        pageProductResults:
+          default: 0
+          variants: 0
+          examples: 11
+          values:
+            "true": 11
+      values:
+        "true":
+          - pageProductResults
+    state:
+      configuredBy: 11
+      consumers:
+        pageProductResults:
+          default: 0
+          variants: 0
+          examples: 11
+          values:
+            Default: 11
+      values:
+        Default:
+          - pageProductResults
+    valueType:
+      configuredBy: 11
+      consumers:
+        pageProductResults:
+          default: 0
+          variants: 0
+          examples: 11
+          values:
+            Checked: 11
+      values:
+        Checked:
+          - pageProductResults
+dateInputField:
+  directDependents: []
+  transitiveDependents: {}
+  directDependencies: []
+  transitiveDependencies: {}
+  contractDependents: []
+  contractDependencies: []
+  propUsage:
+    day:
+      configuredBy: 0
+      consumers: {}
+      values: {}
+    description:
+      configuredBy: 0
+      consumers: {}
+      values: {}
+    error:
+      configuredBy: 0
+      consumers: {}
+      values: {}
+    label:
+      configuredBy: 0
+      consumers: {}
+      values: {}
+    month:
+      configuredBy: 0
+      consumers: {}
+      values: {}
+    state:
+      configuredBy: 0
+      consumers: {}
+      values: {}
+    valueType:
+      configuredBy: 0
+      consumers: {}
+      values: {}
+    year:
+      configuredBy: 0
+      consumers: {}
+      values: {}
+datePickerField:
+  directDependents: []
+  transitiveDependents: {}
+  directDependencies: []
+  transitiveDependencies: {}
+  contractDependents: []
+  contractDependencies: []
+  propUsage:
+    description:
+      configuredBy: 0
+      consumers: {}
+      values: {}
+    error:
+      configuredBy: 0
+      consumers: {}
+      values: {}
+    label:
+      configuredBy: 0
+      consumers: {}
+      values: {}
+    state:
+      configuredBy: 0
+      consumers: {}
+      values: {}
+    value:
+      configuredBy: 0
+      consumers: {}
+      values: {}
+    valueType:
+      configuredBy: 0
+      consumers: {}
+      values: {}
+dialog:
+  directDependents:
+    - dialogCookiesDesktop
+    - dialogCookiesMobileDark
+    - dialogCookiesMobileLight
+    - dialogUpgradeDesktopDark
+    - dialogUpgradeDesktopLight
+    - dialogUpgradeMobileDark
+    - dialogUpgradeMobileOverride
+  transitiveDependents: {}
+  directDependencies:
+    - dialogBody
+  transitiveDependencies:
+    iconButton: 2
+  contractDependents: []
+  contractDependencies: []
+  propUsage: {}
+dialogBody:
+  directDependents:
+    - dialog
+  transitiveDependents:
+    dialogCookiesDesktop: 2
+    dialogCookiesMobileDark: 2
+    dialogCookiesMobileLight: 2
+    dialogUpgradeDesktopDark: 2
+    dialogUpgradeDesktopLight: 2
+    dialogUpgradeMobileDark: 2
+    dialogUpgradeMobileOverride: 2
+  directDependencies:
+    - iconButton
+  transitiveDependencies: {}
+  contractDependents: []
+  contractDependencies:
+    - buttonGroup
+  propUsage:
+    body:
+      configuredBy: 1
+      consumers:
+        dialog:
+          default: 1
+          variants: 0
+          examples: 0
+          values:
+            Body text: 1
+      values:
+        Body text:
+          - dialog
+    dismissible:
+      configuredBy: 1
+      consumers:
+        dialog:
+          default: 1
+          variants: 0
+          examples: 0
+          values:
+            "true": 1
+      values:
+        "true":
+          - dialog
+    heading:
+      configuredBy: 1
+      consumers:
+        dialog:
+          default: 1
+          variants: 0
+          examples: 0
+          values:
+            Text Heading: 1
+      values:
+        Text Heading:
+          - dialog
+    layer:
+      configuredBy: 0
+      consumers: {}
+      values: {}
+    slot:
+      configuredBy: 0
+      consumers: {}
+      values: {}
+    type:
+      configuredBy: 1
+      consumers:
+        dialog:
+          default: 1
+          variants: 0
+          examples: 0
+          values:
+            Card: 1
+      values:
+        Card:
+          - dialog
+dialogCookiesDesktop:
+  directDependents: []
+  transitiveDependents: {}
+  directDependencies:
+    - dialog
+    - pageProductResults
+  transitiveDependencies:
+    dialogBody: 2
+    iconButton: 2
+    search: 2
+    tagToggleGroup: 2
+  contractDependents: []
+  contractDependencies: []
+  propUsage: {}
+dialogCookiesMobileDark:
+  directDependents: []
+  transitiveDependents: {}
+  directDependencies:
+    - dialog
+    - pageProductResults
+  transitiveDependencies:
+    dialogBody: 2
+    iconButton: 2
+    search: 2
+    tagToggleGroup: 2
+  contractDependents: []
+  contractDependencies: []
+  propUsage: {}
+dialogCookiesMobileLight:
+  directDependents: []
+  transitiveDependents: {}
+  directDependencies:
+    - dialog
+    - pageProductResults
+  transitiveDependencies:
+    dialogBody: 2
+    iconButton: 2
+    search: 2
+    tagToggleGroup: 2
+  contractDependents: []
+  contractDependencies: []
+  propUsage: {}
+dialogUpgradeDesktopDark:
+  directDependents: []
+  transitiveDependents: {}
+  directDependencies:
+    - dialog
+    - pageProductResults
+  transitiveDependencies:
+    dialogBody: 2
+    iconButton: 2
+    search: 2
+    tagToggleGroup: 2
+  contractDependents: []
+  contractDependencies: []
+  propUsage: {}
+dialogUpgradeDesktopLight:
+  directDependents: []
+  transitiveDependents: {}
+  directDependencies:
+    - dialog
+    - pageProductResults
+  transitiveDependencies:
+    dialogBody: 2
+    iconButton: 2
+    search: 2
+    tagToggleGroup: 2
+  contractDependents: []
+  contractDependencies: []
+  propUsage: {}
+dialogUpgradeMobileDark:
+  directDependents: []
+  transitiveDependents: {}
+  directDependencies:
+    - dialog
+    - heroForm
+  transitiveDependencies:
+    dialogBody: 2
+    formContact: 2
+    textContentTitle: 2
+    buttonGroup: 3
+    iconButton: 3
+    inputField: 3
+    textareaField: 3
+    button: 4
+  contractDependents: []
+  contractDependencies: []
+  propUsage: {}
+dialogUpgradeMobileOverride:
+  directDependents: []
+  transitiveDependents: {}
+  directDependencies:
+    - dialog
+    - heroForm
+  transitiveDependencies:
+    dialogBody: 2
+    formContact: 2
+    textContentTitle: 2
+    buttonGroup: 3
+    iconButton: 3
+    inputField: 3
+    textareaField: 3
+    button: 4
+  contractDependents: []
+  contractDependencies: []
+  propUsage: {}
+formContact:
+  directDependents:
+    - heroForm
+  transitiveDependents:
+    dialogUpgradeMobileDark: 2
+    dialogUpgradeMobileOverride: 2
+  directDependencies:
+    - buttonGroup
+    - inputField
+    - textareaField
+  transitiveDependencies:
+    button: 2
+  contractDependents: []
+  contractDependencies: []
+  propUsage: {}
+heroForm:
+  directDependents:
+    - dialogUpgradeMobileDark
+    - dialogUpgradeMobileOverride
+  transitiveDependents: {}
+  directDependencies:
+    - formContact
+    - textContentTitle
+  transitiveDependencies:
+    buttonGroup: 2
+    inputField: 2
+    textareaField: 2
+    button: 3
+  contractDependents: []
+  contractDependencies: []
+  propUsage:
+    platform:
+      configuredBy: 0
+      consumers: {}
+      values: {}
+iconButton:
+  directDependents:
+    - dialogBody
+    - pageProductResults
+  transitiveDependents:
+    dialog: 2
+    dialogCookiesDesktop: 2
+    dialogCookiesMobileDark: 2
+    dialogCookiesMobileLight: 2
+    dialogUpgradeDesktopDark: 2
+    dialogUpgradeDesktopLight: 2
+    dialogUpgradeMobileDark: 3
+    dialogUpgradeMobileOverride: 3
+  directDependencies: []
+  transitiveDependencies: {}
+  contractDependents: []
+  contractDependencies: []
+  propUsage:
+    icon:
+      configuredBy: 3
+      consumers:
+        dialogBody:
+          default: 1
+          variants: 0
+          examples: 0
+          values:
+            x: 1
+        pageProductResults:
+          default: 1
+          variants: 1
+          examples: 0
+          values:
+            menu: 1
+            sliders: 1
+      values:
+        menu:
+          - pageProductResults
+        sliders:
+          - pageProductResults
+        x:
+          - dialogBody
+    size:
+      configuredBy: 2
+      consumers:
+        dialogBody:
+          default: 1
+          variants: 0
+          examples: 0
+          values:
+            Small: 1
+        pageProductResults:
+          default: 1
+          variants: 0
+          examples: 0
+          values:
+            Medium: 1
+      values:
+        Medium:
+          - pageProductResults
+        Small:
+          - dialogBody
+    state:
+      configuredBy: 2
+      consumers:
+        dialogBody:
+          default: 1
+          variants: 0
+          examples: 0
+          values:
+            Default: 1
+        pageProductResults:
+          default: 1
+          variants: 0
+          examples: 0
+          values:
+            Default: 1
+      values:
+        Default:
+          - dialogBody
+          - pageProductResults
+    variant:
+      configuredBy: 2
+      consumers:
+        dialogBody:
+          default: 1
+          variants: 0
+          examples: 0
+          values:
+            Subtle: 1
+        pageProductResults:
+          default: 1
+          variants: 0
+          examples: 0
+          values:
+            Primary: 1
+      values:
+        Primary:
+          - pageProductResults
+        Subtle:
+          - dialogBody
+inputField:
+  directDependents:
+    - formContact
+  transitiveDependents:
+    heroForm: 2
+    dialogUpgradeMobileDark: 3
+    dialogUpgradeMobileOverride: 3
+  directDependencies: []
+  transitiveDependencies: {}
+  contractDependents: []
+  contractDependencies: []
+  propUsage:
+    description:
+      configuredBy: 0
+      consumers: {}
+      values: {}
+    error:
+      configuredBy: 0
+      consumers: {}
+      values: {}
+    label:
+      configuredBy: 1
+      consumers:
+        formContact:
+          default: 1
+          variants: 0
+          examples: 0
+          values:
+            Email: 1
+      values:
+        Email:
+          - formContact
+    state:
+      configuredBy: 1
+      consumers:
+        formContact:
+          default: 1
+          variants: 0
+          examples: 0
+          values:
+            Default: 1
+      values:
+        Default:
+          - formContact
+    value:
+      configuredBy: 1
+      consumers:
+        formContact:
+          default: 1
+          variants: 0
+          examples: 0
+          values:
+            Value: 1
+      values:
+        Value:
+          - formContact
+    valueType:
+      configuredBy: 1
+      consumers:
+        formContact:
+          default: 1
+          variants: 0
+          examples: 0
+          values:
+            Placeholder: 1
+      values:
+        Placeholder:
+          - formContact
+pageProductResults:
+  directDependents:
+    - dialogCookiesDesktop
+    - dialogCookiesMobileDark
+    - dialogCookiesMobileLight
+    - dialogUpgradeDesktopDark
+    - dialogUpgradeDesktopLight
+  transitiveDependents: {}
+  directDependencies:
+    - iconButton
+    - search
+    - tagToggleGroup
+  transitiveDependencies: {}
+  contractDependents: []
+  contractDependencies:
+    - checkboxField
+    - checkboxGroup
+    - productInfoCard
+    - sliderField
+    - tag
+    - text
+    - textSmall
+    - textStrong
+  propUsage:
+    cardGrid:
+      configuredBy: 0
+      consumers: {}
+      values: {}
+    platform:
+      configuredBy: 0
+      consumers: {}
+      values: {}
+    slot:
+      configuredBy: 0
+      consumers: {}
+      values: {}
+radioField:
+  directDependents: []
+  transitiveDependents: {}
+  directDependencies: []
+  transitiveDependencies: {}
+  contractDependents: []
+  contractDependencies: []
+  propUsage:
+    description:
+      configuredBy: 0
+      consumers: {}
+      values: {}
+    error:
+      configuredBy: 0
+      consumers: {}
+      values: {}
+    hasDescription:
+      configuredBy: 0
+      consumers: {}
+      values: {}
+    hasError:
+      configuredBy: 0
+      consumers: {}
+      values: {}
+    label:
+      configuredBy: 0
+      consumers: {}
+      values: {}
+    state:
+      configuredBy: 0
+      consumers: {}
+      values: {}
+    valueType:
+      configuredBy: 0
+      consumers: {}
+      values: {}
+search:
+  directDependents:
+    - pageProductResults
+  transitiveDependents:
+    dialogCookiesDesktop: 2
+    dialogCookiesMobileDark: 2
+    dialogCookiesMobileLight: 2
+    dialogUpgradeDesktopDark: 2
+    dialogUpgradeDesktopLight: 2
+  directDependencies: []
+  transitiveDependencies: {}
+  contractDependents: []
+  contractDependencies: []
+  propUsage:
+    state:
+      configuredBy: 1
+      consumers:
+        pageProductResults:
+          default: 1
+          variants: 0
+          examples: 0
+          values:
+            Default: 1
+      values:
+        Default:
+          - pageProductResults
+    value:
+      configuredBy: 1
+      consumers:
+        pageProductResults:
+          default: 1
+          variants: 0
+          examples: 0
+          values:
+            Search: 1
+      values:
+        Search:
+          - pageProductResults
+    valueType:
+      configuredBy: 1
+      consumers:
+        pageProductResults:
+          default: 1
+          variants: 0
+          examples: 0
+          values:
+            Placeholder: 1
+      values:
+        Placeholder:
+          - pageProductResults
+switchField:
+  directDependents: []
+  transitiveDependents: {}
+  directDependencies: []
+  transitiveDependencies: {}
+  contractDependents: []
+  contractDependencies: []
+  propUsage:
+    description:
+      configuredBy: 0
+      consumers: {}
+      values: {}
+    label:
+      configuredBy: 0
+      consumers: {}
+      values: {}
+    state:
+      configuredBy: 0
+      consumers: {}
+      values: {}
+    valueType:
+      configuredBy: 0
+      consumers: {}
+      values: {}
+tag:
+  directDependents: []
+  transitiveDependents: {}
+  directDependencies: []
+  transitiveDependencies: {}
+  contractDependents:
+    - pageProductResults
+  contractDependencies: []
+  propUsage:
+    label:
+      configuredBy: 6
+      consumers:
+        pageProductResults:
+          default: 0
+          variants: 0
+          examples: 6
+          values:
+            Modern: 2
+            Smart: 2
+            Spring: 2
+      values:
+        Modern:
+          - pageProductResults
+        Smart:
+          - pageProductResults
+        Spring:
+          - pageProductResults
+    removable:
+      configuredBy: 6
+      consumers:
+        pageProductResults:
+          default: 0
+          variants: 0
+          examples: 6
+          values:
+            "true": 6
+      values:
+        "true":
+          - pageProductResults
+    scheme:
+      configuredBy: 6
+      consumers:
+        pageProductResults:
+          default: 0
+          variants: 0
+          examples: 6
+          values:
+            Neutral: 6
+      values:
+        Neutral:
+          - pageProductResults
+    state:
+      configuredBy: 6
+      consumers:
+        pageProductResults:
+          default: 0
+          variants: 0
+          examples: 6
+          values:
+            Default: 6
+      values:
+        Default:
+          - pageProductResults
+    variant:
+      configuredBy: 6
+      consumers:
+        pageProductResults:
+          default: 0
+          variants: 0
+          examples: 6
+          values:
+            Secondary: 6
+      values:
+        Secondary:
+          - pageProductResults
+tagToggle:
+  directDependents: []
+  transitiveDependents: {}
+  directDependencies: []
+  transitiveDependencies: {}
+  contractDependents:
+    - tagToggleGroup
+  contractDependencies: []
+  propUsage:
+    icon:
+      configuredBy: 7
+      consumers:
+        tagToggleGroup:
+          default: 0
+          variants: 0
+          examples: 7
+          values:
+            check: 7
+      values:
+        check:
+          - tagToggleGroup
+    label:
+      configuredBy: 7
+      consumers:
+        tagToggleGroup:
+          default: 0
+          variants: 0
+          examples: 7
+          values:
+            Label: 7
+      values:
+        Label:
+          - tagToggleGroup
+    state:
+      configuredBy: 7
+      consumers:
+        tagToggleGroup:
+          default: 0
+          variants: 0
+          examples: 7
+          values:
+            Off: 6
+            On: 1
+      values:
+        Off:
+          - tagToggleGroup
+        On:
+          - tagToggleGroup
+tagToggleGroup:
+  directDependents:
+    - pageProductResults
+  transitiveDependents:
+    dialogCookiesDesktop: 2
+    dialogCookiesMobileDark: 2
+    dialogCookiesMobileLight: 2
+    dialogUpgradeDesktopDark: 2
+    dialogUpgradeDesktopLight: 2
+  directDependencies: []
+  transitiveDependencies: {}
+  contractDependents: []
+  contractDependencies:
+    - tagToggle
+  propUsage:
+    slot:
+      configuredBy: 0
+      consumers: {}
+      values: {}
+textareaField:
+  directDependents:
+    - formContact
+  transitiveDependents:
+    heroForm: 2
+    dialogUpgradeMobileDark: 3
+    dialogUpgradeMobileOverride: 3
+  directDependencies: []
+  transitiveDependencies: {}
+  contractDependents: []
+  contractDependencies: []
+  propUsage:
+    description:
+      configuredBy: 0
+      consumers: {}
+      values: {}
+    error:
+      configuredBy: 0
+      consumers: {}
+      values: {}
+    label:
+      configuredBy: 1
+      consumers:
+        formContact:
+          default: 1
+          variants: 0
+          examples: 0
+          values:
+            Message: 1
+      values:
+        Message:
+          - formContact
+    state:
+      configuredBy: 1
+      consumers:
+        formContact:
+          default: 1
+          variants: 0
+          examples: 0
+          values:
+            Default: 1
+      values:
+        Default:
+          - formContact
+    value:
+      configuredBy: 1
+      consumers:
+        formContact:
+          default: 1
+          variants: 0
+          examples: 0
+          values:
+            Value: 1
+      values:
+        Value:
+          - formContact
+    valueType:
+      configuredBy: 1
+      consumers:
+        formContact:
+          default: 1
+          variants: 0
+          examples: 0
+          values:
+            Placeholder: 1
+      values:
+        Placeholder:
+          - formContact
+textContentTitle:
+  directDependents:
+    - heroForm
+  transitiveDependents:
+    dialogUpgradeMobileDark: 2
+    dialogUpgradeMobileOverride: 2
+  directDependencies: []
+  transitiveDependencies: {}
+  contractDependents: []
+  contractDependencies: []
+  propUsage:
+    align:
+      configuredBy: 1
+      consumers:
+        heroForm:
+          default: 1
+          variants: 0
+          examples: 0
+          values:
+            Center: 1
+      values:
+        Center:
+          - heroForm
+    subtitle:
+      configuredBy: 1
+      consumers:
+        heroForm:
+          default: 1
+          variants: 0
+          examples: 0
+          values:
+            Subtitle: 1
+      values:
+        Subtitle:
+          - heroForm
+    title:
+      configuredBy: 1
+      consumers:
+        heroForm:
+          default: 1
+          variants: 0
+          examples: 0
+          values:
+            Title: 1
+      values:
+        Title:
+          - heroForm

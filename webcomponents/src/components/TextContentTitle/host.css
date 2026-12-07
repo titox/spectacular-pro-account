@@ -1,0 +1,46 @@
+/* Generated. Do not edit — regenerate with `specs webcomponents`. */
+
+@layer specs {
+
+:host, :host * {
+  box-sizing: border-box;
+}
+
+:host {
+  display: flex;
+  flex-direction: column;
+  gap: var(--size-space-200);
+  width: fit-content;
+  height: fit-content;
+}
+
+.text-content-title__title {
+  flex-shrink: 0;
+  color: var(--color-text-default-default);
+  font: var(--title-hero);
+  letter-spacing: var(--title-hero-letter-spacing, normal);
+}
+
+.text-content-title__subtitle {
+  flex-shrink: 0;
+  color: var(--color-text-default-secondary);
+  font: var(--subtitle);
+  letter-spacing: var(--subtitle-letter-spacing, normal);
+}
+
+/* Variant: align=Center */
+:host([align="center"]) {
+  align-items: center;
+}
+
+/* Variant: align=Center — title */
+:host([align="center"]) .text-content-title__title {
+  text-align: center;
+}
+
+/* Variant: align=Center — subtitle */
+:host([align="center"]) .text-content-title__subtitle {
+  text-align: center;
+}
+
+}

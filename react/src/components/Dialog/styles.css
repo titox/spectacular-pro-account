@@ -1,0 +1,28 @@
+/* Generated. Do not edit — regenerate with `specs react`. */
+
+@layer specs {
+
+.dialog, .dialog * {
+  box-sizing: border-box;
+}
+
+.dialog {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background: var(--color-background-utilities-scrim);
+  box-shadow: var(--blur-overlay-shadows, none) /* effects */;
+  filter: var(--blur-overlay-layer-blur, none) /* effects */;
+  backdrop-filter: var(--blur-overlay-background-blur, none) /* effects */;
+  width: var(--responsive-device-width);
+  height: 768px;
+}
+
+.dialog__dialog-body.dialog__dialog-body {
+  width: 100%;
+  height: fit-content;
+  flex-shrink: 0;
+}
+
+}

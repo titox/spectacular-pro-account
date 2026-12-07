@@ -1,0 +1,863 @@
+metadata:
+  source:
+    pageId: 348:13000
+    nodeId: 348:13517
+    nodeType: COMPONENT_SET
+  lastUpdated: 2026-12-07T14:55:08.000Z
+  concern: examples
+slotContentExamples:
+  pageProductResults__slot__default:
+    anatomy:
+      section:
+        type: container
+        $extensions:
+          com.figma:
+            name: Section
+      text:
+        type: instance
+        instanceOf: text
+        $extensions:
+          com.figma:
+            name: Text
+      keywordList:
+        type: container
+        $extensions:
+          com.figma:
+            name: Keyword List
+      tag:
+        type: instance
+        instanceOf: tag
+        $extensions:
+          com.figma:
+            name: Tag
+      tag2:
+        type: instance
+        instanceOf: tag
+        $extensions:
+          com.figma:
+            name: Tag__2
+      tag3:
+        type: instance
+        instanceOf: tag
+        $extensions:
+          com.figma:
+            name: Tag__3
+      section2:
+        type: container
+        $extensions:
+          com.figma:
+            name: Section__2
+      checkboxGroup:
+        type: instance
+        instanceOf: checkboxGroup
+        $extensions:
+          com.figma:
+            name: Checkbox Group
+      sliderField:
+        type: instance
+        instanceOf: sliderField
+        $extensions:
+          com.figma:
+            name: Slider Field
+      section3:
+        type: container
+        $extensions:
+          com.figma:
+            name: Section__3
+      text2:
+        type: instance
+        instanceOf: text
+        $extensions:
+          com.figma:
+            name: Text__2
+      checkboxGroup2:
+        type: instance
+        instanceOf: checkboxGroup
+        $extensions:
+          com.figma:
+            name: Checkbox Group__2
+      section4:
+        type: container
+        $extensions:
+          com.figma:
+            name: Section__4
+      text3:
+        type: instance
+        instanceOf: text
+        $extensions:
+          com.figma:
+            name: Text__3
+      checkboxGroup3:
+        type: instance
+        instanceOf: checkboxGroup
+        $extensions:
+          com.figma:
+            name: Checkbox Group__3
+    elements:
+      section:
+        styles:
+          layoutMode: VERTICAL
+          layoutSizingHorizontal: FILL
+          layoutSizingVertical: HUG
+          itemSpacing:
+            $token: Size/Space/300
+            $type: dimension
+      text:
+        styles:
+          layoutSizingHorizontal: HUG
+          layoutSizingVertical: HUG
+        propConfigurations:
+          text: Keywords
+        instanceOf: text
+      keywordList:
+        styles:
+          cornerRadius:
+            $token: Size/Radius/100
+            $type: dimension
+          primaryAxisSizingMode: FIXED
+          layoutMode: HORIZONTAL
+          wrap: true
+          layoutSizingHorizontal: FILL
+          layoutSizingVertical: HUG
+          itemSpacing:
+            horizontal:
+              $token: Size/Space/100
+              $type: dimension
+            vertical:
+              $token: Size/Space/100
+              $type: dimension
+      tag:
+        styles:
+          layoutSizingHorizontal: HUG
+          layoutSizingVertical: HUG
+        propConfigurations:
+          label: Spring
+          removable: true
+          scheme: Neutral
+          state: Default
+          variant: Secondary
+        instanceOf: tag
+      tag2:
+        styles:
+          layoutSizingHorizontal: HUG
+          layoutSizingVertical: HUG
+        propConfigurations:
+          label: Smart
+          removable: true
+          scheme: Neutral
+          state: Default
+          variant: Secondary
+        instanceOf: tag
+      tag3:
+        styles:
+          layoutSizingHorizontal: HUG
+          layoutSizingVertical: HUG
+        propConfigurations:
+          label: Modern
+          removable: true
+          scheme: Neutral
+          state: Default
+          variant: Secondary
+        instanceOf: tag
+      section2:
+        styles:
+          layoutMode: VERTICAL
+          layoutSizingHorizontal: FILL
+          layoutSizingVertical: HUG
+          itemSpacing:
+            $token: Size/Space/400
+            $type: dimension
+      checkboxGroup:
+        styles:
+          layoutSizingHorizontal: HUG
+          layoutSizingVertical: HUG
+        propConfigurations:
+          orientation: horizontal
+        instanceOf: checkboxGroup
+      sliderField:
+        styles:
+          layoutSizingHorizontal: FILL
+          layoutSizingVertical: HUG
+        propConfigurations:
+          label: Label
+          description: null
+          hasLabel: true
+          state: Default
+        instanceOf: sliderField
+      section3:
+        styles:
+          layoutMode: VERTICAL
+          layoutSizingHorizontal: FILL
+          layoutSizingVertical: HUG
+          itemSpacing:
+            $token: Size/Space/300
+            $type: dimension
+      text2:
+        styles:
+          layoutSizingHorizontal: HUG
+          layoutSizingVertical: HUG
+        propConfigurations:
+          text: Color
+        instanceOf: text
+      checkboxGroup2:
+        styles:
+          height: 202
+          layoutSizingHorizontal: HUG
+        propConfigurations:
+          orientation: horizontal
+        instanceOf: checkboxGroup
+      section4:
+        styles:
+          layoutMode: VERTICAL
+          layoutSizingHorizontal: FILL
+          layoutSizingVertical: HUG
+          itemSpacing:
+            $token: Size/Space/300
+            $type: dimension
+      text3:
+        styles:
+          layoutSizingHorizontal: HUG
+          layoutSizingVertical: HUG
+        propConfigurations:
+          text: Size
+        instanceOf: text
+      checkboxGroup3:
+        styles:
+          height: 202
+          layoutSizingHorizontal: HUG
+        propConfigurations:
+          orientation: horizontal
+        instanceOf: checkboxGroup
+    layout:
+      - section:
+          - text
+          - keywordList:
+              - tag
+              - tag2
+              - tag3
+      - section2:
+          - checkboxGroup
+      - sliderField
+      - section3:
+          - text2
+          - checkboxGroup2
+      - section4:
+          - text3
+          - checkboxGroup3
+  pageProductResults__cardGrid__default:
+    anatomy:
+      productInfoCard:
+        type: instance
+        instanceOf: productInfoCard
+        $extensions:
+          com.figma:
+            name: Product Info Card
+      productInfoCard2:
+        type: instance
+        instanceOf: productInfoCard
+        $extensions:
+          com.figma:
+            name: Product Info Card__2
+      productInfoCard3:
+        type: instance
+        instanceOf: productInfoCard
+        $extensions:
+          com.figma:
+            name: Product Info Card__3
+      productInfoCard4:
+        type: instance
+        instanceOf: productInfoCard
+        $extensions:
+          com.figma:
+            name: Product Info Card__4
+      productInfoCard5:
+        type: instance
+        instanceOf: productInfoCard
+        $extensions:
+          com.figma:
+            name: Product Info Card__5
+      productInfoCard6:
+        type: instance
+        instanceOf: productInfoCard
+        $extensions:
+          com.figma:
+            name: Product Info Card__6
+    elements:
+      productInfoCard:
+        styles:
+          layoutSizingHorizontal: FILL
+          layoutSizingVertical: HUG
+        propConfigurations:
+          showDescription: false
+          body:
+            $slotContent: "#/components/pageProductResults/slotContentExamples/productInfoCard__body__default"
+        instanceOf: productInfoCard
+      productInfoCard2:
+        styles:
+          layoutSizingHorizontal: FILL
+          layoutSizingVertical: HUG
+        propConfigurations:
+          showDescription: false
+        instanceOf: productInfoCard
+      productInfoCard3:
+        styles:
+          layoutSizingHorizontal: FILL
+          layoutSizingVertical: HUG
+        propConfigurations:
+          showDescription: false
+        instanceOf: productInfoCard
+      productInfoCard4:
+        styles:
+          layoutSizingHorizontal: FILL
+          layoutSizingVertical: HUG
+        propConfigurations:
+          showDescription: false
+        instanceOf: productInfoCard
+      productInfoCard5:
+        styles:
+          layoutSizingHorizontal: FILL
+          layoutSizingVertical: HUG
+        propConfigurations:
+          showDescription: false
+        instanceOf: productInfoCard
+      productInfoCard6:
+        styles:
+          layoutSizingHorizontal: FILL
+          layoutSizingVertical: HUG
+        propConfigurations:
+          showDescription: false
+        instanceOf: productInfoCard
+    layout:
+      - productInfoCard
+      - productInfoCard2
+      - productInfoCard3
+      - productInfoCard4
+      - productInfoCard5
+      - productInfoCard6
+  productInfoCard__body__default:
+    anatomy:
+      text:
+        type: instance
+        instanceOf: text
+        $extensions:
+          com.figma:
+            name: Text
+      textStrong:
+        type: instance
+        instanceOf: textStrong
+        $extensions:
+          com.figma:
+            name: Text Strong
+      textSmall:
+        type: instance
+        instanceOf: textSmall
+        $extensions:
+          com.figma:
+            name: Text Small
+    elements:
+      text:
+        styles:
+          layoutSizingHorizontal: FILL
+          layoutSizingVertical: HUG
+        propConfigurations:
+          text: Text
+        instanceOf: text
+      textStrong:
+        styles:
+          layoutSizingHorizontal: HUG
+          layoutSizingVertical: HUG
+        propConfigurations:
+          text: $0
+        instanceOf: textStrong
+      textSmall:
+        styles:
+          visible: false
+        propConfigurations:
+          text: Body text.
+        instanceOf: textSmall
+    layout:
+      - text
+      - textStrong
+      - textSmall
+  pageProductResults__slot__mobile:
+    anatomy:
+      section:
+        type: container
+        $extensions:
+          com.figma:
+            name: Section
+      text:
+        type: instance
+        instanceOf: text
+        $extensions:
+          com.figma:
+            name: Text
+      keywordList:
+        type: container
+        $extensions:
+          com.figma:
+            name: Keyword List
+      tag:
+        type: instance
+        instanceOf: tag
+        $extensions:
+          com.figma:
+            name: Tag
+      tag2:
+        type: instance
+        instanceOf: tag
+        $extensions:
+          com.figma:
+            name: Tag__2
+      tag3:
+        type: instance
+        instanceOf: tag
+        $extensions:
+          com.figma:
+            name: Tag__3
+      section2:
+        type: container
+        $extensions:
+          com.figma:
+            name: Section__2
+      fieldset:
+        type: container
+        $extensions:
+          com.figma:
+            name: Fieldset
+      checkboxField:
+        type: instance
+        instanceOf: checkboxField
+        $extensions:
+          com.figma:
+            name: Checkbox Field
+      checkboxField2:
+        type: instance
+        instanceOf: checkboxField
+        $extensions:
+          com.figma:
+            name: Checkbox Field__2
+      sliderField:
+        type: instance
+        instanceOf: sliderField
+        $extensions:
+          com.figma:
+            name: Slider Field
+      section3:
+        type: container
+        $extensions:
+          com.figma:
+            name: Section__3
+      text2:
+        type: instance
+        instanceOf: text
+        $extensions:
+          com.figma:
+            name: Text__2
+      fieldset2:
+        type: container
+        $extensions:
+          com.figma:
+            name: Fieldset__2
+      checkboxField3:
+        type: instance
+        instanceOf: checkboxField
+        $extensions:
+          com.figma:
+            name: Checkbox Field__3
+      checkboxField4:
+        type: instance
+        instanceOf: checkboxField
+        $extensions:
+          com.figma:
+            name: Checkbox Field__4
+      checkboxField5:
+        type: instance
+        instanceOf: checkboxField
+        $extensions:
+          com.figma:
+            name: Checkbox Field__5
+      checkboxField6:
+        type: instance
+        instanceOf: checkboxField
+        $extensions:
+          com.figma:
+            name: Checkbox Field__6
+      section4:
+        type: container
+        $extensions:
+          com.figma:
+            name: Section__4
+      text3:
+        type: instance
+        instanceOf: text
+        $extensions:
+          com.figma:
+            name: Text__3
+      fieldset3:
+        type: container
+        $extensions:
+          com.figma:
+            name: Fieldset__3
+      checkboxField7:
+        type: instance
+        instanceOf: checkboxField
+        $extensions:
+          com.figma:
+            name: Checkbox Field__7
+      checkboxField8:
+        type: instance
+        instanceOf: checkboxField
+        $extensions:
+          com.figma:
+            name: Checkbox Field__8
+      checkboxField9:
+        type: instance
+        instanceOf: checkboxField
+        $extensions:
+          com.figma:
+            name: Checkbox Field__9
+      checkboxField10:
+        type: instance
+        instanceOf: checkboxField
+        $extensions:
+          com.figma:
+            name: Checkbox Field__10
+      checkboxField11:
+        type: instance
+        instanceOf: checkboxField
+        $extensions:
+          com.figma:
+            name: Checkbox Field__11
+    elements:
+      section:
+        styles:
+          layoutMode: VERTICAL
+          layoutSizingHorizontal: FILL
+          layoutSizingVertical: HUG
+          itemSpacing:
+            $token: Size/Space/300
+            $type: dimension
+      text:
+        styles:
+          layoutSizingHorizontal: HUG
+          layoutSizingVertical: HUG
+        propConfigurations:
+          text: Keywords
+        instanceOf: text
+      keywordList:
+        styles:
+          cornerRadius:
+            $token: Size/Radius/100
+            $type: dimension
+          primaryAxisSizingMode: FIXED
+          layoutMode: HORIZONTAL
+          wrap: true
+          layoutSizingHorizontal: FILL
+          layoutSizingVertical: HUG
+          strokes:
+            $token: Color/Border/Default/Default
+            $type: color
+          strokeWeight: 1
+          itemSpacing:
+            horizontal:
+              $token: Size/Space/100
+              $type: dimension
+            vertical: 4
+          padding:
+            $token: "[collection-name-unresolved]/Unavailable variable"
+            $type: dimension
+            $extensions:
+              com.figma:
+                id: VariableID:9:11268
+                rawValue: 4
+                name: Unavailable variable
+          backgroundColor:
+            $token: Color/Background/Default/Secondary
+            $type: color
+      tag:
+        styles:
+          layoutSizingHorizontal: HUG
+          layoutSizingVertical: HUG
+        propConfigurations:
+          label: Spring
+          removable: true
+          scheme: Neutral
+          state: Default
+          variant: Secondary
+        instanceOf: tag
+      tag2:
+        styles:
+          layoutSizingHorizontal: HUG
+          layoutSizingVertical: HUG
+        propConfigurations:
+          label: Smart
+          removable: true
+          scheme: Neutral
+          state: Default
+          variant: Secondary
+        instanceOf: tag
+      tag3:
+        styles:
+          layoutSizingHorizontal: HUG
+          layoutSizingVertical: HUG
+        propConfigurations:
+          label: Modern
+          removable: true
+          scheme: Neutral
+          state: Default
+          variant: Secondary
+        instanceOf: tag
+      section2:
+        styles:
+          layoutMode: VERTICAL
+          layoutSizingHorizontal: FILL
+          layoutSizingVertical: HUG
+          itemSpacing:
+            $token: Size/Space/400
+            $type: dimension
+      fieldset:
+        styles:
+          layoutMode: VERTICAL
+          layoutSizingHorizontal: FILL
+          layoutSizingVertical: HUG
+          itemSpacing:
+            $token: Size/Space/300
+            $type: dimension
+      checkboxField:
+        styles:
+          layoutSizingHorizontal: HUG
+          layoutSizingVertical: HUG
+        propConfigurations:
+          required: true
+          error: Error
+          hasError: false
+          label: Label
+          description: Description
+          hasDescription: false
+          state: Default
+          valueType: Checked
+        instanceOf: checkboxField
+      checkboxField2:
+        styles:
+          layoutSizingHorizontal: HUG
+          layoutSizingVertical: HUG
+        propConfigurations:
+          required: true
+          error: Error
+          hasError: false
+          label: Label
+          description: Description
+          hasDescription: false
+          state: Default
+          valueType: Checked
+        instanceOf: checkboxField
+      sliderField:
+        styles:
+          layoutSizingHorizontal: FILL
+          layoutSizingVertical: HUG
+        propConfigurations:
+          label: Label
+          description: null
+          hasLabel: true
+          state: Default
+        instanceOf: sliderField
+      section3:
+        styles:
+          layoutMode: VERTICAL
+          layoutSizingHorizontal: FILL
+          layoutSizingVertical: HUG
+          itemSpacing:
+            $token: Size/Space/300
+            $type: dimension
+      text2:
+        styles:
+          layoutSizingHorizontal: HUG
+          layoutSizingVertical: HUG
+        propConfigurations:
+          text: Color
+        instanceOf: text
+      fieldset2:
+        styles:
+          layoutMode: VERTICAL
+          layoutSizingHorizontal: FILL
+          layoutSizingVertical: HUG
+          itemSpacing:
+            $token: Size/Space/300
+            $type: dimension
+      checkboxField3:
+        styles:
+          layoutSizingHorizontal: HUG
+          layoutSizingVertical: HUG
+        propConfigurations:
+          required: true
+          error: Error
+          hasError: false
+          label: Label
+          description: Description
+          hasDescription: false
+          state: Default
+          valueType: Checked
+        instanceOf: checkboxField
+      checkboxField4:
+        styles:
+          layoutSizingHorizontal: HUG
+          layoutSizingVertical: HUG
+        propConfigurations:
+          required: true
+          error: Error
+          hasError: false
+          label: Label
+          description: Description
+          hasDescription: false
+          state: Default
+          valueType: Checked
+        instanceOf: checkboxField
+      checkboxField5:
+        styles:
+          layoutSizingHorizontal: HUG
+          layoutSizingVertical: HUG
+        propConfigurations:
+          required: true
+          error: Error
+          hasError: false
+          label: Label
+          description: Description
+          hasDescription: false
+          state: Default
+          valueType: Checked
+        instanceOf: checkboxField
+      checkboxField6:
+        styles:
+          layoutSizingHorizontal: HUG
+          layoutSizingVertical: HUG
+        propConfigurations:
+          required: true
+          error: Error
+          hasError: false
+          label: Label
+          description: Description
+          hasDescription: false
+          state: Default
+          valueType: Checked
+        instanceOf: checkboxField
+      section4:
+        styles:
+          layoutMode: VERTICAL
+          layoutSizingHorizontal: FILL
+          layoutSizingVertical: HUG
+          itemSpacing:
+            $token: Size/Space/300
+            $type: dimension
+      text3:
+        styles:
+          layoutSizingHorizontal: HUG
+          layoutSizingVertical: HUG
+        propConfigurations:
+          text: Size
+        instanceOf: text
+      fieldset3:
+        styles:
+          layoutMode: VERTICAL
+          layoutSizingHorizontal: FILL
+          layoutSizingVertical: HUG
+          itemSpacing:
+            $token: Size/Space/300
+            $type: dimension
+      checkboxField7:
+        styles:
+          layoutSizingHorizontal: HUG
+          layoutSizingVertical: HUG
+        propConfigurations:
+          required: true
+          error: Error
+          hasError: false
+          label: Label
+          description: Description
+          hasDescription: false
+          state: Default
+          valueType: Checked
+        instanceOf: checkboxField
+      checkboxField8:
+        styles:
+          layoutSizingHorizontal: HUG
+          layoutSizingVertical: HUG
+        propConfigurations:
+          required: true
+          error: Error
+          hasError: false
+          label: Label
+          description: Description
+          hasDescription: false
+          state: Default
+          valueType: Checked
+        instanceOf: checkboxField
+      checkboxField9:
+        styles:
+          layoutSizingHorizontal: FILL
+          layoutSizingVertical: HUG
+        propConfigurations:
+          required: true
+          error: Error
+          hasError: false
+          label: Label
+          description: Description
+          hasDescription: false
+          state: Default
+          valueType: Checked
+        instanceOf: checkboxField
+      checkboxField10:
+        styles:
+          layoutSizingHorizontal: HUG
+          layoutSizingVertical: HUG
+        propConfigurations:
+          required: true
+          error: Error
+          hasError: false
+          label: Label
+          description: Description
+          hasDescription: false
+          state: Default
+          valueType: Checked
+        instanceOf: checkboxField
+      checkboxField11:
+        styles:
+          layoutSizingHorizontal: HUG
+          layoutSizingVertical: HUG
+        propConfigurations:
+          required: true
+          error: Error
+          hasError: false
+          label: Label
+          description: Description
+          hasDescription: false
+          state: Default
+          valueType: Checked
+        instanceOf: checkboxField
+    layout:
+      - section:
+          - text
+          - keywordList:
+              - tag
+              - tag2
+              - tag3
+      - section2:
+          - fieldset:
+              - checkboxField
+              - checkboxField2
+      - sliderField
+      - section3:
+          - text2
+          - fieldset2:
+              - checkboxField3
+              - checkboxField4
+              - checkboxField5
+              - checkboxField6
+      - section4:
+          - text3
+          - fieldset3:
+              - checkboxField7
+              - checkboxField8
+              - checkboxField9
+              - checkboxField10
+              - checkboxField11

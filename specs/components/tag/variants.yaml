@@ -1,0 +1,304 @@
+default:
+  layout:
+    - root:
+        - tag
+        - x
+  elements:
+    root:
+      styles:
+        cornerRadius:
+          $token: Size/Radius/200
+          $type: dimension
+        mainAxisAlignment: CENTER
+        crossAxisAlignment: CENTER
+        layoutMode: HORIZONTAL
+        layoutSizingHorizontal: HUG
+        layoutSizingVertical: HUG
+        itemSpacing:
+          $token: Size/Space/200
+          $type: dimension
+        padding:
+          $token: Size/Space/200
+          $type: dimension
+        backgroundColor:
+          $token: Color/Background/Brand/Default
+          $type: color
+    tag:
+      styles:
+        layoutSizingHorizontal: HUG
+        layoutSizingVertical: HUG
+        textColor:
+          $token: Color/Text/Brand/On Brand
+          $type: color
+        typography:
+          $token: Single Line/Body Base
+          $type: typography
+      content:
+        $binding: "#/props/label"
+    x:
+      styles:
+        visible:
+          $binding: "#/props/removable"
+        width: 16
+        height: 16
+        fillColor:
+          $token: Color/Icon/Brand/On Brand
+          $type: color
+      content: x
+variants:
+  - configuration:
+      variant: Secondary
+    elements:
+      root:
+        styles:
+          backgroundColor:
+            $token: Color/Background/Brand/Tertiary
+            $type: color
+      tag:
+        styles:
+          textColor:
+            $token: Color/Text/Brand/On Brand Tertiary
+            $type: color
+      x:
+        styles:
+          fillColor:
+            $token: Color/Icon/Brand/On Brand Tertiary
+            $type: color
+  - configuration:
+      state: Hover
+    elements:
+      root:
+        styles:
+          backgroundColor:
+            $token: Color/Background/Brand/Hover
+            $type: color
+  - configuration:
+      scheme: Neutral
+    elements:
+      root:
+        styles:
+          backgroundColor:
+            $token: Color/Background/Default/Tertiary
+            $type: color
+      tag:
+        styles:
+          textColor:
+            $token: Color/Text/Default/Default
+            $type: color
+      x:
+        styles:
+          fillColor:
+            $token: Color/Icon/Default/Default
+            $type: color
+  - configuration:
+      scheme: Positive
+    elements:
+      root:
+        styles:
+          backgroundColor:
+            $token: Color/Background/Positive/Default
+            $type: color
+      tag:
+        styles:
+          textColor:
+            $token: Color/Text/Positive/On Positive
+            $type: color
+      x:
+        styles:
+          fillColor:
+            $token: Color/Icon/Positive/On Positive
+            $type: color
+  - configuration:
+      scheme: Danger
+    elements:
+      root:
+        styles:
+          backgroundColor:
+            $token: Color/Background/Danger/Default
+            $type: color
+      tag:
+        styles:
+          textColor:
+            $token: Color/Text/Danger/On Danger
+            $type: color
+      x:
+        styles:
+          fillColor:
+            $token: Color/Icon/Danger/On Danger
+            $type: color
+  - configuration:
+      scheme: Warning
+    elements:
+      root:
+        styles:
+          backgroundColor:
+            $token: Color/Background/Warning/Default
+            $type: color
+      tag:
+        styles:
+          textColor:
+            $token: Color/Text/Warning/On Warning
+            $type: color
+      x:
+        styles:
+          fillColor:
+            $token: Color/Icon/Warning/On Warning
+            $type: color
+  - configuration:
+      state: Hover
+      variant: Secondary
+    elements:
+      root:
+        styles:
+          backgroundColor:
+            $token: Color/Background/Brand/Tertiary Hover
+            $type: color
+  - configuration:
+      scheme: Neutral
+      variant: Secondary
+    elements:
+      root:
+        styles:
+          backgroundColor:
+            $token: Color/Background/Default/Secondary
+            $type: color
+  - configuration:
+      scheme: Neutral
+      state: Hover
+    elements:
+      root:
+        styles:
+          backgroundColor:
+            $token: Color/Background/Default/Tertiary Hover
+            $type: color
+  - configuration:
+      scheme: Positive
+      variant: Secondary
+    elements:
+      root:
+        styles:
+          backgroundColor:
+            $token: Color/Background/Positive/Secondary
+            $type: color
+      tag:
+        styles:
+          textColor:
+            $token: Color/Text/Positive/On Positive Secondary
+            $type: color
+      x:
+        styles:
+          fillColor:
+            $token: Color/Icon/Positive/On Positive Secondary
+            $type: color
+  - configuration:
+      scheme: Positive
+      state: Hover
+    elements:
+      root:
+        styles:
+          backgroundColor:
+            $token: Color/Background/Positive/Hover
+            $type: color
+  - configuration:
+      scheme: Danger
+      variant: Secondary
+    elements:
+      root:
+        styles:
+          backgroundColor:
+            $token: Color/Background/Danger/Secondary
+            $type: color
+      tag:
+        styles:
+          textColor:
+            $token: Color/Text/Danger/On Danger Secondary
+            $type: color
+      x:
+        styles:
+          fillColor:
+            $token: Color/Icon/Danger/On Danger Secondary
+            $type: color
+  - configuration:
+      scheme: Danger
+      state: Hover
+    elements:
+      root:
+        styles:
+          backgroundColor:
+            $token: Color/Background/Danger/Hover
+            $type: color
+  - configuration:
+      scheme: Warning
+      variant: Secondary
+    elements:
+      root:
+        styles:
+          backgroundColor:
+            $token: Color/Background/Warning/Secondary
+            $type: color
+      tag:
+        styles:
+          textColor:
+            $token: Color/Text/Warning/On Warning Secondary
+            $type: color
+      x:
+        styles:
+          fillColor:
+            $token: Color/Icon/Warning/On Warning Secondary
+            $type: color
+  - configuration:
+      scheme: Warning
+      state: Hover
+    elements:
+      root:
+        styles:
+          backgroundColor:
+            $token: Color/Background/Warning/Hover
+            $type: color
+  - configuration:
+      scheme: Neutral
+      state: Hover
+      variant: Secondary
+    elements:
+      root:
+        styles:
+          backgroundColor:
+            $token: Color/Background/Default/Secondary Hover
+            $type: color
+  - configuration:
+      scheme: Positive
+      state: Hover
+      variant: Secondary
+    elements:
+      root:
+        styles:
+          backgroundColor:
+            $token: Color/Background/Positive/Secondary Hover
+            $type: color
+  - configuration:
+      scheme: Danger
+      state: Hover
+      variant: Secondary
+    elements:
+      root:
+        styles:
+          backgroundColor:
+            $token: Color/Background/Danger/Secondary Hover
+            $type: color
+  - configuration:
+      scheme: Warning
+      state: Hover
+      variant: Secondary
+    elements:
+      root:
+        styles:
+          backgroundColor:
+            $token: Color/Background/Warning/Secondary Hover
+            $type: color
+metadata:
+  source:
+    pageId: 128:10523
+    nodeId: 56:8830
+    nodeType: COMPONENT_SET
+  lastUpdated: 2026-12-07T14:55:08.000Z
+  concern: variants

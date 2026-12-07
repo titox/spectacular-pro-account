@@ -1,0 +1,9 @@
+/* Hand-written. The Figma restructure (Input frame, Clear layer) left the emitted
+   Search without its Filled look: Clear stays hidden, the search icon stays
+   visible and the value stays tertiary. Filled is detected by the Clear element. */
+.search:has(.search__clear) .search__clear { display: block; }
+.search:has(.search__clear) .search__search { display: none; }
+.search:has(.search__clear) .search__input { color: var(--color-text-default-default); }
+.search[data-state="disabled"]:has(.search__clear) .search__clear {
+  background-color: var(--color-icon-disabled-on-disabled);
+}

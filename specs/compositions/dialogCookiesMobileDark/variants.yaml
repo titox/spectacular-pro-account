@@ -1,0 +1,56 @@
+elements:
+  root:
+    styles:
+      clipsContent: true
+      cornerRadius:
+        $token: Size/Radius/400
+        $type: dimension
+      width:
+        $token: Responsive/Device Width
+        $type: dimension
+      height: 812
+      effects:
+        $token: Drop Shadow/400
+        $type: effects
+  pageProductResults:
+    styles:
+      position: ABSOLUTE
+      top: -230
+      start: 0
+      width:
+        $token: Responsive/Device Width
+        $type: dimension
+    propConfigurations:
+      platform: Desktop
+      slot:
+        $slotContent: "#/compositions/dialogCookiesMobileDark/slotContent/pageProductResults__slot__default"
+      cardGrid:
+        $slotContent: "#/compositions/dialogCookiesMobileDark/slotContent/pageProductResults__cardGrid__default"
+    instanceOf: pageProductResults
+  dialog:
+    styles:
+      height: 812
+      position: ABSOLUTE
+      start: 0
+      centerVerticalOffset: 0
+      width:
+        $token: Responsive/Device Width
+        $type: dimension
+    propConfigurations:
+      $nested:
+        - path:
+            - dialogBody
+          layer:
+            $slotContent: "#/compositions/dialogCookiesMobileDark/slotContent/dialogBody__layer__default"
+    instanceOf: dialog
+layout:
+  - root:
+      - pageProductResults
+      - dialog
+metadata:
+  source:
+    pageId: 128:10421
+    nodeId: 321:9970
+    nodeType: FRAME
+  lastUpdated: 2026-12-07T14:55:08.000Z
+  concern: variants

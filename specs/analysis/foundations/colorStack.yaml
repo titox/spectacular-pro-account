@@ -1,0 +1,5 @@
+$type: colorStack
+tokens:
+  - $token: Image Placeholder
+    $type: colorStack
+    source: style

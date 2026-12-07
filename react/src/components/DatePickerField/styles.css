@@ -1,0 +1,170 @@
+/* Generated. Do not edit — regenerate with `specs react`. */
+
+@layer specs {
+
+.date-picker-field, .date-picker-field * {
+  box-sizing: border-box;
+}
+
+/* textbox role: neutralize user-agent styling for the emitted element. */
+.date-picker-field__textbox {
+  appearance: none;
+  -webkit-appearance: none;
+  background: none;
+  border: 0;
+  margin: 0;
+  padding: 0;
+  font: inherit;
+  color: inherit;
+  text-align: inherit;
+}
+
+/* button role: neutralize user-agent styling for the emitted element. */
+.date-picker-field__calendar {
+  appearance: none;
+  -webkit-appearance: none;
+  background: none;
+  border: 0;
+  margin: 0;
+  padding: 0;
+  font: inherit;
+  color: inherit;
+  text-align: inherit;
+}
+
+.date-picker-field {
+  display: flex;
+  flex-direction: column;
+  gap: var(--size-space-200);
+  width: fit-content;
+  height: fit-content;
+}
+
+.date-picker-field__label {
+  flex-shrink: 0;
+  color: var(--color-text-default-default);
+  font: var(--body-base);
+  letter-spacing: var(--body-base-letter-spacing, normal);
+}
+
+.date-picker-field__description {
+  flex-shrink: 0;
+  color: var(--color-text-default-secondary);
+  width: 240px;
+  height: 22px;
+  font: var(--body-base);
+  letter-spacing: var(--body-base-letter-spacing, normal);
+  display: inline-block;
+}
+
+.date-picker-field__input {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: var(--size-space-200);
+  flex-shrink: 0;
+  background: var(--color-background-default-default);
+  outline-color: var(--color-border-default-default);
+  outline-style: solid;
+  outline-width: var(--size-stroke-border);
+  border-radius: var(--size-radius-200);
+  height: 40px;
+  min-width: 120px;
+  padding-block: var(--size-space-300);
+  padding-inline: var(--size-space-400);
+}
+
+.date-picker-field__textbox {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  flex: 1 0 0;
+  height: fit-content;
+}
+
+.date-picker-field__calendar {
+  flex-shrink: 0;
+  background-color: var(--color-icon-default-default);
+  width: 16px;
+  height: 16px;
+  mask: var(--glyph, none) no-repeat center / contain;
+  -webkit-mask: var(--glyph, none) no-repeat center / contain;
+  display: block;
+}
+
+.date-picker-field__error {
+  flex-shrink: 0;
+  color: var(--color-text-danger-default);
+  font: var(--body-base);
+  letter-spacing: var(--body-base-letter-spacing, normal);
+  display: none;
+}
+
+/* textbox role: text styling from the consumed value element. */
+.date-picker-field__textbox {
+  color: var(--color-text-default-default);
+  font: var(--single-line-body-base);
+  letter-spacing: var(--single-line-body-base-letter-spacing, normal);
+}
+
+/* Variant: state=Error — input */
+.date-picker-field[data-state="error"] .date-picker-field__input {
+  outline-color: var(--color-border-danger-default);
+  outline-style: solid;
+}
+
+/* Variant: state=Error — error */
+.date-picker-field[data-state="error"] .date-picker-field__error {
+  display: block;
+}
+
+/* Variant: state=Disabled — label */
+.date-picker-field[data-state="disabled"] .date-picker-field__label {
+  color: var(--color-text-disabled-default);
+}
+
+/* Variant: state=Disabled — description */
+.date-picker-field[data-state="disabled"] .date-picker-field__description {
+  color: var(--color-text-disabled-default);
+}
+
+/* Variant: state=Disabled — input */
+.date-picker-field[data-state="disabled"] .date-picker-field__input {
+  background: var(--color-background-disabled-default);
+  outline-color: var(--color-border-neutral-tertiary);
+  outline-style: solid;
+}
+
+/* Variant: state=Disabled — value */
+.date-picker-field[data-state="disabled"] .date-picker-field__value {
+  color: var(--color-text-disabled-default);
+}
+
+/* Variant: state=Disabled — calendar */
+.date-picker-field[data-state="disabled"] .date-picker-field__calendar {
+  background-color: var(--color-icon-disabled-on-disabled);
+}
+
+/* Variant: state=Hover — description */
+.date-picker-field:hover:not(:disabled):not([aria-disabled="true"]) .date-picker-field__description {
+  display: none;
+}
+
+/* Variant: state=Focus — description */
+.date-picker-field:has(:focus-visible) .date-picker-field__description {
+  display: none;
+}
+
+/* Variant: state=Focus — input */
+.date-picker-field:has(:focus-visible) .date-picker-field__input {
+  outline-color: var(--color-border-focus-default);
+  outline-style: solid;
+  outline-width: var(--size-stroke-focus-ring);
+}
+
+/* Disabled affordance: the states convention names a disabled concept. */
+.date-picker-field[data-state="disabled"] {
+  cursor: not-allowed;
+}
+
+}

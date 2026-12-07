@@ -1,0 +1,43 @@
+title: Button Group
+anatomy:
+  root:
+    type: container
+  button:
+    type: instance
+    instanceOf: button
+    $extensions:
+      com.figma:
+        name: Button
+props:
+  align:
+    type: string
+    default: Justify
+    enum:
+      - Justify
+      - Start
+      - End
+      - Center
+      - Stack
+    nullable: false
+    $extensions:
+      com.figma:
+        name: Align
+  buttonStart:
+    type: boolean
+    default: true
+    $extensions:
+      com.figma:
+        name: Button Start
+  buttonEnd:
+    type: boolean
+    default: true
+    $extensions:
+      com.figma:
+        name: Button End
+metadata:
+  source:
+    pageId: 128:10284
+    nodeId: 2072:9432
+    nodeType: COMPONENT_SET
+  lastUpdated: 2026-12-07T14:55:08.000Z
+  concern: api

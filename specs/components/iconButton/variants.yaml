@@ -1,0 +1,222 @@
+default:
+  layout:
+    - root:
+        - container
+  elements:
+    root:
+      styles:
+        clipsContent: true
+        cornerRadius:
+          $token: Typography Primitives/Scale 06
+          $type: dimension
+        mainAxisAlignment: CENTER
+        crossAxisAlignment: CENTER
+        layoutMode: HORIZONTAL
+        layoutSizingHorizontal: HUG
+        layoutSizingVertical: HUG
+        strokes:
+          $token: Color/Border/Brand/Default
+          $type: color
+        strokeWeight:
+          $token: Size/Stroke/Border
+          $type: dimension
+        itemSpacing:
+          $token: Size/Space/200
+          $type: dimension
+        padding:
+          $token: Size/Space/300
+          $type: dimension
+        backgroundColor:
+          $token: Color/Background/Brand/Default
+          $type: color
+    container:
+      styles:
+        width: 20
+        height: 20
+        fillColor:
+          $token: Color/Icon/Brand/On Brand
+          $type: color
+      content:
+        $binding: "#/props/icon"
+variants:
+  - configuration:
+      size: Small
+    elements:
+      root:
+        styles:
+          itemSpacing: 0
+          padding:
+            $token: Size/Space/200
+            $type: dimension
+  - configuration:
+      state: Hover
+    elements:
+      root:
+        styles:
+          backgroundColor:
+            $token: Color/Background/Brand/Hover
+            $type: color
+  - configuration:
+      state: Disabled
+    elements:
+      root:
+        styles:
+          strokes:
+            $token: Color/Border/Disabled/default
+            $type: color
+          backgroundColor:
+            $token: Color/Background/Disabled/Default
+            $type: color
+      container:
+        styles:
+          fillColor:
+            $token: Color/Icon/Disabled/On Disabled
+            $type: color
+  - configuration:
+      state: Focus
+    elements:
+      root:
+        styles:
+          strokes:
+            $token: Color/Icon/Danger/Tertiary
+            $type: color
+          strokeAlign: OUTSIDE
+          strokeWeight:
+            $token: Size/Stroke/Focus Ring
+            $type: dimension
+      container:
+        content: star
+  - configuration:
+      variant: Neutral
+    elements:
+      root:
+        styles:
+          strokes:
+            $token: Color/Border/Default/Default
+            $type: color
+          backgroundColor:
+            $token: Color/Background/Default/Secondary
+            $type: color
+      container:
+        styles:
+          fillColor:
+            $token: Color/Icon/Default/Default
+            $type: color
+  - configuration:
+      variant: Subtle
+    elements:
+      root:
+        styles:
+          width:
+            $token: Typography Primitives/Scale 07
+            $type: dimension
+          height:
+            $token: Typography Primitives/Scale 07
+            $type: dimension
+          primaryAxisSizingMode: FIXED
+          layoutSizingHorizontal: FIXED
+          layoutSizingVertical: FIXED
+          strokes: null
+          strokeAlign: null
+          strokeWeight: null
+          backgroundColor: null
+      container:
+        styles:
+          fillColor:
+            $token: Color/Icon/Default/Default
+            $type: color
+  - configuration:
+      variant: Neutral
+      state: Hover
+    elements:
+      root:
+        styles:
+          backgroundColor:
+            $token: Color/Background/Default/Secondary Hover
+            $type: color
+  - configuration:
+      variant: Neutral
+      state: Disabled
+    elements:
+      root:
+        styles:
+          strokes:
+            $token: Color/Border/Disabled/default
+            $type: color
+          backgroundColor:
+            $token: Color/Background/Disabled/Default
+            $type: color
+      container:
+        styles:
+          fillColor:
+            $token: Color/Icon/Disabled/On Disabled
+            $type: color
+  - configuration:
+      variant: Neutral
+      state: Focus
+    elements:
+      root:
+        styles:
+          strokes:
+            $token: Color/Icon/Danger/Tertiary
+            $type: color
+  - configuration:
+      variant: Subtle
+      size: Small
+    elements:
+      root:
+        styles:
+          width: null
+          height: null
+          primaryAxisSizingMode: AUTO
+          layoutSizingHorizontal: HUG
+          layoutSizingVertical: HUG
+  - configuration:
+      variant: Subtle
+      state: Hover
+    elements:
+      root:
+        styles:
+          backgroundColor:
+            $token: Color/Background/Default/Default Hover
+            $type: color
+  - configuration:
+      variant: Subtle
+      state: Disabled
+    elements:
+      root:
+        styles:
+          strokes:
+            $token: Color/Border/Disabled/default
+            $type: color
+          strokeWeight:
+            $token: Size/Stroke/Border
+            $type: dimension
+          backgroundColor:
+            $token: Color/Background/Disabled/Default
+            $type: color
+      container:
+        styles:
+          fillColor:
+            $token: Color/Icon/Disabled/On Disabled
+            $type: color
+  - configuration:
+      variant: Subtle
+      state: Focus
+    elements:
+      root:
+        styles:
+          strokes:
+            $token: Color/Icon/Danger/Tertiary
+            $type: color
+          strokeAlign: OUTSIDE
+          strokeWeight:
+            $token: Size/Stroke/Focus Ring
+            $type: dimension
+metadata:
+  source:
+    pageId: 128:10284
+    nodeId: 11:11508
+    nodeType: COMPONENT_SET
+  lastUpdated: 2026-12-07T14:55:08.000Z
+  concern: variants

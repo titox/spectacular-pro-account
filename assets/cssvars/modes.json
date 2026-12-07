@@ -1,0 +1,27 @@
+{
+  "Color": {
+    "attr": "data-theme-color",
+    "modes": [
+      "SDS Light",
+      "SDS Dark"
+    ],
+    "default": "SDS Light"
+  },
+  "Responsive": {
+    "attr": "data-theme-responsive",
+    "modes": [
+      "Desktop",
+      "Mobile",
+      "Tablet"
+    ],
+    "default": "Desktop"
+  },
+  "Spectacular": {
+    "attr": "data-theme-spectacular",
+    "modes": [
+      "Light",
+      "Dark"
+    ],
+    "default": "Light"
+  }
+}

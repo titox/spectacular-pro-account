@@ -1,0 +1,1781 @@
+$type: color
+tokens:
+  - $token: Blue
+    $type: color
+    source: style
+  - $token: code-gray
+    $type: color
+    source: style
+  - $token: Color Primitives/Black/100
+    $type: color
+    source: variable
+    defaultValue: "#0C0C0D0D"
+    platformNames:
+      - web
+  - $token: Color Primitives/Black/1000
+    $type: color
+    source: variable
+    defaultValue: "#0C0C0D"
+    platformNames:
+      - web
+  - $token: Color Primitives/Black/200
+    $type: color
+    source: variable
+    defaultValue: "#0C0C0D1A"
+    platformNames:
+      - web
+  - $token: Color Primitives/Black/300
+    $type: color
+    source: variable
+    defaultValue: "#0C0C0D33"
+    platformNames:
+      - web
+  - $token: Color Primitives/Black/400
+    $type: color
+    source: variable
+    defaultValue: "#0C0C0D66"
+    platformNames:
+      - web
+  - $token: Color Primitives/Black/500
+    $type: color
+    source: variable
+    defaultValue: "#0C0C0DB2"
+    platformNames:
+      - web
+  - $token: Color Primitives/Black/600
+    $type: color
+    source: variable
+    defaultValue: "#0C0C0DCC"
+    platformNames:
+      - web
+  - $token: Color Primitives/Black/700
+    $type: color
+    source: variable
+    defaultValue: "#0C0C0DD9"
+    platformNames:
+      - web
+  - $token: Color Primitives/Black/800
+    $type: color
+    source: variable
+    defaultValue: "#0C0C0DE5"
+    platformNames:
+      - web
+  - $token: Color Primitives/Black/900
+    $type: color
+    source: variable
+    defaultValue: "#0C0C0DF2"
+    platformNames:
+      - web
+  - $token: Color Primitives/Blue/100
+    $type: color
+    source: variable
+    defaultValue: "#F1F6FD"
+    platformNames:
+      - web
+  - $token: Color Primitives/Blue/1000
+    $type: color
+    source: variable
+    defaultValue: "#15253F"
+    platformNames:
+      - web
+  - $token: Color Primitives/Blue/200
+    $type: color
+    source: variable
+    defaultValue: "#E1EBFA"
+    platformNames:
+      - web
+  - $token: Color Primitives/Blue/300
+    $type: color
+    source: variable
+    defaultValue: "#C0D4F5"
+    platformNames:
+      - web
+  - $token: Color Primitives/Blue/400
+    $type: color
+    source: variable
+    defaultValue: "#9EBEF1"
+    platformNames:
+      - web
+  - $token: Color Primitives/Blue/500
+    $type: color
+    source: variable
+    defaultValue: "#3F81EA"
+    platformNames:
+      - web
+  - $token: Color Primitives/Blue/600
+    $type: color
+    source: variable
+    defaultValue: "#3271D7"
+    platformNames:
+      - web
+  - $token: Color Primitives/Blue/700
+    $type: color
+    source: variable
+    defaultValue: "#2A61BA"
+    platformNames:
+      - web
+  - $token: Color Primitives/Blue/800
+    $type: color
+    source: variable
+    defaultValue: "#224A8A"
+    platformNames:
+      - web
+  - $token: Color Primitives/Blue/900
+    $type: color
+    source: variable
+    defaultValue: "#183057"
+    platformNames:
+      - web
+  - $token: Color Primitives/Brand/100
+    $type: color
+    source: variable
+    defaultValue: "#F5F5F5"
+    platformNames:
+      - web
+  - $token: Color Primitives/Brand/1000
+    $type: color
+    source: variable
+    defaultValue: "#111111"
+    platformNames:
+      - web
+  - $token: Color Primitives/Brand/200
+    $type: color
+    source: variable
+    defaultValue: "#E6E6E6"
+    platformNames:
+      - web
+  - $token: Color Primitives/Brand/300
+    $type: color
+    source: variable
+    defaultValue: "#D9D9D9"
+    platformNames:
+      - web
+  - $token: Color Primitives/Brand/400
+    $type: color
+    source: variable
+    defaultValue: "#B3B3B3"
+    platformNames:
+      - web
+  - $token: Color Primitives/Brand/500
+    $type: color
+    source: variable
+    defaultValue: "#757575"
+    platformNames:
+      - web
+  - $token: Color Primitives/Brand/600
+    $type: color
+    source: variable
+    defaultValue: "#444444"
+    platformNames:
+      - web
+  - $token: Color Primitives/Brand/700
+    $type: color
+    source: variable
+    defaultValue: "#383838"
+    platformNames:
+      - web
+  - $token: Color Primitives/Brand/800
+    $type: color
+    source: variable
+    defaultValue: "#2C2C2C"
+    platformNames:
+      - web
+  - $token: Color Primitives/Brand/900
+    $type: color
+    source: variable
+    defaultValue: "#1E1E1E"
+    platformNames:
+      - web
+  - $token: Color Primitives/Gray/100
+    $type: color
+    source: variable
+    defaultValue: "#F5F5F5"
+    platformNames:
+      - web
+  - $token: Color Primitives/Gray/1000
+    $type: color
+    source: variable
+    defaultValue: "#111111"
+    platformNames:
+      - web
+  - $token: Color Primitives/Gray/200
+    $type: color
+    source: variable
+    defaultValue: "#E6E6E6"
+    platformNames:
+      - web
+  - $token: Color Primitives/Gray/300
+    $type: color
+    source: variable
+    defaultValue: "#D9D9D9"
+    platformNames:
+      - web
+  - $token: Color Primitives/Gray/400
+    $type: color
+    source: variable
+    defaultValue: "#B3B3B3"
+    platformNames:
+      - web
+  - $token: Color Primitives/Gray/500
+    $type: color
+    source: variable
+    defaultValue: "#757575"
+    platformNames:
+      - web
+  - $token: Color Primitives/Gray/600
+    $type: color
+    source: variable
+    defaultValue: "#444444"
+    platformNames:
+      - web
+  - $token: Color Primitives/Gray/700
+    $type: color
+    source: variable
+    defaultValue: "#383838"
+    platformNames:
+      - web
+  - $token: Color Primitives/Gray/800
+    $type: color
+    source: variable
+    defaultValue: "#2C2C2C"
+    platformNames:
+      - web
+  - $token: Color Primitives/Gray/900
+    $type: color
+    source: variable
+    defaultValue: "#1E1E1E"
+    platformNames:
+      - web
+  - $token: Color Primitives/Green/100
+    $type: color
+    source: variable
+    defaultValue: "#EBFFEE"
+    platformNames:
+      - web
+  - $token: Color Primitives/Green/1000
+    $type: color
+    source: variable
+    defaultValue: "#062D1B"
+    platformNames:
+      - web
+  - $token: Color Primitives/Green/200
+    $type: color
+    source: variable
+    defaultValue: "#CFF7D3"
+    platformNames:
+      - web
+  - $token: Color Primitives/Green/300
+    $type: color
+    source: variable
+    defaultValue: "#AFF4C6"
+    platformNames:
+      - web
+  - $token: Color Primitives/Green/400
+    $type: color
+    source: variable
+    defaultValue: "#85E0A3"
+    platformNames:
+      - web
+  - $token: Color Primitives/Green/500
+    $type: color
+    source: variable
+    defaultValue: "#14AE5C"
+    platformNames:
+      - web
+  - $token: Color Primitives/Green/600
+    $type: color
+    source: variable
+    defaultValue: "#009951"
+    platformNames:
+      - web
+  - $token: Color Primitives/Green/700
+    $type: color
+    source: variable
+    defaultValue: "#008043"
+    platformNames:
+      - web
+  - $token: Color Primitives/Green/800
+    $type: color
+    source: variable
+    defaultValue: "#02542D"
+    platformNames:
+      - web
+  - $token: Color Primitives/Green/900
+    $type: color
+    source: variable
+    defaultValue: "#024023"
+    platformNames:
+      - web
+  - $token: Color Primitives/Pink/100
+    $type: color
+    source: variable
+    defaultValue: "#FCF1FD"
+    platformNames:
+      - web
+  - $token: Color Primitives/Pink/1000
+    $type: color
+    source: variable
+    defaultValue: "#3F1536"
+    platformNames:
+      - web
+  - $token: Color Primitives/Pink/200
+    $type: color
+    source: variable
+    defaultValue: "#FAE1FA"
+    platformNames:
+      - web
+  - $token: Color Primitives/Pink/300
+    $type: color
+    source: variable
+    defaultValue: "#F5C0EF"
+    platformNames:
+      - web
+  - $token: Color Primitives/Pink/400
+    $type: color
+    source: variable
+    defaultValue: "#F19EDC"
+    platformNames:
+      - web
+  - $token: Color Primitives/Pink/500
+    $type: color
+    source: variable
+    defaultValue: "#EA3FB8"
+    platformNames:
+      - web
+  - $token: Color Primitives/Pink/600
+    $type: color
+    source: variable
+    defaultValue: "#D732A8"
+    platformNames:
+      - web
+  - $token: Color Primitives/Pink/700
+    $type: color
+    source: variable
+    defaultValue: "#BA2A92"
+    platformNames:
+      - web
+  - $token: Color Primitives/Pink/800
+    $type: color
+    source: variable
+    defaultValue: "#8A226F"
+    platformNames:
+      - web
+  - $token: Color Primitives/Pink/900
+    $type: color
+    source: variable
+    defaultValue: "#57184A"
+    platformNames:
+      - web
+  - $token: Color Primitives/Red/100
+    $type: color
+    source: variable
+    defaultValue: "#FEE9E7"
+    platformNames:
+      - web
+  - $token: Color Primitives/Red/1000
+    $type: color
+    source: variable
+    defaultValue: "#300603"
+    platformNames:
+      - web
+  - $token: Color Primitives/Red/200
+    $type: color
+    source: variable
+    defaultValue: "#FDD3D0"
+    platformNames:
+      - web
+  - $token: Color Primitives/Red/300
+    $type: color
+    source: variable
+    defaultValue: "#FCB3AD"
+    platformNames:
+      - web
+  - $token: Color Primitives/Red/400
+    $type: color
+    source: variable
+    defaultValue: "#F4776A"
+    platformNames:
+      - web
+  - $token: Color Primitives/Red/500
+    $type: color
+    source: variable
+    defaultValue: "#EC221F"
+    platformNames:
+      - web
+  - $token: Color Primitives/Red/600
+    $type: color
+    source: variable
+    defaultValue: "#C00F0C"
+    platformNames:
+      - web
+  - $token: Color Primitives/Red/700
+    $type: color
+    source: variable
+    defaultValue: "#900B09"
+    platformNames:
+      - web
+  - $token: Color Primitives/Red/800
+    $type: color
+    source: variable
+    defaultValue: "#690807"
+    platformNames:
+      - web
+  - $token: Color Primitives/Red/900
+    $type: color
+    source: variable
+    defaultValue: "#4D0B0A"
+    platformNames:
+      - web
+  - $token: Color Primitives/Slate/100
+    $type: color
+    source: variable
+    defaultValue: "#F3F3F3"
+    platformNames:
+      - web
+  - $token: Color Primitives/Slate/1000
+    $type: color
+    source: variable
+    defaultValue: "#242424"
+    platformNames:
+      - web
+  - $token: Color Primitives/Slate/200
+    $type: color
+    source: variable
+    defaultValue: "#E3E3E3"
+    platformNames:
+      - web
+  - $token: Color Primitives/Slate/300
+    $type: color
+    source: variable
+    defaultValue: "#CDCDCD"
+    platformNames:
+      - web
+  - $token: Color Primitives/Slate/400
+    $type: color
+    source: variable
+    defaultValue: "#B2B2B2"
+    platformNames:
+      - web
+  - $token: Color Primitives/Slate/500
+    $type: color
+    source: variable
+    defaultValue: "#949494"
+    platformNames:
+      - web
+  - $token: Color Primitives/Slate/600
+    $type: color
+    source: variable
+    defaultValue: "#767676"
+    platformNames:
+      - web
+  - $token: Color Primitives/Slate/700
+    $type: color
+    source: variable
+    defaultValue: "#5A5A5A"
+    platformNames:
+      - web
+  - $token: Color Primitives/Slate/800
+    $type: color
+    source: variable
+    defaultValue: "#434343"
+    platformNames:
+      - web
+  - $token: Color Primitives/Slate/900
+    $type: color
+    source: variable
+    defaultValue: "#303030"
+    platformNames:
+      - web
+  - $token: Color Primitives/White/100
+    $type: color
+    source: variable
+    defaultValue: "#FFFFFF0D"
+    platformNames:
+      - web
+  - $token: Color Primitives/White/1000
+    $type: color
+    source: variable
+    defaultValue: "#FFFFFF"
+    platformNames:
+      - web
+  - $token: Color Primitives/White/200
+    $type: color
+    source: variable
+    defaultValue: "#FFFFFF1A"
+    platformNames:
+      - web
+  - $token: Color Primitives/White/300
+    $type: color
+    source: variable
+    defaultValue: "#FFFFFF33"
+    platformNames:
+      - web
+  - $token: Color Primitives/White/400
+    $type: color
+    source: variable
+    defaultValue: "#FFFFFF66"
+    platformNames:
+      - web
+  - $token: Color Primitives/White/500
+    $type: color
+    source: variable
+    defaultValue: "#FFFFFFB2"
+    platformNames:
+      - web
+  - $token: Color Primitives/White/600
+    $type: color
+    source: variable
+    defaultValue: "#FFFFFFCC"
+    platformNames:
+      - web
+  - $token: Color Primitives/White/700
+    $type: color
+    source: variable
+    defaultValue: "#FFFFFFD9"
+    platformNames:
+      - web
+  - $token: Color Primitives/White/800
+    $type: color
+    source: variable
+    defaultValue: "#FFFFFFE5"
+    platformNames:
+      - web
+  - $token: Color Primitives/White/900
+    $type: color
+    source: variable
+    defaultValue: "#FFFFFFF2"
+    platformNames:
+      - web
+  - $token: Color Primitives/Yellow/100
+    $type: color
+    source: variable
+    defaultValue: "#FFFBEB"
+    platformNames:
+      - web
+  - $token: Color Primitives/Yellow/1000
+    $type: color
+    source: variable
+    defaultValue: "#401B01"
+    platformNames:
+      - web
+  - $token: Color Primitives/Yellow/200
+    $type: color
+    source: variable
+    defaultValue: "#FFF1C2"
+    platformNames:
+      - web
+  - $token: Color Primitives/Yellow/300
+    $type: color
+    source: variable
+    defaultValue: "#FFE8A3"
+    platformNames:
+      - web
+  - $token: Color Primitives/Yellow/400
+    $type: color
+    source: variable
+    defaultValue: "#E8B931"
+    platformNames:
+      - web
+  - $token: Color Primitives/Yellow/500
+    $type: color
+    source: variable
+    defaultValue: "#E5A000"
+    platformNames:
+      - web
+  - $token: Color Primitives/Yellow/600
+    $type: color
+    source: variable
+    defaultValue: "#BF6A02"
+    platformNames:
+      - web
+  - $token: Color Primitives/Yellow/700
+    $type: color
+    source: variable
+    defaultValue: "#975102"
+    platformNames:
+      - web
+  - $token: Color Primitives/Yellow/800
+    $type: color
+    source: variable
+    defaultValue: "#682D03"
+    platformNames:
+      - web
+  - $token: Color Primitives/Yellow/900
+    $type: color
+    source: variable
+    defaultValue: "#522504"
+    platformNames:
+      - web
+  - $token: Color/Background/Brand/Default
+    $type: color
+    source: variable
+    aliasOf: Color Primitives/Brand/800
+    defaultValue: "#2C2C2C"
+    description: Bg/Brand/Default
+    platformNames:
+      - web
+  - $token: Color/Background/Brand/Hover
+    $type: color
+    source: variable
+    aliasOf: Color Primitives/Brand/900
+    defaultValue: "#1E1E1E"
+    description: Bg/Brand/Hover
+    platformNames:
+      - web
+  - $token: Color/Background/Brand/Secondary
+    $type: color
+    source: variable
+    aliasOf: Color Primitives/Brand/200
+    defaultValue: "#E6E6E6"
+    description: Bg/Brand/Secondary
+    platformNames:
+      - web
+  - $token: Color/Background/Brand/Secondary Hover
+    $type: color
+    source: variable
+    aliasOf: Color Primitives/Brand/300
+    defaultValue: "#D9D9D9"
+    description: Bg/Brand/Secondary Hover
+    platformNames:
+      - web
+  - $token: Color/Background/Brand/Tertiary
+    $type: color
+    source: variable
+    aliasOf: Color Primitives/Brand/100
+    defaultValue: "#F5F5F5"
+    description: Bg/Brand/Tertiary
+    platformNames:
+      - web
+  - $token: Color/Background/Brand/Tertiary Hover
+    $type: color
+    source: variable
+    aliasOf: Color Primitives/Brand/200
+    defaultValue: "#E6E6E6"
+    description: Bg/Brand/Tertiary Hover
+    platformNames:
+      - web
+  - $token: Color/Background/Danger/Default
+    $type: color
+    source: variable
+    aliasOf: Color Primitives/Red/500
+    defaultValue: "#EC221F"
+    description: Bg/Danger/Default
+    platformNames:
+      - web
+  - $token: Color/Background/Danger/Hover
+    $type: color
+    source: variable
+    aliasOf: Color Primitives/Red/600
+    defaultValue: "#C00F0C"
+    description: Bg/Danger/Hover
+    platformNames:
+      - web
+  - $token: Color/Background/Danger/Secondary
+    $type: color
+    source: variable
+    aliasOf: Color Primitives/Red/200
+    defaultValue: "#FDD3D0"
+    description: Bg/Danger/Secondary
+    platformNames:
+      - web
+  - $token: Color/Background/Danger/Secondary Hover
+    $type: color
+    source: variable
+    aliasOf: Color Primitives/Red/300
+    defaultValue: "#FCB3AD"
+    description: Bg/Danger/Secondary Hover
+    platformNames:
+      - web
+  - $token: Color/Background/Danger/Tertiary
+    $type: color
+    source: variable
+    aliasOf: Color Primitives/Red/100
+    defaultValue: "#FEE9E7"
+    description: Bg/Danger/Tertiary
+    platformNames:
+      - web
+  - $token: Color/Background/Danger/Tertiary Hover
+    $type: color
+    source: variable
+    aliasOf: Color Primitives/Red/200
+    defaultValue: "#FDD3D0"
+    description: Bg/Danger/Tertiary Hover
+    platformNames:
+      - web
+  - $token: Color/Background/Default/Default
+    $type: color
+    source: variable
+    aliasOf: Color Primitives/White/1000
+    defaultValue: "#FFFFFF"
+    description: Bg/Default/Default
+    platformNames:
+      - web
+  - $token: Color/Background/Default/Default Hover
+    $type: color
+    source: variable
+    aliasOf: Color Primitives/Gray/100
+    defaultValue: "#F5F5F5"
+    description: Bg/Default/Default Hover
+    platformNames:
+      - web
+  - $token: Color/Background/Default/Secondary
+    $type: color
+    source: variable
+    aliasOf: Color Primitives/Gray/100
+    defaultValue: "#F5F5F5"
+    description: Bg/Default/Secondary
+    platformNames:
+      - web
+  - $token: Color/Background/Default/Secondary Hover
+    $type: color
+    source: variable
+    aliasOf: Color Primitives/Gray/200
+    defaultValue: "#E6E6E6"
+    description: Bg/Default/Secondary Hover
+    platformNames:
+      - web
+  - $token: Color/Background/Default/Tertiary
+    $type: color
+    source: variable
+    aliasOf: Color Primitives/Gray/300
+    defaultValue: "#D9D9D9"
+    description: Bg/Default/Tertiary
+    platformNames:
+      - web
+  - $token: Color/Background/Default/Tertiary Hover
+    $type: color
+    source: variable
+    aliasOf: Color Primitives/Gray/400
+    defaultValue: "#B3B3B3"
+    description: Bg/Default/Tertiary Hover
+    platformNames:
+      - web
+  - $token: Color/Background/Disabled/Default
+    $type: color
+    source: variable
+    aliasOf: Color Primitives/Gray/300
+    defaultValue: "#D9D9D9"
+    description: Bg/Disabled/Default
+    platformNames:
+      - web
+  - $token: Color/Background/Neutral/Default
+    $type: color
+    source: variable
+    aliasOf: Color Primitives/Slate/700
+    defaultValue: "#5A5A5A"
+    description: Bg/Neutral/Default
+    platformNames:
+      - web
+  - $token: Color/Background/Neutral/Hover
+    $type: color
+    source: variable
+    aliasOf: Color Primitives/Slate/800
+    defaultValue: "#434343"
+    description: Bg/Neutral/Hover
+    platformNames:
+      - web
+  - $token: Color/Background/Neutral/Secondary
+    $type: color
+    source: variable
+    aliasOf: Color Primitives/Slate/300
+    defaultValue: "#CDCDCD"
+    description: Bg/Neutral/Secondary
+    platformNames:
+      - web
+  - $token: Color/Background/Neutral/Secondary Hover
+    $type: color
+    source: variable
+    aliasOf: Color Primitives/Slate/400
+    defaultValue: "#B2B2B2"
+    description: Bg/Neutral/Secondary Hover
+    platformNames:
+      - web
+  - $token: Color/Background/Neutral/Tertiary
+    $type: color
+    source: variable
+    aliasOf: Color Primitives/Slate/200
+    defaultValue: "#E3E3E3"
+    description: Bg/Neutral/Tertiary
+    platformNames:
+      - web
+  - $token: Color/Background/Neutral/Tertiary Hover
+    $type: color
+    source: variable
+    aliasOf: Color Primitives/Slate/300
+    defaultValue: "#CDCDCD"
+    description: Bg/Neutral/Tertiary Hover
+    platformNames:
+      - web
+  - $token: Color/Background/Positive/Default
+    $type: color
+    source: variable
+    aliasOf: Color Primitives/Green/500
+    defaultValue: "#14AE5C"
+    description: Bg/Positive/Default
+    platformNames:
+      - web
+  - $token: Color/Background/Positive/Hover
+    $type: color
+    source: variable
+    aliasOf: Color Primitives/Green/600
+    defaultValue: "#009951"
+    description: Bg/Positive/Hover
+    platformNames:
+      - web
+  - $token: Color/Background/Positive/Secondary
+    $type: color
+    source: variable
+    aliasOf: Color Primitives/Green/200
+    defaultValue: "#CFF7D3"
+    description: Bg/Positive/Secondary
+    platformNames:
+      - web
+  - $token: Color/Background/Positive/Secondary Hover
+    $type: color
+    source: variable
+    aliasOf: Color Primitives/Green/300
+    defaultValue: "#AFF4C6"
+    description: Bg/Positive/Secondary Hover
+    platformNames:
+      - web
+  - $token: Color/Background/Positive/Tertiary
+    $type: color
+    source: variable
+    aliasOf: Color Primitives/Green/100
+    defaultValue: "#EBFFEE"
+    description: Bg/Positive/Tertiary
+    platformNames:
+      - web
+  - $token: Color/Background/Positive/Tertiary Hover
+    $type: color
+    source: variable
+    aliasOf: Color Primitives/Green/200
+    defaultValue: "#CFF7D3"
+    description: Bg/Positive/Tertiary Hover
+    platformNames:
+      - web
+  - $token: Color/Background/Utilities/Blanket
+    $type: color
+    source: variable
+    defaultValue: "#000000B2"
+    description: Bg/Utilities/Blanket
+    platformNames:
+      - web
+  - $token: Color/Background/Utilities/Measurement
+    $type: color
+    source: variable
+    aliasOf: Color Primitives/Pink/200
+    defaultValue: "#FAE1FA"
+    description: Bg/Utilities/Measurement
+    platformNames:
+      - web
+  - $token: Color/Background/Utilities/Overlay
+    $type: color
+    source: variable
+    defaultValue: "#00000080"
+    description: Bg/Utilities/Overlay
+    platformNames:
+      - web
+  - $token: Color/Background/Utilities/Scrim
+    $type: color
+    source: variable
+    defaultValue: "#FFFFFFCC"
+    description: Bg/Utilities/Scrim
+    platformNames:
+      - web
+  - $token: Color/Background/Warning/Default
+    $type: color
+    source: variable
+    aliasOf: Color Primitives/Yellow/400
+    defaultValue: "#E8B931"
+    description: Bg/Warning/Default
+    platformNames:
+      - web
+  - $token: Color/Background/Warning/Hover
+    $type: color
+    source: variable
+    aliasOf: Color Primitives/Yellow/500
+    defaultValue: "#E5A000"
+    description: Bg/Warning/Hover
+    platformNames:
+      - web
+  - $token: Color/Background/Warning/Secondary
+    $type: color
+    source: variable
+    aliasOf: Color Primitives/Yellow/200
+    defaultValue: "#FFF1C2"
+    description: Bg/Warning/Secondary
+    platformNames:
+      - web
+  - $token: Color/Background/Warning/Secondary Hover
+    $type: color
+    source: variable
+    aliasOf: Color Primitives/Yellow/300
+    defaultValue: "#FFE8A3"
+    description: Bg/Warning/Secondary Hover
+    platformNames:
+      - web
+  - $token: Color/Background/Warning/Tertiary
+    $type: color
+    source: variable
+    aliasOf: Color Primitives/Yellow/100
+    defaultValue: "#FFFBEB"
+    description: Bg/Warning/Tertiary
+    platformNames:
+      - web
+  - $token: Color/Background/Warning/Tertiary Hover
+    $type: color
+    source: variable
+    aliasOf: Color Primitives/Yellow/200
+    defaultValue: "#FFF1C2"
+    description: Bg/Warning/Tertiary Hover
+    platformNames:
+      - web
+  - $token: Color/Border/Brand/Default
+    $type: color
+    source: variable
+    aliasOf: Color Primitives/Brand/800
+    defaultValue: "#2C2C2C"
+    platformNames:
+      - web
+  - $token: Color/Border/Brand/Secondary
+    $type: color
+    source: variable
+    aliasOf: Color Primitives/Brand/600
+    defaultValue: "#444444"
+    platformNames:
+      - web
+  - $token: Color/Border/Brand/Tertiary
+    $type: color
+    source: variable
+    aliasOf: Color Primitives/Brand/500
+    defaultValue: "#757575"
+    platformNames:
+      - web
+  - $token: Color/Border/Danger/Default
+    $type: color
+    source: variable
+    aliasOf: Color Primitives/Red/700
+    defaultValue: "#900B09"
+    platformNames:
+      - web
+  - $token: Color/Border/Danger/Secondary
+    $type: color
+    source: variable
+    aliasOf: Color Primitives/Red/600
+    defaultValue: "#C00F0C"
+    platformNames:
+      - web
+  - $token: Color/Border/Danger/Tertiary
+    $type: color
+    source: variable
+    aliasOf: Color Primitives/Red/500
+    defaultValue: "#EC221F"
+    platformNames:
+      - web
+  - $token: Color/Border/Default/Default
+    $type: color
+    source: variable
+    aliasOf: Color Primitives/Gray/300
+    defaultValue: "#D9D9D9"
+    platformNames:
+      - web
+  - $token: Color/Border/Default/Secondary
+    $type: color
+    source: variable
+    aliasOf: Color Primitives/Gray/500
+    defaultValue: "#757575"
+    platformNames:
+      - web
+  - $token: Color/Border/Default/tertiary
+    $type: color
+    source: variable
+    aliasOf: Color Primitives/Gray/700
+    defaultValue: "#383838"
+    platformNames:
+      - web
+  - $token: Color/Border/Disabled/default
+    $type: color
+    source: variable
+    aliasOf: Color Primitives/Gray/400
+    defaultValue: "#B3B3B3"
+    platformNames:
+      - web
+  - $token: Color/Border/Focus/Default
+    $type: color
+    source: variable
+    aliasOf: Color Primitives/Red/500
+    defaultValue: "#EC221F"
+    description: Focus ring colour for interactive components (keyboard focus). Separate from status colours.
+    platformNames:
+      - web
+  - $token: Color/Border/Neutral/Default
+    $type: color
+    source: variable
+    aliasOf: Color Primitives/Slate/900
+    defaultValue: "#303030"
+    platformNames:
+      - web
+  - $token: Color/Border/Neutral/Secondary
+    $type: color
+    source: variable
+    aliasOf: Color Primitives/Slate/600
+    defaultValue: "#767676"
+    platformNames:
+      - web
+  - $token: Color/Border/Neutral/tertiary
+    $type: color
+    source: variable
+    aliasOf: Color Primitives/Slate/400
+    defaultValue: "#B2B2B2"
+    platformNames:
+      - web
+  - $token: Color/Border/Positive/Default
+    $type: color
+    source: variable
+    aliasOf: Color Primitives/Green/800
+    defaultValue: "#02542D"
+    platformNames:
+      - web
+  - $token: Color/Border/Positive/Secondary
+    $type: color
+    source: variable
+    aliasOf: Color Primitives/Green/600
+    defaultValue: "#009951"
+    platformNames:
+      - web
+  - $token: Color/Border/Positive/tertiary
+    $type: color
+    source: variable
+    aliasOf: Color Primitives/Green/500
+    defaultValue: "#14AE5C"
+    platformNames:
+      - web
+  - $token: Color/Border/Utilities/Measurement
+    $type: color
+    source: variable
+    aliasOf: Color Primitives/Pink/400
+    defaultValue: "#F19EDC"
+    platformNames:
+      - web
+  - $token: Color/Border/Utilities/Swatch
+    $type: color
+    source: variable
+    defaultValue: "#0000003D"
+    platformNames:
+      - web
+  - $token: Color/Border/Warning/Default
+    $type: color
+    source: variable
+    aliasOf: Color Primitives/Yellow/900
+    defaultValue: "#522504"
+    platformNames:
+      - web
+  - $token: Color/Border/Warning/Secondary
+    $type: color
+    source: variable
+    aliasOf: Color Primitives/Yellow/700
+    defaultValue: "#975102"
+    platformNames:
+      - web
+  - $token: Color/Border/Warning/tertiary
+    $type: color
+    source: variable
+    aliasOf: Color Primitives/Yellow/600
+    defaultValue: "#BF6A02"
+    platformNames:
+      - web
+  - $token: Color/Icon/Brand/Default
+    $type: color
+    source: variable
+    aliasOf: Color Primitives/Brand/800
+    defaultValue: "#2C2C2C"
+    platformNames:
+      - web
+  - $token: Color/Icon/Brand/On Brand
+    $type: color
+    source: variable
+    aliasOf: Color Primitives/Brand/100
+    defaultValue: "#F5F5F5"
+    platformNames:
+      - web
+  - $token: Color/Icon/Brand/On Brand Secondary
+    $type: color
+    source: variable
+    aliasOf: Color Primitives/Brand/900
+    defaultValue: "#1E1E1E"
+    platformNames:
+      - web
+  - $token: Color/Icon/Brand/On Brand Tertiary
+    $type: color
+    source: variable
+    aliasOf: Color Primitives/Brand/800
+    defaultValue: "#2C2C2C"
+    platformNames:
+      - web
+  - $token: Color/Icon/Brand/Secondary
+    $type: color
+    source: variable
+    aliasOf: Color Primitives/Brand/600
+    defaultValue: "#444444"
+    platformNames:
+      - web
+  - $token: Color/Icon/Brand/Tertiary
+    $type: color
+    source: variable
+    aliasOf: Color Primitives/Brand/500
+    defaultValue: "#757575"
+    platformNames:
+      - web
+  - $token: Color/Icon/Danger/Default
+    $type: color
+    source: variable
+    aliasOf: Color Primitives/Red/700
+    defaultValue: "#900B09"
+    platformNames:
+      - web
+  - $token: Color/Icon/Danger/On Danger
+    $type: color
+    source: variable
+    aliasOf: Color Primitives/Red/100
+    defaultValue: "#FEE9E7"
+    platformNames:
+      - web
+  - $token: Color/Icon/Danger/On Danger Secondary
+    $type: color
+    source: variable
+    aliasOf: Color Primitives/Red/700
+    defaultValue: "#900B09"
+    platformNames:
+      - web
+  - $token: Color/Icon/Danger/On Danger Tertiary
+    $type: color
+    source: variable
+    aliasOf: Color Primitives/Red/700
+    defaultValue: "#900B09"
+    platformNames:
+      - web
+  - $token: Color/Icon/Danger/Secondary
+    $type: color
+    source: variable
+    aliasOf: Color Primitives/Red/600
+    defaultValue: "#C00F0C"
+    platformNames:
+      - web
+  - $token: Color/Icon/Danger/Tertiary
+    $type: color
+    source: variable
+    aliasOf: Color Primitives/Red/500
+    defaultValue: "#EC221F"
+    platformNames:
+      - web
+  - $token: Color/Icon/Default/Default
+    $type: color
+    source: variable
+    aliasOf: Color Primitives/Gray/900
+    defaultValue: "#1E1E1E"
+    platformNames:
+      - web
+  - $token: Color/Icon/Default/Secondary
+    $type: color
+    source: variable
+    aliasOf: Color Primitives/Gray/500
+    defaultValue: "#757575"
+    platformNames:
+      - web
+  - $token: Color/Icon/Default/Tertiary
+    $type: color
+    source: variable
+    aliasOf: Color Primitives/Gray/400
+    defaultValue: "#B3B3B3"
+    platformNames:
+      - web
+  - $token: Color/Icon/Disabled/Default
+    $type: color
+    source: variable
+    aliasOf: Color Primitives/Gray/400
+    defaultValue: "#B3B3B3"
+    platformNames:
+      - web
+  - $token: Color/Icon/Disabled/On Disabled
+    $type: color
+    source: variable
+    aliasOf: Color Primitives/Gray/400
+    defaultValue: "#B3B3B3"
+    platformNames:
+      - web
+  - $token: Color/Icon/Neutral/Default
+    $type: color
+    source: variable
+    aliasOf: Color Primitives/Slate/900
+    defaultValue: "#303030"
+    platformNames:
+      - web
+  - $token: Color/Icon/Neutral/On Neutral
+    $type: color
+    source: variable
+    aliasOf: Color Primitives/Slate/100
+    defaultValue: "#F3F3F3"
+    platformNames:
+      - web
+  - $token: Color/Icon/Neutral/On Neutral Secondary
+    $type: color
+    source: variable
+    aliasOf: Color Primitives/Slate/900
+    defaultValue: "#303030"
+    platformNames:
+      - web
+  - $token: Color/Icon/Neutral/On Neutral Tertiary
+    $type: color
+    source: variable
+    aliasOf: Color Primitives/Slate/800
+    defaultValue: "#434343"
+    platformNames:
+      - web
+  - $token: Color/Icon/Neutral/Secondary
+    $type: color
+    source: variable
+    aliasOf: Color Primitives/Slate/700
+    defaultValue: "#5A5A5A"
+    platformNames:
+      - web
+  - $token: Color/Icon/Neutral/Tertiary
+    $type: color
+    source: variable
+    aliasOf: Color Primitives/Slate/600
+    defaultValue: "#767676"
+    platformNames:
+      - web
+  - $token: Color/Icon/Positive/Default
+    $type: color
+    source: variable
+    aliasOf: Color Primitives/Green/800
+    defaultValue: "#02542D"
+    platformNames:
+      - web
+  - $token: Color/Icon/Positive/On Positive
+    $type: color
+    source: variable
+    aliasOf: Color Primitives/Green/100
+    defaultValue: "#EBFFEE"
+    platformNames:
+      - web
+  - $token: Color/Icon/Positive/On Positive Secondary
+    $type: color
+    source: variable
+    aliasOf: Color Primitives/Green/800
+    defaultValue: "#02542D"
+    platformNames:
+      - web
+  - $token: Color/Icon/Positive/On Positive Tertiary
+    $type: color
+    source: variable
+    aliasOf: Color Primitives/Green/900
+    defaultValue: "#024023"
+    platformNames:
+      - web
+  - $token: Color/Icon/Positive/Secondary
+    $type: color
+    source: variable
+    aliasOf: Color Primitives/Green/600
+    defaultValue: "#009951"
+    platformNames:
+      - web
+  - $token: Color/Icon/Positive/Tertiary
+    $type: color
+    source: variable
+    aliasOf: Color Primitives/Green/500
+    defaultValue: "#14AE5C"
+    platformNames:
+      - web
+  - $token: Color/Icon/Utilities/Icon
+    $type: color
+    source: variable
+    aliasOf: Color Primitives/Pink/600
+    defaultValue: "#D732A8"
+    platformNames:
+      - web
+  - $token: Color/Icon/Utilities/Icon On Measurement
+    $type: color
+    source: variable
+    aliasOf: Color Primitives/Pink/800
+    defaultValue: "#8A226F"
+    platformNames:
+      - web
+  - $token: Color/Icon/Warning/Default
+    $type: color
+    source: variable
+    aliasOf: Color Primitives/Yellow/900
+    defaultValue: "#522504"
+    platformNames:
+      - web
+  - $token: Color/Icon/Warning/On Warning
+    $type: color
+    source: variable
+    aliasOf: Color Primitives/Yellow/1000
+    defaultValue: "#401B01"
+    platformNames:
+      - web
+  - $token: Color/Icon/Warning/On Warning Secondary
+    $type: color
+    source: variable
+    aliasOf: Color Primitives/Yellow/800
+    defaultValue: "#682D03"
+    platformNames:
+      - web
+  - $token: Color/Icon/Warning/On Warning Tertiary
+    $type: color
+    source: variable
+    aliasOf: Color Primitives/Yellow/900
+    defaultValue: "#522504"
+    platformNames:
+      - web
+  - $token: Color/Icon/Warning/Secondary
+    $type: color
+    source: variable
+    aliasOf: Color Primitives/Yellow/700
+    defaultValue: "#975102"
+    platformNames:
+      - web
+  - $token: Color/Icon/Warning/Tertiary
+    $type: color
+    source: variable
+    aliasOf: Color Primitives/Yellow/600
+    defaultValue: "#BF6A02"
+    platformNames:
+      - web
+  - $token: Color/Text/Brand/Default
+    $type: color
+    source: variable
+    aliasOf: Color Primitives/Brand/800
+    defaultValue: "#2C2C2C"
+    platformNames:
+      - web
+  - $token: Color/Text/Brand/On Brand
+    $type: color
+    source: variable
+    aliasOf: Color Primitives/Brand/100
+    defaultValue: "#F5F5F5"
+    platformNames:
+      - web
+  - $token: Color/Text/Brand/On Brand Secondary
+    $type: color
+    source: variable
+    aliasOf: Color Primitives/Brand/900
+    defaultValue: "#1E1E1E"
+    platformNames:
+      - web
+  - $token: Color/Text/Brand/On Brand Tertiary
+    $type: color
+    source: variable
+    aliasOf: Color Primitives/Brand/800
+    defaultValue: "#2C2C2C"
+    platformNames:
+      - web
+  - $token: Color/Text/Brand/Secondary
+    $type: color
+    source: variable
+    aliasOf: Color Primitives/Brand/600
+    defaultValue: "#444444"
+    platformNames:
+      - web
+  - $token: Color/Text/Brand/Tertiary
+    $type: color
+    source: variable
+    aliasOf: Color Primitives/Brand/500
+    defaultValue: "#757575"
+    platformNames:
+      - web
+  - $token: Color/Text/Danger/Default
+    $type: color
+    source: variable
+    aliasOf: Color Primitives/Red/700
+    defaultValue: "#900B09"
+    platformNames:
+      - web
+  - $token: Color/Text/Danger/On Danger
+    $type: color
+    source: variable
+    aliasOf: Color Primitives/Red/100
+    defaultValue: "#FEE9E7"
+    platformNames:
+      - web
+  - $token: Color/Text/Danger/On Danger Secondary
+    $type: color
+    source: variable
+    aliasOf: Color Primitives/Red/700
+    defaultValue: "#900B09"
+    platformNames:
+      - web
+  - $token: Color/Text/Danger/On Danger Tertiary
+    $type: color
+    source: variable
+    aliasOf: Color Primitives/Red/700
+    defaultValue: "#900B09"
+    platformNames:
+      - web
+  - $token: Color/Text/Danger/Secondary
+    $type: color
+    source: variable
+    aliasOf: Color Primitives/Red/600
+    defaultValue: "#C00F0C"
+    platformNames:
+      - web
+  - $token: Color/Text/Danger/Tertiary
+    $type: color
+    source: variable
+    aliasOf: Color Primitives/Red/500
+    defaultValue: "#EC221F"
+    platformNames:
+      - web
+  - $token: Color/Text/Default/Default
+    $type: color
+    source: variable
+    aliasOf: Color Primitives/Gray/900
+    defaultValue: "#1E1E1E"
+    platformNames:
+      - web
+  - $token: Color/Text/Default/Secondary
+    $type: color
+    source: variable
+    aliasOf: Color Primitives/Gray/500
+    defaultValue: "#757575"
+    platformNames:
+      - web
+  - $token: Color/Text/Default/Tertiary
+    $type: color
+    source: variable
+    aliasOf: Color Primitives/Gray/400
+    defaultValue: "#B3B3B3"
+    platformNames:
+      - web
+  - $token: Color/Text/Disabled/Default
+    $type: color
+    source: variable
+    aliasOf: Color Primitives/Gray/400
+    defaultValue: "#B3B3B3"
+    platformNames:
+      - web
+  - $token: Color/Text/Disabled/On Disabled
+    $type: color
+    source: variable
+    aliasOf: Color Primitives/Gray/400
+    defaultValue: "#B3B3B3"
+    platformNames:
+      - web
+  - $token: Color/Text/Neutral/Default
+    $type: color
+    source: variable
+    aliasOf: Color Primitives/Slate/900
+    defaultValue: "#303030"
+    platformNames:
+      - web
+  - $token: Color/Text/Neutral/On Neutral
+    $type: color
+    source: variable
+    aliasOf: Color Primitives/Slate/100
+    defaultValue: "#F3F3F3"
+    platformNames:
+      - web
+  - $token: Color/Text/Neutral/On Neutral Secondary
+    $type: color
+    source: variable
+    aliasOf: Color Primitives/Slate/900
+    defaultValue: "#303030"
+    platformNames:
+      - web
+  - $token: Color/Text/Neutral/On Neutral Tertiary
+    $type: color
+    source: variable
+    aliasOf: Color Primitives/Slate/800
+    defaultValue: "#434343"
+    platformNames:
+      - web
+  - $token: Color/Text/Neutral/Secondary
+    $type: color
+    source: variable
+    aliasOf: Color Primitives/Slate/700
+    defaultValue: "#5A5A5A"
+    platformNames:
+      - web
+  - $token: Color/Text/Neutral/Tertiary
+    $type: color
+    source: variable
+    aliasOf: Color Primitives/Slate/600
+    defaultValue: "#767676"
+    platformNames:
+      - web
+  - $token: Color/Text/Positive/Default
+    $type: color
+    source: variable
+    aliasOf: Color Primitives/Green/800
+    defaultValue: "#02542D"
+    platformNames:
+      - web
+  - $token: Color/Text/Positive/On Positive
+    $type: color
+    source: variable
+    aliasOf: Color Primitives/Green/100
+    defaultValue: "#EBFFEE"
+    platformNames:
+      - web
+  - $token: Color/Text/Positive/On Positive Secondary
+    $type: color
+    source: variable
+    aliasOf: Color Primitives/Green/800
+    defaultValue: "#02542D"
+    platformNames:
+      - web
+  - $token: Color/Text/Positive/On Positive Tertiary
+    $type: color
+    source: variable
+    aliasOf: Color Primitives/Green/800
+    defaultValue: "#02542D"
+    platformNames:
+      - web
+  - $token: Color/Text/Positive/Secondary
+    $type: color
+    source: variable
+    aliasOf: Color Primitives/Green/600
+    defaultValue: "#009951"
+    platformNames:
+      - web
+  - $token: Color/Text/Positive/Tertiary
+    $type: color
+    source: variable
+    aliasOf: Color Primitives/Green/500
+    defaultValue: "#14AE5C"
+    platformNames:
+      - web
+  - $token: Color/Text/Utilities/Text On Measurement
+    $type: color
+    source: variable
+    aliasOf: Color Primitives/Pink/800
+    defaultValue: "#8A226F"
+    platformNames:
+      - web
+  - $token: Color/Text/Utilities/Text On Overlay
+    $type: color
+    source: variable
+    aliasOf: Color Primitives/Black/1000
+    defaultValue: "#0C0C0D"
+    platformNames:
+      - web
+  - $token: Color/Text/Warning/Default
+    $type: color
+    source: variable
+    aliasOf: Color Primitives/Yellow/900
+    defaultValue: "#522504"
+    platformNames:
+      - web
+  - $token: Color/Text/Warning/On Warning
+    $type: color
+    source: variable
+    aliasOf: Color Primitives/Yellow/1000
+    defaultValue: "#401B01"
+    platformNames:
+      - web
+  - $token: Color/Text/Warning/On Warning Secondary
+    $type: color
+    source: variable
+    aliasOf: Color Primitives/Yellow/800
+    defaultValue: "#682D03"
+    platformNames:
+      - web
+  - $token: Color/Text/Warning/On Warning Tertiary
+    $type: color
+    source: variable
+    aliasOf: Color Primitives/Yellow/900
+    defaultValue: "#522504"
+    platformNames:
+      - web
+  - $token: Color/Text/Warning/Secondary
+    $type: color
+    source: variable
+    aliasOf: Color Primitives/Yellow/700
+    defaultValue: "#975102"
+    platformNames:
+      - web
+  - $token: Color/Text/Warning/Tertiary
+    $type: color
+    source: variable
+    aliasOf: Color Primitives/Yellow/600
+    defaultValue: "#BF6A02"
+    platformNames:
+      - web
+  - $token: Colors/Green
+    $type: color
+    source: style
+  - $token: Colors/Purple
+    $type: color
+    source: style
+  - $token: Colors/Red
+    $type: color
+    source: style
+  - $token: Coral
+    $type: color
+    source: style
+  - $token: Cyan
+    $type: color
+    source: style
+  - $token: Hot Red
+    $type: color
+    source: style
+  - $token: K
+    $type: color
+    source: style
+  - $token: Spectacular/Annotation/Alignment grid
+    $type: color
+    source: variable
+    defaultValue: "#6B6B6B"
+  - $token: Spectacular/Annotation/Direction arrow
+    $type: color
+    source: variable
+    defaultValue: "#6B6B6B"
+  - $token: Spectacular/Annotation/Element outline
+    $type: color
+    source: variable
+    defaultValue: "#0D69D4"
+  - $token: Spectacular/Annotation/Element overlay
+    $type: color
+    source: variable
+    defaultValue: "#0D69D4"
+  - $token: Spectacular/Annotation/Element slot outline
+    $type: color
+    source: variable
+    defaultValue: "#F01CA3"
+  - $token: Spectacular/Annotation/Gap pill background
+    $type: color
+    source: variable
+    defaultValue: "#C54600"
+  - $token: Spectacular/Annotation/Item size
+    $type: color
+    source: variable
+    defaultValue: "#C54600"
+  - $token: Spectacular/Annotation/Item spacing line
+    $type: color
+    source: variable
+    defaultValue: "#C54600"
+  - $token: Spectacular/Annotation/Item spacing overlay
+    $type: color
+    source: variable
+    defaultValue: "#C54600"
+  - $token: Spectacular/Annotation/Marker fill
+    $type: color
+    source: variable
+    defaultValue: "#C54600"
+  - $token: Spectacular/Annotation/Marker text
+    $type: color
+    source: variable
+    defaultValue: "#FFFFFF"
+  - $token: Spectacular/Annotation/Padding line
+    $type: color
+    source: variable
+    defaultValue: "#007D00"
+  - $token: Spectacular/Annotation/Padding overlay
+    $type: color
+    source: variable
+    defaultValue: "#007D00"
+  - $token: Spectacular/Annotation/Padding pill background
+    $type: color
+    source: variable
+    defaultValue: "#007D00"
+  - $token: Spectacular/Annotation/Padding size
+    $type: color
+    source: variable
+    defaultValue: "#007D00"
+  - $token: Spectacular/Annotation/Spacer pill text
+    $type: color
+    source: variable
+    defaultValue: "#FFFFFF"
+  - $token: Spectacular/Artwork background
+    $type: color
+    source: variable
+    defaultValue: "#F2F2F2"
+  - $token: Spectacular/Artwork stroke
+    $type: color
+    source: variable
+    defaultValue: "#F2F2F2"
+  - $token: Spectacular/Attributes/Dependency fill
+    $type: color
+    source: variable
+    defaultValue: "#F2F2F2"
+  - $token: Spectacular/Attributes/Dependency stroke
+    $type: color
+    source: variable
+    defaultValue: "#E3E3E3"
+  - $token: Spectacular/Attributes/Dependency text
+    $type: color
+    source: variable
+    defaultValue: "#000000"
+  - $token: Spectacular/Attributes/Icon stroke
+    $type: color
+    source: variable
+    defaultValue: "#6B6B6B"
+  - $token: Spectacular/Attributes/Raw value text
+    $type: color
+    source: variable
+    defaultValue: "#6B6B6B"
+  - $token: Spectacular/Attributes/Style fill
+    $type: color
+    source: variable
+    defaultValue: "#F2F2F2"
+  - $token: Spectacular/Attributes/Style stroke
+    $type: color
+    source: variable
+    defaultValue: "#E3E3E3"
+  - $token: Spectacular/Attributes/Style text
+    $type: color
+    source: variable
+    defaultValue: "#851F41"
+  - $token: Spectacular/Attributes/Token fill
+    $type: color
+    source: variable
+    defaultValue: "#F0F0F0"
+  - $token: Spectacular/Attributes/Token text
+    $type: color
+    source: variable
+    defaultValue: "#851F41"
+  - $token: Spectacular/Attributes/Variable fill
+    $type: color
+    source: variable
+    defaultValue: "#F2F2F2"
+  - $token: Spectacular/Attributes/Variable icon
+    $type: color
+    source: variable
+    defaultValue: "#851F41"
+  - $token: Spectacular/Attributes/Variable stroke
+    $type: color
+    source: variable
+    defaultValue: "#E3E3E3"
+  - $token: Spectacular/Attributes/Variable text
+    $type: color
+    source: variable
+    defaultValue: "#851F41"
+  - $token: Spectacular/Background
+    $type: color
+    source: variable
+    defaultValue: "#FFFFFF"
+  - $token: Spectacular/Change/Addition
+    $type: color
+    source: variable
+    defaultValue: "#097C33"
+  - $token: Spectacular/Change/Removal
+    $type: color
+    source: variable
+    defaultValue: "#D70936"
+  - $token: Spectacular/Change/Update
+    $type: color
+    source: variable
+    defaultValue: "#C54600"
+  - $token: Spectacular/Text/Primary
+    $type: color
+    source: variable
+    defaultValue: "#000000"
+  - $token: Spectacular/Text/Secondary
+    $type: color
+    source: variable
+    defaultValue: "#6B6B6B"
+  - $token: W
+    $type: color
+    source: style

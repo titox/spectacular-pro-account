@@ -1,0 +1,39 @@
+/* Generated. Do not edit — regenerate with `specs webcomponents`. */
+
+@layer specs {
+
+:host, :host * {
+  box-sizing: border-box;
+}
+
+:host {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: var(--size-space-800);
+  height: fit-content;
+  background: var(--color-background-default-secondary);
+  width: var(--responsive-device-width);
+  padding-block: var(--size-space-4000);
+  padding-inline: var(--size-space-600);
+}
+
+.hero-form__text-content-title.hero-form__text-content-title {
+  width: fit-content;
+  height: fit-content;
+  flex-shrink: 0;
+}
+
+.hero-form__form-contact.hero-form__form-contact {
+  width: fit-content;
+  height: fit-content;
+  flex-shrink: 0;
+}
+
+/* Variant: platform=Mobile — formContact */
+:host([platform="mobile"]) .hero-form__form-contact.hero-form__form-contact {
+  width: 100%;
+}
+
+}

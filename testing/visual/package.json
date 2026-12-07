@@ -1,0 +1,11 @@
+{
+  "name": "specs-visual-testing",
+  "private": true,
+  "version": "0.0.0",
+  "description": "Dependencies for `specs testing visual` — installed by you, resolved by the CLI at runtime.",
+  "devDependencies": {
+    "pixelmatch": "^7.2.0",
+    "playwright": "^1.63.0",
+    "pngjs": "^7.0.0"
+  }
+}

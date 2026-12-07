@@ -1,0 +1,241 @@
+default:
+  layout:
+    - root:
+        - label
+        - description
+        - textarea:
+            - value
+            - drag
+        - hint
+  elements:
+    root:
+      styles:
+        layoutMode: VERTICAL
+        layoutSizingHorizontal: HUG
+        layoutSizingVertical: HUG
+        itemSpacing:
+          $token: Size/Space/200
+          $type: dimension
+    label:
+      styles:
+        visible:
+          if:
+            condition:
+              operation: isNull
+              args:
+                value:
+                  $binding: "#/props/label"
+            then: false
+            else: true
+        layoutSizingHorizontal: FILL
+        layoutSizingVertical: HUG
+        textColor:
+          $token: Color/Text/Default/Default
+          $type: color
+        typography:
+          $token: Body Base
+          $type: typography
+      content:
+        $binding: "#/props/label"
+    description:
+      styles:
+        visible:
+          if:
+            condition:
+              operation: isNull
+              args:
+                value:
+                  $binding: "#/props/description"
+            then: false
+            else: true
+        width: 240
+        height: 22
+        textColor:
+          $token: Color/Text/Default/Secondary
+          $type: color
+        typography:
+          $token: Body Base
+          $type: typography
+      content:
+        $binding: "#/props/description"
+    textarea:
+      styles:
+        clipsContent: true
+        cornerRadius:
+          $token: Size/Radius/200
+          $type: dimension
+        minWidth: 120
+        minHeight: 80
+        primaryAxisSizingMode: FIXED
+        layoutMode: HORIZONTAL
+        layoutSizingHorizontal: FILL
+        layoutSizingVertical: HUG
+        strokes:
+          $token: Color/Border/Default/Default
+          $type: color
+        strokeAlign: CENTER
+        strokeWeight:
+          $token: Size/Stroke/Border
+          $type: dimension
+        padding:
+          top:
+            $token: Size/Space/300
+            $type: dimension
+          bottom:
+            $token: Size/Space/300
+            $type: dimension
+          start:
+            $token: Size/Space/400
+            $type: dimension
+          end:
+            $token: Size/Space/400
+            $type: dimension
+        backgroundColor:
+          $token: Color/Background/Default/Default
+          $type: color
+    value:
+      styles:
+        layoutSizingHorizontal: FILL
+        layoutSizingVertical: HUG
+        textColor:
+          $token: Color/Text/Default/Default
+          $type: color
+        typography:
+          $token: Body Base
+          $type: typography
+      content:
+        $binding: "#/props/value"
+    drag:
+      styles:
+        width: 6.63
+        height: 6.63
+        position: ABSOLUTE
+        bottom: 6.02
+        end: 5.02
+        strokes:
+          $token: Color/Icon/Default/Tertiary
+          $type: color
+        strokeAlign: CENTER
+        strokeWeight: 1
+        fillColor:
+          $token: Color/Icon/Default/Tertiary
+          $type: color
+    hint:
+      styles:
+        visible:
+          if:
+            condition:
+              operation: isNull
+              args:
+                value:
+                  $binding: "#/props/error"
+            then: false
+            else: true
+        width: 240
+        height: 22
+        textColor:
+          $token: Color/Text/Default/Secondary
+          $type: color
+        typography:
+          $token: Body Base
+          $type: typography
+      content:
+        $binding: "#/props/error"
+variants:
+  - configuration:
+      valueType: Placeholder
+    elements:
+      value:
+        styles:
+          textColor:
+            $token: Color/Text/Default/Tertiary
+            $type: color
+  - configuration:
+      state: Error
+    elements:
+      textarea:
+        styles:
+          strokes:
+            $token: Color/Border/Danger/Default
+            $type: color
+      hint:
+        styles:
+          textColor:
+            $token: Color/Text/Danger/Default
+            $type: color
+  - configuration:
+      state: Disabled
+    elements:
+      label:
+        styles:
+          textColor:
+            $token: Color/Text/Disabled/Default
+            $type: color
+      textarea:
+        styles:
+          strokes:
+            $token: Color/Border/Disabled/default
+            $type: color
+          backgroundColor:
+            $token: Color/Background/Disabled/Default
+            $type: color
+      value:
+        styles:
+          textColor:
+            $token: Color/Text/Disabled/Default
+            $type: color
+      hint:
+        styles:
+          textColor:
+            $token: Color/Text/Disabled/Default
+            $type: color
+  - configuration:
+      state: Hover
+    elements:
+      label:
+        styles:
+          visible: true
+        content: Label
+      description:
+        styles:
+          visible: false
+        content: Description
+      value:
+        content: Value
+      hint:
+        styles:
+          visible: false
+        content: Hint
+  - configuration:
+      state: Focus
+    elements:
+      label:
+        styles:
+          visible: true
+        content: Label
+      description:
+        styles:
+          visible: false
+        content: Description
+      textarea:
+        styles:
+          strokes:
+            - $token: Color/Border/Focus/Default
+              $type: color
+            - "#00000033"
+          strokeWeight:
+            $token: Size/Stroke/Focus Ring
+            $type: dimension
+      value:
+        content: Value
+      hint:
+        styles:
+          visible: false
+        content: Hint
+metadata:
+  source:
+    pageId: 128:10423
+    nodeId: 9762:3088
+    nodeType: COMPONENT_SET
+  lastUpdated: 2026-12-07T14:55:08.000Z
+  concern: variants

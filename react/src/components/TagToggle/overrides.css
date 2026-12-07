@@ -1,0 +1,4 @@
+@layer specs {
+  .tag-toggle[data-state="off"] { background: #F5F5F5FF; }
+  .tag-toggle[data-state="off"] .tag-toggle__title { color: #757575FF; }
+}

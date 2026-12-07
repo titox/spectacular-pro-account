@@ -1,0 +1,2618 @@
+{
+  "layout": {
+    "default": "stack",
+    "overrides": {}
+  },
+  "sources": [
+    {
+      "source": "localSimpleDesignSystem",
+      "collections": [
+        {
+          "name": "Color Primitives",
+          "modes": [
+            "Value"
+          ],
+          "groups": [
+            {
+              "name": "Slate",
+              "swatches": [
+                {
+                  "name": "Slate/100",
+                  "leaf": "100",
+                  "value": "#f3f3f3",
+                  "via": null,
+                  "description": "",
+                  "unresolved": null,
+                  "cssProperty": "--color-primitives-slate-100"
+                },
+                {
+                  "name": "Slate/200",
+                  "leaf": "200",
+                  "value": "#e3e3e3",
+                  "via": null,
+                  "description": "",
+                  "unresolved": null,
+                  "cssProperty": "--color-primitives-slate-200"
+                },
+                {
+                  "name": "Slate/300",
+                  "leaf": "300",
+                  "value": "#cdcdcd",
+                  "via": null,
+                  "description": "",
+                  "unresolved": null,
+                  "cssProperty": "--color-primitives-slate-300"
+                },
+                {
+                  "name": "Slate/400",
+                  "leaf": "400",
+                  "value": "#b2b2b2",
+                  "via": null,
+                  "description": "",
+                  "unresolved": null,
+                  "cssProperty": "--color-primitives-slate-400"
+                },
+                {
+                  "name": "Slate/500",
+                  "leaf": "500",
+                  "value": "#949494",
+                  "via": null,
+                  "description": "",
+                  "unresolved": null,
+                  "cssProperty": "--color-primitives-slate-500"
+                },
+                {
+                  "name": "Slate/600",
+                  "leaf": "600",
+                  "value": "#767676",
+                  "via": null,
+                  "description": "",
+                  "unresolved": null,
+                  "cssProperty": "--color-primitives-slate-600"
+                },
+                {
+                  "name": "Slate/700",
+                  "leaf": "700",
+                  "value": "#5a5a5a",
+                  "via": null,
+                  "description": "",
+                  "unresolved": null,
+                  "cssProperty": "--color-primitives-slate-700"
+                },
+                {
+                  "name": "Slate/800",
+                  "leaf": "800",
+                  "value": "#434343",
+                  "via": null,
+                  "description": "",
+                  "unresolved": null,
+                  "cssProperty": "--color-primitives-slate-800"
+                },
+                {
+                  "name": "Slate/900",
+                  "leaf": "900",
+                  "value": "#303030",
+                  "via": null,
+                  "description": "",
+                  "unresolved": null,
+                  "cssProperty": "--color-primitives-slate-900"
+                },
+                {
+                  "name": "Slate/1000",
+                  "leaf": "1000",
+                  "value": "#242424",
+                  "via": null,
+                  "description": "",
+                  "unresolved": null,
+                  "cssProperty": "--color-primitives-slate-1000"
+                }
+              ]
+            },
+            {
+              "name": "White",
+              "swatches": [
+                {
+                  "name": "White/100",
+                  "leaf": "100",
+                  "value": "rgba(255, 255, 255, 0.05)",
+                  "via": null,
+                  "description": "",
+                  "unresolved": null,
+                  "cssProperty": "--color-primitives-white-100"
+                },
+                {
+                  "name": "White/200",
+                  "leaf": "200",
+                  "value": "rgba(255, 255, 255, 0.1)",
+                  "via": null,
+                  "description": "",
+                  "unresolved": null,
+                  "cssProperty": "--color-primitives-white-200"
+                },
+                {
+                  "name": "White/300",
+                  "leaf": "300",
+                  "value": "rgba(255, 255, 255, 0.2)",
+                  "via": null,
+                  "description": "",
+                  "unresolved": null,
+                  "cssProperty": "--color-primitives-white-300"
+                },
+                {
+                  "name": "White/400",
+                  "leaf": "400",
+                  "value": "rgba(255, 255, 255, 0.4)",
+                  "via": null,
+                  "description": "",
+                  "unresolved": null,
+                  "cssProperty": "--color-primitives-white-400"
+                },
+                {
+                  "name": "White/500",
+                  "leaf": "500",
+                  "value": "rgba(255, 255, 255, 0.7)",
+                  "via": null,
+                  "description": "",
+                  "unresolved": null,
+                  "cssProperty": "--color-primitives-white-500"
+                },
+                {
+                  "name": "White/600",
+                  "leaf": "600",
+                  "value": "rgba(255, 255, 255, 0.8)",
+                  "via": null,
+                  "description": "",
+                  "unresolved": null,
+                  "cssProperty": "--color-primitives-white-600"
+                },
+                {
+                  "name": "White/700",
+                  "leaf": "700",
+                  "value": "rgba(255, 255, 255, 0.85)",
+                  "via": null,
+                  "description": "",
+                  "unresolved": null,
+                  "cssProperty": "--color-primitives-white-700"
+                },
+                {
+                  "name": "White/800",
+                  "leaf": "800",
+                  "value": "rgba(255, 255, 255, 0.9)",
+                  "via": null,
+                  "description": "",
+                  "unresolved": null,
+                  "cssProperty": "--color-primitives-white-800"
+                },
+                {
+                  "name": "White/900",
+                  "leaf": "900",
+                  "value": "rgba(255, 255, 255, 0.95)",
+                  "via": null,
+                  "description": "",
+                  "unresolved": null,
+                  "cssProperty": "--color-primitives-white-900"
+                },
+                {
+                  "name": "White/1000",
+                  "leaf": "1000",
+                  "value": "#ffffff",
+                  "via": null,
+                  "description": "",
+                  "unresolved": null,
+                  "cssProperty": "--color-primitives-white-1000"
+                }
+              ]
+            },
+            {
+              "name": "Brand",
+              "swatches": [
+                {
+                  "name": "Brand/100",
+                  "leaf": "100",
+                  "value": "#f5f5f5",
+                  "via": null,
+                  "description": "",
+                  "unresolved": null,
+                  "cssProperty": "--color-primitives-brand-100"
+                },
+                {
+                  "name": "Brand/200",
+                  "leaf": "200",
+                  "value": "#e6e6e6",
+                  "via": null,
+                  "description": "",
+                  "unresolved": null,
+                  "cssProperty": "--color-primitives-brand-200"
+                },
+                {
+                  "name": "Brand/300",
+                  "leaf": "300",
+                  "value": "#d9d9d9",
+                  "via": null,
+                  "description": "",
+                  "unresolved": null,
+                  "cssProperty": "--color-primitives-brand-300"
+                },
+                {
+                  "name": "Brand/400",
+                  "leaf": "400",
+                  "value": "#b3b3b3",
+                  "via": null,
+                  "description": "",
+                  "unresolved": null,
+                  "cssProperty": "--color-primitives-brand-400"
+                },
+                {
+                  "name": "Brand/500",
+                  "leaf": "500",
+                  "value": "#757575",
+                  "via": null,
+                  "description": "",
+                  "unresolved": null,
+                  "cssProperty": "--color-primitives-brand-500"
+                },
+                {
+                  "name": "Brand/600",
+                  "leaf": "600",
+                  "value": "#444444",
+                  "via": null,
+                  "description": "",
+                  "unresolved": null,
+                  "cssProperty": "--color-primitives-brand-600"
+                },
+                {
+                  "name": "Brand/700",
+                  "leaf": "700",
+                  "value": "#383838",
+                  "via": null,
+                  "description": "",
+                  "unresolved": null,
+                  "cssProperty": "--color-primitives-brand-700"
+                },
+                {
+                  "name": "Brand/800",
+                  "leaf": "800",
+                  "value": "#2c2c2c",
+                  "via": null,
+                  "description": "",
+                  "unresolved": null,
+                  "cssProperty": "--color-primitives-brand-800"
+                },
+                {
+                  "name": "Brand/900",
+                  "leaf": "900",
+                  "value": "#1e1e1e",
+                  "via": null,
+                  "description": "",
+                  "unresolved": null,
+                  "cssProperty": "--color-primitives-brand-900"
+                },
+                {
+                  "name": "Brand/1000",
+                  "leaf": "1000",
+                  "value": "#111111",
+                  "via": null,
+                  "description": "",
+                  "unresolved": null,
+                  "cssProperty": "--color-primitives-brand-1000"
+                }
+              ]
+            },
+            {
+              "name": "Red",
+              "swatches": [
+                {
+                  "name": "Red/100",
+                  "leaf": "100",
+                  "value": "#fee9e7",
+                  "via": null,
+                  "description": "",
+                  "unresolved": null,
+                  "cssProperty": "--color-primitives-red-100"
+                },
+                {
+                  "name": "Red/200",
+                  "leaf": "200",
+                  "value": "#fdd3d0",
+                  "via": null,
+                  "description": "",
+                  "unresolved": null,
+                  "cssProperty": "--color-primitives-red-200"
+                },
+                {
+                  "name": "Red/300",
+                  "leaf": "300",
+                  "value": "#fcb3ad",
+                  "via": null,
+                  "description": "",
+                  "unresolved": null,
+                  "cssProperty": "--color-primitives-red-300"
+                },
+                {
+                  "name": "Red/400",
+                  "leaf": "400",
+                  "value": "#f4776a",
+                  "via": null,
+                  "description": "",
+                  "unresolved": null,
+                  "cssProperty": "--color-primitives-red-400"
+                },
+                {
+                  "name": "Red/500",
+                  "leaf": "500",
+                  "value": "#ec221f",
+                  "via": null,
+                  "description": "",
+                  "unresolved": null,
+                  "cssProperty": "--color-primitives-red-500"
+                },
+                {
+                  "name": "Red/600",
+                  "leaf": "600",
+                  "value": "#c00f0c",
+                  "via": null,
+                  "description": "",
+                  "unresolved": null,
+                  "cssProperty": "--color-primitives-red-600"
+                },
+                {
+                  "name": "Red/700",
+                  "leaf": "700",
+                  "value": "#900b09",
+                  "via": null,
+                  "description": "",
+                  "unresolved": null,
+                  "cssProperty": "--color-primitives-red-700"
+                },
+                {
+                  "name": "Red/800",
+                  "leaf": "800",
+                  "value": "#690807",
+                  "via": null,
+                  "description": "",
+                  "unresolved": null,
+                  "cssProperty": "--color-primitives-red-800"
+                },
+                {
+                  "name": "Red/900",
+                  "leaf": "900",
+                  "value": "#4d0b0a",
+                  "via": null,
+                  "description": "",
+                  "unresolved": null,
+                  "cssProperty": "--color-primitives-red-900"
+                },
+                {
+                  "name": "Red/1000",
+                  "leaf": "1000",
+                  "value": "#300603",
+                  "via": null,
+                  "description": "",
+                  "unresolved": null,
+                  "cssProperty": "--color-primitives-red-1000"
+                }
+              ]
+            },
+            {
+              "name": "Yellow",
+              "swatches": [
+                {
+                  "name": "Yellow/100",
+                  "leaf": "100",
+                  "value": "#fffbeb",
+                  "via": null,
+                  "description": "",
+                  "unresolved": null,
+                  "cssProperty": "--color-primitives-yellow-100"
+                },
+                {
+                  "name": "Yellow/200",
+                  "leaf": "200",
+                  "value": "#fff1c2",
+                  "via": null,
+                  "description": "",
+                  "unresolved": null,
+                  "cssProperty": "--color-primitives-yellow-200"
+                },
+                {
+                  "name": "Yellow/300",
+                  "leaf": "300",
+                  "value": "#ffe8a3",
+                  "via": null,
+                  "description": "",
+                  "unresolved": null,
+                  "cssProperty": "--color-primitives-yellow-300"
+                },
+                {
+                  "name": "Yellow/400",
+                  "leaf": "400",
+                  "value": "#e8b931",
+                  "via": null,
+                  "description": "",
+                  "unresolved": null,
+                  "cssProperty": "--color-primitives-yellow-400"
+                },
+                {
+                  "name": "Yellow/500",
+                  "leaf": "500",
+                  "value": "#e5a000",
+                  "via": null,
+                  "description": "",
+                  "unresolved": null,
+                  "cssProperty": "--color-primitives-yellow-500"
+                },
+                {
+                  "name": "Yellow/600",
+                  "leaf": "600",
+                  "value": "#bf6a02",
+                  "via": null,
+                  "description": "",
+                  "unresolved": null,
+                  "cssProperty": "--color-primitives-yellow-600"
+                },
+                {
+                  "name": "Yellow/700",
+                  "leaf": "700",
+                  "value": "#975102",
+                  "via": null,
+                  "description": "",
+                  "unresolved": null,
+                  "cssProperty": "--color-primitives-yellow-700"
+                },
+                {
+                  "name": "Yellow/800",
+                  "leaf": "800",
+                  "value": "#682d03",
+                  "via": null,
+                  "description": "",
+                  "unresolved": null,
+                  "cssProperty": "--color-primitives-yellow-800"
+                },
+                {
+                  "name": "Yellow/900",
+                  "leaf": "900",
+                  "value": "#522504",
+                  "via": null,
+                  "description": "",
+                  "unresolved": null,
+                  "cssProperty": "--color-primitives-yellow-900"
+                },
+                {
+                  "name": "Yellow/1000",
+                  "leaf": "1000",
+                  "value": "#401b01",
+                  "via": null,
+                  "description": "",
+                  "unresolved": null,
+                  "cssProperty": "--color-primitives-yellow-1000"
+                }
+              ]
+            },
+            {
+              "name": "Green",
+              "swatches": [
+                {
+                  "name": "Green/100",
+                  "leaf": "100",
+                  "value": "#ebffee",
+                  "via": null,
+                  "description": "",
+                  "unresolved": null,
+                  "cssProperty": "--color-primitives-green-100"
+                },
+                {
+                  "name": "Green/200",
+                  "leaf": "200",
+                  "value": "#cff7d3",
+                  "via": null,
+                  "description": "",
+                  "unresolved": null,
+                  "cssProperty": "--color-primitives-green-200"
+                },
+                {
+                  "name": "Green/300",
+                  "leaf": "300",
+                  "value": "#aff4c6",
+                  "via": null,
+                  "description": "",
+                  "unresolved": null,
+                  "cssProperty": "--color-primitives-green-300"
+                },
+                {
+                  "name": "Green/400",
+                  "leaf": "400",
+                  "value": "#85e0a3",
+                  "via": null,
+                  "description": "",
+                  "unresolved": null,
+                  "cssProperty": "--color-primitives-green-400"
+                },
+                {
+                  "name": "Green/500",
+                  "leaf": "500",
+                  "value": "#14ae5c",
+                  "via": null,
+                  "description": "",
+                  "unresolved": null,
+                  "cssProperty": "--color-primitives-green-500"
+                },
+                {
+                  "name": "Green/600",
+                  "leaf": "600",
+                  "value": "#009951",
+                  "via": null,
+                  "description": "",
+                  "unresolved": null,
+                  "cssProperty": "--color-primitives-green-600"
+                },
+                {
+                  "name": "Green/700",
+                  "leaf": "700",
+                  "value": "#008043",
+                  "via": null,
+                  "description": "",
+                  "unresolved": null,
+                  "cssProperty": "--color-primitives-green-700"
+                },
+                {
+                  "name": "Green/800",
+                  "leaf": "800",
+                  "value": "#02542d",
+                  "via": null,
+                  "description": "",
+                  "unresolved": null,
+                  "cssProperty": "--color-primitives-green-800"
+                },
+                {
+                  "name": "Green/900",
+                  "leaf": "900",
+                  "value": "#024023",
+                  "via": null,
+                  "description": "",
+                  "unresolved": null,
+                  "cssProperty": "--color-primitives-green-900"
+                },
+                {
+                  "name": "Green/1000",
+                  "leaf": "1000",
+                  "value": "#062d1b",
+                  "via": null,
+                  "description": "",
+                  "unresolved": null,
+                  "cssProperty": "--color-primitives-green-1000"
+                }
+              ]
+            },
+            {
+              "name": "Black",
+              "swatches": [
+                {
+                  "name": "Black/100",
+                  "leaf": "100",
+                  "value": "rgba(12, 12, 13, 0.05)",
+                  "via": null,
+                  "description": "",
+                  "unresolved": null,
+                  "cssProperty": "--color-primitives-black-100"
+                },
+                {
+                  "name": "Black/200",
+                  "leaf": "200",
+                  "value": "rgba(12, 12, 13, 0.1)",
+                  "via": null,
+                  "description": "",
+                  "unresolved": null,
+                  "cssProperty": "--color-primitives-black-200"
+                },
+                {
+                  "name": "Black/300",
+                  "leaf": "300",
+                  "value": "rgba(12, 12, 13, 0.2)",
+                  "via": null,
+                  "description": "",
+                  "unresolved": null,
+                  "cssProperty": "--color-primitives-black-300"
+                },
+                {
+                  "name": "Black/400",
+                  "leaf": "400",
+                  "value": "rgba(12, 12, 13, 0.4)",
+                  "via": null,
+                  "description": "",
+                  "unresolved": null,
+                  "cssProperty": "--color-primitives-black-400"
+                },
+                {
+                  "name": "Black/500",
+                  "leaf": "500",
+                  "value": "rgba(12, 12, 13, 0.7)",
+                  "via": null,
+                  "description": "",
+                  "unresolved": null,
+                  "cssProperty": "--color-primitives-black-500"
+                },
+                {
+                  "name": "Black/600",
+                  "leaf": "600",
+                  "value": "rgba(12, 12, 13, 0.8)",
+                  "via": null,
+                  "description": "",
+                  "unresolved": null,
+                  "cssProperty": "--color-primitives-black-600"
+                },
+                {
+                  "name": "Black/700",
+                  "leaf": "700",
+                  "value": "rgba(12, 12, 13, 0.85)",
+                  "via": null,
+                  "description": "",
+                  "unresolved": null,
+                  "cssProperty": "--color-primitives-black-700"
+                },
+                {
+                  "name": "Black/800",
+                  "leaf": "800",
+                  "value": "rgba(12, 12, 13, 0.9)",
+                  "via": null,
+                  "description": "",
+                  "unresolved": null,
+                  "cssProperty": "--color-primitives-black-800"
+                },
+                {
+                  "name": "Black/900",
+                  "leaf": "900",
+                  "value": "rgba(12, 12, 13, 0.95)",
+                  "via": null,
+                  "description": "",
+                  "unresolved": null,
+                  "cssProperty": "--color-primitives-black-900"
+                },
+                {
+                  "name": "Black/1000",
+                  "leaf": "1000",
+                  "value": "#0c0c0d",
+                  "via": null,
+                  "description": "",
+                  "unresolved": null,
+                  "cssProperty": "--color-primitives-black-1000"
+                }
+              ]
+            },
+            {
+              "name": "Pink",
+              "swatches": [
+                {
+                  "name": "Pink/100",
+                  "leaf": "100",
+                  "value": "#fcf1fd",
+                  "via": null,
+                  "description": "",
+                  "unresolved": null,
+                  "cssProperty": "--color-primitives-pink-100"
+                },
+                {
+                  "name": "Pink/200",
+                  "leaf": "200",
+                  "value": "#fae1fa",
+                  "via": null,
+                  "description": "",
+                  "unresolved": null,
+                  "cssProperty": "--color-primitives-pink-200"
+                },
+                {
+                  "name": "Pink/300",
+                  "leaf": "300",
+                  "value": "#f5c0ef",
+                  "via": null,
+                  "description": "",
+                  "unresolved": null,
+                  "cssProperty": "--color-primitives-pink-300"
+                },
+                {
+                  "name": "Pink/400",
+                  "leaf": "400",
+                  "value": "#f19edc",
+                  "via": null,
+                  "description": "",
+                  "unresolved": null,
+                  "cssProperty": "--color-primitives-pink-400"
+                },
+                {
+                  "name": "Pink/500",
+                  "leaf": "500",
+                  "value": "#ea3fb8",
+                  "via": null,
+                  "description": "",
+                  "unresolved": null,
+                  "cssProperty": "--color-primitives-pink-500"
+                },
+                {
+                  "name": "Pink/600",
+                  "leaf": "600",
+                  "value": "#d732a8",
+                  "via": null,
+                  "description": "",
+                  "unresolved": null,
+                  "cssProperty": "--color-primitives-pink-600"
+                },
+                {
+                  "name": "Pink/700",
+                  "leaf": "700",
+                  "value": "#ba2a92",
+                  "via": null,
+                  "description": "",
+                  "unresolved": null,
+                  "cssProperty": "--color-primitives-pink-700"
+                },
+                {
+                  "name": "Pink/800",
+                  "leaf": "800",
+                  "value": "#8a226f",
+                  "via": null,
+                  "description": "",
+                  "unresolved": null,
+                  "cssProperty": "--color-primitives-pink-800"
+                },
+                {
+                  "name": "Pink/900",
+                  "leaf": "900",
+                  "value": "#57184a",
+                  "via": null,
+                  "description": "",
+                  "unresolved": null,
+                  "cssProperty": "--color-primitives-pink-900"
+                },
+                {
+                  "name": "Pink/1000",
+                  "leaf": "1000",
+                  "value": "#3f1536",
+                  "via": null,
+                  "description": "",
+                  "unresolved": null,
+                  "cssProperty": "--color-primitives-pink-1000"
+                }
+              ]
+            },
+            {
+              "name": "Gray",
+              "swatches": [
+                {
+                  "name": "Gray/100",
+                  "leaf": "100",
+                  "value": "#f5f5f5",
+                  "via": null,
+                  "description": "",
+                  "unresolved": null,
+                  "cssProperty": "--color-primitives-gray-100"
+                },
+                {
+                  "name": "Gray/200",
+                  "leaf": "200",
+                  "value": "#e6e6e6",
+                  "via": null,
+                  "description": "",
+                  "unresolved": null,
+                  "cssProperty": "--color-primitives-gray-200"
+                },
+                {
+                  "name": "Gray/300",
+                  "leaf": "300",
+                  "value": "#d9d9d9",
+                  "via": null,
+                  "description": "",
+                  "unresolved": null,
+                  "cssProperty": "--color-primitives-gray-300"
+                },
+                {
+                  "name": "Gray/400",
+                  "leaf": "400",
+                  "value": "#b3b3b3",
+                  "via": null,
+                  "description": "",
+                  "unresolved": null,
+                  "cssProperty": "--color-primitives-gray-400"
+                },
+                {
+                  "name": "Gray/500",
+                  "leaf": "500",
+                  "value": "#757575",
+                  "via": null,
+                  "description": "",
+                  "unresolved": null,
+                  "cssProperty": "--color-primitives-gray-500"
+                },
+                {
+                  "name": "Gray/600",
+                  "leaf": "600",
+                  "value": "#444444",
+                  "via": null,
+                  "description": "",
+                  "unresolved": null,
+                  "cssProperty": "--color-primitives-gray-600"
+                },
+                {
+                  "name": "Gray/700",
+                  "leaf": "700",
+                  "value": "#383838",
+                  "via": null,
+                  "description": "",
+                  "unresolved": null,
+                  "cssProperty": "--color-primitives-gray-700"
+                },
+                {
+                  "name": "Gray/800",
+                  "leaf": "800",
+                  "value": "#2c2c2c",
+                  "via": null,
+                  "description": "",
+                  "unresolved": null,
+                  "cssProperty": "--color-primitives-gray-800"
+                },
+                {
+                  "name": "Gray/900",
+                  "leaf": "900",
+                  "value": "#1e1e1e",
+                  "via": null,
+                  "description": "",
+                  "unresolved": null,
+                  "cssProperty": "--color-primitives-gray-900"
+                },
+                {
+                  "name": "Gray/1000",
+                  "leaf": "1000",
+                  "value": "#111111",
+                  "via": null,
+                  "description": "",
+                  "unresolved": null,
+                  "cssProperty": "--color-primitives-gray-1000"
+                }
+              ]
+            },
+            {
+              "name": "Blue",
+              "swatches": [
+                {
+                  "name": "Blue/100",
+                  "leaf": "100",
+                  "value": "#f1f6fd",
+                  "via": null,
+                  "description": "",
+                  "unresolved": null,
+                  "cssProperty": "--color-primitives-blue-100"
+                },
+                {
+                  "name": "Blue/200",
+                  "leaf": "200",
+                  "value": "#e1ebfa",
+                  "via": null,
+                  "description": "",
+                  "unresolved": null,
+                  "cssProperty": "--color-primitives-blue-200"
+                },
+                {
+                  "name": "Blue/300",
+                  "leaf": "300",
+                  "value": "#c0d4f5",
+                  "via": null,
+                  "description": "",
+                  "unresolved": null,
+                  "cssProperty": "--color-primitives-blue-300"
+                },
+                {
+                  "name": "Blue/400",
+                  "leaf": "400",
+                  "value": "#9ebef1",
+                  "via": null,
+                  "description": "",
+                  "unresolved": null,
+                  "cssProperty": "--color-primitives-blue-400"
+                },
+                {
+                  "name": "Blue/500",
+                  "leaf": "500",
+                  "value": "#3f81ea",
+                  "via": null,
+                  "description": "",
+                  "unresolved": null,
+                  "cssProperty": "--color-primitives-blue-500"
+                },
+                {
+                  "name": "Blue/600",
+                  "leaf": "600",
+                  "value": "#3271d7",
+                  "via": null,
+                  "description": "",
+                  "unresolved": null,
+                  "cssProperty": "--color-primitives-blue-600"
+                },
+                {
+                  "name": "Blue/700",
+                  "leaf": "700",
+                  "value": "#2a61ba",
+                  "via": null,
+                  "description": "",
+                  "unresolved": null,
+                  "cssProperty": "--color-primitives-blue-700"
+                },
+                {
+                  "name": "Blue/800",
+                  "leaf": "800",
+                  "value": "#224a8a",
+                  "via": null,
+                  "description": "",
+                  "unresolved": null,
+                  "cssProperty": "--color-primitives-blue-800"
+                },
+                {
+                  "name": "Blue/900",
+                  "leaf": "900",
+                  "value": "#183057",
+                  "via": null,
+                  "description": "",
+                  "unresolved": null,
+                  "cssProperty": "--color-primitives-blue-900"
+                },
+                {
+                  "name": "Blue/1000",
+                  "leaf": "1000",
+                  "value": "#15253f",
+                  "via": null,
+                  "description": "",
+                  "unresolved": null,
+                  "cssProperty": "--color-primitives-blue-1000"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Color",
+          "modes": [
+            "SDS Light",
+            "SDS Dark"
+          ],
+          "groups": [
+            {
+              "name": "Background",
+              "swatches": [
+                {
+                  "name": "Background/Default/Default",
+                  "leaf": "Default",
+                  "value": "#ffffff",
+                  "via": "White/1000",
+                  "description": "Bg/Default/Default",
+                  "unresolved": null,
+                  "cssProperty": "--color-background-default-default"
+                },
+                {
+                  "name": "Background/Default/Secondary",
+                  "leaf": "Secondary",
+                  "value": "#f5f5f5",
+                  "via": "Gray/100",
+                  "description": "Bg/Default/Secondary",
+                  "unresolved": null,
+                  "cssProperty": "--color-background-default-secondary"
+                },
+                {
+                  "name": "Background/Default/Tertiary",
+                  "leaf": "Tertiary",
+                  "value": "#d9d9d9",
+                  "via": "Gray/300",
+                  "description": "Bg/Default/Tertiary",
+                  "unresolved": null,
+                  "cssProperty": "--color-background-default-tertiary"
+                },
+                {
+                  "name": "Background/Default/Default Hover",
+                  "leaf": "Default Hover",
+                  "value": "#f5f5f5",
+                  "via": "Gray/100",
+                  "description": "Bg/Default/Default Hover",
+                  "unresolved": null,
+                  "cssProperty": "--color-background-default-default-hover"
+                },
+                {
+                  "name": "Background/Brand/Default",
+                  "leaf": "Default",
+                  "value": "#2c2c2c",
+                  "via": "Brand/800",
+                  "description": "Bg/Brand/Default",
+                  "unresolved": null,
+                  "cssProperty": "--color-background-brand-default"
+                },
+                {
+                  "name": "Background/Brand/Secondary",
+                  "leaf": "Secondary",
+                  "value": "#e6e6e6",
+                  "via": "Brand/200",
+                  "description": "Bg/Brand/Secondary",
+                  "unresolved": null,
+                  "cssProperty": "--color-background-brand-secondary"
+                },
+                {
+                  "name": "Background/Brand/Hover",
+                  "leaf": "Hover",
+                  "value": "#1e1e1e",
+                  "via": "Brand/900",
+                  "description": "Bg/Brand/Hover",
+                  "unresolved": null,
+                  "cssProperty": "--color-background-brand-hover"
+                },
+                {
+                  "name": "Background/Positive/Default",
+                  "leaf": "Default",
+                  "value": "#14ae5c",
+                  "via": "Green/500",
+                  "description": "Bg/Positive/Default",
+                  "unresolved": null,
+                  "cssProperty": "--color-background-positive-default"
+                },
+                {
+                  "name": "Background/Positive/Secondary",
+                  "leaf": "Secondary",
+                  "value": "#cff7d3",
+                  "via": "Green/200",
+                  "description": "Bg/Positive/Secondary",
+                  "unresolved": null,
+                  "cssProperty": "--color-background-positive-secondary"
+                },
+                {
+                  "name": "Background/Positive/Hover",
+                  "leaf": "Hover",
+                  "value": "#009951",
+                  "via": "Green/600",
+                  "description": "Bg/Positive/Hover",
+                  "unresolved": null,
+                  "cssProperty": "--color-background-positive-hover"
+                },
+                {
+                  "name": "Background/Warning/Default",
+                  "leaf": "Default",
+                  "value": "#e8b931",
+                  "via": "Yellow/400",
+                  "description": "Bg/Warning/Default",
+                  "unresolved": null,
+                  "cssProperty": "--color-background-warning-default"
+                },
+                {
+                  "name": "Background/Warning/Secondary",
+                  "leaf": "Secondary",
+                  "value": "#fff1c2",
+                  "via": "Yellow/200",
+                  "description": "Bg/Warning/Secondary",
+                  "unresolved": null,
+                  "cssProperty": "--color-background-warning-secondary"
+                },
+                {
+                  "name": "Background/Warning/Hover",
+                  "leaf": "Hover",
+                  "value": "#e5a000",
+                  "via": "Yellow/500",
+                  "description": "Bg/Warning/Hover",
+                  "unresolved": null,
+                  "cssProperty": "--color-background-warning-hover"
+                },
+                {
+                  "name": "Background/Danger/Default",
+                  "leaf": "Default",
+                  "value": "#ec221f",
+                  "via": "Red/500",
+                  "description": "Bg/Danger/Default",
+                  "unresolved": null,
+                  "cssProperty": "--color-background-danger-default"
+                },
+                {
+                  "name": "Background/Danger/Secondary",
+                  "leaf": "Secondary",
+                  "value": "#fdd3d0",
+                  "via": "Red/200",
+                  "description": "Bg/Danger/Secondary",
+                  "unresolved": null,
+                  "cssProperty": "--color-background-danger-secondary"
+                },
+                {
+                  "name": "Background/Danger/Hover",
+                  "leaf": "Hover",
+                  "value": "#c00f0c",
+                  "via": "Red/600",
+                  "description": "Bg/Danger/Hover",
+                  "unresolved": null,
+                  "cssProperty": "--color-background-danger-hover"
+                },
+                {
+                  "name": "Background/Disabled/Default",
+                  "leaf": "Default",
+                  "value": "#d9d9d9",
+                  "via": "Gray/300",
+                  "description": "Bg/Disabled/Default",
+                  "unresolved": null,
+                  "cssProperty": "--color-background-disabled-default"
+                },
+                {
+                  "name": "Background/Brand/Secondary Hover",
+                  "leaf": "Secondary Hover",
+                  "value": "#d9d9d9",
+                  "via": "Brand/300",
+                  "description": "Bg/Brand/Secondary Hover",
+                  "unresolved": null,
+                  "cssProperty": "--color-background-brand-secondary-hover"
+                },
+                {
+                  "name": "Background/Utilities/Scrim",
+                  "leaf": "Scrim",
+                  "value": "rgba(255, 255, 255, 0.8)",
+                  "via": null,
+                  "description": "Bg/Utilities/Scrim",
+                  "unresolved": null,
+                  "cssProperty": "--color-background-utilities-scrim"
+                },
+                {
+                  "name": "Background/Utilities/Overlay",
+                  "leaf": "Overlay",
+                  "value": "rgba(0, 0, 0, 0.5)",
+                  "via": null,
+                  "description": "Bg/Utilities/Overlay",
+                  "unresolved": null,
+                  "cssProperty": "--color-background-utilities-overlay"
+                },
+                {
+                  "name": "Background/Brand/Tertiary",
+                  "leaf": "Tertiary",
+                  "value": "#f5f5f5",
+                  "via": "Brand/100",
+                  "description": "Bg/Brand/Tertiary",
+                  "unresolved": null,
+                  "cssProperty": "--color-background-brand-tertiary"
+                },
+                {
+                  "name": "Background/Brand/Tertiary Hover",
+                  "leaf": "Tertiary Hover",
+                  "value": "#e6e6e6",
+                  "via": "Brand/200",
+                  "description": "Bg/Brand/Tertiary Hover",
+                  "unresolved": null,
+                  "cssProperty": "--color-background-brand-tertiary-hover"
+                },
+                {
+                  "name": "Background/Default/Secondary Hover",
+                  "leaf": "Secondary Hover",
+                  "value": "#e6e6e6",
+                  "via": "Gray/200",
+                  "description": "Bg/Default/Secondary Hover",
+                  "unresolved": null,
+                  "cssProperty": "--color-background-default-secondary-hover"
+                },
+                {
+                  "name": "Background/Default/Tertiary Hover",
+                  "leaf": "Tertiary Hover",
+                  "value": "#b3b3b3",
+                  "via": "Gray/400",
+                  "description": "Bg/Default/Tertiary Hover",
+                  "unresolved": null,
+                  "cssProperty": "--color-background-default-tertiary-hover"
+                },
+                {
+                  "name": "Background/Positive/Secondary Hover",
+                  "leaf": "Secondary Hover",
+                  "value": "#aff4c6",
+                  "via": "Green/300",
+                  "description": "Bg/Positive/Secondary Hover",
+                  "unresolved": null,
+                  "cssProperty": "--color-background-positive-secondary-hover"
+                },
+                {
+                  "name": "Background/Warning/Secondary Hover",
+                  "leaf": "Secondary Hover",
+                  "value": "#ffe8a3",
+                  "via": "Yellow/300",
+                  "description": "Bg/Warning/Secondary Hover",
+                  "unresolved": null,
+                  "cssProperty": "--color-background-warning-secondary-hover"
+                },
+                {
+                  "name": "Background/Danger/Secondary Hover",
+                  "leaf": "Secondary Hover",
+                  "value": "#fcb3ad",
+                  "via": "Red/300",
+                  "description": "Bg/Danger/Secondary Hover",
+                  "unresolved": null,
+                  "cssProperty": "--color-background-danger-secondary-hover"
+                },
+                {
+                  "name": "Background/Positive/Tertiary",
+                  "leaf": "Tertiary",
+                  "value": "#ebffee",
+                  "via": "Green/100",
+                  "description": "Bg/Positive/Tertiary",
+                  "unresolved": null,
+                  "cssProperty": "--color-background-positive-tertiary"
+                },
+                {
+                  "name": "Background/Positive/Tertiary Hover",
+                  "leaf": "Tertiary Hover",
+                  "value": "#cff7d3",
+                  "via": "Green/200",
+                  "description": "Bg/Positive/Tertiary Hover",
+                  "unresolved": null,
+                  "cssProperty": "--color-background-positive-tertiary-hover"
+                },
+                {
+                  "name": "Background/Warning/Tertiary",
+                  "leaf": "Tertiary",
+                  "value": "#fffbeb",
+                  "via": "Yellow/100",
+                  "description": "Bg/Warning/Tertiary",
+                  "unresolved": null,
+                  "cssProperty": "--color-background-warning-tertiary"
+                },
+                {
+                  "name": "Background/Warning/Tertiary Hover",
+                  "leaf": "Tertiary Hover",
+                  "value": "#fff1c2",
+                  "via": "Yellow/200",
+                  "description": "Bg/Warning/Tertiary Hover",
+                  "unresolved": null,
+                  "cssProperty": "--color-background-warning-tertiary-hover"
+                },
+                {
+                  "name": "Background/Danger/Tertiary",
+                  "leaf": "Tertiary",
+                  "value": "#fee9e7",
+                  "via": "Red/100",
+                  "description": "Bg/Danger/Tertiary",
+                  "unresolved": null,
+                  "cssProperty": "--color-background-danger-tertiary"
+                },
+                {
+                  "name": "Background/Danger/Tertiary Hover",
+                  "leaf": "Tertiary Hover",
+                  "value": "#fdd3d0",
+                  "via": "Red/200",
+                  "description": "Bg/Danger/Tertiary Hover",
+                  "unresolved": null,
+                  "cssProperty": "--color-background-danger-tertiary-hover"
+                },
+                {
+                  "name": "Background/Utilities/Blanket",
+                  "leaf": "Blanket",
+                  "value": "rgba(0, 0, 0, 0.7)",
+                  "via": null,
+                  "description": "Bg/Utilities/Blanket",
+                  "unresolved": null,
+                  "cssProperty": "--color-background-utilities-blanket"
+                },
+                {
+                  "name": "Background/Utilities/Measurement",
+                  "leaf": "Measurement",
+                  "value": "#fae1fa",
+                  "via": "Pink/200",
+                  "description": "Bg/Utilities/Measurement",
+                  "unresolved": null,
+                  "cssProperty": "--color-background-utilities-measurement"
+                },
+                {
+                  "name": "Background/Neutral/Default",
+                  "leaf": "Default",
+                  "value": "#5a5a5a",
+                  "via": "Slate/700",
+                  "description": "Bg/Neutral/Default",
+                  "unresolved": null,
+                  "cssProperty": "--color-background-neutral-default"
+                },
+                {
+                  "name": "Background/Neutral/Hover",
+                  "leaf": "Hover",
+                  "value": "#434343",
+                  "via": "Slate/800",
+                  "description": "Bg/Neutral/Hover",
+                  "unresolved": null,
+                  "cssProperty": "--color-background-neutral-hover"
+                },
+                {
+                  "name": "Background/Neutral/Secondary",
+                  "leaf": "Secondary",
+                  "value": "#cdcdcd",
+                  "via": "Slate/300",
+                  "description": "Bg/Neutral/Secondary",
+                  "unresolved": null,
+                  "cssProperty": "--color-background-neutral-secondary"
+                },
+                {
+                  "name": "Background/Neutral/Secondary Hover",
+                  "leaf": "Secondary Hover",
+                  "value": "#b2b2b2",
+                  "via": "Slate/400",
+                  "description": "Bg/Neutral/Secondary Hover",
+                  "unresolved": null,
+                  "cssProperty": "--color-background-neutral-secondary-hover"
+                },
+                {
+                  "name": "Background/Neutral/Tertiary",
+                  "leaf": "Tertiary",
+                  "value": "#e3e3e3",
+                  "via": "Slate/200",
+                  "description": "Bg/Neutral/Tertiary",
+                  "unresolved": null,
+                  "cssProperty": "--color-background-neutral-tertiary"
+                },
+                {
+                  "name": "Background/Neutral/Tertiary Hover",
+                  "leaf": "Tertiary Hover",
+                  "value": "#cdcdcd",
+                  "via": "Slate/300",
+                  "description": "Bg/Neutral/Tertiary Hover",
+                  "unresolved": null,
+                  "cssProperty": "--color-background-neutral-tertiary-hover"
+                }
+              ]
+            },
+            {
+              "name": "Text",
+              "swatches": [
+                {
+                  "name": "Text/Default/Default",
+                  "leaf": "Default",
+                  "value": "#1e1e1e",
+                  "via": "Gray/900",
+                  "description": "",
+                  "unresolved": null,
+                  "cssProperty": "--color-text-default-default"
+                },
+                {
+                  "name": "Text/Default/Secondary",
+                  "leaf": "Secondary",
+                  "value": "#757575",
+                  "via": "Gray/500",
+                  "description": "",
+                  "unresolved": null,
+                  "cssProperty": "--color-text-default-secondary"
+                },
+                {
+                  "name": "Text/Default/Tertiary",
+                  "leaf": "Tertiary",
+                  "value": "#b3b3b3",
+                  "via": "Gray/400",
+                  "description": "",
+                  "unresolved": null,
+                  "cssProperty": "--color-text-default-tertiary"
+                },
+                {
+                  "name": "Text/Brand/Default",
+                  "leaf": "Default",
+                  "value": "#2c2c2c",
+                  "via": "Brand/800",
+                  "description": "",
+                  "unresolved": null,
+                  "cssProperty": "--color-text-brand-default"
+                },
+                {
+                  "name": "Text/Brand/Secondary",
+                  "leaf": "Secondary",
+                  "value": "#444444",
+                  "via": "Brand/600",
+                  "description": "",
+                  "unresolved": null,
+                  "cssProperty": "--color-text-brand-secondary"
+                },
+                {
+                  "name": "Text/Brand/Tertiary",
+                  "leaf": "Tertiary",
+                  "value": "#757575",
+                  "via": "Brand/500",
+                  "description": "",
+                  "unresolved": null,
+                  "cssProperty": "--color-text-brand-tertiary"
+                },
+                {
+                  "name": "Text/Brand/On Brand",
+                  "leaf": "On Brand",
+                  "value": "#f5f5f5",
+                  "via": "Brand/100",
+                  "description": "",
+                  "unresolved": null,
+                  "cssProperty": "--color-text-brand-on-brand"
+                },
+                {
+                  "name": "Text/Brand/On Brand Secondary",
+                  "leaf": "On Brand Secondary",
+                  "value": "#1e1e1e",
+                  "via": "Brand/900",
+                  "description": "",
+                  "unresolved": null,
+                  "cssProperty": "--color-text-brand-on-brand-secondary"
+                },
+                {
+                  "name": "Text/Positive/Default",
+                  "leaf": "Default",
+                  "value": "#02542d",
+                  "via": "Green/800",
+                  "description": "",
+                  "unresolved": null,
+                  "cssProperty": "--color-text-positive-default"
+                },
+                {
+                  "name": "Text/Positive/Secondary",
+                  "leaf": "Secondary",
+                  "value": "#009951",
+                  "via": "Green/600",
+                  "description": "",
+                  "unresolved": null,
+                  "cssProperty": "--color-text-positive-secondary"
+                },
+                {
+                  "name": "Text/Positive/Tertiary",
+                  "leaf": "Tertiary",
+                  "value": "#14ae5c",
+                  "via": "Green/500",
+                  "description": "",
+                  "unresolved": null,
+                  "cssProperty": "--color-text-positive-tertiary"
+                },
+                {
+                  "name": "Text/Positive/On Positive",
+                  "leaf": "On Positive",
+                  "value": "#ebffee",
+                  "via": "Green/100",
+                  "description": "",
+                  "unresolved": null,
+                  "cssProperty": "--color-text-positive-on-positive"
+                },
+                {
+                  "name": "Text/Positive/On Positive Secondary",
+                  "leaf": "On Positive Secondary",
+                  "value": "#02542d",
+                  "via": "Green/800",
+                  "description": "",
+                  "unresolved": null,
+                  "cssProperty": "--color-text-positive-on-positive-secondary"
+                },
+                {
+                  "name": "Text/Warning/Default",
+                  "leaf": "Default",
+                  "value": "#522504",
+                  "via": "Yellow/900",
+                  "description": "",
+                  "unresolved": null,
+                  "cssProperty": "--color-text-warning-default"
+                },
+                {
+                  "name": "Text/Warning/Secondary",
+                  "leaf": "Secondary",
+                  "value": "#975102",
+                  "via": "Yellow/700",
+                  "description": "",
+                  "unresolved": null,
+                  "cssProperty": "--color-text-warning-secondary"
+                },
+                {
+                  "name": "Text/Warning/Tertiary",
+                  "leaf": "Tertiary",
+                  "value": "#bf6a02",
+                  "via": "Yellow/600",
+                  "description": "",
+                  "unresolved": null,
+                  "cssProperty": "--color-text-warning-tertiary"
+                },
+                {
+                  "name": "Text/Warning/On Warning",
+                  "leaf": "On Warning",
+                  "value": "#401b01",
+                  "via": "Yellow/1000",
+                  "description": "",
+                  "unresolved": null,
+                  "cssProperty": "--color-text-warning-on-warning"
+                },
+                {
+                  "name": "Text/Warning/On Warning Secondary",
+                  "leaf": "On Warning Secondary",
+                  "value": "#682d03",
+                  "via": "Yellow/800",
+                  "description": "",
+                  "unresolved": null,
+                  "cssProperty": "--color-text-warning-on-warning-secondary"
+                },
+                {
+                  "name": "Text/Danger/Default",
+                  "leaf": "Default",
+                  "value": "#900b09",
+                  "via": "Red/700",
+                  "description": "",
+                  "unresolved": null,
+                  "cssProperty": "--color-text-danger-default"
+                },
+                {
+                  "name": "Text/Danger/Secondary",
+                  "leaf": "Secondary",
+                  "value": "#c00f0c",
+                  "via": "Red/600",
+                  "description": "",
+                  "unresolved": null,
+                  "cssProperty": "--color-text-danger-secondary"
+                },
+                {
+                  "name": "Text/Danger/Tertiary",
+                  "leaf": "Tertiary",
+                  "value": "#ec221f",
+                  "via": "Red/500",
+                  "description": "",
+                  "unresolved": null,
+                  "cssProperty": "--color-text-danger-tertiary"
+                },
+                {
+                  "name": "Text/Danger/On Danger",
+                  "leaf": "On Danger",
+                  "value": "#fee9e7",
+                  "via": "Red/100",
+                  "description": "",
+                  "unresolved": null,
+                  "cssProperty": "--color-text-danger-on-danger"
+                },
+                {
+                  "name": "Text/Danger/On Danger Secondary",
+                  "leaf": "On Danger Secondary",
+                  "value": "#900b09",
+                  "via": "Red/700",
+                  "description": "",
+                  "unresolved": null,
+                  "cssProperty": "--color-text-danger-on-danger-secondary"
+                },
+                {
+                  "name": "Text/Disabled/Default",
+                  "leaf": "Default",
+                  "value": "#b3b3b3",
+                  "via": "Gray/400",
+                  "description": "",
+                  "unresolved": null,
+                  "cssProperty": "--color-text-disabled-default"
+                },
+                {
+                  "name": "Text/Disabled/On Disabled",
+                  "leaf": "On Disabled",
+                  "value": "#b3b3b3",
+                  "via": "Gray/400",
+                  "description": "",
+                  "unresolved": null,
+                  "cssProperty": "--color-text-disabled-on-disabled"
+                },
+                {
+                  "name": "Text/Utilities/Text On Overlay",
+                  "leaf": "Text On Overlay",
+                  "value": "#0c0c0d",
+                  "via": "Black/1000",
+                  "description": "",
+                  "unresolved": null,
+                  "cssProperty": "--color-text-utilities-text-on-overlay"
+                },
+                {
+                  "name": "Text/Brand/On Brand Tertiary",
+                  "leaf": "On Brand Tertiary",
+                  "value": "#2c2c2c",
+                  "via": "Brand/800",
+                  "description": "",
+                  "unresolved": null,
+                  "cssProperty": "--color-text-brand-on-brand-tertiary"
+                },
+                {
+                  "name": "Text/Warning/On Warning Tertiary",
+                  "leaf": "On Warning Tertiary",
+                  "value": "#522504",
+                  "via": "Yellow/900",
+                  "description": "",
+                  "unresolved": null,
+                  "cssProperty": "--color-text-warning-on-warning-tertiary"
+                },
+                {
+                  "name": "Text/Danger/On Danger Tertiary",
+                  "leaf": "On Danger Tertiary",
+                  "value": "#900b09",
+                  "via": "Red/700",
+                  "description": "",
+                  "unresolved": null,
+                  "cssProperty": "--color-text-danger-on-danger-tertiary"
+                },
+                {
+                  "name": "Text/Positive/On Positive Tertiary",
+                  "leaf": "On Positive Tertiary",
+                  "value": "#02542d",
+                  "via": "Green/800",
+                  "description": "",
+                  "unresolved": null,
+                  "cssProperty": "--color-text-positive-on-positive-tertiary"
+                },
+                {
+                  "name": "Text/Utilities/Text On Measurement",
+                  "leaf": "Text On Measurement",
+                  "value": "#8a226f",
+                  "via": "Pink/800",
+                  "description": "",
+                  "unresolved": null,
+                  "cssProperty": "--color-text-utilities-text-on-measurement"
+                },
+                {
+                  "name": "Text/Neutral/Default",
+                  "leaf": "Default",
+                  "value": "#303030",
+                  "via": "Slate/900",
+                  "description": "",
+                  "unresolved": null,
+                  "cssProperty": "--color-text-neutral-default"
+                },
+                {
+                  "name": "Text/Neutral/Secondary",
+                  "leaf": "Secondary",
+                  "value": "#5a5a5a",
+                  "via": "Slate/700",
+                  "description": "",
+                  "unresolved": null,
+                  "cssProperty": "--color-text-neutral-secondary"
+                },
+                {
+                  "name": "Text/Neutral/Tertiary",
+                  "leaf": "Tertiary",
+                  "value": "#767676",
+                  "via": "Slate/600",
+                  "description": "",
+                  "unresolved": null,
+                  "cssProperty": "--color-text-neutral-tertiary"
+                },
+                {
+                  "name": "Text/Neutral/On Neutral",
+                  "leaf": "On Neutral",
+                  "value": "#f3f3f3",
+                  "via": "Slate/100",
+                  "description": "",
+                  "unresolved": null,
+                  "cssProperty": "--color-text-neutral-on-neutral"
+                },
+                {
+                  "name": "Text/Neutral/On Neutral Secondary",
+                  "leaf": "On Neutral Secondary",
+                  "value": "#303030",
+                  "via": "Slate/900",
+                  "description": "",
+                  "unresolved": null,
+                  "cssProperty": "--color-text-neutral-on-neutral-secondary"
+                },
+                {
+                  "name": "Text/Neutral/On Neutral Tertiary",
+                  "leaf": "On Neutral Tertiary",
+                  "value": "#434343",
+                  "via": "Slate/800",
+                  "description": "",
+                  "unresolved": null,
+                  "cssProperty": "--color-text-neutral-on-neutral-tertiary"
+                }
+              ]
+            },
+            {
+              "name": "Icon",
+              "swatches": [
+                {
+                  "name": "Icon/Default/Default",
+                  "leaf": "Default",
+                  "value": "#1e1e1e",
+                  "via": "Gray/900",
+                  "description": "",
+                  "unresolved": null,
+                  "cssProperty": "--color-icon-default-default"
+                },
+                {
+                  "name": "Icon/Default/Secondary",
+                  "leaf": "Secondary",
+                  "value": "#757575",
+                  "via": "Gray/500",
+                  "description": "",
+                  "unresolved": null,
+                  "cssProperty": "--color-icon-default-secondary"
+                },
+                {
+                  "name": "Icon/Default/Tertiary",
+                  "leaf": "Tertiary",
+                  "value": "#b3b3b3",
+                  "via": "Gray/400",
+                  "description": "",
+                  "unresolved": null,
+                  "cssProperty": "--color-icon-default-tertiary"
+                },
+                {
+                  "name": "Icon/Brand/Default",
+                  "leaf": "Default",
+                  "value": "#2c2c2c",
+                  "via": "Brand/800",
+                  "description": "",
+                  "unresolved": null,
+                  "cssProperty": "--color-icon-brand-default"
+                },
+                {
+                  "name": "Icon/Brand/Secondary",
+                  "leaf": "Secondary",
+                  "value": "#444444",
+                  "via": "Brand/600",
+                  "description": "",
+                  "unresolved": null,
+                  "cssProperty": "--color-icon-brand-secondary"
+                },
+                {
+                  "name": "Icon/Brand/Tertiary",
+                  "leaf": "Tertiary",
+                  "value": "#757575",
+                  "via": "Brand/500",
+                  "description": "",
+                  "unresolved": null,
+                  "cssProperty": "--color-icon-brand-tertiary"
+                },
+                {
+                  "name": "Icon/Brand/On Brand",
+                  "leaf": "On Brand",
+                  "value": "#f5f5f5",
+                  "via": "Brand/100",
+                  "description": "",
+                  "unresolved": null,
+                  "cssProperty": "--color-icon-brand-on-brand"
+                },
+                {
+                  "name": "Icon/Brand/On Brand Secondary",
+                  "leaf": "On Brand Secondary",
+                  "value": "#1e1e1e",
+                  "via": "Brand/900",
+                  "description": "",
+                  "unresolved": null,
+                  "cssProperty": "--color-icon-brand-on-brand-secondary"
+                },
+                {
+                  "name": "Icon/Positive/Default",
+                  "leaf": "Default",
+                  "value": "#02542d",
+                  "via": "Green/800",
+                  "description": "",
+                  "unresolved": null,
+                  "cssProperty": "--color-icon-positive-default"
+                },
+                {
+                  "name": "Icon/Positive/Secondary",
+                  "leaf": "Secondary",
+                  "value": "#009951",
+                  "via": "Green/600",
+                  "description": "",
+                  "unresolved": null,
+                  "cssProperty": "--color-icon-positive-secondary"
+                },
+                {
+                  "name": "Icon/Positive/Tertiary",
+                  "leaf": "Tertiary",
+                  "value": "#14ae5c",
+                  "via": "Green/500",
+                  "description": "",
+                  "unresolved": null,
+                  "cssProperty": "--color-icon-positive-tertiary"
+                },
+                {
+                  "name": "Icon/Positive/On Positive",
+                  "leaf": "On Positive",
+                  "value": "#ebffee",
+                  "via": "Green/100",
+                  "description": "",
+                  "unresolved": null,
+                  "cssProperty": "--color-icon-positive-on-positive"
+                },
+                {
+                  "name": "Icon/Positive/On Positive Secondary",
+                  "leaf": "On Positive Secondary",
+                  "value": "#02542d",
+                  "via": "Green/800",
+                  "description": "",
+                  "unresolved": null,
+                  "cssProperty": "--color-icon-positive-on-positive-secondary"
+                },
+                {
+                  "name": "Icon/Warning/Default",
+                  "leaf": "Default",
+                  "value": "#522504",
+                  "via": "Yellow/900",
+                  "description": "",
+                  "unresolved": null,
+                  "cssProperty": "--color-icon-warning-default"
+                },
+                {
+                  "name": "Icon/Warning/Secondary",
+                  "leaf": "Secondary",
+                  "value": "#975102",
+                  "via": "Yellow/700",
+                  "description": "",
+                  "unresolved": null,
+                  "cssProperty": "--color-icon-warning-secondary"
+                },
+                {
+                  "name": "Icon/Warning/Tertiary",
+                  "leaf": "Tertiary",
+                  "value": "#bf6a02",
+                  "via": "Yellow/600",
+                  "description": "",
+                  "unresolved": null,
+                  "cssProperty": "--color-icon-warning-tertiary"
+                },
+                {
+                  "name": "Icon/Warning/On Warning",
+                  "leaf": "On Warning",
+                  "value": "#401b01",
+                  "via": "Yellow/1000",
+                  "description": "",
+                  "unresolved": null,
+                  "cssProperty": "--color-icon-warning-on-warning"
+                },
+                {
+                  "name": "Icon/Warning/On Warning Secondary",
+                  "leaf": "On Warning Secondary",
+                  "value": "#682d03",
+                  "via": "Yellow/800",
+                  "description": "",
+                  "unresolved": null,
+                  "cssProperty": "--color-icon-warning-on-warning-secondary"
+                },
+                {
+                  "name": "Icon/Danger/Default",
+                  "leaf": "Default",
+                  "value": "#900b09",
+                  "via": "Red/700",
+                  "description": "",
+                  "unresolved": null,
+                  "cssProperty": "--color-icon-danger-default"
+                },
+                {
+                  "name": "Icon/Danger/Secondary",
+                  "leaf": "Secondary",
+                  "value": "#c00f0c",
+                  "via": "Red/600",
+                  "description": "",
+                  "unresolved": null,
+                  "cssProperty": "--color-icon-danger-secondary"
+                },
+                {
+                  "name": "Icon/Danger/Tertiary",
+                  "leaf": "Tertiary",
+                  "value": "#ec221f",
+                  "via": "Red/500",
+                  "description": "",
+                  "unresolved": null,
+                  "cssProperty": "--color-icon-danger-tertiary"
+                },
+                {
+                  "name": "Icon/Danger/On Danger",
+                  "leaf": "On Danger",
+                  "value": "#fee9e7",
+                  "via": "Red/100",
+                  "description": "",
+                  "unresolved": null,
+                  "cssProperty": "--color-icon-danger-on-danger"
+                },
+                {
+                  "name": "Icon/Danger/On Danger Secondary",
+                  "leaf": "On Danger Secondary",
+                  "value": "#900b09",
+                  "via": "Red/700",
+                  "description": "",
+                  "unresolved": null,
+                  "cssProperty": "--color-icon-danger-on-danger-secondary"
+                },
+                {
+                  "name": "Icon/Disabled/Default",
+                  "leaf": "Default",
+                  "value": "#b3b3b3",
+                  "via": "Gray/400",
+                  "description": "",
+                  "unresolved": null,
+                  "cssProperty": "--color-icon-disabled-default"
+                },
+                {
+                  "name": "Icon/Disabled/On Disabled",
+                  "leaf": "On Disabled",
+                  "value": "#b3b3b3",
+                  "via": "Gray/400",
+                  "description": "",
+                  "unresolved": null,
+                  "cssProperty": "--color-icon-disabled-on-disabled"
+                },
+                {
+                  "name": "Icon/Brand/On Brand Tertiary",
+                  "leaf": "On Brand Tertiary",
+                  "value": "#2c2c2c",
+                  "via": "Brand/800",
+                  "description": "",
+                  "unresolved": null,
+                  "cssProperty": "--color-icon-brand-on-brand-tertiary"
+                },
+                {
+                  "name": "Icon/Warning/On Warning Tertiary",
+                  "leaf": "On Warning Tertiary",
+                  "value": "#522504",
+                  "via": "Yellow/900",
+                  "description": "",
+                  "unresolved": null,
+                  "cssProperty": "--color-icon-warning-on-warning-tertiary"
+                },
+                {
+                  "name": "Icon/Danger/On Danger Tertiary",
+                  "leaf": "On Danger Tertiary",
+                  "value": "#900b09",
+                  "via": "Red/700",
+                  "description": "",
+                  "unresolved": null,
+                  "cssProperty": "--color-icon-danger-on-danger-tertiary"
+                },
+                {
+                  "name": "Icon/Positive/On Positive Tertiary",
+                  "leaf": "On Positive Tertiary",
+                  "value": "#024023",
+                  "via": "Green/900",
+                  "description": "",
+                  "unresolved": null,
+                  "cssProperty": "--color-icon-positive-on-positive-tertiary"
+                },
+                {
+                  "name": "Icon/Neutral/Default",
+                  "leaf": "Default",
+                  "value": "#303030",
+                  "via": "Slate/900",
+                  "description": "",
+                  "unresolved": null,
+                  "cssProperty": "--color-icon-neutral-default"
+                },
+                {
+                  "name": "Icon/Neutral/Secondary",
+                  "leaf": "Secondary",
+                  "value": "#5a5a5a",
+                  "via": "Slate/700",
+                  "description": "",
+                  "unresolved": null,
+                  "cssProperty": "--color-icon-neutral-secondary"
+                },
+                {
+                  "name": "Icon/Neutral/Tertiary",
+                  "leaf": "Tertiary",
+                  "value": "#767676",
+                  "via": "Slate/600",
+                  "description": "",
+                  "unresolved": null,
+                  "cssProperty": "--color-icon-neutral-tertiary"
+                },
+                {
+                  "name": "Icon/Neutral/On Neutral",
+                  "leaf": "On Neutral",
+                  "value": "#f3f3f3",
+                  "via": "Slate/100",
+                  "description": "",
+                  "unresolved": null,
+                  "cssProperty": "--color-icon-neutral-on-neutral"
+                },
+                {
+                  "name": "Icon/Neutral/On Neutral Secondary",
+                  "leaf": "On Neutral Secondary",
+                  "value": "#303030",
+                  "via": "Slate/900",
+                  "description": "",
+                  "unresolved": null,
+                  "cssProperty": "--color-icon-neutral-on-neutral-secondary"
+                },
+                {
+                  "name": "Icon/Neutral/On Neutral Tertiary",
+                  "leaf": "On Neutral Tertiary",
+                  "value": "#434343",
+                  "via": "Slate/800",
+                  "description": "",
+                  "unresolved": null,
+                  "cssProperty": "--color-icon-neutral-on-neutral-tertiary"
+                },
+                {
+                  "name": "Icon/Utilities/Icon On Measurement",
+                  "leaf": "Icon On Measurement",
+                  "value": "#8a226f",
+                  "via": "Pink/800",
+                  "description": "",
+                  "unresolved": null,
+                  "cssProperty": "--color-icon-utilities-icon-on-measurement"
+                },
+                {
+                  "name": "Icon/Utilities/Icon",
+                  "leaf": "Icon",
+                  "value": "#d732a8",
+                  "via": "Pink/600",
+                  "description": "",
+                  "unresolved": null,
+                  "cssProperty": "--color-icon-utilities-icon"
+                }
+              ]
+            },
+            {
+              "name": "Border",
+              "swatches": [
+                {
+                  "name": "Border/Default/Default",
+                  "leaf": "Default",
+                  "value": "#d9d9d9",
+                  "via": "Gray/300",
+                  "description": "",
+                  "unresolved": null,
+                  "cssProperty": "--color-border-default-default"
+                },
+                {
+                  "name": "Border/Default/Secondary",
+                  "leaf": "Secondary",
+                  "value": "#757575",
+                  "via": "Gray/500",
+                  "description": "",
+                  "unresolved": null,
+                  "cssProperty": "--color-border-default-secondary"
+                },
+                {
+                  "name": "Border/Brand/Default",
+                  "leaf": "Default",
+                  "value": "#2c2c2c",
+                  "via": "Brand/800",
+                  "description": "",
+                  "unresolved": null,
+                  "cssProperty": "--color-border-brand-default"
+                },
+                {
+                  "name": "Border/Brand/Secondary",
+                  "leaf": "Secondary",
+                  "value": "#444444",
+                  "via": "Brand/600",
+                  "description": "",
+                  "unresolved": null,
+                  "cssProperty": "--color-border-brand-secondary"
+                },
+                {
+                  "name": "Border/Positive/Default",
+                  "leaf": "Default",
+                  "value": "#02542d",
+                  "via": "Green/800",
+                  "description": "",
+                  "unresolved": null,
+                  "cssProperty": "--color-border-positive-default"
+                },
+                {
+                  "name": "Border/Positive/Secondary",
+                  "leaf": "Secondary",
+                  "value": "#009951",
+                  "via": "Green/600",
+                  "description": "",
+                  "unresolved": null,
+                  "cssProperty": "--color-border-positive-secondary"
+                },
+                {
+                  "name": "Border/Warning/Default",
+                  "leaf": "Default",
+                  "value": "#522504",
+                  "via": "Yellow/900",
+                  "description": "",
+                  "unresolved": null,
+                  "cssProperty": "--color-border-warning-default"
+                },
+                {
+                  "name": "Border/Warning/Secondary",
+                  "leaf": "Secondary",
+                  "value": "#975102",
+                  "via": "Yellow/700",
+                  "description": "",
+                  "unresolved": null,
+                  "cssProperty": "--color-border-warning-secondary"
+                },
+                {
+                  "name": "Border/Danger/Default",
+                  "leaf": "Default",
+                  "value": "#900b09",
+                  "via": "Red/700",
+                  "description": "",
+                  "unresolved": null,
+                  "cssProperty": "--color-border-danger-default"
+                },
+                {
+                  "name": "Border/Danger/Secondary",
+                  "leaf": "Secondary",
+                  "value": "#c00f0c",
+                  "via": "Red/600",
+                  "description": "",
+                  "unresolved": null,
+                  "cssProperty": "--color-border-danger-secondary"
+                },
+                {
+                  "name": "Border/Disabled/default",
+                  "leaf": "default",
+                  "value": "#b3b3b3",
+                  "via": "Gray/400",
+                  "description": "",
+                  "unresolved": null,
+                  "cssProperty": "--color-border-disabled-default"
+                },
+                {
+                  "name": "Border/Utilities/Measurement",
+                  "leaf": "Measurement",
+                  "value": "#f19edc",
+                  "via": "Pink/400",
+                  "description": "",
+                  "unresolved": null,
+                  "cssProperty": "--color-border-utilities-measurement"
+                },
+                {
+                  "name": "Border/Neutral/Default",
+                  "leaf": "Default",
+                  "value": "#303030",
+                  "via": "Slate/900",
+                  "description": "",
+                  "unresolved": null,
+                  "cssProperty": "--color-border-neutral-default"
+                },
+                {
+                  "name": "Border/Neutral/Secondary",
+                  "leaf": "Secondary",
+                  "value": "#767676",
+                  "via": "Slate/600",
+                  "description": "",
+                  "unresolved": null,
+                  "cssProperty": "--color-border-neutral-secondary"
+                },
+                {
+                  "name": "Border/Default/tertiary",
+                  "leaf": "tertiary",
+                  "value": "#383838",
+                  "via": "Gray/700",
+                  "description": "",
+                  "unresolved": null,
+                  "cssProperty": "--color-border-default-tertiary"
+                },
+                {
+                  "name": "Border/Neutral/tertiary",
+                  "leaf": "tertiary",
+                  "value": "#b2b2b2",
+                  "via": "Slate/400",
+                  "description": "",
+                  "unresolved": null,
+                  "cssProperty": "--color-border-neutral-tertiary"
+                },
+                {
+                  "name": "Border/Brand/Tertiary",
+                  "leaf": "Tertiary",
+                  "value": "#757575",
+                  "via": "Brand/500",
+                  "description": "",
+                  "unresolved": null,
+                  "cssProperty": "--color-border-brand-tertiary"
+                },
+                {
+                  "name": "Border/Positive/tertiary",
+                  "leaf": "tertiary",
+                  "value": "#14ae5c",
+                  "via": "Green/500",
+                  "description": "",
+                  "unresolved": null,
+                  "cssProperty": "--color-border-positive-tertiary"
+                },
+                {
+                  "name": "Border/Warning/tertiary",
+                  "leaf": "tertiary",
+                  "value": "#bf6a02",
+                  "via": "Yellow/600",
+                  "description": "",
+                  "unresolved": null,
+                  "cssProperty": "--color-border-warning-tertiary"
+                },
+                {
+                  "name": "Border/Danger/Tertiary",
+                  "leaf": "Tertiary",
+                  "value": "#ec221f",
+                  "via": "Red/500",
+                  "description": "",
+                  "unresolved": null,
+                  "cssProperty": "--color-border-danger-tertiary"
+                },
+                {
+                  "name": "Border/Utilities/Swatch",
+                  "leaf": "Swatch",
+                  "value": "rgba(0, 0, 0, 0.24)",
+                  "via": null,
+                  "description": "",
+                  "unresolved": null,
+                  "cssProperty": "--color-border-utilities-swatch"
+                },
+                {
+                  "name": "Border/Focus/Default",
+                  "leaf": "Default",
+                  "value": "#ec221f",
+                  "via": "Red/500",
+                  "description": "Focus ring colour for interactive components (keyboard focus). Separate from status colours.",
+                  "unresolved": null,
+                  "cssProperty": "--color-border-focus-default"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "name": "Spectacular",
+          "modes": [
+            "Light",
+            "Dark"
+          ],
+          "groups": [
+            {
+              "name": "Ungrouped",
+              "swatches": [
+                {
+                  "name": "Background",
+                  "leaf": "Background",
+                  "value": "#ffffff",
+                  "via": null,
+                  "description": "",
+                  "unresolved": null,
+                  "cssProperty": "--spectacular-background"
+                },
+                {
+                  "name": "Artwork background",
+                  "leaf": "Artwork background",
+                  "value": "#f2f2f2",
+                  "via": null,
+                  "description": "",
+                  "unresolved": null,
+                  "cssProperty": "--spectacular-artwork-background"
+                },
+                {
+                  "name": "Artwork stroke",
+                  "leaf": "Artwork stroke",
+                  "value": "#f2f2f2",
+                  "via": null,
+                  "description": "",
+                  "unresolved": null,
+                  "cssProperty": "--spectacular-artwork-stroke"
+                }
+              ]
+            },
+            {
+              "name": "Text",
+              "swatches": [
+                {
+                  "name": "Text/Primary",
+                  "leaf": "Primary",
+                  "value": "#000000",
+                  "via": null,
+                  "description": "",
+                  "unresolved": null,
+                  "cssProperty": "--spectacular-text-primary"
+                },
+                {
+                  "name": "Text/Secondary",
+                  "leaf": "Secondary",
+                  "value": "#6b6b6b",
+                  "via": null,
+                  "description": "",
+                  "unresolved": null,
+                  "cssProperty": "--spectacular-text-secondary"
+                }
+              ]
+            },
+            {
+              "name": "Change",
+              "swatches": [
+                {
+                  "name": "Change/Addition",
+                  "leaf": "Addition",
+                  "value": "#097c33",
+                  "via": null,
+                  "description": "",
+                  "unresolved": null,
+                  "cssProperty": "--spectacular-change-addition"
+                },
+                {
+                  "name": "Change/Removal",
+                  "leaf": "Removal",
+                  "value": "#d70936",
+                  "via": null,
+                  "description": "",
+                  "unresolved": null,
+                  "cssProperty": "--spectacular-change-removal"
+                },
+                {
+                  "name": "Change/Update",
+                  "leaf": "Update",
+                  "value": "#c54600",
+                  "via": null,
+                  "description": "",
+                  "unresolved": null,
+                  "cssProperty": "--spectacular-change-update"
+                }
+              ]
+            },
+            {
+              "name": "Attributes",
+              "swatches": [
+                {
+                  "name": "Attributes/Icon stroke",
+                  "leaf": "Icon stroke",
+                  "value": "#6b6b6b",
+                  "via": null,
+                  "description": "",
+                  "unresolved": null,
+                  "cssProperty": "--spectacular-attributes-icon-stroke"
+                },
+                {
+                  "name": "Attributes/Style fill",
+                  "leaf": "Style fill",
+                  "value": "#f2f2f2",
+                  "via": null,
+                  "description": "",
+                  "unresolved": null,
+                  "cssProperty": "--spectacular-attributes-style-fill"
+                },
+                {
+                  "name": "Attributes/Style stroke",
+                  "leaf": "Style stroke",
+                  "value": "#e3e3e3",
+                  "via": null,
+                  "description": "",
+                  "unresolved": null,
+                  "cssProperty": "--spectacular-attributes-style-stroke"
+                },
+                {
+                  "name": "Attributes/Style text",
+                  "leaf": "Style text",
+                  "value": "#851f41",
+                  "via": null,
+                  "description": "",
+                  "unresolved": null,
+                  "cssProperty": "--spectacular-attributes-style-text"
+                },
+                {
+                  "name": "Attributes/Variable stroke",
+                  "leaf": "Variable stroke",
+                  "value": "#e3e3e3",
+                  "via": null,
+                  "description": "",
+                  "unresolved": null,
+                  "cssProperty": "--spectacular-attributes-variable-stroke"
+                },
+                {
+                  "name": "Attributes/Variable fill",
+                  "leaf": "Variable fill",
+                  "value": "#f2f2f2",
+                  "via": null,
+                  "description": "",
+                  "unresolved": null,
+                  "cssProperty": "--spectacular-attributes-variable-fill"
+                },
+                {
+                  "name": "Attributes/Variable text",
+                  "leaf": "Variable text",
+                  "value": "#851f41",
+                  "via": null,
+                  "description": "",
+                  "unresolved": null,
+                  "cssProperty": "--spectacular-attributes-variable-text"
+                },
+                {
+                  "name": "Attributes/Variable icon",
+                  "leaf": "Variable icon",
+                  "value": "#851f41",
+                  "via": null,
+                  "description": "",
+                  "unresolved": null,
+                  "cssProperty": "--spectacular-attributes-variable-icon"
+                },
+                {
+                  "name": "Attributes/Raw value text",
+                  "leaf": "Raw value text",
+                  "value": "#6b6b6b",
+                  "via": null,
+                  "description": "",
+                  "unresolved": null,
+                  "cssProperty": "--spectacular-attributes-raw-value-text"
+                },
+                {
+                  "name": "Attributes/Token fill",
+                  "leaf": "Token fill",
+                  "value": "#f0f0f0",
+                  "via": null,
+                  "description": "",
+                  "unresolved": null,
+                  "cssProperty": "--spectacular-attributes-token-fill"
+                },
+                {
+                  "name": "Attributes/Token text",
+                  "leaf": "Token text",
+                  "value": "#851f41",
+                  "via": null,
+                  "description": "",
+                  "unresolved": null,
+                  "cssProperty": "--spectacular-attributes-token-text"
+                },
+                {
+                  "name": "Attributes/Dependency fill",
+                  "leaf": "Dependency fill",
+                  "value": "#f2f2f2",
+                  "via": null,
+                  "description": "",
+                  "unresolved": null,
+                  "cssProperty": "--spectacular-attributes-dependency-fill"
+                },
+                {
+                  "name": "Attributes/Dependency stroke",
+                  "leaf": "Dependency stroke",
+                  "value": "#e3e3e3",
+                  "via": null,
+                  "description": "",
+                  "unresolved": null,
+                  "cssProperty": "--spectacular-attributes-dependency-stroke"
+                },
+                {
+                  "name": "Attributes/Dependency text",
+                  "leaf": "Dependency text",
+                  "value": "#000000",
+                  "via": null,
+                  "description": "",
+                  "unresolved": null,
+                  "cssProperty": "--spectacular-attributes-dependency-text"
+                }
+              ]
+            },
+            {
+              "name": "Annotation",
+              "swatches": [
+                {
+                  "name": "Annotation/Alignment grid",
+                  "leaf": "Alignment grid",
+                  "value": "#6b6b6b",
+                  "via": null,
+                  "description": "",
+                  "unresolved": null,
+                  "cssProperty": "--spectacular-annotation-alignment-grid"
+                },
+                {
+                  "name": "Annotation/Direction arrow",
+                  "leaf": "Direction arrow",
+                  "value": "#6b6b6b",
+                  "via": null,
+                  "description": "",
+                  "unresolved": null,
+                  "cssProperty": "--spectacular-annotation-direction-arrow"
+                },
+                {
+                  "name": "Annotation/Element outline",
+                  "leaf": "Element outline",
+                  "value": "#0d69d4",
+                  "via": null,
+                  "description": "",
+                  "unresolved": null,
+                  "cssProperty": "--spectacular-annotation-element-outline"
+                },
+                {
+                  "name": "Annotation/Element overlay",
+                  "leaf": "Element overlay",
+                  "value": "#0d69d4",
+                  "via": null,
+                  "description": "",
+                  "unresolved": null,
+                  "cssProperty": "--spectacular-annotation-element-overlay"
+                },
+                {
+                  "name": "Annotation/Element slot outline",
+                  "leaf": "Element slot outline",
+                  "value": "#f01ca3",
+                  "via": null,
+                  "description": "",
+                  "unresolved": null,
+                  "cssProperty": "--spectacular-annotation-element-slot-outline"
+                },
+                {
+                  "name": "Annotation/Item spacing overlay",
+                  "leaf": "Item spacing overlay",
+                  "value": "#c54600",
+                  "via": null,
+                  "description": "",
+                  "unresolved": null,
+                  "cssProperty": "--spectacular-annotation-item-spacing-overlay"
+                },
+                {
+                  "name": "Annotation/Item size",
+                  "leaf": "Item size",
+                  "value": "#c54600",
+                  "via": null,
+                  "description": "",
+                  "unresolved": null,
+                  "cssProperty": "--spectacular-annotation-item-size"
+                },
+                {
+                  "name": "Annotation/Item spacing line",
+                  "leaf": "Item spacing line",
+                  "value": "#c54600",
+                  "via": null,
+                  "description": "",
+                  "unresolved": null,
+                  "cssProperty": "--spectacular-annotation-item-spacing-line"
+                },
+                {
+                  "name": "Annotation/Padding overlay",
+                  "leaf": "Padding overlay",
+                  "value": "#007d00",
+                  "via": null,
+                  "description": "",
+                  "unresolved": null,
+                  "cssProperty": "--spectacular-annotation-padding-overlay"
+                },
+                {
+                  "name": "Annotation/Padding size",
+                  "leaf": "Padding size",
+                  "value": "#007d00",
+                  "via": null,
+                  "description": "",
+                  "unresolved": null,
+                  "cssProperty": "--spectacular-annotation-padding-size"
+                },
+                {
+                  "name": "Annotation/Padding line",
+                  "leaf": "Padding line",
+                  "value": "#007d00",
+                  "via": null,
+                  "description": "",
+                  "unresolved": null,
+                  "cssProperty": "--spectacular-annotation-padding-line"
+                },
+                {
+                  "name": "Annotation/Padding pill background",
+                  "leaf": "Padding pill background",
+                  "value": "#007d00",
+                  "via": null,
+                  "description": "",
+                  "unresolved": null,
+                  "cssProperty": "--spectacular-annotation-padding-pill-background"
+                },
+                {
+                  "name": "Annotation/Gap pill background",
+                  "leaf": "Gap pill background",
+                  "value": "#c54600",
+                  "via": null,
+                  "description": "",
+                  "unresolved": null,
+                  "cssProperty": "--spectacular-annotation-gap-pill-background"
+                },
+                {
+                  "name": "Annotation/Spacer pill text",
+                  "leaf": "Spacer pill text",
+                  "value": "#ffffff",
+                  "via": null,
+                  "description": "",
+                  "unresolved": null,
+                  "cssProperty": "--spectacular-annotation-spacer-pill-text"
+                },
+                {
+                  "name": "Annotation/Marker fill",
+                  "leaf": "Marker fill",
+                  "value": "#c54600",
+                  "via": null,
+                  "description": "",
+                  "unresolved": null,
+                  "cssProperty": "--spectacular-annotation-marker-fill"
+                },
+                {
+                  "name": "Annotation/Marker text",
+                  "leaf": "Marker text",
+                  "value": "#ffffff",
+                  "via": null,
+                  "description": "",
+                  "unresolved": null,
+                  "cssProperty": "--spectacular-annotation-marker-text"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "styles": [
+        {
+          "name": "Image Placeholder",
+          "value": null,
+          "description": "",
+          "unresolved": "not a solid fill (solid, image)",
+          "cssProperty": null
+        }
+      ]
+    }
+  ]
+}

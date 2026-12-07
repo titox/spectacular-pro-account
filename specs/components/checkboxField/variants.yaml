@@ -1,0 +1,260 @@
+default:
+  layout:
+    - root:
+        - checkboxAndLabel:
+            - checkbox:
+                - check
+            - label
+        - descriptionRow:
+            - space
+            - description
+        - errorRow:
+            - space
+            - error
+  elements:
+    root:
+      styles:
+        layoutMode: VERTICAL
+        layoutSizingHorizontal: HUG
+        layoutSizingVertical: HUG
+    checkboxAndLabel:
+      styles:
+        minWidth: 120
+        crossAxisAlignment: CENTER
+        layoutMode: HORIZONTAL
+        layoutSizingHorizontal: HUG
+        layoutSizingVertical: HUG
+        itemSpacing:
+          $token: Size/Space/300
+          $type: dimension
+    checkbox:
+      styles:
+        clipsContent: true
+        cornerRadius:
+          $token: Size/Radius/100
+          $type: dimension
+        width: 16
+        height: 16
+        mainAxisAlignment: CENTER
+        primaryAxisSizingMode: FIXED
+        crossAxisAlignment: CENTER
+        layoutMode: HORIZONTAL
+        itemSpacing: 10
+        backgroundColor:
+          $token: Color/Background/Brand/Default
+          $type: color
+    check:
+      styles:
+        width: 16
+        height: 16
+        fillColor:
+          $token: Color/Icon/Brand/On Brand
+          $type: color
+      content: check
+    label:
+      styles:
+        layoutSizingHorizontal: FILL
+        layoutSizingVertical: HUG
+        textColor:
+          $token: Color/Text/Default/Default
+          $type: color
+        typography:
+          $token: Body Base
+          $type: typography
+      content:
+        $binding: "#/props/label"
+    descriptionRow:
+      styles:
+        visible:
+          $binding: "#/props/hasDescription"
+        minWidth: 120
+        crossAxisAlignment: CENTER
+        layoutMode: HORIZONTAL
+        layoutSizingHorizontal: HUG
+        layoutSizingVertical: HUG
+        itemSpacing:
+          $token: Size/Space/300
+          $type: dimension
+    space:
+      styles:
+        clipsContent: true
+        width: 16
+        height: 16
+    description:
+      styles:
+        layoutSizingHorizontal: FILL
+        layoutSizingVertical: HUG
+        textColor:
+          $token: Color/Text/Default/Secondary
+          $type: color
+        typography:
+          $token: Body Base
+          $type: typography
+      content:
+        $binding: "#/props/description"
+    errorRow:
+      styles:
+        visible:
+          $binding: "#/props/hasError"
+        minWidth: 120
+        crossAxisAlignment: CENTER
+        layoutMode: HORIZONTAL
+        layoutSizingHorizontal: HUG
+        layoutSizingVertical: HUG
+        itemSpacing:
+          $token: Size/Space/300
+          $type: dimension
+    error:
+      styles:
+        layoutSizingHorizontal: FILL
+        layoutSizingVertical: HUG
+        textColor:
+          $token: Color/Text/Danger/Default
+          $type: color
+        typography:
+          $token: Body Base
+          $type: typography
+      content:
+        $binding: "#/props/error"
+    minus:
+      styles:
+        width: 16
+        height: 16
+        fillColor:
+          $token: Color/Icon/Brand/On Brand
+          $type: color
+      content: minus
+variants:
+  - configuration:
+      valueType: Unchecked
+    elements:
+      checkbox:
+        styles:
+          strokes:
+            $token: Color/Border/Brand/Tertiary
+            $type: color
+          strokeWeight:
+            $token: Size/Stroke/Border
+            $type: dimension
+          backgroundColor:
+            $token: Color/Background/Default/Default
+            $type: color
+      check:
+        styles:
+          visible: false
+          fillColor:
+            $token: Color/Icon/Brand/Default
+            $type: color
+  - configuration:
+      valueType: Indeterminate
+    layout:
+      - root:
+          - checkboxAndLabel:
+              - checkbox:
+                  - minus
+              - label
+          - descriptionRow:
+              - space
+              - description
+          - errorRow:
+              - space
+              - error
+  - configuration:
+      state: Disabled
+    elements:
+      checkbox:
+        styles:
+          strokes:
+            $token: Color/Border/Disabled/default
+            $type: color
+          strokeWeight:
+            $token: Size/Stroke/Border
+            $type: dimension
+          backgroundColor:
+            $token: Color/Background/Disabled/Default
+            $type: color
+      check:
+        styles:
+          fillColor:
+            $token: Color/Icon/Disabled/On Disabled
+            $type: color
+      label:
+        styles:
+          textColor:
+            $token: Color/Text/Disabled/Default
+            $type: color
+      descriptionRow:
+        styles:
+          opacity: 0.5
+  - configuration:
+      state: Hover
+    elements:
+      checkbox:
+        styles:
+          backgroundColor:
+            $token: Color/Background/Brand/Hover
+            $type: color
+  - configuration:
+      state: Focus
+    elements:
+      checkbox:
+        styles:
+          strokes:
+            $token: Color/Border/Focus/Default
+            $type: color
+          strokeAlign: OUTSIDE
+          strokeWeight:
+            $token: Size/Stroke/Focus Ring
+            $type: dimension
+  - configuration:
+      state: Error
+    elements:
+      checkbox:
+        styles:
+          strokes:
+            $token: Color/Border/Danger/Default
+            $type: color
+          strokeAlign: OUTSIDE
+          strokeWeight:
+            $token: Size/Stroke/Border
+            $type: dimension
+  - configuration:
+      state: Pressed
+    elements:
+      label:
+        content: Label
+      descriptionRow:
+        styles:
+          visible: true
+      description:
+        content: Description
+      errorRow:
+        styles:
+          visible: false
+      error:
+        content: Error
+  - configuration:
+      state: Disabled
+      valueType: Indeterminate
+    elements:
+      minus:
+        styles:
+          fillColor:
+            $token: Color/Icon/Disabled/On Disabled
+            $type: color
+  - configuration:
+      state: Hover
+      valueType: Unchecked
+    elements:
+      checkbox:
+        styles:
+          backgroundColor:
+            $token: Color/Background/Default/Default Hover
+            $type: color
+metadata:
+  source:
+    pageId: 128:10423
+    nodeId: 9762:1441
+    nodeType: COMPONENT_SET
+  lastUpdated: 2026-12-07T14:55:08.000Z
+  concern: variants

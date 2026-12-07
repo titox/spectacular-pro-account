@@ -1,0 +1,197 @@
+default:
+  layout:
+    - root:
+        - checkboxAndLabel:
+            - radio:
+                - selected
+            - label
+        - descriptionRow:
+            - space
+            - description
+        - errorRow:
+            - space
+            - error
+  elements:
+    root:
+      styles:
+        layoutMode: VERTICAL
+        layoutSizingHorizontal: HUG
+        layoutSizingVertical: HUG
+    checkboxAndLabel:
+      styles:
+        minWidth: 120
+        crossAxisAlignment: CENTER
+        layoutMode: HORIZONTAL
+        layoutSizingHorizontal: HUG
+        layoutSizingVertical: HUG
+        itemSpacing:
+          $token: Size/Space/300
+          $type: dimension
+    radio:
+      styles:
+        clipsContent: true
+        cornerRadius:
+          $token: Size/Radius/Full
+          $type: dimension
+        width: 16
+        height: 16
+        strokes:
+          $token: Color/Border/Brand/Default
+          $type: color
+        strokeWeight:
+          $token: Size/Stroke/Border
+          $type: dimension
+        backgroundColor:
+          $token: Color/Background/Brand/Secondary
+          $type: color
+    selected:
+      styles:
+        width: 10
+        height: 10
+        position: ABSOLUTE
+        centerHorizontalOffset: 0
+        centerVerticalOffset: 0
+    label:
+      styles:
+        layoutSizingHorizontal: FILL
+        layoutSizingVertical: HUG
+        textColor:
+          $token: Color/Text/Default/Default
+          $type: color
+        typography:
+          $token: Body Base
+          $type: typography
+      content:
+        $binding: "#/props/label"
+    descriptionRow:
+      styles:
+        visible:
+          $binding: "#/props/hasDescription"
+        minWidth: 120
+        crossAxisAlignment: CENTER
+        layoutMode: HORIZONTAL
+        layoutSizingHorizontal: HUG
+        layoutSizingVertical: HUG
+        itemSpacing:
+          $token: Size/Space/300
+          $type: dimension
+    space:
+      styles:
+        clipsContent: true
+        width: 16
+        height: 16
+    description:
+      styles:
+        layoutSizingHorizontal: FILL
+        layoutSizingVertical: HUG
+        textColor:
+          $token: Color/Text/Default/Secondary
+          $type: color
+        typography:
+          $token: Body Base
+          $type: typography
+      content:
+        $binding: "#/props/description"
+    errorRow:
+      styles:
+        visible:
+          $binding: "#/props/hasError"
+        minWidth: 120
+        crossAxisAlignment: CENTER
+        layoutMode: HORIZONTAL
+        layoutSizingHorizontal: HUG
+        layoutSizingVertical: HUG
+        itemSpacing:
+          $token: Size/Space/300
+          $type: dimension
+    error:
+      styles:
+        layoutSizingHorizontal: FILL
+        layoutSizingVertical: HUG
+        textColor:
+          $token: Color/Text/Danger/Default
+          $type: color
+        typography:
+          $token: Body Base
+          $type: typography
+      content:
+        $binding: "#/props/error"
+variants:
+  - configuration:
+      valueType: Unchecked
+    elements:
+      radio:
+        styles:
+          strokes:
+            $token: Color/Border/Brand/Tertiary
+            $type: color
+          backgroundColor:
+            $token: Color/Background/Default/Default
+            $type: color
+      selected:
+        styles:
+          visible: false
+  - configuration:
+      state: Disabled
+    elements:
+      radio:
+        styles:
+          strokes:
+            $token: Color/Border/Disabled/default
+            $type: color
+          backgroundColor:
+            $token: Color/Background/Disabled/Default
+            $type: color
+      label:
+        styles:
+          textColor:
+            $token: Color/Text/Disabled/Default
+            $type: color
+      description:
+        styles:
+          textColor:
+            $token: Color/Text/Disabled/Default
+            $type: color
+  - configuration:
+      state: Hover
+    elements:
+      radio:
+        styles:
+          backgroundColor:
+            $token: Color/Background/Brand/Secondary Hover
+            $type: color
+  - configuration:
+      state: Focus
+    elements:
+      radio:
+        styles:
+          strokes:
+            $token: Color/Border/Focus/Default
+            $type: color
+          strokeWeight:
+            $token: Size/Stroke/Focus Ring
+            $type: dimension
+  - configuration:
+      state: Error
+    elements:
+      radio:
+        styles:
+          strokes:
+            $token: Color/Border/Danger/Default
+            $type: color
+  - configuration:
+      state: Hover
+      valueType: Unchecked
+    elements:
+      radio:
+        styles:
+          backgroundColor:
+            $token: Color/Background/Default/Default Hover
+            $type: color
+metadata:
+  source:
+    pageId: 128:10423
+    nodeId: 9762:1412
+    nodeType: COMPONENT_SET
+  lastUpdated: 2026-12-07T14:55:08.000Z
+  concern: variants

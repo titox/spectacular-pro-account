@@ -1,0 +1,74 @@
+default:
+  layout:
+    - root:
+        - inputField
+        - inputField
+        - inputField
+        - textareaField
+        - buttonGroup
+  elements:
+    root:
+      styles:
+        cornerRadius:
+          $token: Size/Radius/200
+          $type: dimension
+        minWidth: 320
+        layoutMode: VERTICAL
+        layoutSizingHorizontal: HUG
+        layoutSizingVertical: HUG
+        strokes:
+          $token: Color/Border/Default/Default
+          $type: color
+        strokeWeight:
+          $token: Size/Stroke/Border
+          $type: dimension
+        itemSpacing:
+          $token: Size/Space/600
+          $type: dimension
+        padding:
+          $token: Size/Space/600
+          $type: dimension
+        backgroundColor:
+          $token: Color/Background/Default/Default
+          $type: color
+    inputField:
+      styles:
+        layoutSizingHorizontal: FILL
+        layoutSizingVertical: HUG
+      propConfigurations:
+        value: Value
+        description: null
+        error: null
+        label: Email
+        state: Default
+        valueType: Placeholder
+      instanceOf: inputField
+    textareaField:
+      styles:
+        layoutSizingHorizontal: FILL
+        layoutSizingVertical: HUG
+      propConfigurations:
+        value: Value
+        label: Message
+        error: null
+        description: null
+        state: Default
+        valueType: Placeholder
+      instanceOf: textareaField
+    buttonGroup:
+      styles:
+        layoutSizingHorizontal: FILL
+        layoutSizingVertical: HUG
+      propConfigurations:
+        buttonEnd: true
+        buttonStart: false
+        align: Justify
+      instanceOf: buttonGroup
+variants: []
+metadata:
+  source:
+    pageId: 370:5433
+    nodeId: 197:19741
+    nodeType: COMPONENT
+  lastUpdated: 2026-12-07T14:55:08.000Z
+  concern: variants

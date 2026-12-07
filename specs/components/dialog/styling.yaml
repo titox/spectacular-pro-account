@@ -1,0 +1,20 @@
+dialog:
+  variables:
+    - name: Color/Background/Utilities/Scrim
+      type: color
+      appliedAs: backgroundColor
+      appliedTo:
+        root: 1
+    - name: Responsive/Device Width
+      type: dimension
+      appliedAs: width
+      appliedTo:
+        root: 1
+  colorStyles: []
+  textStyles: []
+  effectStyles:
+    - name: Blur/Overlay
+      type: effects
+      appliedAs: effects
+      appliedTo:
+        root: 1

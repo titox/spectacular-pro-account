@@ -1,0 +1,23 @@
+title: Dialog Upgrade Mobile Dark
+anatomy:
+  root:
+    type: container
+  heroForm:
+    type: instance
+    instanceOf: heroForm
+    $extensions:
+      com.figma:
+        name: Hero Form
+  dialog:
+    type: instance
+    instanceOf: dialog
+    $extensions:
+      com.figma:
+        name: Dialog
+metadata:
+  source:
+    pageId: 128:10421
+    nodeId: 321:9967
+    nodeType: FRAME
+  lastUpdated: 2026-12-07T14:55:08.000Z
+  concern: api
