@@ -1,0 +1,40 @@
+{
+  "shotAt": "2026-12-08T18:56:10.038Z",
+  "target": "webcomponents",
+  "shots": [
+    {
+      "nodeId": "7722:3736",
+      "status": "shot",
+      "storyId": "web-components-pricing-card--default",
+      "join": "exact",
+      "overlay": {},
+      "url": "http://localhost:6007/iframe.html?id=web-components-pricing-card--default&viewMode=story"
+    },
+    {
+      "nodeId": "1444:13098",
+      "status": "shot",
+      "storyId": "web-components-pricing-card--variant-brand",
+      "join": "exact",
+      "overlay": {},
+      "url": "http://localhost:6007/iframe.html?id=web-components-pricing-card--variant-brand&viewMode=story"
+    },
+    {
+      "nodeId": "1444:13104",
+      "status": "shot",
+      "storyId": "web-components-pricing-card--variant-brand",
+      "join": "overlay",
+      "overlay": {
+        "device": "mobile"
+      },
+      "url": "http://localhost:6007/iframe.html?id=web-components-pricing-card--variant-brand&viewMode=story&args=device:mobile"
+    },
+    {
+      "nodeId": "1444:11847",
+      "status": "shot",
+      "storyId": "web-components-pricing-card--device-mobile",
+      "join": "exact",
+      "overlay": {},
+      "url": "http://localhost:6007/iframe.html?id=web-components-pricing-card--device-mobile&viewMode=story"
+    }
+  ]
+}

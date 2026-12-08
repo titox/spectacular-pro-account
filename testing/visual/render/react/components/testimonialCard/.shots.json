@@ -1,0 +1,14 @@
+{
+  "shotAt": "2026-12-08T18:24:46.979Z",
+  "target": "react",
+  "shots": [
+    {
+      "nodeId": "7717:3946",
+      "status": "shot",
+      "storyId": "components-testimonial-card--default",
+      "join": "exact",
+      "overlay": {},
+      "url": "http://localhost:6007/iframe.html?id=components-testimonial-card--default&viewMode=story"
+    }
+  ]
+}

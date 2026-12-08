@@ -1,0 +1,14 @@
+{
+  "shotAt": "2026-12-08T18:24:46.981Z",
+  "target": "react",
+  "shots": [
+    {
+      "nodeId": "321:9974",
+      "status": "shot",
+      "storyId": "compositions-dialog-upgrade-desktop-dark--default",
+      "join": "exact",
+      "overlay": {},
+      "url": "http://localhost:6007/iframe.html?id=compositions-dialog-upgrade-desktop-dark--default&viewMode=story"
+    }
+  ]
+}

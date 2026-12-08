@@ -1,6 +1,3 @@
-# Per-run outputs, rebuilt on demand.
+# Per-run outputs. Committed so the published Storybook fidelity pages show the
+# Figma / Storybook / diff images; refresh them with `specs testing visual shoot` and `diff`.
 node_modules/
-render/
-diff/
-# Figma baselines: durable but large, reproducible via `specs testing visual baseline`.
-figma/

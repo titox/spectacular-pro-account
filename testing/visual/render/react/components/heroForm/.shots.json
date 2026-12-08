@@ -1,0 +1,22 @@
+{
+  "shotAt": "2026-12-08T18:24:46.975Z",
+  "target": "react",
+  "shots": [
+    {
+      "nodeId": "2143:13799",
+      "status": "shot",
+      "storyId": "components-hero-form--default",
+      "join": "exact",
+      "overlay": {},
+      "url": "http://localhost:6007/iframe.html?id=components-hero-form--default&viewMode=story"
+    },
+    {
+      "nodeId": "348:15934",
+      "status": "shot",
+      "storyId": "components-hero-form--platform-mobile",
+      "join": "exact",
+      "overlay": {},
+      "url": "http://localhost:6007/iframe.html?id=components-hero-form--platform-mobile&viewMode=story"
+    }
+  ]
+}

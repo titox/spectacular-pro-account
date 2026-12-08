@@ -1,0 +1,56 @@
+{
+  "shotAt": "2026-12-08T18:24:46.978Z",
+  "target": "react",
+  "shots": [
+    {
+      "nodeId": "3113:5890",
+      "status": "deferred-interaction"
+    },
+    {
+      "nodeId": "3113:5896",
+      "status": "deferred-interaction"
+    },
+    {
+      "nodeId": "3113:5902",
+      "status": "deferred-interaction"
+    },
+    {
+      "nodeId": "3113:5908",
+      "status": "deferred-interaction"
+    },
+    {
+      "nodeId": "9762:1903",
+      "status": "shot",
+      "storyId": "components-switch-field--default",
+      "join": "exact",
+      "overlay": {},
+      "url": "http://localhost:6007/iframe.html?id=components-switch-field--default&viewMode=story&args=description:Description;label:Label"
+    },
+    {
+      "nodeId": "587:17032",
+      "status": "shot",
+      "storyId": "components-switch-field--value-type-unchecked",
+      "join": "exact",
+      "overlay": {},
+      "url": "http://localhost:6007/iframe.html?id=components-switch-field--value-type-unchecked&viewMode=story&args=description:Description;label:Label"
+    },
+    {
+      "nodeId": "9762:1912",
+      "status": "shot",
+      "storyId": "components-switch-field--state-disabled",
+      "join": "exact",
+      "overlay": {},
+      "url": "http://localhost:6007/iframe.html?id=components-switch-field--state-disabled&viewMode=story&args=description:Description;label:Label"
+    },
+    {
+      "nodeId": "587:17038",
+      "status": "shot",
+      "storyId": "components-switch-field--value-type-unchecked",
+      "join": "overlay",
+      "overlay": {
+        "state": "disabled"
+      },
+      "url": "http://localhost:6007/iframe.html?id=components-switch-field--value-type-unchecked&viewMode=story&args=description:Description;label:Label;state:disabled"
+    }
+  ]
+}

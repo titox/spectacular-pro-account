@@ -1,0 +1,74 @@
+{
+  "shotAt": "2026-12-08T18:56:10.036Z",
+  "target": "webcomponents",
+  "shots": [
+    {
+      "nodeId": "3108:2765",
+      "status": "deferred-interaction"
+    },
+    {
+      "nodeId": "3108:2772",
+      "status": "deferred-interaction"
+    },
+    {
+      "nodeId": "3108:2779",
+      "status": "deferred-interaction"
+    },
+    {
+      "nodeId": "3108:2785",
+      "status": "deferred-interaction"
+    },
+    {
+      "nodeId": "4300:6911",
+      "status": "shot",
+      "storyId": "web-components-date-picker-field--value-type-placeholder",
+      "join": "exact",
+      "overlay": {},
+      "url": "http://localhost:6007/iframe.html?id=web-components-date-picker-field--value-type-placeholder&viewMode=story&args=label:Label;error:Error;description:!null;value:Value"
+    },
+    {
+      "nodeId": "4300:6929",
+      "status": "shot",
+      "storyId": "web-components-date-picker-field--state-error",
+      "join": "exact",
+      "overlay": {},
+      "url": "http://localhost:6007/iframe.html?id=web-components-date-picker-field--state-error&viewMode=story&args=label:Label;error:Error;description:!null;value:Value"
+    },
+    {
+      "nodeId": "4300:6948",
+      "status": "shot",
+      "storyId": "web-components-date-picker-field--value-type-placeholder",
+      "join": "overlay",
+      "overlay": {
+        "state": "error"
+      },
+      "url": "http://localhost:6007/iframe.html?id=web-components-date-picker-field--value-type-placeholder&viewMode=story&args=label:Label;error:Error;description:!null;value:Value;state:error"
+    },
+    {
+      "nodeId": "4300:6893",
+      "status": "shot",
+      "storyId": "web-components-date-picker-field--default",
+      "join": "exact",
+      "overlay": {},
+      "url": "http://localhost:6007/iframe.html?id=web-components-date-picker-field--default&viewMode=story&args=label:Label;error:Error;description:!null;value:Value"
+    },
+    {
+      "nodeId": "4300:6967",
+      "status": "shot",
+      "storyId": "web-components-date-picker-field--state-disabled",
+      "join": "exact",
+      "overlay": {},
+      "url": "http://localhost:6007/iframe.html?id=web-components-date-picker-field--state-disabled&viewMode=story&args=label:Label;error:Error;description:!null;value:Value"
+    },
+    {
+      "nodeId": "4300:6973",
+      "status": "shot",
+      "storyId": "web-components-date-picker-field--value-type-placeholder",
+      "join": "overlay",
+      "overlay": {
+        "state": "disabled"
+      },
+      "url": "http://localhost:6007/iframe.html?id=web-components-date-picker-field--value-type-placeholder&viewMode=story&args=label:Label;error:Error;description:!null;value:Value;state:disabled"
+    }
+  ]
+}

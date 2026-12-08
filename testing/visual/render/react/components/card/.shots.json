@@ -1,0 +1,86 @@
+{
+  "shotAt": "2026-12-08T18:24:46.974Z",
+  "target": "react",
+  "shots": [
+    {
+      "nodeId": "2142:11381",
+      "status": "deferred-unrepresentable",
+      "config": {
+        "Asset Type": "Icon",
+        "Variant": "Default",
+        "Direction": "Horizontal"
+      },
+      "note": "no story pins body; the value cannot travel in a Storybook args URL"
+    },
+    {
+      "nodeId": "2144:2945",
+      "status": "deferred-unrepresentable",
+      "config": {
+        "Asset Type": "Icon",
+        "Variant": "Default",
+        "Direction": "Vertical"
+      },
+      "note": "no story pins body; the value cannot travel in a Storybook args URL"
+    },
+    {
+      "nodeId": "2142:11388",
+      "status": "deferred-unrepresentable",
+      "config": {
+        "Asset Type": "Icon",
+        "Variant": "Stroke",
+        "Direction": "Horizontal"
+      },
+      "note": "no story pins body; the value cannot travel in a Storybook args URL"
+    },
+    {
+      "nodeId": "2144:2952",
+      "status": "deferred-unrepresentable",
+      "config": {
+        "Asset Type": "Icon",
+        "Variant": "Stroke",
+        "Direction": "Vertical"
+      },
+      "note": "no story pins body; the value cannot travel in a Storybook args URL"
+    },
+    {
+      "nodeId": "2142:11395",
+      "status": "deferred-unrepresentable",
+      "config": {
+        "Asset Type": "Image",
+        "Variant": "Default",
+        "Direction": "Horizontal"
+      },
+      "note": "no story pins body; the value cannot travel in a Storybook args URL"
+    },
+    {
+      "nodeId": "2144:2966",
+      "status": "deferred-unrepresentable",
+      "config": {
+        "Asset Type": "Image",
+        "Variant": "Default",
+        "Direction": "Vertical"
+      },
+      "note": "no story pins body; the value cannot travel in a Storybook args URL"
+    },
+    {
+      "nodeId": "2142:11402",
+      "status": "deferred-unrepresentable",
+      "config": {
+        "Asset Type": "Image",
+        "Variant": "Stroke",
+        "Direction": "Horizontal"
+      },
+      "note": "no story pins body; the value cannot travel in a Storybook args URL"
+    },
+    {
+      "nodeId": "2144:2973",
+      "status": "deferred-unrepresentable",
+      "config": {
+        "Asset Type": "Image",
+        "Variant": "Stroke",
+        "Direction": "Vertical"
+      },
+      "note": "no story pins body; the value cannot travel in a Storybook args URL"
+    }
+  ]
+}

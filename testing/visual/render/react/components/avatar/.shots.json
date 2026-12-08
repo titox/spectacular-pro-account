@@ -1,0 +1,108 @@
+{
+  "shotAt": "2026-12-08T18:24:46.972Z",
+  "target": "react",
+  "shots": [
+    {
+      "nodeId": "9762:1132",
+      "status": "shot",
+      "storyId": "components-avatar--size-small-shape-square",
+      "join": "exact",
+      "overlay": {},
+      "url": "http://localhost:6007/iframe.html?id=components-avatar--size-small-shape-square&viewMode=story&args=initials:F"
+    },
+    {
+      "nodeId": "9762:1128",
+      "status": "shot",
+      "storyId": "components-avatar--shape-square",
+      "join": "exact",
+      "overlay": {},
+      "url": "http://localhost:6007/iframe.html?id=components-avatar--shape-square&viewMode=story&args=initials:F"
+    },
+    {
+      "nodeId": "9762:1125",
+      "status": "shot",
+      "storyId": "components-avatar--size-small-shape-square",
+      "join": "overlay",
+      "overlay": {
+        "type": "initial"
+      },
+      "url": "http://localhost:6007/iframe.html?id=components-avatar--size-small-shape-square&viewMode=story&args=initials:F;type:initial"
+    },
+    {
+      "nodeId": "9762:1122",
+      "status": "shot",
+      "storyId": "components-avatar--size-medium-shape-square",
+      "join": "overlay",
+      "overlay": {
+        "type": "initial"
+      },
+      "url": "http://localhost:6007/iframe.html?id=components-avatar--size-medium-shape-square&viewMode=story&args=initials:F;type:initial"
+    },
+    {
+      "nodeId": "9762:1104",
+      "status": "shot",
+      "storyId": "components-avatar--type-initial",
+      "join": "exact",
+      "overlay": {},
+      "url": "http://localhost:6007/iframe.html?id=components-avatar--type-initial&viewMode=story&args=initials:F"
+    },
+    {
+      "nodeId": "9762:1119",
+      "status": "shot",
+      "storyId": "components-avatar--shape-square",
+      "join": "overlay",
+      "overlay": {
+        "type": "initial"
+      },
+      "url": "http://localhost:6007/iframe.html?id=components-avatar--shape-square&viewMode=story&args=initials:F;type:initial"
+    },
+    {
+      "nodeId": "9762:1130",
+      "status": "shot",
+      "storyId": "components-avatar--size-medium-shape-square",
+      "join": "exact",
+      "overlay": {},
+      "url": "http://localhost:6007/iframe.html?id=components-avatar--size-medium-shape-square&viewMode=story&args=initials:F"
+    },
+    {
+      "nodeId": "9762:1107",
+      "status": "shot",
+      "storyId": "components-avatar--type-initial-size-medium",
+      "join": "exact",
+      "overlay": {},
+      "url": "http://localhost:6007/iframe.html?id=components-avatar--type-initial-size-medium&viewMode=story&args=initials:F"
+    },
+    {
+      "nodeId": "9762:1113",
+      "status": "shot",
+      "storyId": "components-avatar--default",
+      "join": "exact",
+      "overlay": {},
+      "url": "http://localhost:6007/iframe.html?id=components-avatar--default&viewMode=story&args=initials:F"
+    },
+    {
+      "nodeId": "9762:1115",
+      "status": "shot",
+      "storyId": "components-avatar--size-medium",
+      "join": "exact",
+      "overlay": {},
+      "url": "http://localhost:6007/iframe.html?id=components-avatar--size-medium&viewMode=story&args=initials:F"
+    },
+    {
+      "nodeId": "9762:1110",
+      "status": "shot",
+      "storyId": "components-avatar--type-initial-size-small",
+      "join": "exact",
+      "overlay": {},
+      "url": "http://localhost:6007/iframe.html?id=components-avatar--type-initial-size-small&viewMode=story&args=initials:F"
+    },
+    {
+      "nodeId": "9762:1117",
+      "status": "shot",
+      "storyId": "components-avatar--size-small",
+      "join": "exact",
+      "overlay": {},
+      "url": "http://localhost:6007/iframe.html?id=components-avatar--size-small&viewMode=story&args=initials:F"
+    }
+  ]
+}
