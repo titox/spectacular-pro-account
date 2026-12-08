@@ -1,7 +1,7 @@
 // Generated. Do not edit — regenerate with `specs react`.
 import type { Meta, StoryObj } from '@storybook/react';
 import * as React from 'react';
-import { PageProductResults } from './scaffold';
+import { PageProductResults } from './component';
 import { PageProductResultsDefaults } from './contract';
 import { Text } from '../Text/scaffold';
 import { Tag } from '../Tag/scaffold';

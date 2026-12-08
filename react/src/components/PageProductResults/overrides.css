@@ -1,0 +1,6 @@
+/* Hand-written. Emit never overwrites this file. Imported by component.tsx.
+   Mobile: the product grid takes `flex: 1 0 0` in a column, so the page collapses to the
+   padding. Figma hugs the content. */
+.page-product-results[data-platform="mobile"] .page-product-results__section-product-grid {
+  flex: 0 0 auto;
+}

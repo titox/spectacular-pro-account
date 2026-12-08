@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T18:25:28.873Z",
+  "generatedAt": "2026-12-08T18:58:33.451Z",
   "workspace": "spectacular-pro-account",
   "mode": "figma",
   "target": "react",
@@ -219,8 +219,8 @@
       "ignored": 0,
       "slotHug": 0,
       "passPct": 1,
-      "meanDiffPct": 4.97,
-      "maxDiffPct": 8.04
+      "meanDiffPct": 3.17,
+      "maxDiffPct": 4.67
     },
     {
       "key": "pricingCard",
@@ -614,7 +614,7 @@
         "meanDiffPct": 0.55,
         "maxDiffPct": 1.98,
         "worstPair": "3168:13233",
-        "generatedAt": "2026-12-08T18:24:56.554Z"
+        "generatedAt": "2026-12-08T18:25:28.873Z"
       },
       "pairs": [
         {
@@ -1019,7 +1019,7 @@
         "meanDiffPct": 2.43,
         "maxDiffPct": 2.72,
         "worstPair": "587:17088",
-        "generatedAt": "2026-12-08T18:24:56.554Z"
+        "generatedAt": "2026-12-08T18:25:28.873Z"
       },
       "pairs": [
         {
@@ -1297,7 +1297,7 @@
         "meanDiffPct": 0.12,
         "maxDiffPct": 0.34,
         "worstPair": "9762:1912",
-        "generatedAt": "2026-12-08T18:24:56.554Z"
+        "generatedAt": "2026-12-08T18:25:28.873Z"
       },
       "pairs": [
         {
@@ -1495,7 +1495,7 @@
         "meanDiffPct": 3.12,
         "maxDiffPct": 3.77,
         "worstPair": "4302:7525",
-        "generatedAt": "2026-12-08T18:24:56.554Z"
+        "generatedAt": "2026-12-08T18:25:28.873Z"
       },
       "pairs": [
         {
@@ -1773,7 +1773,7 @@
         "meanDiffPct": 3.58,
         "maxDiffPct": 4.15,
         "worstPair": "4300:6967",
-        "generatedAt": "2026-12-08T18:24:56.554Z"
+        "generatedAt": "2026-12-08T18:25:28.873Z"
       },
       "pairs": [
         {
@@ -2051,7 +2051,7 @@
         "meanDiffPct": 1.42,
         "maxDiffPct": 2.17,
         "worstPair": "9762:1413",
-        "generatedAt": "2026-12-08T18:24:56.554Z"
+        "generatedAt": "2026-12-08T18:25:28.873Z"
       },
       "pairs": [
         {
@@ -2305,7 +2305,7 @@
         "meanDiffPct": 2.99,
         "maxDiffPct": 3.07,
         "worstPair": "2236:15000",
-        "generatedAt": "2026-12-08T18:24:56.554Z"
+        "generatedAt": "2026-12-08T18:25:28.873Z"
       },
       "pairs": [
         {
@@ -2519,7 +2519,7 @@
         "meanDiffPct": 1.87,
         "maxDiffPct": 2.07,
         "worstPair": "589:17890",
-        "generatedAt": "2026-12-08T18:24:56.554Z"
+        "generatedAt": "2026-12-08T18:25:28.873Z"
       },
       "pairs": [
         {
@@ -2797,7 +2797,7 @@
         "meanDiffPct": 0.47,
         "maxDiffPct": 0.65,
         "worstPair": "4185:3815",
-        "generatedAt": "2026-12-08T18:24:56.554Z"
+        "generatedAt": "2026-12-08T18:25:28.873Z"
       },
       "pairs": [
         {
@@ -3505,7 +3505,7 @@
         "meanDiffPct": 1.02,
         "maxDiffPct": 2.89,
         "worstPair": "2072:9433",
-        "generatedAt": "2026-12-08T18:24:56.554Z"
+        "generatedAt": "2026-12-08T18:25:28.873Z"
       },
       "pairs": [
         {
@@ -3679,10 +3679,10 @@
         "unsupported": 0,
         "ignored": 0,
         "slotHug": 0,
-        "meanDiffPct": 0.89,
-        "maxDiffPct": 0.89,
+        "meanDiffPct": 0.88,
+        "maxDiffPct": 0.88,
         "worstPair": "192:31534",
-        "generatedAt": "2026-12-08T18:24:56.554Z"
+        "generatedAt": "2026-12-08T18:25:28.873Z"
       },
       "pairs": [
         {
@@ -3746,10 +3746,10 @@
         "unsupported": 0,
         "ignored": 0,
         "slotHug": 0,
-        "meanDiffPct": 3.52,
-        "maxDiffPct": 5.38,
-        "worstPair": "228:12297",
-        "generatedAt": "2026-12-08T18:24:56.554Z"
+        "meanDiffPct": 1.16,
+        "maxDiffPct": 1.23,
+        "worstPair": "9762:697",
+        "generatedAt": "2026-12-08T18:25:28.873Z"
       },
       "pairs": [
         {
@@ -3853,7 +3853,7 @@
         "meanDiffPct": 1.47,
         "maxDiffPct": 1.47,
         "worstPair": "197:19741",
-        "generatedAt": "2026-12-08T18:24:56.554Z"
+        "generatedAt": "2026-12-08T18:25:28.873Z"
       },
       "pairs": [
         {
@@ -3920,7 +3920,7 @@
         "meanDiffPct": 0.59,
         "maxDiffPct": 0.73,
         "worstPair": "348:15934",
-        "generatedAt": "2026-12-08T18:24:56.554Z"
+        "generatedAt": "2026-12-08T18:25:28.873Z"
       },
       "pairs": [
         {
@@ -4016,7 +4016,7 @@
         "meanDiffPct": 0.11,
         "maxDiffPct": 1.14,
         "worstPair": "11:11541",
-        "generatedAt": "2026-12-08T18:24:56.554Z"
+        "generatedAt": "2026-12-08T18:25:28.873Z"
       },
       "pairs": [
         {
@@ -4531,8 +4531,8 @@
         "unsupported": 0,
         "ignored": 0,
         "slotHug": 0,
-        "meanDiffPct": 4.97,
-        "maxDiffPct": 8.04,
+        "meanDiffPct": 3.17,
+        "maxDiffPct": 4.67,
         "worstPair": "348:13518"
       },
       "previous": {
@@ -4550,7 +4550,7 @@
         "meanDiffPct": 4.97,
         "maxDiffPct": 8.04,
         "worstPair": "348:13518",
-        "generatedAt": "2026-12-08T18:24:56.554Z"
+        "generatedAt": "2026-12-08T18:25:28.873Z"
       },
       "pairs": [
         {
@@ -4569,13 +4569,13 @@
             ],
             "render": [
               2400,
-              1658
+              1604
             ],
             "dw": 0,
-            "dh": -82
+            "dh": -136
           },
-          "diffPixels": 79391,
-          "diffPct": 1.9,
+          "diffPixels": 69536,
+          "diffPct": 1.67,
           "passPct": 1,
           "diffPng": "diff/react/components/pageProductResults/2261-25363.png",
           "triptychPng": "diff/react/components/pageProductResults/2261-25363.triptych.png"
@@ -4596,13 +4596,13 @@
             ],
             "render": [
               750,
-              96
+              4068
             ],
             "dw": 0,
-            "dh": -4652
+            "dh": -680
           },
-          "diffPixels": 286230,
-          "diffPct": 8.04,
+          "diffPixels": 166426,
+          "diffPct": 4.67,
           "passPct": 1,
           "diffPng": "diff/react/components/pageProductResults/348-13518.png",
           "triptychPng": "diff/react/components/pageProductResults/348-13518.triptych.png"
@@ -4646,7 +4646,7 @@
         "meanDiffPct": 4.77,
         "maxDiffPct": 4.77,
         "worstPair": "157:10352",
-        "generatedAt": "2026-12-08T18:24:56.554Z"
+        "generatedAt": "2026-12-08T18:25:28.873Z"
       },
       "pairs": [
         {
@@ -4713,7 +4713,7 @@
         "meanDiffPct": 0.16,
         "maxDiffPct": 0.24,
         "worstPair": "2153:7839",
-        "generatedAt": "2026-12-08T18:24:56.554Z"
+        "generatedAt": "2026-12-08T18:25:28.873Z"
       },
       "pairs": [
         {
@@ -4809,7 +4809,7 @@
         "meanDiffPct": 0.1,
         "maxDiffPct": 0.32,
         "worstPair": "56:8839",
-        "generatedAt": "2026-12-08T18:24:56.554Z"
+        "generatedAt": "2026-12-08T18:25:28.873Z"
       },
       "pairs": [
         {
@@ -5261,7 +5261,7 @@
         "meanDiffPct": 0.23,
         "maxDiffPct": 0.26,
         "worstPair": "157:10319",
-        "generatedAt": "2026-12-08T18:24:56.554Z"
+        "generatedAt": "2026-12-08T18:25:28.873Z"
       },
       "pairs": [
         {
@@ -5357,7 +5357,7 @@
         "meanDiffPct": 1.27,
         "maxDiffPct": 1.27,
         "worstPair": "2087:8487",
-        "generatedAt": "2026-12-08T18:24:56.554Z"
+        "generatedAt": "2026-12-08T18:25:28.873Z"
       },
       "pairs": [
         {
@@ -5424,7 +5424,7 @@
         "meanDiffPct": 0.04,
         "maxDiffPct": 0.04,
         "worstPair": "2087:8486",
-        "generatedAt": "2026-12-08T18:24:56.554Z"
+        "generatedAt": "2026-12-08T18:25:28.873Z"
       },
       "pairs": [
         {
@@ -5491,7 +5491,7 @@
         "meanDiffPct": 0,
         "maxDiffPct": 0,
         "worstPair": "6062:16211",
-        "generatedAt": "2026-12-08T18:24:56.554Z"
+        "generatedAt": "2026-12-08T18:25:28.873Z"
       },
       "pairs": [
         {
@@ -5558,7 +5558,7 @@
         "meanDiffPct": 0.01,
         "maxDiffPct": 0.01,
         "worstPair": "2236:16106",
-        "generatedAt": "2026-12-08T18:24:56.554Z"
+        "generatedAt": "2026-12-08T18:25:28.873Z"
       },
       "pairs": [
         {
@@ -5625,7 +5625,7 @@
         "meanDiffPct": 0.86,
         "maxDiffPct": 0.86,
         "worstPair": "2236:15082",
-        "generatedAt": "2026-12-08T18:24:56.554Z"
+        "generatedAt": "2026-12-08T18:25:28.873Z"
       },
       "pairs": [
         {
@@ -5692,7 +5692,7 @@
         "meanDiffPct": 1.17,
         "maxDiffPct": 1.17,
         "worstPair": "7717:3946",
-        "generatedAt": "2026-12-08T18:24:56.554Z"
+        "generatedAt": "2026-12-08T18:25:28.873Z"
       },
       "pairs": [
         {
@@ -5759,7 +5759,7 @@
         "meanDiffPct": null,
         "maxDiffPct": null,
         "worstPair": null,
-        "generatedAt": "2026-12-08T18:24:56.554Z"
+        "generatedAt": "2026-12-08T18:25:28.873Z"
       },
       "pairs": [
         {
@@ -5905,7 +5905,7 @@
         "meanDiffPct": 0.84,
         "maxDiffPct": 1.2,
         "worstPair": "7722:3736",
-        "generatedAt": "2026-12-08T18:24:56.554Z"
+        "generatedAt": "2026-12-08T18:25:28.873Z"
       },
       "pairs": [
         {
@@ -6059,7 +6059,7 @@
         "meanDiffPct": 0.3,
         "maxDiffPct": 0.3,
         "worstPair": "7753:4465",
-        "generatedAt": "2026-12-08T18:24:56.554Z"
+        "generatedAt": "2026-12-08T18:25:28.873Z"
       },
       "pairs": [
         {
@@ -6126,7 +6126,7 @@
         "meanDiffPct": 0.12,
         "maxDiffPct": 0.39,
         "worstPair": "9762:1125",
-        "generatedAt": "2026-12-08T18:24:56.554Z"
+        "generatedAt": "2026-12-08T18:25:28.873Z"
       },
       "pairs": [
         {
@@ -6516,7 +6516,7 @@
         "meanDiffPct": 0.01,
         "maxDiffPct": 0.01,
         "worstPair": "2010:15581",
-        "generatedAt": "2026-12-08T18:24:56.554Z"
+        "generatedAt": "2026-12-08T18:25:28.873Z"
       },
       "pairs": [
         {
@@ -6583,7 +6583,7 @@
         "meanDiffPct": null,
         "maxDiffPct": null,
         "worstPair": null,
-        "generatedAt": "2026-12-08T18:24:56.554Z"
+        "generatedAt": "2026-12-08T18:25:28.873Z"
       },
       "pairs": [
         {
@@ -6650,7 +6650,7 @@
         "meanDiffPct": 0,
         "maxDiffPct": 0,
         "worstPair": "2010:10204",
-        "generatedAt": "2026-12-08T18:24:56.554Z"
+        "generatedAt": "2026-12-08T18:25:28.873Z"
       },
       "pairs": [
         {
@@ -6746,7 +6746,7 @@
         "meanDiffPct": 0,
         "maxDiffPct": 0,
         "worstPair": "2077:11663",
-        "generatedAt": "2026-12-08T18:24:56.554Z"
+        "generatedAt": "2026-12-08T18:25:28.873Z"
       },
       "pairs": [
         {
@@ -6813,7 +6813,7 @@
         "meanDiffPct": 0,
         "maxDiffPct": 0,
         "worstPair": "2142:11622",
-        "generatedAt": "2026-12-08T18:24:56.554Z"
+        "generatedAt": "2026-12-08T18:25:28.873Z"
       },
       "pairs": [
         {
@@ -6909,7 +6909,7 @@
         "meanDiffPct": null,
         "maxDiffPct": null,
         "worstPair": null,
-        "generatedAt": "2026-12-08T18:24:56.554Z"
+        "generatedAt": "2026-12-08T18:25:28.873Z"
       },
       "pairs": [
         {
@@ -6978,7 +6978,7 @@
         "meanDiffPct": 5.96,
         "maxDiffPct": 5.96,
         "worstPair": "321:9427",
-        "generatedAt": "2026-12-08T18:24:56.554Z"
+        "generatedAt": "2026-12-08T18:25:28.873Z"
       },
       "pairs": [
         {
@@ -7049,7 +7049,7 @@
         "meanDiffPct": 44.17,
         "maxDiffPct": 44.17,
         "worstPair": "321:9970",
-        "generatedAt": "2026-12-08T18:24:56.554Z"
+        "generatedAt": "2026-12-08T18:25:28.873Z"
       },
       "pairs": [
         {
@@ -7120,7 +7120,7 @@
         "meanDiffPct": 2.85,
         "maxDiffPct": 2.85,
         "worstPair": "321:9718",
-        "generatedAt": "2026-12-08T18:24:56.554Z"
+        "generatedAt": "2026-12-08T18:25:28.873Z"
       },
       "pairs": [
         {
@@ -7191,7 +7191,7 @@
         "meanDiffPct": 32.62,
         "maxDiffPct": 32.62,
         "worstPair": "321:9974",
-        "generatedAt": "2026-12-08T18:24:56.554Z"
+        "generatedAt": "2026-12-08T18:25:28.873Z"
       },
       "pairs": [
         {
@@ -7262,7 +7262,7 @@
         "meanDiffPct": 1.19,
         "maxDiffPct": 1.19,
         "worstPair": "227:18235",
-        "generatedAt": "2026-12-08T18:24:56.554Z"
+        "generatedAt": "2026-12-08T18:25:28.873Z"
       },
       "pairs": [
         {
@@ -7333,7 +7333,7 @@
         "meanDiffPct": 8.53,
         "maxDiffPct": 8.53,
         "worstPair": "315:30280",
-        "generatedAt": "2026-12-08T18:24:56.554Z"
+        "generatedAt": "2026-12-08T18:25:28.873Z"
       },
       "pairs": [
         {
@@ -7404,7 +7404,7 @@
         "meanDiffPct": 8.69,
         "maxDiffPct": 8.69,
         "worstPair": "321:9967",
-        "generatedAt": "2026-12-08T18:24:56.554Z"
+        "generatedAt": "2026-12-08T18:25:28.873Z"
       },
       "pairs": [
         {

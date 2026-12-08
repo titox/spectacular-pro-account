@@ -1,6 +1,6 @@
 # React: fidelity to Figma
 
-Generated 2026-12-08T18:25:28.873Z · platform: React · baseline: Figma exports · scale 2 · default threshold 0.12 · default passPct 1%
+Generated 2026-12-08T18:58:33.451Z · platform: React · baseline: Figma exports · scale 2 · default threshold 0.12 · default passPct 1%
 
 ## Components
 
@@ -15,13 +15,13 @@ Generated 2026-12-08T18:25:28.873Z · platform: React · baseline: Figma exports
 | Field | 0 | 9 | 0 | 0% | 9 |  | 0.55 | 1.98 | 2.5% | 0.00 |
 | InputField | 0 | 6 | 0 | 0% | 6 |  | 3.12 | 3.77 | 4.5% | 0.00 |
 | PickerField | 0 | 6 | 0 | 0% | 6 |  | 3.58 | 4.15 | 5% | 0.00 |
-| dialog | 2 | 1 | 0 | 0% | 1 |  | 0.88 | 0.88 | 1% | -0.01 |
-| Body | 1 | 0 | 2 | 100% | 2 |  | 1.16 | 1.23 | 1% | -2.36 |
+| dialog | 2 | 1 | 0 | 0% | 1 |  | 0.88 | 0.88 | 1% | 0.00 |
+| Body | 1 | 0 | 2 | 100% | 2 |  | 1.16 | 1.23 | 1% | 0.00 |
 | Contact | 2 | 0 | 1 | 100% | 1 |  | 1.47 | 1.47 | 1% | 0.00 |
 | Form | 3 | 2 | 0 | 0% | 2 |  | 0.59 | 0.73 | 1% | 0.00 |
 | Button | 0 | 11 | 1 | 4% | 12 |  | 0.11 | 1.14 | 1% | 0.00 |
 | Field | 0 | 6 | 0 | 0% | 6 |  | 2.43 | 2.72 | 3.5% | 0.00 |
-| ProductResults | 1 | 0 | 2 | 100% | 2 |  | 4.97 | 8.04 | 1% | 0.00 |
+| ProductResults | 1 | 0 | 2 | 100% | 2 |  | 3.17 | 4.67 | 1% | -1.80 |
 | Card | 0 | 4 | 0 | 0% | 4 |  | 0.84 | 1.2 | 2.5% | 0.00 |
 | InfoCard | 0 | 1 | 0 | 0% | 1 |  | 0.3 | 0.3 | 1% | 0.00 |
 | Field | 0 | 6 | 0 | 0% | 6 |  | 1.42 | 2.17 | 2.5% | 0.00 |
@@ -95,9 +95,9 @@ Exported larger than the component; the baseline is cropped to the node box befo
 
 ## ProductResults — worst failures
 
-- 8.04% (dw 0, dh -4652) — {"Platform":"Mobile"}
+- 4.67% (dw 0, dh -680) — {"Platform":"Mobile"}
   - diff/react/components/pageProductResults/348-13518.triptych.png
-- 1.9% (dw 0, dh -82) — {"Platform":"Desktop"}
+- 1.67% (dw 0, dh -136) — {"Platform":"Desktop"}
   - diff/react/components/pageProductResults/2261-25363.triptych.png
 
 ## text — worst failures
