@@ -23,6 +23,20 @@ if (siteBase !== '/') {
     typeof input === 'string' && /^\/(specs|baselines|assets)\//.test(input)
       ? nativeFetch(`${siteBase}${input.slice(1)}`, init)
       : nativeFetch(input, init);
+  // The Images and Icons pages put root-absolute paths in <img src>.
+  const fixImg = (img: HTMLImageElement) => {
+    const src = img.getAttribute('src');
+    if (src && /^\/(assets|baselines)\//.test(src)) img.setAttribute('src', `${siteBase}${src.slice(1)}`);
+  };
+  new MutationObserver((records) => {
+    for (const r of records) {
+      if (r.type === 'attributes' && r.target instanceof HTMLImageElement) fixImg(r.target);
+      r.addedNodes.forEach((n) => {
+        if (n instanceof HTMLImageElement) fixImg(n);
+        else if (n instanceof Element) n.querySelectorAll('img').forEach(fixImg);
+      });
+    }
+  }).observe(document.documentElement, { childList: true, subtree: true, attributes: true, attributeFilter: ['src'] });
 }
 
 interface ModeControl {
