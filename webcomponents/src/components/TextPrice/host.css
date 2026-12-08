@@ -1,0 +1,93 @@
+/* Generated. Do not edit — regenerate with `specs webcomponents`. */
+
+@layer specs {
+
+:host, :host * {
+  box-sizing: border-box;
+}
+
+.text-price__50 {
+  height: fit-content;
+  flex-shrink: 0;
+  color: var(--color-text-default-default);
+  font-size: var(--typography-title-page-size-base);
+  font-family: var(--typography-title-page-font-family);
+  font-weight: 700;
+  line-height: 100%;
+  letter-spacing: -0.96px;
+  display: inline-block;
+}
+
+:host {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: flex-end;
+  width: fit-content;
+  height: fit-content;
+}
+
+.text-price__price {
+  display: flex;
+  flex-direction: row;
+  height: fit-content;
+  flex-shrink: 0;
+}
+
+.text-price__ {
+  height: fit-content;
+  flex-shrink: 0;
+  color: var(--color-text-default-default);
+  font-size: var(--typography-subtitle-size-small);
+  font-family: var(--typography-title-page-font-family);
+  font-weight: 700;
+  line-height: 100%;
+  letter-spacing: -0.48px;
+  display: inline-block;
+}
+
+.text-price__mo {
+  height: fit-content;
+  flex-shrink: 0;
+  color: var(--color-text-default-default);
+  font-size: var(--typography-body-size-small);
+  font-family: var(--typography-body-font-family);
+  font-weight: 400;
+  line-height: 180%;
+  display: inline-block;
+}
+
+/* Variant: size=Small — 50 */
+:host([size="small"]) .text-price__50 {
+  font-size: var(--typography-heading-size-base);
+  font-family: var(--typography-heading-font-family);
+  font-weight: 700;
+  line-height: 100%;
+  letter-spacing: -0.48px;
+  text-transform: none;
+  text-decoration: none;
+}
+
+/* Variant: size=Small —  */
+:host([size="small"]) .text-price__ {
+  font-size: var(--typography-body-size-medium);
+  font-family: var(--typography-body-font-family);
+  font-weight: 700;
+  line-height: 100%;
+  letter-spacing: -0.32px;
+  text-transform: none;
+  text-decoration: none;
+}
+
+/* Variant: size=Small — mo */
+:host([size="small"]) .text-price__mo {
+  font-size: var(--typography-body-size-small);
+  font-family: var(--typography-body-font-family);
+  font-weight: 400;
+  line-height: 120%;
+  letter-spacing: 0px;
+  text-transform: none;
+  text-decoration: none;
+}
+
+}

@@ -1,0 +1,31 @@
+@layer specs {
+  /* Mobile: the title row keeps the heading at its own width so the price stays visible. */
+  .pricing-card[data-device="mobile"] .pricing-card__title .pricing-card__text-heading.pricing-card__text-heading {
+    width: auto;
+    flex: 1;
+  }
+  /* Brand: text sits on the brand surface. */
+  .pricing-card[data-variant="brand"] :is(.text-heading, .text-price, .text-price *, .text-list-item) {
+    color: var(--color-text-brand-on-brand);
+  }
+  /* Figma list items carry a bullet 12px in, text at 24px. */
+  .pricing-card .text-list-item {
+    position: relative;
+    display: block;
+    padding-inline-start: 24px;
+  }
+  .pricing-card .text-list-item::before {
+    content: "";
+    position: absolute;
+    inset-inline-start: 9px;
+    inset-block-start: 50%;
+    width: 6px;
+    height: 6px;
+    margin-block-start: -3px;
+    border-radius: 50%;
+    background: currentColor;
+  }
+  /* Figma rounds line heights per text node. */
+  .pricing-card .text-heading { line-height: 29px; }
+  .pricing-card .text-list-item { line-height: 22px; }
+}

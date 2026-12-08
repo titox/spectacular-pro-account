@@ -5,7 +5,10 @@ import { html, nothing } from 'lit';
 import { LitHost } from '../../../../storybook/lib/LitHost';
 import './scaffold';
 import { PageProductResultsDefaults, type PageProductResultsProps } from './contract';
+import '../Text/scaffold';
 import '../Tag/scaffold';
+import '../ProductInfoCard/scaffold';
+import '../TextStrong/component';
 import '../CheckboxField/scaffold';
 
 type Args = PageProductResultsProps & {
@@ -39,7 +42,7 @@ const meta = {
     slot: html`
       <!-- slot: slotContentExamples/pageProductResults__slot__default -->
       <div data-element="section" style="display: flex; flex-direction: column; gap: var(--size-space-300); flex-shrink: 0">
-        <!-- instance: text — no generated component found -->
+        <text-el text="Keywords" data-element="text" style="flex-shrink: 0"></text-el>
         <div data-element="keywordList" style="display: flex; flex-direction: row; gap: var(--size-space-100); flex-shrink: 0; border-radius: var(--size-radius-100)">
           <tag-el label="Spring" .removable=${true} scheme="neutral" state="default" variant="secondary" data-element="tag" style="flex-shrink: 0"></tag-el>
           <tag-el label="Smart" .removable=${true} scheme="neutral" state="default" variant="secondary" data-element="tag2" style="flex-shrink: 0"></tag-el>
@@ -51,22 +54,28 @@ const meta = {
       </div>
       <!-- instance: sliderField — no generated component found -->
       <div data-element="section3" style="display: flex; flex-direction: column; gap: var(--size-space-300); flex-shrink: 0">
-        <!-- instance: text — no generated component found -->
+        <text-el text="Color" data-element="text2" style="flex-shrink: 0"></text-el>
         <!-- instance: checkboxGroup — no generated component found -->
       </div>
       <div data-element="section4" style="display: flex; flex-direction: column; gap: var(--size-space-300); flex-shrink: 0">
-        <!-- instance: text — no generated component found -->
+        <text-el text="Size" data-element="text3" style="flex-shrink: 0"></text-el>
         <!-- instance: checkboxGroup — no generated component found -->
       </div>
     `,
     cardGrid: html`
       <!-- cardGrid: slotContentExamples/pageProductResults__cardGrid__default -->
-      <!-- instance: productInfoCard — no generated component found -->
-      <!-- instance: productInfoCard — no generated component found -->
-      <!-- instance: productInfoCard — no generated component found -->
-      <!-- instance: productInfoCard — no generated component found -->
-      <!-- instance: productInfoCard — no generated component found -->
-      <!-- instance: productInfoCard — no generated component found -->
+      <product-info-card .showDescription=${false} data-element="productInfoCard" style="flex: 1 0 0">
+          <div slot="body" style="display: contents">
+            <!-- body: slotContentExamples/productInfoCard__body__default -->
+            <text-el text="Text" data-element="text" style="width: 100%"></text-el>
+            <text-strong text="$0" data-element="textStrong"></text-strong>
+          </div>
+      </product-info-card>
+      <product-info-card .showDescription=${false} data-element="productInfoCard2" style="flex: 1 0 0"></product-info-card>
+      <product-info-card .showDescription=${false} data-element="productInfoCard3" style="flex: 1 0 0"></product-info-card>
+      <product-info-card .showDescription=${false} data-element="productInfoCard4" style="flex: 1 0 0"></product-info-card>
+      <product-info-card .showDescription=${false} data-element="productInfoCard5" style="flex: 1 0 0"></product-info-card>
+      <product-info-card .showDescription=${false} data-element="productInfoCard6" style="flex: 1 0 0"></product-info-card>
     `,
   },
 } satisfies Meta<Args>;
@@ -82,7 +91,7 @@ export const PlatformMobile: Story = {
     slot: html`
       <!-- slot: slotContentExamples/pageProductResults__slot__mobile -->
       <div data-element="section" style="display: flex; flex-direction: column; gap: var(--size-space-300); flex-shrink: 0">
-        <!-- instance: text — no generated component found -->
+        <text-el text="Keywords" data-element="text" style="flex-shrink: 0"></text-el>
         <div data-element="keywordList" style="display: flex; flex-direction: row; gap: 4px var(--size-space-100); flex-shrink: 0; background: var(--color-background-default-secondary); border-radius: var(--size-radius-100)">
           <tag-el label="Spring" .removable=${true} scheme="neutral" state="default" variant="secondary" data-element="tag" style="flex-shrink: 0"></tag-el>
           <tag-el label="Smart" .removable=${true} scheme="neutral" state="default" variant="secondary" data-element="tag2" style="flex-shrink: 0"></tag-el>
@@ -97,7 +106,7 @@ export const PlatformMobile: Story = {
       </div>
       <!-- instance: sliderField — no generated component found -->
       <div data-element="section3" style="display: flex; flex-direction: column; gap: var(--size-space-300); flex-shrink: 0">
-        <!-- instance: text — no generated component found -->
+        <text-el text="Color" data-element="text2" style="flex-shrink: 0"></text-el>
         <div data-element="fieldset2" style="display: flex; flex-direction: column; gap: var(--size-space-300); flex-shrink: 0">
           <checkbox-field .required=${true} error="Error" .hasError=${false} label="Label" description="Description" .hasDescription=${false} state="default" value-type="checked" data-element="checkboxField3" style="flex-shrink: 0"></checkbox-field>
           <checkbox-field .required=${true} error="Error" .hasError=${false} label="Label" description="Description" .hasDescription=${false} state="default" value-type="checked" data-element="checkboxField4" style="flex-shrink: 0"></checkbox-field>
@@ -106,7 +115,7 @@ export const PlatformMobile: Story = {
         </div>
       </div>
       <div data-element="section4" style="display: flex; flex-direction: column; gap: var(--size-space-300); flex-shrink: 0">
-        <!-- instance: text — no generated component found -->
+        <text-el text="Size" data-element="text3" style="flex-shrink: 0"></text-el>
         <div data-element="fieldset3" style="display: flex; flex-direction: column; gap: var(--size-space-300); flex-shrink: 0">
           <checkbox-field .required=${true} error="Error" .hasError=${false} label="Label" description="Description" .hasDescription=${false} state="default" value-type="checked" data-element="checkboxField7" style="flex-shrink: 0"></checkbox-field>
           <checkbox-field .required=${true} error="Error" .hasError=${false} label="Label" description="Description" .hasDescription=${false} state="default" value-type="checked" data-element="checkboxField8" style="flex-shrink: 0"></checkbox-field>
@@ -147,7 +156,7 @@ export const StickerSheet: Story = {
               slot: html`
       <!-- slot: slotContentExamples/pageProductResults__slot__mobile -->
       <div data-element="section" style="display: flex; flex-direction: column; gap: var(--size-space-300); flex-shrink: 0">
-        <!-- instance: text — no generated component found -->
+        <text-el text="Keywords" data-element="text" style="flex-shrink: 0"></text-el>
         <div data-element="keywordList" style="display: flex; flex-direction: row; gap: 4px var(--size-space-100); flex-shrink: 0; background: var(--color-background-default-secondary); border-radius: var(--size-radius-100)">
           <tag-el label="Spring" .removable=${true} scheme="neutral" state="default" variant="secondary" data-element="tag" style="flex-shrink: 0"></tag-el>
           <tag-el label="Smart" .removable=${true} scheme="neutral" state="default" variant="secondary" data-element="tag2" style="flex-shrink: 0"></tag-el>
@@ -162,7 +171,7 @@ export const StickerSheet: Story = {
       </div>
       <!-- instance: sliderField — no generated component found -->
       <div data-element="section3" style="display: flex; flex-direction: column; gap: var(--size-space-300); flex-shrink: 0">
-        <!-- instance: text — no generated component found -->
+        <text-el text="Color" data-element="text2" style="flex-shrink: 0"></text-el>
         <div data-element="fieldset2" style="display: flex; flex-direction: column; gap: var(--size-space-300); flex-shrink: 0">
           <checkbox-field .required=${true} error="Error" .hasError=${false} label="Label" description="Description" .hasDescription=${false} state="default" value-type="checked" data-element="checkboxField3" style="flex-shrink: 0"></checkbox-field>
           <checkbox-field .required=${true} error="Error" .hasError=${false} label="Label" description="Description" .hasDescription=${false} state="default" value-type="checked" data-element="checkboxField4" style="flex-shrink: 0"></checkbox-field>
@@ -171,7 +180,7 @@ export const StickerSheet: Story = {
         </div>
       </div>
       <div data-element="section4" style="display: flex; flex-direction: column; gap: var(--size-space-300); flex-shrink: 0">
-        <!-- instance: text — no generated component found -->
+        <text-el text="Size" data-element="text3" style="flex-shrink: 0"></text-el>
         <div data-element="fieldset3" style="display: flex; flex-direction: column; gap: var(--size-space-300); flex-shrink: 0">
           <checkbox-field .required=${true} error="Error" .hasError=${false} label="Label" description="Description" .hasDescription=${false} state="default" value-type="checked" data-element="checkboxField7" style="flex-shrink: 0"></checkbox-field>
           <checkbox-field .required=${true} error="Error" .hasError=${false} label="Label" description="Description" .hasDescription=${false} state="default" value-type="checked" data-element="checkboxField8" style="flex-shrink: 0"></checkbox-field>

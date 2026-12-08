@@ -1,0 +1,101 @@
+/* Generated. Do not edit — regenerate with `specs react`. */
+
+@layer specs {
+
+.pricing-card, .pricing-card * {
+  box-sizing: border-box;
+}
+
+.pricing-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--size-space-600);
+  height: fit-content;
+  background: var(--color-background-default-default);
+  outline-color: var(--color-border-default-default);
+  outline-style: solid;
+  outline-width: var(--size-stroke-border);
+  outline-offset: calc(-1 * var(--size-stroke-border));
+  border-radius: var(--size-radius-200);
+  width: 300px;
+  min-width: 240px;
+  padding: var(--size-space-800);
+  overflow: hidden;
+}
+
+.pricing-card__top {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  align-items: center;
+  gap: var(--size-space-400);
+  width: 100%;
+  flex-shrink: 0;
+}
+
+.pricing-card__text-heading.pricing-card__text-heading {
+  flex-shrink: 0;
+  width: 149px;
+  height: 29px;
+}
+
+.pricing-card__text-price.pricing-card__text-price {
+  width: fit-content;
+  height: fit-content;
+  flex-shrink: 0;
+}
+
+.pricing-card__text-list.pricing-card__text-list {
+  width: 100%;
+  height: fit-content;
+  flex-shrink: 0;
+}
+
+.pricing-card__button.pricing-card__button {
+  width: 100%;
+  height: fit-content;
+  flex-shrink: 0;
+}
+
+.pricing-card__title {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  gap: 8px;
+  width: 100%;
+  flex-shrink: 0;
+  display: none;
+}
+
+/* Variant: variant=Brand */
+.pricing-card[data-variant="brand"] {
+  background: var(--color-background-brand-default);
+  outline-color: var(--color-border-brand-default);
+  outline-style: solid;
+}
+
+/* Variant: device=Mobile */
+.pricing-card[data-device="mobile"] {
+  align-items: flex-start;
+  padding: var(--size-space-600);
+}
+
+/* Variant: device=Mobile — top */
+.pricing-card[data-device="mobile"] .pricing-card__top {
+  align-items: flex-start;
+}
+
+/* Variant: device=Mobile — textHeading */
+.pricing-card[data-device="mobile"] .pricing-card__text-heading.pricing-card__text-heading {
+  width: 100%;
+  height: fit-content;
+  flex-shrink: 0;
+}
+
+/* Variant: device=Mobile — title */
+.pricing-card[data-device="mobile"] .pricing-card__title {
+  display: flex;
+}
+
+}

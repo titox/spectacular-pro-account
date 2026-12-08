@@ -1,0 +1,54 @@
+metadata:
+  source:
+    pageId: 2143:13485
+    nodeId: 7753:4465
+    nodeType: COMPONENT
+  lastUpdated: 2026-12-08T16:15:31.000Z
+  concern: examples
+slotContentExamples:
+  productInfoCard__body__default:
+    anatomy:
+      text:
+        type: instance
+        instanceOf: text
+        $extensions:
+          com.figma:
+            name: Text
+      textStrong:
+        type: instance
+        instanceOf: textStrong
+        $extensions:
+          com.figma:
+            name: Text Strong
+      textSmall:
+        type: instance
+        instanceOf: textSmall
+        $extensions:
+          com.figma:
+            name: Text Small
+    elements:
+      text:
+        styles:
+          layoutSizingHorizontal: FILL
+          layoutSizingVertical: HUG
+        propConfigurations:
+          text: Text
+        instanceOf: text
+      textStrong:
+        styles:
+          layoutSizingHorizontal: HUG
+          layoutSizingVertical: HUG
+        propConfigurations:
+          text: $0
+        instanceOf: textStrong
+      textSmall:
+        styles:
+          layoutSizingHorizontal: FILL
+          layoutSizingVertical: HUG
+        propConfigurations:
+          text: Body text.
+        instanceOf: textSmall
+    layout:
+      - text
+      - textStrong
+      - textSmall

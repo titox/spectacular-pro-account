@@ -1,0 +1,158 @@
+default:
+  layout:
+    - root:
+        - shape
+  elements:
+    root:
+      styles:
+        clipsContent: true
+        cornerRadius:
+          $token: Size/Radius/Full
+          $type: dimension
+        width:
+          $token: Size/Icon/Large
+          $type: dimension
+        height:
+          $token: Size/Icon/Large
+          $type: dimension
+    shape:
+      styles:
+        width: 40
+        height: 40
+        position: ABSOLUTE
+        centerHorizontalOffset: 0
+        centerVerticalOffset: 0
+    initials:
+      styles:
+        width: 12
+        height: 24
+        position: ABSOLUTE
+        centerHorizontalOffset: -0.5
+        centerVerticalOffset: 0
+        textColor:
+          $token: Color/Text/Brand/On Brand
+          $type: color
+        typography:
+          $token: Subheading
+          $type: typography
+        textAlignHorizontal: CENTER
+        textAlignVertical: CENTER
+      content:
+        $binding: "#/props/initials"
+variants:
+  - configuration:
+      shape: Square
+    elements:
+      root:
+        styles:
+          cornerRadius:
+            $token: Size/Radius/200
+            $type: dimension
+      shape:
+        styles:
+          width: null
+          height: null
+          top: 0%
+          bottom: 0%
+          start: 0%
+          end: 0%
+          centerHorizontalOffset: null
+          centerVerticalOffset: null
+  - configuration:
+      size: Small
+    elements:
+      root:
+        styles:
+          width:
+            $token: Size/Icon/Small
+            $type: dimension
+          height:
+            $token: Size/Icon/Small
+            $type: dimension
+      shape:
+        styles:
+          width: 24
+          height: 24
+  - configuration:
+      size: Medium
+    elements:
+      root:
+        styles:
+          width:
+            $token: Size/Icon/Medium
+            $type: dimension
+          height:
+            $token: Size/Icon/Medium
+            $type: dimension
+      shape:
+        styles:
+          width: 32
+          height: 32
+  - configuration:
+      type: Initial
+    layout:
+      - root:
+          - initials
+    elements:
+      root:
+        styles:
+          backgroundColor:
+            $token: Color/Background/Brand/Default
+            $type: color
+  - configuration:
+      size: Small
+      shape: Square
+    elements:
+      root:
+        styles:
+          cornerRadius:
+            $token: Size/Radius/100
+            $type: dimension
+      shape:
+        styles:
+          top: null
+          bottom: null
+          start: null
+          end: null
+          centerHorizontalOffset: 0
+          centerVerticalOffset: 0
+  - configuration:
+      size: Medium
+      shape: Square
+    elements:
+      shape:
+        styles:
+          width: null
+          height: null
+  - configuration:
+      type: Initial
+      size: Small
+    elements:
+      initials:
+        styles:
+          width: 9
+          height: 20
+          centerHorizontalOffset: 0.5
+          centerVerticalOffset: -0.5
+          typography:
+            $token: Body Small
+            $type: typography
+  - configuration:
+      type: Initial
+      size: Medium
+    elements:
+      initials:
+        styles:
+          width: 10
+          height: 22
+          centerVerticalOffset: -0.5
+          typography:
+            $token: Body Base
+            $type: typography
+metadata:
+  source:
+    pageId: 128:10526
+    nodeId: 9762:1103
+    nodeType: COMPONENT_SET
+  lastUpdated: 2026-12-08T16:15:31.000Z
+  concern: variants

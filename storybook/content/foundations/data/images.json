@@ -1,0 +1,19 @@
+{
+  "present": [
+    {
+      "file": "avatar-photo.png",
+      "hash": "avatar-photo",
+      "origin": [],
+      "referencedBy": [],
+      "bytes": 516221
+    },
+    {
+      "file": "image-placeholder.png",
+      "hash": "image-placeholder",
+      "origin": [],
+      "referencedBy": [],
+      "bytes": 2113
+    }
+  ],
+  "missing": []
+}

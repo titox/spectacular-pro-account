@@ -1,14 +1,17 @@
 # React: fidelity to Figma
 
-Generated 2026-12-08T16:14:13.357Z · platform: React · baseline: Figma exports · scale 2 · default threshold 0.12 · default passPct 1%
+Generated 2026-12-08T16:49:03.880Z · platform: React · baseline: Figma exports · scale 2 · default threshold 0.12 · default passPct 1%
 
 ## Components
 
 | spec | depth | pass | fail | fail % | diffed | ignored | mean % | max % | pass at | Δ mean vs prev |
 |---|---|---|---|---|---|---|---|---|---|---|
+| avatar | 0 | 12 | 0 | 0% | 12 |  | 0.12 | 0.39 | 1% | 0.00 |
+| Block | 0 | 1 | 0 | 0% | 1 |  | 0.01 | 0.01 | 1% | 0.00 |
 | button | 0 | 18 | 0 | 0% | 18 |  | 0.47 | 0.65 | 1.5% | 0.00 |
 | Group | 1 | 2 | 3 | 60% | 5 |  | 10.03 | 45.33 | 1% | 0.00 |
-| Slot | 0 | 0 | 1 | 100% | 1 |  | 1.74 | 1.74 | 1% | — |
+| card | 0 | 0 | 0 | 0% | 0 |  | — | — | 1% | — |
+| Slot | 0 | 1 | 0 | 0% | 1 |  | 0 | 0 | 1% | 0.00 |
 | Field | 0 | 9 | 0 | 0% | 9 |  | 0.55 | 1.98 | 2.5% | 0.00 |
 | InputField | 0 | 6 | 0 | 0% | 6 |  | 3.12 | 3.77 | 4.5% | 0.00 |
 | PickerField | 0 | 6 | 0 | 0% | 6 |  | 3.58 | 4.15 | 5% | 0.00 |
@@ -16,21 +19,28 @@ Generated 2026-12-08T16:14:13.357Z · platform: React · baseline: Figma exports
 | Body | 1 | 0 | 2 | 100% | 2 |  | 4.02 | 4.94 | 1% | 0.00 |
 | Contact | 2 | 0 | 1 | 100% | 1 |  | 3.73 | 3.73 | 1% | 0.00 |
 | Form | 3 | 0 | 2 | 100% | 2 |  | 4.19 | 7.65 | 1% | 0.00 |
-| Button | 0 | 11 | 1 | 4% | 12 |  | 0.11 | 1.12 | 1% | 0.00 |
-| Field | 0 | 6 | 0 | 0% | 6 |  | 2.25 | 2.72 | 3.5% | 0.00 |
-| ProductResults | 1 | 0 | 2 | 100% | 2 |  | 7.14 | 8.04 | 1% | 0.00 |
-| Field | 0 | 6 | 0 | 0% | 6 |  | 1.12 | 2.17 | 2.5% | 0.00 |
-| Card | 0 | 0 | 1 | 100% | 1 |  | 8.42 | 8.42 | 1% | — |
-| search | 0 | 4 | 0 | 0% | 4 |  | 2.99 | 3.07 | 5.5% | 0.00 |
-| Card | 0 | 0 | 1 | 100% | 1 |  | 5.05 | 5.05 | 1% | — |
-| Field | 0 | 3 | 1 | 13% | 4 |  | 0.3 | 1.14 | 1% | 0.00 |
-| tag | 0 | 10 | 0 | 0% | 10 |  | 0.15 | 0.37 | 1% | 0.00 |
-| Toggle | 0 | 2 | 0 | 0% | 2 |  | 0.23 | 0.26 | 1% | 0.00 |
+| Button | 0 | 10 | 2 | 8% | 12 |  | 0.23 | 1.49 | 1% | 0.00 |
+| Field | 0 | 6 | 0 | 0% | 6 |  | 2.23 | 2.62 | 3.5% | 0.00 |
+| ProductResults | 1 | 0 | 2 | 100% | 2 |  | 4.97 | 8.04 | 1% | 0.00 |
+| Card | 0 | 4 | 0 | 0% | 4 |  | 0.74 | 1.2 | 2.5% | -0.25 |
+| InfoCard | 0 | 1 | 0 | 0% | 1 |  | 0.3 | 0.3 | 1% | 0.00 |
+| Field | 0 | 6 | 0 | 0% | 6 |  | 1.15 | 2.17 | 2.5% | -0.13 |
+| Card | 0 | 1 | 0 | 0% | 1 |  | 0.88 | 0.88 | 1% | 0.00 |
+| search | 0 | 4 | 0 | 0% | 4 |  | 2.99 | 3.07 | 5.5% | 0.01 |
+| Card | 0 | 1 | 0 | 0% | 1 |  | 0.86 | 0.86 | 1% | 0.74 |
+| Field | 0 | 3 | 1 | 13% | 4 |  | 0.55 | 1.76 | 1% | 0.08 |
+| tag | 0 | 10 | 0 | 0% | 10 |  | 0.12 | 0.34 | 1% | 0.00 |
+| Toggle | 0 | 2 | 0 | 0% | 2 |  | 0.23 | 0.26 | 1% | -0.29 |
 | ToggleGroup | 0 | 1 | 0 | 0% | 1 |  | 5.2 | 5.2 | 6% | 0.00 |
-| Card | 0 | 0 | 1 | 100% | 1 |  | 6.62 | 6.62 | 1% | — |
+| Card | 0 | 1 | 0 | 0% | 1 |  | 0 | 0 | 1.5% | -1.17 |
 | text | 0 | 1 | 0 | 0% | 1 |  | 0.1 | 0.1 | 1% | 0.00 |
-| Field | 0 | 6 | 0 | 0% | 6 |  | 1.74 | 2.07 | 3% | 0.00 |
+| Field | 0 | 6 | 0 | 0% | 6 |  | 1.75 | 2.07 | 3% | 0.01 |
 | ContentTitle | 0 | 2 | 0 | 0% | 2 |  | 0.16 | 0.24 | 1% | 0.00 |
+| Heading | 0 | 0 | 0 | 0% | 0 |  | — | — | 1% | — |
+| List | 0 | 0 | 2 | 100% | 2 |  | 0 | 0 | 1% | 0.00 |
+| ListItem | 0 | 1 | 0 | 0% | 1 |  | 0 | 0 | 1% | 0.00 |
+| Price | 0 | 1 | 1 | 50% | 2 |  | 1.7 | 3.4 | 1% | 1.70 |
+| Small | 0 | 0 | 0 | 0% | 0 |  | — | — | 1% | — |
 | Strong | 0 | 1 | 0 | 0% | 1 |  | 0.04 | 0.04 | 1% | 0.00 |
 
 ## Compositions (informational)
@@ -68,11 +78,6 @@ Exported larger than the component; the baseline is cropped to the node box befo
 - 2.12% (dw 0, dh 0) — {"Align":"Center"}
   - diff/react/components/buttonGroup/2072-9446.triptych.png
 
-## Slot — worst failures
-
-- 1.74% (dw 0, dh -240) — {}
-  - diff/react/components/cardSlot/6062-16211.triptych.png
-
 ## Body — worst failures
 
 - 4.94% (dw 0, dh -128) — {"Type":"Card"}
@@ -94,6 +99,8 @@ Exported larger than the component; the baseline is cropped to the node box befo
 
 ## Button — worst failures
 
+- 1.49% (dw 0, dh 0) — {"Variant":"Primary","State":"Disabled","Size":"Small"}
+  - diff/react/components/iconButton/34-12271.triptych.png
 - 1.12% (dw 0, dh 0) — {"Variant":"Primary","State":"Disabled","Size":"Medium"}
   - diff/react/components/iconButton/11-11541.triptych.png
 
@@ -101,28 +108,25 @@ Exported larger than the component; the baseline is cropped to the node box befo
 
 - 8.04% (dw 0, dh -4652) — {"Platform":"Mobile"}
   - diff/react/components/pageProductResults/348-13518.triptych.png
-- 6.25% (dw 0, dh -1340) — {"Platform":"Desktop"}
+- 1.9% (dw 0, dh -82) — {"Platform":"Desktop"}
   - diff/react/components/pageProductResults/2261-25363.triptych.png
-
-## Card — worst failures
-
-- 8.42% (dw 0, dh -194) — {}
-  - diff/react/components/reviewCard/2236-16106.triptych.png
-
-## Card — worst failures
-
-- 5.05% (dw 0, dh -102) — {}
-  - diff/react/components/statsCard/2236-15082.triptych.png
 
 ## Field — worst failures
 
-- 1.14% (dw 0, dh 0) — {"State":"Default","Value Type":"Checked"}
-  - diff/react/components/switchField/9762-1903.triptych.png
+- 1.76% (dw 0, dh 0) — {"State":"Default","Value Type":"Unchecked"}
+  - diff/react/components/switchField/587-17032.triptych.png
 
-## Card — worst failures
+## List — worst failures
 
-- 6.62% (dw 0, dh -150) — {}
-  - diff/react/components/testimonialCard/7717-3946.triptych.png
+- 0% (dw 0, dh 4) — {"Density":"Default"}
+  - diff/react/components/textList/2010-10204.triptych.png
+- 0% (dw 0, dh 4) — {"Density":"Tight"}
+  - diff/react/components/textList/480-6150.triptych.png
+
+## Price — worst failures
+
+- 3.4% (dw 0, dh 0) — {"Size":"Small"}
+  - diff/react/components/textPrice/1444-10496.triptych.png
 
 ## CookiesDesktop — worst failures
 

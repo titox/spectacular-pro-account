@@ -1,14 +1,17 @@
 # Web Components: fidelity to Figma
 
-Generated 2026-12-08T16:14:24.349Z · platform: Web Components · baseline: Figma exports · scale 2 · default threshold 0.12 · default passPct 1%
+Generated 2026-12-08T16:49:31.574Z · platform: Web Components · baseline: Figma exports · scale 2 · default threshold 0.12 · default passPct 1%
 
 ## Components
 
 | spec | depth | pass | fail | fail % | diffed | ignored | mean % | max % | pass at | Δ mean vs prev |
 |---|---|---|---|---|---|---|---|---|---|---|
+| avatar | 0 | 12 | 0 | 0% | 12 |  | 0.12 | 0.39 | 1% | 0.00 |
+| Block | 0 | 1 | 0 | 0% | 1 |  | 0.01 | 0.01 | 1% | 0.00 |
 | button | 0 | 18 | 0 | 0% | 18 |  | 0.57 | 1.12 | 1.5% | 0.00 |
 | Group | 1 | 2 | 3 | 60% | 5 |  | 10.03 | 45.33 | 1% | 0.00 |
-| Slot | 0 | 0 | 1 | 100% | 1 |  | 1.74 | 1.74 | 1% | — |
+| card | 0 | 0 | 0 | 0% | 0 |  | — | — | 1% | — |
+| Slot | 0 | 1 | 0 | 0% | 1 |  | 0 | 0 | 1% | 0.00 |
 | Field | 0 | 9 | 0 | 0% | 9 |  | 0.55 | 1.98 | 2.5% | 0.00 |
 | InputField | 0 | 6 | 0 | 0% | 6 |  | 3.12 | 3.77 | 4.5% | 0.00 |
 | PickerField | 0 | 6 | 0 | 0% | 6 |  | 3.69 | 4.4 | 5% | 0.00 |
@@ -16,21 +19,28 @@ Generated 2026-12-08T16:14:24.349Z · platform: Web Components · baseline: Figm
 | Body | 1 | 0 | 2 | 100% | 2 |  | 7.96 | 9.19 | 1% | 0.00 |
 | Contact | 2 | 0 | 1 | 100% | 1 |  | 8.54 | 8.54 | 1% | 0.00 |
 | Form | 3 | 0 | 2 | 100% | 2 |  | 5.08 | 8.85 | 1% | 0.00 |
-| Button | 0 | 11 | 1 | 4% | 12 |  | 0.11 | 1.11 | 1% | 0.00 |
-| Field | 0 | 6 | 0 | 0% | 6 |  | 2.41 | 2.87 | 3.5% | 0.00 |
-| ProductResults | 1 | 0 | 2 | 100% | 2 |  | 7.07 | 8.04 | 1% | 0.00 |
-| Field | 0 | 6 | 0 | 0% | 6 |  | 1.25 | 2.17 | 2.5% | 0.00 |
-| Card | 0 | 0 | 1 | 100% | 1 |  | 8.42 | 8.42 | 1% | — |
-| search | 0 | 4 | 0 | 0% | 4 |  | 4.35 | 5.1 | 5.5% | 0.00 |
-| Card | 0 | 0 | 1 | 100% | 1 |  | 5.05 | 5.05 | 1% | — |
-| Field | 0 | 3 | 1 | 13% | 4 |  | 0.3 | 1.14 | 1% | 0.00 |
+| Button | 0 | 10 | 2 | 8% | 12 |  | 0.23 | 1.49 | 1% | 0.00 |
+| Field | 0 | 6 | 0 | 0% | 6 |  | 2.36 | 2.87 | 3.5% | -0.04 |
+| ProductResults | 1 | 0 | 2 | 100% | 2 |  | 7.24 | 8.04 | 1% | 0.00 |
+| Card | 0 | 4 | 0 | 0% | 4 |  | 1.07 | 1.92 | 2.5% | -0.15 |
+| InfoCard | 0 | 1 | 0 | 0% | 1 |  | 0.16 | 0.16 | 1% | -0.24 |
+| Field | 0 | 6 | 0 | 0% | 6 |  | 1.21 | 2.17 | 2.5% | 0.06 |
+| Card | 0 | 1 | 0 | 0% | 1 |  | 0.88 | 0.88 | 1% | 0.00 |
+| search | 0 | 3 | 1 | 13% | 4 |  | 4.32 | 5.56 | 5.5% | 0.00 |
+| Card | 0 | 1 | 0 | 0% | 1 |  | 0.12 | 0.12 | 1% | -0.74 |
+| Field | 0 | 3 | 1 | 13% | 4 |  | 0.39 | 1.14 | 1% | -0.42 |
 | tag | 0 | 10 | 0 | 0% | 10 |  | 0.15 | 0.33 | 1% | 0.00 |
-| Toggle | 0 | 2 | 0 | 0% | 2 |  | 0.06 | 0.06 | 1% | 0.00 |
-| ToggleGroup | 0 | 1 | 0 | 0% | 1 |  | 5.2 | 5.2 | 6% | 0.00 |
-| Card | 0 | 0 | 1 | 100% | 1 |  | 6.62 | 6.62 | 1% | — |
+| Toggle | 0 | 2 | 0 | 0% | 2 |  | 0.24 | 0.44 | 1% | 0.18 |
+| ToggleGroup | 0 | 1 | 0 | 0% | 1 |  | 4.77 | 4.77 | 6% | -0.43 |
+| Card | 0 | 1 | 0 | 0% | 1 |  | 0 | 0 | 1.5% | -1.17 |
 | text | 0 | 1 | 0 | 0% | 1 |  | 0.1 | 0.1 | 1% | 0.00 |
-| Field | 0 | 6 | 0 | 0% | 6 |  | 1.89 | 2.54 | 3% | 0.00 |
-| ContentTitle | 0 | 2 | 0 | 0% | 2 |  | 0.1 | 0.11 | 1% | 0.00 |
+| Field | 0 | 6 | 0 | 0% | 6 |  | 1.94 | 2.54 | 3% | 0.18 |
+| ContentTitle | 0 | 2 | 0 | 0% | 2 |  | 0.06 | 0.11 | 1% | 0.00 |
+| Heading | 0 | 0 | 0 | 0% | 0 |  | — | — | 1% | — |
+| List | 0 | 0 | 2 | 100% | 2 |  | 0 | 0 | 1% | 0.00 |
+| ListItem | 0 | 1 | 0 | 0% | 1 |  | 0 | 0 | 1% | 0.00 |
+| Price | 0 | 2 | 0 | 0% | 2 |  | 0 | 0 | 1% | 0.00 |
+| Small | 0 | 0 | 0 | 0% | 0 |  | — | — | 1% | — |
 | Strong | 0 | 1 | 0 | 0% | 1 |  | 0.04 | 0.04 | 1% | 0.00 |
 
 ## Compositions (informational)
@@ -68,11 +78,6 @@ Exported larger than the component; the baseline is cropped to the node box befo
 - 2.12% (dw 0, dh 0) — {"Align":"Center"}
   - diff/webcomponents/components/buttonGroup/2072-9446.triptych.png
 
-## Slot — worst failures
-
-- 1.74% (dw 0, dh -240) — {}
-  - diff/webcomponents/components/cardSlot/6062-16211.triptych.png
-
 ## Body — worst failures
 
 - 9.19% (dw 0, dh -194) — {"Type":"Sheet"}
@@ -94,35 +99,34 @@ Exported larger than the component; the baseline is cropped to the node box befo
 
 ## Button — worst failures
 
-- 1.11% (dw 0, dh 0) — {"Variant":"Primary","State":"Disabled","Size":"Medium"}
-  - diff/webcomponents/components/iconButton/11-11541.triptych.png
+- 1.49% (dw 0, dh 0) — {"Variant":"Primary","State":"Disabled","Size":"Small"}
+  - diff/webcomponents/components/iconButton/34-12271.triptych.png
+- 1.11% (dw 0, dh 0) — {"Variant":"Neutral","State":"Disabled","Size":"Medium"}
+  - diff/webcomponents/components/iconButton/11-11545.triptych.png
 
 ## ProductResults — worst failures
 
 - 8.04% (dw 0, dh -4652) — {"Platform":"Mobile"}
   - diff/webcomponents/components/pageProductResults/348-13518.triptych.png
-- 6.1% (dw 0, dh -1340) — {"Platform":"Desktop"}
+- 6.44% (dw 0, dh -136) — {"Platform":"Desktop"}
   - diff/webcomponents/components/pageProductResults/2261-25363.triptych.png
 
-## Card — worst failures
+## search — worst failures
 
-- 8.42% (dw 0, dh -194) — {}
-  - diff/webcomponents/components/reviewCard/2236-16106.triptych.png
-
-## Card — worst failures
-
-- 5.05% (dw 0, dh -102) — {}
-  - diff/webcomponents/components/statsCard/2236-15082.triptych.png
+- 5.56% (dw 0, dh 0) — {"State":"Default","Value Type":"Filled"}
+  - diff/webcomponents/components/search/2236-14990.triptych.png
 
 ## Field — worst failures
 
 - 1.14% (dw 0, dh 0) — {"State":"Default","Value Type":"Checked"}
   - diff/webcomponents/components/switchField/9762-1903.triptych.png
 
-## Card — worst failures
+## List — worst failures
 
-- 6.62% (dw 0, dh -150) — {}
-  - diff/webcomponents/components/testimonialCard/7717-3946.triptych.png
+- 0% (dw 0, dh 4) — {"Density":"Default"}
+  - diff/webcomponents/components/textList/2010-10204.triptych.png
+- 0% (dw 0, dh 4) — {"Density":"Tight"}
+  - diff/webcomponents/components/textList/480-6150.triptych.png
 
 ## CookiesDesktop — worst failures
 

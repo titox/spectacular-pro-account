@@ -1,0 +1,22 @@
+title: Text Heading
+anatomy:
+  root:
+    type: text
+    $extensions:
+      com.figma:
+        name: Text Heading
+props:
+  text:
+    type: string
+    examples:
+      - Text Heading
+    $extensions:
+      com.figma:
+        name: Text
+metadata:
+  source:
+    pageId: 368:11410
+    nodeId: 2087:8488
+    nodeType: COMPONENT
+  lastUpdated: 2026-12-08T16:15:31.000Z
+  concern: api

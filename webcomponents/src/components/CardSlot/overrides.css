@@ -1,0 +1,4 @@
+@layer specs {
+  /* Figma keeps an empty slot 120px tall (240 x 168 card); the emit collapses it to nothing. */
+  .card-slot__slot, .card-slot__slot:empty, .card-slot__slot[data-empty] { display: flex; min-height: 120px; }
+}

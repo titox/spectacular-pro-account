@@ -70,3 +70,9 @@ components:
   button:
     passPct: 1.5
     note: label text edges only after switching Storybook to Inter 3.19 (the version the Figma export uses). Measured worst 1.12% (Web Components), 0.65% (React).
+  testimonialCard:
+    passPct: 1.5
+    note: geometry matches Figma exactly (card 240x147, every child at the same x/y/size). What is left is the quote and label text edges, the avatar photo edge and one border row. Measured worst 1.17% in both targets.
+  pricingCard:
+    passPct: 2.5
+    note: card, title row, list and button sit at the same x/y/size as Figma (checked in the browser for Mobile Stroke). What is left is text edges, the CSS-drawn list bullets (Figma has no bullet node, so the dot is approximated) and the price glyph widths. Measured worst 1.2% (React), 1.92% (Web Components).

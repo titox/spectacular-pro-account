@@ -1,0 +1,122 @@
+default:
+  layout:
+    - root:
+        - info
+        - body2
+  elements:
+    root:
+      styles:
+        cornerRadius:
+          $token: Size/Radius/200
+          $type: dimension
+        width: 440
+        minWidth: 240
+        primaryAxisSizingMode: FIXED
+        layoutMode: HORIZONTAL
+        wrap: true
+        layoutSizingVertical: HUG
+        strokes:
+          $token: Color/Border/Default/Default
+          $type: color
+        strokeWeight:
+          $token: Size/Stroke/Border
+          $type: dimension
+        itemSpacing:
+          horizontal:
+            $token: Size/Space/600
+            $type: dimension
+          vertical: 24
+        padding:
+          $token: Size/Space/600
+          $type: dimension
+        backgroundColor:
+          $token: Color/Background/Default/Default
+          $type: color
+    info:
+      styles:
+        visible:
+          if:
+            condition:
+              operation: isNull
+              args:
+                value:
+                  $binding: "#/props/icon"
+            then: false
+            else: true
+        width: 32
+        height: 32
+        fillColor:
+          $token: Color/Icon/Default/Default
+          $type: color
+      content:
+        $binding: "#/props/icon"
+    body2:
+      children:
+        $binding: "#/props/body2"
+        examples:
+          - $slotContent: "#/components/card/slotContentExamples/card__body2__default"
+      styles:
+        minWidth: 160
+        layoutMode: VERTICAL
+        layoutSizingHorizontal: FILL
+        layoutSizingVertical: HUG
+        itemSpacing:
+          $token: Size/Space/400
+          $type: dimension
+    image:
+      styles:
+        clipsContent: true
+        width: 160
+        height: 160
+        minWidth: 160
+        mainAxisAlignment: CENTER
+        primaryAxisSizingMode: FIXED
+        crossAxisAlignment: CENTER
+        layoutMode: VERTICAL
+        backgroundColor:
+          $token: Image Placeholder
+          $type: colorStack
+variants:
+  - configuration:
+      direction: Vertical
+    elements:
+      root:
+        styles:
+          primaryAxisSizingMode: AUTO
+          layoutMode: VERTICAL
+          wrap: false
+          itemSpacing:
+            $token: Size/Space/600
+            $type: dimension
+  - configuration:
+      variant: Default
+    elements:
+      root:
+        styles:
+          cornerRadius: 0
+          strokes: null
+          strokeAlign: null
+          strokeWeight: null
+          padding: 0
+          backgroundColor: null
+  - configuration:
+      assetType: Image
+    layout:
+      - root:
+          - image
+          - body2
+  - configuration:
+      variant: Default
+      direction: Vertical
+    elements:
+      info:
+        styles:
+          visible:
+            $binding: "#/props/asset"
+metadata:
+  source:
+    pageId: 2143:13485
+    nodeId: 2142:11380
+    nodeType: COMPONENT_SET
+  lastUpdated: 2026-12-08T16:15:31.000Z
+  concern: variants

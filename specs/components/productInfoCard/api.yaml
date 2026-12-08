@@ -1,0 +1,33 @@
+title: Product Info Card
+anatomy:
+  root:
+    type: container
+  image:
+    type: container
+    $extensions:
+      com.figma:
+        name: Image
+  body:
+    type: slot
+    $extensions:
+      com.figma:
+        name: Body
+props:
+  showDescription:
+    type: boolean
+    default: true
+    $extensions:
+      com.figma:
+        name: Show Description
+  body:
+    type: slot
+    $extensions:
+      com.figma:
+        name: Body
+metadata:
+  source:
+    pageId: 2143:13485
+    nodeId: 7753:4465
+    nodeType: COMPONENT
+  lastUpdated: 2026-12-08T16:15:31.000Z
+  concern: api

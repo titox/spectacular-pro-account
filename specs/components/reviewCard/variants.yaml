@@ -1,0 +1,93 @@
+default:
+  layout:
+    - root:
+        - rating:
+            - star
+            - star
+            - star
+            - star
+            - star
+        - reviewBody:
+            - textHeading
+            - text
+        - avatarBlock
+  elements:
+    root:
+      styles:
+        cornerRadius:
+          $token: Size/Radius/200
+          $type: dimension
+        minWidth: 240
+        layoutMode: VERTICAL
+        layoutSizingHorizontal: HUG
+        layoutSizingVertical: HUG
+        strokes:
+          $token: Color/Border/Default/Default
+          $type: color
+        strokeWeight:
+          $token: Size/Stroke/Border
+          $type: dimension
+        itemSpacing:
+          $token: Size/Space/600
+          $type: dimension
+        padding:
+          $token: Size/Space/600
+          $type: dimension
+        backgroundColor:
+          $token: Color/Background/Default/Default
+          $type: color
+    rating:
+      styles:
+        crossAxisAlignment: CENTER
+        layoutMode: HORIZONTAL
+        layoutSizingHorizontal: HUG
+        layoutSizingVertical: HUG
+        itemSpacing:
+          $token: Size/Space/100
+          $type: dimension
+    star:
+      styles:
+        width: 20
+        height: 20
+        fillColor:
+          $token: Color/Icon/Brand/Default
+          $type: color
+      content: star
+    reviewBody:
+      styles:
+        layoutMode: VERTICAL
+        layoutSizingHorizontal: FILL
+        layoutSizingVertical: HUG
+        itemSpacing:
+          $token: Size/Space/100
+          $type: dimension
+    textHeading:
+      styles:
+        layoutSizingHorizontal: HUG
+        layoutSizingVertical: HUG
+      propConfigurations:
+        text: Review title
+      instanceOf: textHeading
+    text:
+      styles:
+        layoutSizingHorizontal: FILL
+        layoutSizingVertical: HUG
+      propConfigurations:
+        text: Review body
+      instanceOf: text
+    avatarBlock:
+      styles:
+        layoutSizingHorizontal: FILL
+        layoutSizingVertical: HUG
+      propConfigurations:
+        description: Date
+        title: Reviewer name
+      instanceOf: avatarBlock
+variants: []
+metadata:
+  source:
+    pageId: 2143:13485
+    nodeId: 2236:16106
+    nodeType: COMPONENT
+  lastUpdated: 2026-12-08T16:15:31.000Z
+  concern: variants

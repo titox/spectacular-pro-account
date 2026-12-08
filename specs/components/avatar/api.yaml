@@ -1,0 +1,61 @@
+title: Avatar
+anatomy:
+  root:
+    type: container
+  shape:
+    type: rectangle
+    $extensions:
+      com.figma:
+        name: Shape
+  initials:
+    type: text
+    detectedIn: Type=Initial, Size=Large, Shape=Circle
+    $extensions:
+      com.figma:
+        name: Initials
+props:
+  type:
+    type: string
+    default: Image
+    enum:
+      - Initial
+      - Image
+    nullable: false
+    $extensions:
+      com.figma:
+        name: Type
+  size:
+    type: string
+    default: Large
+    enum:
+      - Large
+      - Small
+      - Medium
+    nullable: false
+    $extensions:
+      com.figma:
+        name: Size
+  shape:
+    type: string
+    default: Circle
+    enum:
+      - Circle
+      - Square
+    nullable: false
+    $extensions:
+      com.figma:
+        name: Shape
+  initials:
+    type: string
+    examples:
+      - F
+    $extensions:
+      com.figma:
+        name: Initials
+metadata:
+  source:
+    pageId: 128:10526
+    nodeId: 9762:1103
+    nodeType: COMPONENT_SET
+  lastUpdated: 2026-12-08T16:15:31.000Z
+  concern: api

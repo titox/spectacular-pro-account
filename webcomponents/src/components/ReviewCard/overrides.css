@@ -1,0 +1,4 @@
+@layer specs {
+  text-heading { line-height: 29px; }
+  text-el { line-height: 22px; }
+}

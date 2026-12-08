@@ -1,0 +1,16 @@
+@layer specs {
+  /* Figma: Image Placeholder is a grey fill plus an exported icon at 20% opacity (FIT); the emit drops both. */
+  .product-info-card__image {
+    position: relative;
+    background: #e3e3e3;
+  }
+  .product-info-card__image::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    opacity: 0.2;
+    background: var(--image-placeholder-icon) center / contain no-repeat;
+  }
+  /* Text Small in this card is secondary text (#757575). */
+  ::slotted(text-small) { color: var(--color-text-default-secondary); }
+}

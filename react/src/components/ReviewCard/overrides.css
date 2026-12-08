@@ -1,0 +1,5 @@
+@layer specs {
+  /* Figma rounds the generated line heights per text node (heading 29px, body 22px). */
+  .review-card .text-heading { line-height: 29px; }
+  .review-card .text { line-height: 22px; }
+}

@@ -1,0 +1,45 @@
+title: Review Card
+anatomy:
+  root:
+    type: container
+  rating:
+    type: container
+    $extensions:
+      com.figma:
+        name: Rating
+  star:
+    type: glyph
+    $extensions:
+      com.figma:
+        name: Star
+  reviewBody:
+    type: container
+    $extensions:
+      com.figma:
+        name: Review Body
+  textHeading:
+    type: instance
+    instanceOf: textHeading
+    $extensions:
+      com.figma:
+        name: Text Heading
+  text:
+    type: instance
+    instanceOf: text
+    $extensions:
+      com.figma:
+        name: Text
+  avatarBlock:
+    type: instance
+    instanceOf: avatarBlock
+    $extensions:
+      com.figma:
+        name: Avatar Block
+props: {}
+metadata:
+  source:
+    pageId: 2143:13485
+    nodeId: 2236:16106
+    nodeType: COMPONENT
+  lastUpdated: 2026-12-08T16:15:31.000Z
+  concern: api

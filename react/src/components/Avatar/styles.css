@@ -1,0 +1,127 @@
+/* Generated. Do not edit — regenerate with `specs react`. */
+
+@layer specs {
+
+.avatar, .avatar * {
+  box-sizing: border-box;
+}
+
+.avatar {
+  border-radius: var(--size-radius-full);
+  width: var(--size-icon-large);
+  height: var(--size-icon-large);
+  overflow: hidden;
+  position: relative;
+}
+
+.avatar__shape {
+  width: 40px;
+  height: 40px;
+  position: absolute;
+  inset-inline-start: 50%;
+  inset-block-start: 50%;
+  translate: -50% -50%;
+}
+
+.avatar__initials {
+  color: var(--color-text-brand-on-brand);
+  width: 12px;
+  height: 24px;
+  font: var(--subheading);
+  letter-spacing: var(--subheading-letter-spacing, normal);
+  text-align: center;
+  position: absolute;
+  inset-inline-start: calc(50% + -0.5px);
+  inset-block-start: 50%;
+  translate: -50% -50%;
+  display: inline-block;
+  display: none;
+}
+
+/* Variant: shape=Square */
+.avatar[data-shape="square"] {
+  border-radius: var(--size-radius-200);
+}
+
+/* Variant: shape=Square — shape */
+.avatar[data-shape="square"] .avatar__shape {
+  position: absolute;
+  inset-block-start: 0%;
+  inset-block-end: 0%;
+  inset-inline-start: 0%;
+  inset-inline-end: 0%;
+}
+
+/* Variant: size=Small */
+.avatar[data-size="small"] {
+  width: var(--size-icon-small);
+  height: var(--size-icon-small);
+}
+
+/* Variant: size=Small — shape */
+.avatar[data-size="small"] .avatar__shape {
+  width: 24px;
+  height: 24px;
+}
+
+/* Variant: size=Medium */
+.avatar[data-size="medium"] {
+  width: var(--size-icon-medium);
+  height: var(--size-icon-medium);
+}
+
+/* Variant: size=Medium — shape */
+.avatar[data-size="medium"] .avatar__shape {
+  width: 32px;
+  height: 32px;
+}
+
+/* Variant: type=Initial */
+.avatar[data-type="initial"] {
+  background: var(--color-background-brand-default);
+}
+
+/* Variant: type=Initial — initials */
+.avatar[data-type="initial"] .avatar__initials {
+  display: block;
+}
+
+/* Variant: type=Initial — shape */
+.avatar[data-type="initial"] .avatar__shape {
+  display: none;
+}
+
+/* Variant: size=Small, shape=Square */
+.avatar[data-size="small"][data-shape="square"] {
+  border-radius: var(--size-radius-100);
+}
+
+/* Variant: size=Small, shape=Square — shape */
+.avatar[data-size="small"][data-shape="square"] .avatar__shape {
+  inset-inline-start: 50%;
+  inset-block-start: 50%;
+  translate: -50% -50%;
+}
+
+/* Variant: type=Initial, size=Small — initials */
+.avatar[data-type="initial"][data-size="small"] .avatar__initials {
+  width: 9px;
+  height: 20px;
+  font: var(--body-small);
+  letter-spacing: var(--body-small-letter-spacing, normal);
+  inset-inline-start: calc(50% + 0.5px);
+  inset-block-start: calc(50% + -0.5px);
+  translate: -50% -50%;
+}
+
+/* Variant: type=Initial, size=Medium — initials */
+.avatar[data-type="initial"][data-size="medium"] .avatar__initials {
+  width: 10px;
+  height: 22px;
+  font: var(--body-base);
+  letter-spacing: var(--body-base-letter-spacing, normal);
+  inset-block-start: calc(50% + -0.5px);
+  translate: 0 -50%;
+}
+
+}

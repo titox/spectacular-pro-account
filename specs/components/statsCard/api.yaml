@@ -1,0 +1,41 @@
+title: Stats Card
+anatomy:
+  root:
+    type: container
+  clock:
+    type: glyph
+    $extensions:
+      com.figma:
+        name: Clock
+  reviewBody:
+    type: container
+    $extensions:
+      com.figma:
+        name: Review Body
+  textHeading:
+    type: instance
+    instanceOf: textHeading
+    $extensions:
+      com.figma:
+        name: Text Heading
+  text:
+    type: instance
+    instanceOf: text
+    $extensions:
+      com.figma:
+        name: Text
+props:
+  icon:
+    type: string
+    examples:
+      - clock
+    $extensions:
+      com.figma:
+        name: Icon
+metadata:
+  source:
+    pageId: 2143:13485
+    nodeId: 2236:15082
+    nodeType: COMPONENT
+  lastUpdated: 2026-12-08T16:15:31.000Z
+  concern: api

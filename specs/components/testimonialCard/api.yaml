@@ -1,0 +1,24 @@
+title: Testimonial Card
+anatomy:
+  root:
+    type: container
+  textHeading:
+    type: instance
+    instanceOf: textHeading
+    $extensions:
+      com.figma:
+        name: Text Heading
+  avatarBlock:
+    type: instance
+    instanceOf: avatarBlock
+    $extensions:
+      com.figma:
+        name: Avatar Block
+props: {}
+metadata:
+  source:
+    pageId: 2143:13485
+    nodeId: 7717:3946
+    nodeType: COMPONENT
+  lastUpdated: 2026-12-08T16:15:31.000Z
+  concern: api

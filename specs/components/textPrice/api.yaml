@@ -1,0 +1,62 @@
+title: Text Price
+anatomy:
+  "50":
+    type: text
+  root:
+    type: container
+  price:
+    type: container
+    $extensions:
+      com.figma:
+        name: Price
+  "":
+    type: text
+    $extensions:
+      com.figma:
+        name: $
+  mo:
+    type: text
+    $extensions:
+      com.figma:
+        name: / mo
+props:
+  size:
+    type: string
+    default: Large
+    enum:
+      - Large
+      - Small
+    nullable: false
+    $extensions:
+      com.figma:
+        name: Size
+  price:
+    type: string
+    examples:
+      - "50"
+    $extensions:
+      com.figma:
+        name: Price
+  label:
+    type: string
+    examples:
+      - / mo
+    nullable: true
+    $extensions:
+      com.figma:
+        visibilityProp: Has Label
+        name: Label
+  currency:
+    type: string
+    examples:
+      - $
+    $extensions:
+      com.figma:
+        name: Currency
+metadata:
+  source:
+    pageId: 368:11410
+    nodeId: 1443:10386
+    nodeType: COMPONENT_SET
+  lastUpdated: 2026-12-08T16:15:31.000Z
+  concern: api

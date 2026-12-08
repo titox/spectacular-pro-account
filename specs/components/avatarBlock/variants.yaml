@@ -1,0 +1,71 @@
+default:
+  layout:
+    - root:
+        - avatar
+        - info:
+            - title
+            - description
+  elements:
+    root:
+      styles:
+        width: 139
+        primaryAxisSizingMode: FIXED
+        layoutMode: HORIZONTAL
+        layoutSizingVertical: HUG
+        itemSpacing:
+          $token: Size/Space/300
+          $type: dimension
+    avatar:
+      styles:
+        width:
+          $token: Size/Icon/Large
+          $type: dimension
+        height:
+          $token: Size/Icon/Large
+          $type: dimension
+      propConfigurations:
+        initials: F
+        type: Image
+        size: Large
+        shape: Circle
+      instanceOf: avatar
+    info:
+      styles:
+        layoutMode: VERTICAL
+        layoutSizingHorizontal: FILL
+        layoutSizingVertical: HUG
+        itemSpacing: 2
+    title:
+      styles:
+        layoutSizingHorizontal: FILL
+        layoutSizingVertical: HUG
+        textColor:
+          $token: Color/Text/Default/Secondary
+          $type: color
+        typography:
+          $token: Body Strong
+          $type: typography
+        textAlignVertical: CENTER
+      content:
+        $binding: "#/props/title"
+    description:
+      styles:
+        layoutSizingHorizontal: FILL
+        layoutSizingVertical: HUG
+        textColor:
+          $token: Color/Text/Default/Tertiary
+          $type: color
+        typography:
+          $token: Body Base
+          $type: typography
+        textAlignVertical: CENTER
+      content:
+        $binding: "#/props/description"
+variants: []
+metadata:
+  source:
+    pageId: 128:10526
+    nodeId: 2010:15581
+    nodeType: COMPONENT
+  lastUpdated: 2026-12-08T16:15:31.000Z
+  concern: variants

@@ -1,0 +1,69 @@
+/* Generated. Do not edit — regenerate with `specs react`. */
+
+@layer specs {
+
+.review-card, .review-card * {
+  box-sizing: border-box;
+}
+
+.review-card {
+  display: flex;
+  flex-direction: column;
+  gap: var(--size-space-600);
+  width: fit-content;
+  height: fit-content;
+  background: var(--color-background-default-default);
+  outline-color: var(--color-border-default-default);
+  outline-style: solid;
+  outline-width: var(--size-stroke-border);
+  outline-offset: calc(-1 * var(--size-stroke-border));
+  border-radius: var(--size-radius-200);
+  min-width: 240px;
+  padding: var(--size-space-600);
+}
+
+.review-card__rating {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: var(--size-space-100);
+  width: fit-content;
+  flex-shrink: 0;
+}
+
+.review-card__star {
+  flex-shrink: 0;
+  background-color: var(--color-icon-brand-default);
+  width: 20px;
+  height: 20px;
+  mask: var(--glyph, none) no-repeat center / contain;
+  -webkit-mask: var(--glyph, none) no-repeat center / contain;
+  display: block;
+}
+
+.review-card__review-body {
+  display: flex;
+  flex-direction: column;
+  gap: var(--size-space-100);
+  flex-shrink: 0;
+}
+
+.review-card__text-heading.review-card__text-heading {
+  width: fit-content;
+  height: fit-content;
+  flex-shrink: 0;
+}
+
+.review-card__text.review-card__text {
+  width: 100%;
+  height: fit-content;
+  flex-shrink: 0;
+}
+
+.review-card__avatar-block.review-card__avatar-block {
+  width: 100%;
+  height: fit-content;
+  flex-shrink: 0;
+}
+
+}

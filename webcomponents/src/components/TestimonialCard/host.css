@@ -1,0 +1,37 @@
+/* Generated. Do not edit — regenerate with `specs webcomponents`. */
+
+@layer specs {
+
+:host, :host * {
+  box-sizing: border-box;
+}
+
+:host {
+  display: flex;
+  flex-direction: column;
+  gap: var(--size-space-600);
+  width: fit-content;
+  height: fit-content;
+  background: var(--color-background-default-default);
+  outline-color: var(--color-border-default-default);
+  outline-style: solid;
+  outline-width: var(--size-stroke-border);
+  outline-offset: calc(-1 * var(--size-stroke-border));
+  border-radius: var(--size-radius-200);
+  min-width: 240px;
+  padding: var(--size-space-600);
+}
+
+.testimonial-card__text-heading.testimonial-card__text-heading {
+  width: 100%;
+  height: fit-content;
+  flex-shrink: 0;
+}
+
+.testimonial-card__avatar-block.testimonial-card__avatar-block {
+  height: fit-content;
+  flex-shrink: 0;
+  width: 139px;
+}
+
+}

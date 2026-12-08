@@ -1,0 +1,4 @@
+@layer specs {
+  /* Figma centres the heading and body text; the emit leaves them start-aligned. */
+  .stats-card__text-heading, .stats-card__text { text-align: center; }
+}

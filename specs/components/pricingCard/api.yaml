@@ -1,0 +1,67 @@
+title: Pricing Card
+anatomy:
+  root:
+    type: container
+  top:
+    type: container
+    $extensions:
+      com.figma:
+        name: Top
+  textHeading:
+    type: instance
+    instanceOf: textHeading
+    $extensions:
+      com.figma:
+        name: Text Heading
+  textPrice:
+    type: instance
+    instanceOf: textPrice
+    $extensions:
+      com.figma:
+        name: Text Price
+  textList:
+    type: instance
+    instanceOf: textList
+    $extensions:
+      com.figma:
+        name: Text List
+  button:
+    type: instance
+    instanceOf: button
+    $extensions:
+      com.figma:
+        name: Button
+  title:
+    type: container
+    detectedIn: Device=Mobile, Variant=Stroke
+    $extensions:
+      com.figma:
+        name: Title
+props:
+  device:
+    type: string
+    default: Desktop
+    enum:
+      - Desktop
+      - Mobile
+    nullable: false
+    $extensions:
+      com.figma:
+        name: Device
+  variant:
+    type: string
+    default: Stroke
+    enum:
+      - Stroke
+      - Brand
+    nullable: false
+    $extensions:
+      com.figma:
+        name: Variant
+metadata:
+  source:
+    pageId: 2143:13485
+    nodeId: 1444:11846
+    nodeType: COMPONENT_SET
+  lastUpdated: 2026-12-08T16:15:31.000Z
+  concern: api

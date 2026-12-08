@@ -1,0 +1,45 @@
+/* Generated. Do not edit — regenerate with `specs react`. */
+
+@layer specs {
+
+.avatar-block, .avatar-block * {
+  box-sizing: border-box;
+}
+
+.avatar-block {
+  display: flex;
+  flex-direction: row;
+  gap: var(--size-space-300);
+  height: fit-content;
+  width: 139px;
+}
+
+.avatar-block__avatar.avatar-block__avatar {
+  flex-shrink: 0;
+  width: var(--size-icon-large);
+  height: var(--size-icon-large);
+}
+
+.avatar-block__info {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  flex: 1 0 0;
+  height: fit-content;
+}
+
+.avatar-block__title {
+  flex-shrink: 0;
+  color: var(--color-text-default-secondary);
+  font: var(--body-strong);
+  letter-spacing: var(--body-strong-letter-spacing, normal);
+}
+
+.avatar-block__description {
+  flex-shrink: 0;
+  color: var(--color-text-default-tertiary);
+  font: var(--body-base);
+  letter-spacing: var(--body-base-letter-spacing, normal);
+}
+
+}

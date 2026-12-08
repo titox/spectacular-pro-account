@@ -1,0 +1,156 @@
+default:
+  layout:
+    - root:
+        - price:
+            - ""
+            - "50"
+        - mo
+  elements:
+    "50":
+      styles:
+        layoutSizingHorizontal: HUG
+        layoutSizingVertical: HUG
+        textColor:
+          $token: Color/Text/Default/Default
+          $type: color
+        typography:
+          fontSize:
+            $token: Typography/Title Page/Size Base
+            $type: dimension
+          fontFamily:
+            $token: Typography/Title Page/Font Family
+            $type: string
+          fontStyle: Bold
+          lineHeight: 100%
+          letterSpacing: -0.96
+      content:
+        $binding: "#/props/price"
+    root:
+      styles:
+        mainAxisAlignment: CENTER
+        crossAxisAlignment: END
+        layoutMode: HORIZONTAL
+        layoutSizingHorizontal: HUG
+        layoutSizingVertical: HUG
+    price:
+      styles:
+        layoutMode: HORIZONTAL
+        layoutSizingHorizontal: HUG
+        layoutSizingVertical: HUG
+    "":
+      styles:
+        layoutSizingHorizontal: HUG
+        layoutSizingVertical: HUG
+        textColor:
+          $token: Color/Text/Default/Default
+          $type: color
+        typography:
+          fontSize:
+            $token: Typography/Subtitle/Size Small
+            $type: dimension
+          fontFamily:
+            $token: Typography/Title Page/Font Family
+            $type: string
+          fontStyle: Bold
+          lineHeight: 100%
+          letterSpacing: -0.48
+      content:
+        $binding: "#/props/currency"
+    mo:
+      styles:
+        visible:
+          if:
+            condition:
+              operation: isNull
+              args:
+                value:
+                  $binding: "#/props/label"
+            then: false
+            else: true
+        layoutSizingHorizontal: HUG
+        layoutSizingVertical: HUG
+        textColor:
+          $token: Color/Text/Default/Default
+          $type: color
+        typography:
+          fontSize:
+            $token: Typography/Body/Size Small
+            $type: dimension
+          fontFamily:
+            $token: Typography/Body/Font Family
+            $type: string
+          fontStyle: Regular
+          lineHeight: 180%
+      content:
+        $binding: "#/props/label"
+variants:
+  - configuration:
+      size: Small
+    elements:
+      "50":
+        styles:
+          typography:
+            fontSize:
+              $token: Typography/Heading/Size Base
+              $type: dimension
+            fontFamily:
+              $token: Typography/Heading/Font Family
+              $type: string
+            fontStyle: Semi Bold
+            lineHeight: 100%
+            letterSpacing: -0.48
+            textCase: ORIGINAL
+            textDecoration: NONE
+            paragraphIndent: 0
+            paragraphSpacing: 0
+            leadingTrim: NONE
+            listSpacing: 0
+            hangingPunctuation: false
+            hangingList: false
+      "":
+        styles:
+          typography:
+            fontSize:
+              $token: Typography/Body/Size Medium
+              $type: dimension
+            fontFamily:
+              $token: Typography/Body/Font Family
+              $type: string
+            fontStyle: Semi Bold
+            lineHeight: 100%
+            letterSpacing: -0.32
+            textCase: ORIGINAL
+            textDecoration: NONE
+            paragraphIndent: 0
+            paragraphSpacing: 0
+            leadingTrim: NONE
+            listSpacing: 0
+            hangingPunctuation: false
+            hangingList: false
+      mo:
+        styles:
+          typography:
+            fontSize:
+              $token: Typography/Body/Size Small
+              $type: dimension
+            fontFamily:
+              $token: Typography/Body/Font Family
+              $type: string
+            fontStyle: Regular
+            lineHeight: 120%
+            letterSpacing: 0
+            textCase: ORIGINAL
+            textDecoration: NONE
+            paragraphIndent: 0
+            paragraphSpacing: 0
+            leadingTrim: NONE
+            listSpacing: 0
+            hangingPunctuation: false
+            hangingList: false
+metadata:
+  source:
+    pageId: 368:11410
+    nodeId: 1443:10386
+    nodeType: COMPONENT_SET
+  lastUpdated: 2026-12-08T16:15:31.000Z
+  concern: variants

@@ -1,0 +1,110 @@
+metadata:
+  source:
+    pageId: 368:11410
+    nodeId: 480:6149
+    nodeType: COMPONENT_SET
+  lastUpdated: 2026-12-08T16:15:31.000Z
+  concern: examples
+slotContentExamples:
+  textList__slot__default:
+    anatomy:
+      textListItem:
+        type: instance
+        instanceOf: textListItem
+        $extensions:
+          com.figma:
+            name: Text List Item
+      textListItem2:
+        type: instance
+        instanceOf: textListItem
+        $extensions:
+          com.figma:
+            name: Text List Item__2
+      textListItem3:
+        type: instance
+        instanceOf: textListItem
+        $extensions:
+          com.figma:
+            name: Text List Item__3
+      textListItem4:
+        type: instance
+        instanceOf: textListItem
+        $extensions:
+          com.figma:
+            name: Text List Item__4
+      textListItem5:
+        type: instance
+        instanceOf: textListItem
+        $extensions:
+          com.figma:
+            name: Text List Item__5
+      textListItem6:
+        type: instance
+        instanceOf: textListItem
+        $extensions:
+          com.figma:
+            name: Text List Item__6
+      textListItem7:
+        type: instance
+        instanceOf: textListItem
+        $extensions:
+          com.figma:
+            name: Text List Item__7
+    elements:
+      textListItem:
+        styles:
+          layoutSizingHorizontal: HUG
+          layoutSizingVertical: HUG
+        propConfigurations:
+          text: List item
+        instanceOf: textListItem
+      textListItem2:
+        styles:
+          layoutSizingHorizontal: HUG
+          layoutSizingVertical: HUG
+        propConfigurations:
+          text: List item
+        instanceOf: textListItem
+      textListItem3:
+        styles:
+          layoutSizingHorizontal: HUG
+          layoutSizingVertical: HUG
+        propConfigurations:
+          text: List item
+        instanceOf: textListItem
+      textListItem4:
+        styles:
+          layoutSizingHorizontal: HUG
+          layoutSizingVertical: HUG
+        propConfigurations:
+          text: List item
+        instanceOf: textListItem
+      textListItem5:
+        styles:
+          layoutSizingHorizontal: HUG
+          layoutSizingVertical: HUG
+        propConfigurations:
+          text: List item
+        instanceOf: textListItem
+      textListItem6:
+        styles:
+          layoutSizingHorizontal: HUG
+          layoutSizingVertical: HUG
+        propConfigurations:
+          text: List item
+        instanceOf: textListItem
+      textListItem7:
+        styles:
+          layoutSizingHorizontal: HUG
+          layoutSizingVertical: HUG
+        propConfigurations:
+          text: List item
+        instanceOf: textListItem
+    layout:
+      - textListItem
+      - textListItem2
+      - textListItem3
+      - textListItem4
+      - textListItem5
+      - textListItem6
+      - textListItem7

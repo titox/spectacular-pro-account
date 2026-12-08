@@ -1,0 +1,45 @@
+default:
+  layout:
+    - root:
+        - slot
+  elements:
+    root:
+      styles:
+        cornerRadius:
+          $token: Size/Radius/200
+          $type: dimension
+        minWidth: 240
+        layoutMode: VERTICAL
+        layoutSizingHorizontal: HUG
+        layoutSizingVertical: HUG
+        strokes:
+          $token: Color/Border/Default/Default
+          $type: color
+        strokeWeight:
+          $token: Size/Stroke/Border
+          $type: dimension
+        itemSpacing:
+          $token: Size/Space/600
+          $type: dimension
+        padding:
+          $token: Size/Space/600
+          $type: dimension
+        backgroundColor:
+          $token: Color/Background/Default/Default
+          $type: color
+    slot:
+      children:
+        $binding: "#/props/slot"
+      styles:
+        width: 192
+        layoutMode: VERTICAL
+        layoutSizingVertical: HUG
+        itemSpacing: 24
+variants: []
+metadata:
+  source:
+    pageId: 2143:13485
+    nodeId: 6062:16211
+    nodeType: COMPONENT
+  lastUpdated: 2026-12-08T16:15:31.000Z
+  concern: variants

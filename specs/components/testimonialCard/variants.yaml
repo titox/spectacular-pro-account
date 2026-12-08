@@ -1,0 +1,53 @@
+default:
+  layout:
+    - root:
+        - textHeading
+        - avatarBlock
+  elements:
+    root:
+      styles:
+        cornerRadius:
+          $token: Size/Radius/200
+          $type: dimension
+        minWidth: 240
+        layoutMode: VERTICAL
+        layoutSizingHorizontal: HUG
+        layoutSizingVertical: HUG
+        strokes:
+          $token: Color/Border/Default/Default
+          $type: color
+        strokeWeight:
+          $token: Size/Stroke/Border
+          $type: dimension
+        itemSpacing:
+          $token: Size/Space/600
+          $type: dimension
+        padding:
+          $token: Size/Space/600
+          $type: dimension
+        backgroundColor:
+          $token: Color/Background/Default/Default
+          $type: color
+    textHeading:
+      styles:
+        layoutSizingHorizontal: FILL
+        layoutSizingVertical: HUG
+      propConfigurations:
+        text: “Quote”
+      instanceOf: textHeading
+    avatarBlock:
+      styles:
+        layoutSizingVertical: HUG
+        width: 139
+      propConfigurations:
+        description: Description
+        title: Title
+      instanceOf: avatarBlock
+variants: []
+metadata:
+  source:
+    pageId: 2143:13485
+    nodeId: 7717:3946
+    nodeType: COMPONENT
+  lastUpdated: 2026-12-08T16:15:31.000Z
+  concern: variants

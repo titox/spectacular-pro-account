@@ -1,0 +1,73 @@
+default:
+  layout:
+    - root:
+        - clock
+        - reviewBody:
+            - textHeading
+            - text
+  elements:
+    root:
+      styles:
+        cornerRadius:
+          $token: Size/Radius/200
+          $type: dimension
+        minWidth: 240
+        crossAxisAlignment: CENTER
+        layoutMode: VERTICAL
+        layoutSizingHorizontal: HUG
+        layoutSizingVertical: HUG
+        strokes:
+          $token: Color/Border/Default/Default
+          $type: color
+        strokeWeight:
+          $token: Size/Stroke/Border
+          $type: dimension
+        itemSpacing:
+          $token: Size/Space/600
+          $type: dimension
+        padding:
+          $token: Size/Space/600
+          $type: dimension
+        backgroundColor:
+          $token: Color/Background/Default/Default
+          $type: color
+    clock:
+      styles:
+        width: 40
+        height: 40
+        fillColor:
+          $token: Color/Icon/Default/Default
+          $type: color
+      content:
+        $binding: "#/props/icon"
+    reviewBody:
+      styles:
+        crossAxisAlignment: CENTER
+        layoutMode: VERTICAL
+        layoutSizingHorizontal: FILL
+        layoutSizingVertical: HUG
+        itemSpacing:
+          $token: Size/Space/100
+          $type: dimension
+    textHeading:
+      styles:
+        layoutSizingHorizontal: FILL
+        layoutSizingVertical: HUG
+      propConfigurations:
+        text: "100"
+      instanceOf: textHeading
+    text:
+      styles:
+        layoutSizingHorizontal: FILL
+        layoutSizingVertical: HUG
+      propConfigurations:
+        text: Body text
+      instanceOf: text
+variants: []
+metadata:
+  source:
+    pageId: 2143:13485
+    nodeId: 2236:15082
+    nodeType: COMPONENT
+  lastUpdated: 2026-12-08T16:15:31.000Z
+  concern: variants

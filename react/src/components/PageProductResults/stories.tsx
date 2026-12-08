@@ -3,7 +3,10 @@ import type { Meta, StoryObj } from '@storybook/react';
 import * as React from 'react';
 import { PageProductResults } from './scaffold';
 import { PageProductResultsDefaults } from './contract';
+import { Text } from '../Text/scaffold';
 import { Tag } from '../Tag/scaffold';
+import { ProductInfoCard } from '../ProductInfoCard/component';
+import { TextStrong } from '../TextStrong/component';
 import { CheckboxField } from '../CheckboxField/scaffold';
 
 const meta = {
@@ -21,7 +24,7 @@ const meta = {
       <>
         {/* slot: slotContentExamples/pageProductResults__slot__default */}
         <div data-element="section" style={{ display: 'flex', flexDirection: 'column', gap: 'var(--size-space-300)', flexShrink: '0' }}>
-          {/* instance: text — no generated component found */}
+          <Text text="Keywords" style={{ flexShrink: '0' }} />
           <div data-element="keywordList" style={{ display: 'flex', flexDirection: 'row', gap: 'var(--size-space-100)', flexShrink: '0', borderRadius: 'var(--size-radius-100)' }}>
             <Tag label="Spring" removable scheme="neutral" state="default" variant="secondary" style={{ flexShrink: '0' }} />
             <Tag label="Smart" removable scheme="neutral" state="default" variant="secondary" style={{ flexShrink: '0' }} />
@@ -33,11 +36,11 @@ const meta = {
         </div>
         {/* instance: sliderField — no generated component found */}
         <div data-element="section3" style={{ display: 'flex', flexDirection: 'column', gap: 'var(--size-space-300)', flexShrink: '0' }}>
-          {/* instance: text — no generated component found */}
+          <Text text="Color" style={{ flexShrink: '0' }} />
           {/* instance: checkboxGroup — no generated component found */}
         </div>
         <div data-element="section4" style={{ display: 'flex', flexDirection: 'column', gap: 'var(--size-space-300)', flexShrink: '0' }}>
-          {/* instance: text — no generated component found */}
+          <Text text="Size" style={{ flexShrink: '0' }} />
           {/* instance: checkboxGroup — no generated component found */}
         </div>
       </>
@@ -45,12 +48,16 @@ const meta = {
     cardGrid: (
       <>
         {/* cardGrid: slotContentExamples/pageProductResults__cardGrid__default */}
-        {/* instance: productInfoCard — no generated component found */}
-        {/* instance: productInfoCard — no generated component found */}
-        {/* instance: productInfoCard — no generated component found */}
-        {/* instance: productInfoCard — no generated component found */}
-        {/* instance: productInfoCard — no generated component found */}
-        {/* instance: productInfoCard — no generated component found */}
+        <ProductInfoCard showDescription={false} body={<>
+              {/* body: slotContentExamples/productInfoCard__body__default */}
+              <Text text="Text" style={{ width: '100%' }} />
+              <TextStrong text="$0" />
+            </>} style={{ flex: '1 0 0' }} />
+        <ProductInfoCard showDescription={false} style={{ flex: '1 0 0' }} />
+        <ProductInfoCard showDescription={false} style={{ flex: '1 0 0' }} />
+        <ProductInfoCard showDescription={false} style={{ flex: '1 0 0' }} />
+        <ProductInfoCard showDescription={false} style={{ flex: '1 0 0' }} />
+        <ProductInfoCard showDescription={false} style={{ flex: '1 0 0' }} />
       </>
     ),
   },
@@ -68,7 +75,7 @@ export const PlatformMobile: Story = {
       <>
         {/* slot: slotContentExamples/pageProductResults__slot__mobile */}
         <div data-element="section" style={{ display: 'flex', flexDirection: 'column', gap: 'var(--size-space-300)', flexShrink: '0' }}>
-          {/* instance: text — no generated component found */}
+          <Text text="Keywords" style={{ flexShrink: '0' }} />
           <div data-element="keywordList" style={{ display: 'flex', flexDirection: 'row', gap: '4px var(--size-space-100)', flexShrink: '0', background: 'var(--color-background-default-secondary)', borderRadius: 'var(--size-radius-100)' }}>
             <Tag label="Spring" removable scheme="neutral" state="default" variant="secondary" style={{ flexShrink: '0' }} />
             <Tag label="Smart" removable scheme="neutral" state="default" variant="secondary" style={{ flexShrink: '0' }} />
@@ -83,7 +90,7 @@ export const PlatformMobile: Story = {
         </div>
         {/* instance: sliderField — no generated component found */}
         <div data-element="section3" style={{ display: 'flex', flexDirection: 'column', gap: 'var(--size-space-300)', flexShrink: '0' }}>
-          {/* instance: text — no generated component found */}
+          <Text text="Color" style={{ flexShrink: '0' }} />
           <div data-element="fieldset2" style={{ display: 'flex', flexDirection: 'column', gap: 'var(--size-space-300)', flexShrink: '0' }}>
             <CheckboxField required error="Error" hasError={false} label="Label" description="Description" hasDescription={false} state="default" valueType="checked" style={{ flexShrink: '0' }} />
             <CheckboxField required error="Error" hasError={false} label="Label" description="Description" hasDescription={false} state="default" valueType="checked" style={{ flexShrink: '0' }} />
@@ -92,7 +99,7 @@ export const PlatformMobile: Story = {
           </div>
         </div>
         <div data-element="section4" style={{ display: 'flex', flexDirection: 'column', gap: 'var(--size-space-300)', flexShrink: '0' }}>
-          {/* instance: text — no generated component found */}
+          <Text text="Size" style={{ flexShrink: '0' }} />
           <div data-element="fieldset3" style={{ display: 'flex', flexDirection: 'column', gap: 'var(--size-space-300)', flexShrink: '0' }}>
             <CheckboxField required error="Error" hasError={false} label="Label" description="Description" hasDescription={false} state="default" valueType="checked" style={{ flexShrink: '0' }} />
             <CheckboxField required error="Error" hasError={false} label="Label" description="Description" hasDescription={false} state="default" valueType="checked" style={{ flexShrink: '0' }} />
@@ -135,7 +142,7 @@ export const StickerSheet: Story = {
                 <>
         {/* slot: slotContentExamples/pageProductResults__slot__mobile */}
         <div data-element="section" style={{ display: 'flex', flexDirection: 'column', gap: 'var(--size-space-300)', flexShrink: '0' }}>
-          {/* instance: text — no generated component found */}
+          <Text text="Keywords" style={{ flexShrink: '0' }} />
           <div data-element="keywordList" style={{ display: 'flex', flexDirection: 'row', gap: '4px var(--size-space-100)', flexShrink: '0', background: 'var(--color-background-default-secondary)', borderRadius: 'var(--size-radius-100)' }}>
             <Tag label="Spring" removable scheme="neutral" state="default" variant="secondary" style={{ flexShrink: '0' }} />
             <Tag label="Smart" removable scheme="neutral" state="default" variant="secondary" style={{ flexShrink: '0' }} />
@@ -150,7 +157,7 @@ export const StickerSheet: Story = {
         </div>
         {/* instance: sliderField — no generated component found */}
         <div data-element="section3" style={{ display: 'flex', flexDirection: 'column', gap: 'var(--size-space-300)', flexShrink: '0' }}>
-          {/* instance: text — no generated component found */}
+          <Text text="Color" style={{ flexShrink: '0' }} />
           <div data-element="fieldset2" style={{ display: 'flex', flexDirection: 'column', gap: 'var(--size-space-300)', flexShrink: '0' }}>
             <CheckboxField required error="Error" hasError={false} label="Label" description="Description" hasDescription={false} state="default" valueType="checked" style={{ flexShrink: '0' }} />
             <CheckboxField required error="Error" hasError={false} label="Label" description="Description" hasDescription={false} state="default" valueType="checked" style={{ flexShrink: '0' }} />
@@ -159,7 +166,7 @@ export const StickerSheet: Story = {
           </div>
         </div>
         <div data-element="section4" style={{ display: 'flex', flexDirection: 'column', gap: 'var(--size-space-300)', flexShrink: '0' }}>
-          {/* instance: text — no generated component found */}
+          <Text text="Size" style={{ flexShrink: '0' }} />
           <div data-element="fieldset3" style={{ display: 'flex', flexDirection: 'column', gap: 'var(--size-space-300)', flexShrink: '0' }}>
             <CheckboxField required error="Error" hasError={false} label="Label" description="Description" hasDescription={false} state="default" valueType="checked" style={{ flexShrink: '0' }} />
             <CheckboxField required error="Error" hasError={false} label="Label" description="Description" hasDescription={false} state="default" valueType="checked" style={{ flexShrink: '0' }} />

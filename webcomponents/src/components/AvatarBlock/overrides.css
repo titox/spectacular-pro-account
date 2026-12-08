@@ -1,0 +1,4 @@
+@layer specs {
+  /* Figma rounds the 22.4px line height to 22px per text node (block is 46px, not 46.8). */
+  .avatar-block__title, .avatar-block__description { line-height: 22px; }
+}

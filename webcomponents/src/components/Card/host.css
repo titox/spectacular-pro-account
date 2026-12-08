@@ -1,0 +1,93 @@
+/* Generated. Do not edit — regenerate with `specs webcomponents`. */
+
+@layer specs {
+
+:host, :host * {
+  box-sizing: border-box;
+}
+
+:host {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  gap: 24px var(--size-space-600);
+  height: fit-content;
+  background: var(--color-background-default-default);
+  outline-color: var(--color-border-default-default);
+  outline-style: solid;
+  outline-width: var(--size-stroke-border);
+  outline-offset: calc(-1 * var(--size-stroke-border));
+  border-radius: var(--size-radius-200);
+  width: 440px;
+  min-width: 240px;
+  padding: var(--size-space-600);
+}
+
+.card__info {
+  flex-shrink: 0;
+  background-color: var(--color-icon-default-default);
+  width: 32px;
+  height: 32px;
+  mask: var(--glyph, none) no-repeat center / contain;
+  -webkit-mask: var(--glyph, none) no-repeat center / contain;
+  display: block;
+}
+
+.card__body2 {
+  display: flex;
+  flex-direction: column;
+  gap: var(--size-space-400);
+  flex: 1 0 0;
+  height: fit-content;
+  min-width: 160px;
+}
+
+.card__body2:empty,
+.card__body2[data-empty] {
+  display: none;
+}
+
+.card__image {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  flex-shrink: 0;
+  background: var(--image-placeholder);
+  width: 160px;
+  height: 160px;
+  min-width: 160px;
+  overflow: hidden;
+  display: none;
+}
+
+/* Variant: direction=Vertical */
+:host([direction="vertical"]) {
+  display: flex;
+  flex-direction: column;
+  flex-wrap: nowrap;
+  gap: var(--size-space-600);
+}
+
+/* Variant: variant=Default */
+:host([variant="default"]) {
+  background: transparent;
+  border-color: transparent;
+  outline-style: none;
+  border-width: 0;
+  outline-width: 0;
+  border-radius: 0;
+  padding: 0;
+}
+
+/* Variant: assetType=Image — image */
+:host([asset-type="image"]) .card__image {
+  display: flex;
+}
+
+/* Variant: assetType=Image — info */
+:host([asset-type="image"]) .card__info {
+  display: none;
+}
+
+}

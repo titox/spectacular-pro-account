@@ -1,0 +1,92 @@
+title: Card
+anatomy:
+  root:
+    type: container
+  info:
+    type: glyph
+    $extensions:
+      com.figma:
+        name: Info
+  body2:
+    type: slot
+    $extensions:
+      com.figma:
+        name: Body2
+  image:
+    type: container
+    detectedIn: Asset Type=Image, Variant=Stroke, Direction=Horizontal
+    $extensions:
+      com.figma:
+        name: Image
+props:
+  assetType:
+    type: string
+    default: Icon
+    enum:
+      - Icon
+      - Image
+    nullable: false
+    $extensions:
+      com.figma:
+        name: Asset Type
+  variant:
+    type: string
+    default: Stroke
+    enum:
+      - Stroke
+      - Default
+    nullable: false
+    $extensions:
+      com.figma:
+        name: Variant
+  direction:
+    type: string
+    default: Horizontal
+    enum:
+      - Horizontal
+      - Vertical
+    nullable: false
+    $extensions:
+      com.figma:
+        name: Direction
+  button:
+    type: boolean
+    default: true
+    $extensions:
+      com.figma:
+        name: Button
+  heading:
+    type: string
+    examples:
+      - Title
+    $extensions:
+      com.figma:
+        name: Heading
+  body:
+    type: string
+    examples:
+      - "Body text for whatever you’d like to say. Add main takeaway points, quotes, anecdotes, or even a very very short story. "
+    $extensions:
+      com.figma:
+        name: Body
+  icon:
+    type: string
+    examples:
+      - info
+    nullable: true
+    $extensions:
+      com.figma:
+        visibilityProp: Asset
+        name: Icon
+  body2:
+    type: slot
+    $extensions:
+      com.figma:
+        name: Body2
+metadata:
+  source:
+    pageId: 2143:13485
+    nodeId: 2142:11380
+    nodeType: COMPONENT_SET
+  lastUpdated: 2026-12-08T16:15:31.000Z
+  concern: api

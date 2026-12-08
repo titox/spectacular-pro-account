@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T16:14:13.357Z",
+  "generatedAt": "2026-12-08T16:49:03.880Z",
   "workspace": "spectacular-pro-account",
   "mode": "figma",
   "target": "react",
@@ -14,6 +14,32 @@
     "cycles": []
   },
   "ranking": [
+    {
+      "key": "avatar",
+      "depth": 0,
+      "pass": 12,
+      "fail": 0,
+      "diffed": 12,
+      "unsupported": 0,
+      "ignored": 0,
+      "slotHug": 0,
+      "passPct": 1,
+      "meanDiffPct": 0.12,
+      "maxDiffPct": 0.39
+    },
+    {
+      "key": "avatarBlock",
+      "depth": 0,
+      "pass": 1,
+      "fail": 0,
+      "diffed": 1,
+      "unsupported": 0,
+      "ignored": 0,
+      "slotHug": 0,
+      "passPct": 1,
+      "meanDiffPct": 0.01,
+      "maxDiffPct": 0.01
+    },
     {
       "key": "button",
       "depth": 0,
@@ -41,17 +67,30 @@
       "maxDiffPct": 45.33
     },
     {
-      "key": "cardSlot",
+      "key": "card",
       "depth": 0,
       "pass": 0,
-      "fail": 1,
+      "fail": 0,
+      "diffed": 0,
+      "unsupported": 0,
+      "ignored": 0,
+      "slotHug": 0,
+      "passPct": 1,
+      "meanDiffPct": null,
+      "maxDiffPct": null
+    },
+    {
+      "key": "cardSlot",
+      "depth": 0,
+      "pass": 1,
+      "fail": 0,
       "diffed": 1,
       "unsupported": 0,
       "ignored": 0,
       "slotHug": 0,
       "passPct": 1,
-      "meanDiffPct": 1.74,
-      "maxDiffPct": 1.74
+      "meanDiffPct": 0,
+      "maxDiffPct": 0
     },
     {
       "key": "checkboxField",
@@ -147,15 +186,15 @@
     {
       "key": "iconButton",
       "depth": 0,
-      "pass": 11,
-      "fail": 1,
+      "pass": 10,
+      "fail": 2,
       "diffed": 12,
       "unsupported": 0,
       "ignored": 0,
       "slotHug": 0,
       "passPct": 1,
-      "meanDiffPct": 0.11,
-      "maxDiffPct": 1.12
+      "meanDiffPct": 0.23,
+      "maxDiffPct": 1.49
     },
     {
       "key": "inputField",
@@ -167,8 +206,8 @@
       "ignored": 0,
       "slotHug": 0,
       "passPct": 3.5,
-      "meanDiffPct": 2.25,
-      "maxDiffPct": 2.72
+      "meanDiffPct": 2.23,
+      "maxDiffPct": 2.62
     },
     {
       "key": "pageProductResults",
@@ -180,8 +219,34 @@
       "ignored": 0,
       "slotHug": 0,
       "passPct": 1,
-      "meanDiffPct": 7.14,
+      "meanDiffPct": 4.97,
       "maxDiffPct": 8.04
+    },
+    {
+      "key": "pricingCard",
+      "depth": 0,
+      "pass": 4,
+      "fail": 0,
+      "diffed": 4,
+      "unsupported": 0,
+      "ignored": 0,
+      "slotHug": 0,
+      "passPct": 2.5,
+      "meanDiffPct": 0.74,
+      "maxDiffPct": 1.2
+    },
+    {
+      "key": "productInfoCard",
+      "depth": 0,
+      "pass": 1,
+      "fail": 0,
+      "diffed": 1,
+      "unsupported": 0,
+      "ignored": 0,
+      "slotHug": 0,
+      "passPct": 1,
+      "meanDiffPct": 0.3,
+      "maxDiffPct": 0.3
     },
     {
       "key": "radioField",
@@ -193,21 +258,21 @@
       "ignored": 0,
       "slotHug": 0,
       "passPct": 2.5,
-      "meanDiffPct": 1.12,
+      "meanDiffPct": 1.15,
       "maxDiffPct": 2.17
     },
     {
       "key": "reviewCard",
       "depth": 0,
-      "pass": 0,
-      "fail": 1,
+      "pass": 1,
+      "fail": 0,
       "diffed": 1,
       "unsupported": 0,
       "ignored": 0,
       "slotHug": 0,
       "passPct": 1,
-      "meanDiffPct": 8.42,
-      "maxDiffPct": 8.42
+      "meanDiffPct": 0.88,
+      "maxDiffPct": 0.88
     },
     {
       "key": "search",
@@ -225,15 +290,15 @@
     {
       "key": "statsCard",
       "depth": 0,
-      "pass": 0,
-      "fail": 1,
+      "pass": 1,
+      "fail": 0,
       "diffed": 1,
       "unsupported": 0,
       "ignored": 0,
       "slotHug": 0,
       "passPct": 1,
-      "meanDiffPct": 5.05,
-      "maxDiffPct": 5.05
+      "meanDiffPct": 0.86,
+      "maxDiffPct": 0.86
     },
     {
       "key": "switchField",
@@ -245,8 +310,8 @@
       "ignored": 0,
       "slotHug": 0,
       "passPct": 1,
-      "meanDiffPct": 0.3,
-      "maxDiffPct": 1.14
+      "meanDiffPct": 0.55,
+      "maxDiffPct": 1.76
     },
     {
       "key": "tag",
@@ -258,8 +323,8 @@
       "ignored": 0,
       "slotHug": 0,
       "passPct": 1,
-      "meanDiffPct": 0.15,
-      "maxDiffPct": 0.37
+      "meanDiffPct": 0.12,
+      "maxDiffPct": 0.34
     },
     {
       "key": "tagToggle",
@@ -290,15 +355,15 @@
     {
       "key": "testimonialCard",
       "depth": 0,
-      "pass": 0,
-      "fail": 1,
+      "pass": 1,
+      "fail": 0,
       "diffed": 1,
       "unsupported": 0,
       "ignored": 0,
       "slotHug": 0,
-      "passPct": 1,
-      "meanDiffPct": 6.62,
-      "maxDiffPct": 6.62
+      "passPct": 1.5,
+      "meanDiffPct": 0,
+      "maxDiffPct": 0
     },
     {
       "key": "text",
@@ -323,7 +388,7 @@
       "ignored": 0,
       "slotHug": 0,
       "passPct": 3,
-      "meanDiffPct": 1.74,
+      "meanDiffPct": 1.75,
       "maxDiffPct": 2.07
     },
     {
@@ -338,6 +403,71 @@
       "passPct": 1,
       "meanDiffPct": 0.16,
       "maxDiffPct": 0.24
+    },
+    {
+      "key": "textHeading",
+      "depth": 0,
+      "pass": 0,
+      "fail": 0,
+      "diffed": 0,
+      "unsupported": 0,
+      "ignored": 0,
+      "slotHug": 1,
+      "passPct": 1,
+      "meanDiffPct": null,
+      "maxDiffPct": null
+    },
+    {
+      "key": "textList",
+      "depth": 0,
+      "pass": 0,
+      "fail": 2,
+      "diffed": 2,
+      "unsupported": 0,
+      "ignored": 0,
+      "slotHug": 0,
+      "passPct": 1,
+      "meanDiffPct": 0,
+      "maxDiffPct": 0
+    },
+    {
+      "key": "textListItem",
+      "depth": 0,
+      "pass": 1,
+      "fail": 0,
+      "diffed": 1,
+      "unsupported": 0,
+      "ignored": 0,
+      "slotHug": 0,
+      "passPct": 1,
+      "meanDiffPct": 0,
+      "maxDiffPct": 0
+    },
+    {
+      "key": "textPrice",
+      "depth": 0,
+      "pass": 1,
+      "fail": 1,
+      "diffed": 2,
+      "unsupported": 0,
+      "ignored": 0,
+      "slotHug": 0,
+      "passPct": 1,
+      "meanDiffPct": 1.7,
+      "maxDiffPct": 3.4
+    },
+    {
+      "key": "textSmall",
+      "depth": 0,
+      "pass": 0,
+      "fail": 0,
+      "diffed": 0,
+      "unsupported": 0,
+      "ignored": 0,
+      "slotHug": 1,
+      "passPct": 1,
+      "meanDiffPct": null,
+      "maxDiffPct": null
     },
     {
       "key": "textStrong",
@@ -484,7 +614,7 @@
         "meanDiffPct": 0.55,
         "maxDiffPct": 1.98,
         "worstPair": "3168:13233",
-        "generatedAt": "2026-12-08T10:09:12.903Z"
+        "generatedAt": "2026-12-08T16:48:17.293Z"
       },
       "pairs": [
         {
@@ -870,9 +1000,9 @@
         "unsupported": 0,
         "ignored": 0,
         "slotHug": 0,
-        "meanDiffPct": 2.25,
-        "maxDiffPct": 2.72,
-        "worstPair": "587:17088"
+        "meanDiffPct": 2.23,
+        "maxDiffPct": 2.62,
+        "worstPair": "2136:2269"
       },
       "previous": {
         "passPct": 3.5,
@@ -886,10 +1016,10 @@
         "unsupported": 0,
         "ignored": 0,
         "slotHug": 0,
-        "meanDiffPct": 2.25,
-        "maxDiffPct": 2.72,
-        "worstPair": "587:17088",
-        "generatedAt": "2026-12-08T10:09:12.903Z"
+        "meanDiffPct": 2.23,
+        "maxDiffPct": 2.62,
+        "worstPair": "2136:2269",
+        "generatedAt": "2026-12-08T16:48:17.293Z"
       },
       "pairs": [
         {
@@ -950,8 +1080,8 @@
             1,
             1
           ],
-          "diffPixels": 506,
-          "diffPct": 1.51,
+          "diffPixels": 874,
+          "diffPct": 2.6,
           "passPct": 3.5,
           "diffPng": "diff/react/components/inputField/587-17058.png",
           "triptychPng": "diff/react/components/inputField/587-17058.triptych.png"
@@ -1014,8 +1144,8 @@
             1,
             1
           ],
-          "diffPixels": 914,
-          "diffPct": 2.72,
+          "diffPixels": 503,
+          "diffPct": 1.5,
           "passPct": 3.5,
           "diffPng": "diff/react/components/inputField/587-17088.png",
           "triptychPng": "diff/react/components/inputField/587-17088.triptych.png"
@@ -1148,9 +1278,9 @@
         "unsupported": 0,
         "ignored": 0,
         "slotHug": 0,
-        "meanDiffPct": 0.3,
-        "maxDiffPct": 1.14,
-        "worstPair": "9762:1903"
+        "meanDiffPct": 0.55,
+        "maxDiffPct": 1.76,
+        "worstPair": "587:17032"
       },
       "previous": {
         "passPct": 1,
@@ -1164,10 +1294,10 @@
         "unsupported": 0,
         "ignored": 0,
         "slotHug": 0,
-        "meanDiffPct": 0.3,
-        "maxDiffPct": 1.14,
-        "worstPair": "9762:1903",
-        "generatedAt": "2026-12-08T10:09:12.903Z"
+        "meanDiffPct": 0.47,
+        "maxDiffPct": 1.76,
+        "worstPair": "587:17032",
+        "generatedAt": "2026-12-08T16:48:17.293Z"
       },
       "pairs": [
         {
@@ -1178,34 +1308,6 @@
           },
           "storyId": "components-switch-field--default",
           "url": "http://localhost:6007/iframe.html?id=components-switch-field--default&viewMode=story&args=description:Description;label:Label",
-          "status": "diffed",
-          "pass": false,
-          "dims": {
-            "baseline": [
-              240,
-              92
-            ],
-            "render": [
-              240,
-              92
-            ],
-            "dw": 0,
-            "dh": 0
-          },
-          "diffPixels": 252,
-          "diffPct": 1.14,
-          "passPct": 1,
-          "diffPng": "diff/react/components/switchField/9762-1903.png",
-          "triptychPng": "diff/react/components/switchField/9762-1903.triptych.png"
-        },
-        {
-          "nodeId": "587:17032",
-          "config": {
-            "State": "Default",
-            "Value Type": "Unchecked"
-          },
-          "storyId": "components-switch-field--value-type-unchecked",
-          "url": "http://localhost:6007/iframe.html?id=components-switch-field--value-type-unchecked&viewMode=story&args=description:Description;label:Label",
           "status": "diffed",
           "pass": true,
           "dims": {
@@ -1220,8 +1322,36 @@
             "dw": 0,
             "dh": 0
           },
-          "diffPixels": 13,
-          "diffPct": 0.06,
+          "diffPixels": 17,
+          "diffPct": 0.08,
+          "passPct": 1,
+          "diffPng": "diff/react/components/switchField/9762-1903.png",
+          "triptychPng": "diff/react/components/switchField/9762-1903.triptych.png"
+        },
+        {
+          "nodeId": "587:17032",
+          "config": {
+            "State": "Default",
+            "Value Type": "Unchecked"
+          },
+          "storyId": "components-switch-field--value-type-unchecked",
+          "url": "http://localhost:6007/iframe.html?id=components-switch-field--value-type-unchecked&viewMode=story&args=description:Description;label:Label",
+          "status": "diffed",
+          "pass": false,
+          "dims": {
+            "baseline": [
+              240,
+              92
+            ],
+            "render": [
+              240,
+              92
+            ],
+            "dw": 0,
+            "dh": 0
+          },
+          "diffPixels": 389,
+          "diffPct": 1.76,
           "passPct": 1,
           "diffPng": "diff/react/components/switchField/587-17032.png",
           "triptychPng": "diff/react/components/switchField/587-17032.triptych.png"
@@ -1276,8 +1406,8 @@
             "dw": 0,
             "dh": 0
           },
-          "diffPixels": 3,
-          "diffPct": 0.01,
+          "diffPixels": 74,
+          "diffPct": 0.34,
           "passPct": 1,
           "diffPng": "diff/react/components/switchField/587-17038.png",
           "triptychPng": "diff/react/components/switchField/587-17038.triptych.png"
@@ -1365,7 +1495,7 @@
         "meanDiffPct": 3.12,
         "maxDiffPct": 3.77,
         "worstPair": "4302:7525",
-        "generatedAt": "2026-12-08T10:09:12.903Z"
+        "generatedAt": "2026-12-08T16:48:17.293Z"
       },
       "pairs": [
         {
@@ -1643,7 +1773,7 @@
         "meanDiffPct": 3.58,
         "maxDiffPct": 4.15,
         "worstPair": "4300:6967",
-        "generatedAt": "2026-12-08T10:09:12.903Z"
+        "generatedAt": "2026-12-08T16:48:17.293Z"
       },
       "pairs": [
         {
@@ -1902,7 +2032,7 @@
         "unsupported": 0,
         "ignored": 0,
         "slotHug": 0,
-        "meanDiffPct": 1.12,
+        "meanDiffPct": 1.15,
         "maxDiffPct": 2.17,
         "worstPair": "9762:1413"
       },
@@ -1918,10 +2048,10 @@
         "unsupported": 0,
         "ignored": 0,
         "slotHug": 0,
-        "meanDiffPct": 1.12,
+        "meanDiffPct": 1.28,
         "maxDiffPct": 2.17,
         "worstPair": "9762:1413",
-        "generatedAt": "2026-12-08T10:09:12.903Z"
+        "generatedAt": "2026-12-08T16:48:17.293Z"
       },
       "pairs": [
         {
@@ -1974,8 +2104,8 @@
             "dw": 0,
             "dh": 0
           },
-          "diffPixels": 112,
-          "diffPct": 0.53,
+          "diffPixels": 223,
+          "diffPct": 1.06,
           "passPct": 2.5,
           "diffPng": "diff/react/components/radioField/587-16950.png",
           "triptychPng": "diff/react/components/radioField/587-16950.triptych.png"
@@ -2002,8 +2132,8 @@
             "dw": 0,
             "dh": 0
           },
-          "diffPixels": 0,
-          "diffPct": 0,
+          "diffPixels": 100,
+          "diffPct": 0.47,
           "passPct": 2.5,
           "diffPng": "diff/react/components/radioField/587-16968.png",
           "triptychPng": "diff/react/components/radioField/587-16968.triptych.png"
@@ -2091,8 +2221,8 @@
             "dw": 0,
             "dh": 0
           },
-          "diffPixels": 459,
-          "diffPct": 2.17,
+          "diffPixels": 287,
+          "diffPct": 1.36,
           "passPct": 2.5,
           "diffPng": "diff/react/components/radioField/3174-12708.png",
           "triptychPng": "diff/react/components/radioField/3174-12708.triptych.png"
@@ -2172,10 +2302,10 @@
         "unsupported": 0,
         "ignored": 0,
         "slotHug": 0,
-        "meanDiffPct": 2.99,
+        "meanDiffPct": 2.98,
         "maxDiffPct": 3.07,
         "worstPair": "2236:15000",
-        "generatedAt": "2026-12-08T10:09:12.903Z"
+        "generatedAt": "2026-12-08T16:48:17.293Z"
       },
       "pairs": [
         {
@@ -2370,7 +2500,7 @@
         "unsupported": 0,
         "ignored": 0,
         "slotHug": 0,
-        "meanDiffPct": 1.74,
+        "meanDiffPct": 1.75,
         "maxDiffPct": 2.07,
         "worstPair": "589:17890"
       },
@@ -2389,7 +2519,7 @@
         "meanDiffPct": 1.74,
         "maxDiffPct": 2.07,
         "worstPair": "589:17890",
-        "generatedAt": "2026-12-08T10:09:12.903Z"
+        "generatedAt": "2026-12-08T16:48:17.293Z"
       },
       "pairs": [
         {
@@ -2418,8 +2548,8 @@
             1,
             1
           ],
-          "diffPixels": 1047,
-          "diffPct": 1.98,
+          "diffPixels": 664,
+          "diffPct": 1.26,
           "passPct": 3,
           "diffPng": "diff/react/components/textareaField/9762-3109.png",
           "triptychPng": "diff/react/components/textareaField/9762-3109.triptych.png"
@@ -2482,8 +2612,8 @@
             1,
             1
           ],
-          "diffPixels": 661,
-          "diffPct": 1.25,
+          "diffPixels": 1083,
+          "diffPct": 2.05,
           "passPct": 3,
           "diffPng": "diff/react/components/textareaField/589-17760.png",
           "triptychPng": "diff/react/components/textareaField/589-17760.triptych.png"
@@ -2546,8 +2676,8 @@
             1,
             1
           ],
-          "diffPixels": 1062,
-          "diffPct": 2.01,
+          "diffPixels": 599,
+          "diffPct": 1.13,
           "passPct": 3,
           "diffPng": "diff/react/components/textareaField/9762-3114.png",
           "triptychPng": "diff/react/components/textareaField/9762-3114.triptych.png"
@@ -2578,8 +2708,8 @@
             1,
             1
           ],
-          "diffPixels": 599,
-          "diffPct": 1.13,
+          "diffPixels": 1062,
+          "diffPct": 2.01,
           "passPct": 3,
           "diffPng": "diff/react/components/textareaField/622-21308.png",
           "triptychPng": "diff/react/components/textareaField/622-21308.triptych.png"
@@ -2667,7 +2797,7 @@
         "meanDiffPct": 0.47,
         "maxDiffPct": 0.65,
         "worstPair": "4185:3815",
-        "generatedAt": "2026-12-08T10:09:12.903Z"
+        "generatedAt": "2026-12-08T16:48:17.293Z"
       },
       "pairs": [
         {
@@ -3375,7 +3505,7 @@
         "meanDiffPct": 10.03,
         "maxDiffPct": 45.33,
         "worstPair": "108:12663",
-        "generatedAt": "2026-12-08T10:09:12.903Z"
+        "generatedAt": "2026-12-08T16:48:17.293Z"
       },
       "pairs": [
         {
@@ -3552,7 +3682,7 @@
         "meanDiffPct": 0.89,
         "maxDiffPct": 0.89,
         "worstPair": "192:31534",
-        "generatedAt": "2026-12-08T10:09:12.903Z"
+        "generatedAt": "2026-12-08T16:48:17.293Z"
       },
       "pairs": [
         {
@@ -3619,7 +3749,7 @@
         "meanDiffPct": 4.02,
         "maxDiffPct": 4.94,
         "worstPair": "9762:697",
-        "generatedAt": "2026-12-08T10:09:12.903Z"
+        "generatedAt": "2026-12-08T16:48:17.293Z"
       },
       "pairs": [
         {
@@ -3723,7 +3853,7 @@
         "meanDiffPct": 3.73,
         "maxDiffPct": 3.73,
         "worstPair": "197:19741",
-        "generatedAt": "2026-12-08T10:09:12.903Z"
+        "generatedAt": "2026-12-08T16:48:17.293Z"
       },
       "pairs": [
         {
@@ -3790,7 +3920,7 @@
         "meanDiffPct": 4.19,
         "maxDiffPct": 7.65,
         "worstPair": "348:15934",
-        "generatedAt": "2026-12-08T10:09:12.903Z"
+        "generatedAt": "2026-12-08T16:48:17.293Z"
       },
       "pairs": [
         {
@@ -3859,34 +3989,34 @@
         "passPct": 1,
         "variants": 24,
         "diffed": 12,
-        "pass": 11,
-        "fail": 1,
+        "pass": 10,
+        "fail": 2,
         "noStory": 0,
         "noBaseline": 0,
         "deferred": 12,
         "unsupported": 0,
         "ignored": 0,
         "slotHug": 0,
-        "meanDiffPct": 0.11,
-        "maxDiffPct": 1.12,
-        "worstPair": "11:11541"
+        "meanDiffPct": 0.23,
+        "maxDiffPct": 1.49,
+        "worstPair": "34:12271"
       },
       "previous": {
         "passPct": 1,
         "variants": 24,
         "diffed": 12,
-        "pass": 11,
-        "fail": 1,
+        "pass": 10,
+        "fail": 2,
         "noStory": 0,
         "noBaseline": 0,
         "deferred": 12,
         "unsupported": 0,
         "ignored": 0,
         "slotHug": 0,
-        "meanDiffPct": 0.11,
-        "maxDiffPct": 1.12,
-        "worstPair": "11:11541",
-        "generatedAt": "2026-12-08T10:09:12.903Z"
+        "meanDiffPct": 0.23,
+        "maxDiffPct": 1.49,
+        "worstPair": "34:12271",
+        "generatedAt": "2026-12-08T16:48:17.293Z"
       },
       "pairs": [
         {
@@ -4174,7 +4304,7 @@
           "storyId": "components-icon-button--size-small",
           "url": "http://localhost:6007/iframe.html?id=components-icon-button--size-small&viewMode=story&args=icon:star;state:disabled",
           "status": "diffed",
-          "pass": true,
+          "pass": false,
           "dims": {
             "baseline": [
               72,
@@ -4187,8 +4317,8 @@
             "dw": 0,
             "dh": 0
           },
-          "diffPixels": 0,
-          "diffPct": 0,
+          "diffPixels": 77,
+          "diffPct": 1.49,
           "passPct": 1,
           "diffPng": "diff/react/components/iconButton/34-12271.png",
           "triptychPng": "diff/react/components/iconButton/34-12271.triptych.png"
@@ -4401,7 +4531,7 @@
         "unsupported": 0,
         "ignored": 0,
         "slotHug": 0,
-        "meanDiffPct": 7.14,
+        "meanDiffPct": 4.97,
         "maxDiffPct": 8.04,
         "worstPair": "348:13518"
       },
@@ -4417,10 +4547,10 @@
         "unsupported": 0,
         "ignored": 0,
         "slotHug": 0,
-        "meanDiffPct": 7.14,
+        "meanDiffPct": 4.97,
         "maxDiffPct": 8.04,
         "worstPair": "348:13518",
-        "generatedAt": "2026-12-08T10:09:12.903Z"
+        "generatedAt": "2026-12-08T16:48:17.293Z"
       },
       "pairs": [
         {
@@ -4439,13 +4569,13 @@
             ],
             "render": [
               2400,
-              400
+              1658
             ],
             "dw": 0,
-            "dh": -1340
+            "dh": -82
           },
-          "diffPixels": 261096,
-          "diffPct": 6.25,
+          "diffPixels": 79391,
+          "diffPct": 1.9,
           "passPct": 1,
           "diffPng": "diff/react/components/pageProductResults/2261-25363.png",
           "triptychPng": "diff/react/components/pageProductResults/2261-25363.triptych.png"
@@ -4516,7 +4646,7 @@
         "meanDiffPct": 5.2,
         "maxDiffPct": 5.2,
         "worstPair": "157:10352",
-        "generatedAt": "2026-12-08T10:09:12.903Z"
+        "generatedAt": "2026-12-08T16:48:17.293Z"
       },
       "pairs": [
         {
@@ -4583,7 +4713,7 @@
         "meanDiffPct": 0.16,
         "maxDiffPct": 0.24,
         "worstPair": "2153:7839",
-        "generatedAt": "2026-12-08T10:09:12.903Z"
+        "generatedAt": "2026-12-08T16:48:17.293Z"
       },
       "pairs": [
         {
@@ -4660,9 +4790,9 @@
         "unsupported": 0,
         "ignored": 0,
         "slotHug": 0,
-        "meanDiffPct": 0.15,
-        "maxDiffPct": 0.37,
-        "worstPair": "56:9867"
+        "meanDiffPct": 0.12,
+        "maxDiffPct": 0.34,
+        "worstPair": "56:9885"
       },
       "previous": {
         "passPct": 1,
@@ -4676,10 +4806,10 @@
         "unsupported": 0,
         "ignored": 0,
         "slotHug": 0,
-        "meanDiffPct": 0.15,
-        "maxDiffPct": 0.37,
-        "worstPair": "56:9867",
-        "generatedAt": "2026-12-08T10:09:12.903Z"
+        "meanDiffPct": 0.12,
+        "maxDiffPct": 0.34,
+        "worstPair": "56:9879",
+        "generatedAt": "2026-12-08T16:48:17.293Z"
       },
       "pairs": [
         {
@@ -4787,8 +4917,8 @@
             "dw": 0,
             "dh": 0
           },
-          "diffPixels": 29,
-          "diffPct": 0.33,
+          "diffPixels": 6,
+          "diffPct": 0.07,
           "passPct": 1,
           "diffPng": "diff/react/components/tag/56-8835.png",
           "triptychPng": "diff/react/components/tag/56-8835.triptych.png"
@@ -4910,8 +5040,8 @@
             "dw": 0,
             "dh": 0
           },
-          "diffPixels": 5,
-          "diffPct": 0.06,
+          "diffPixels": 30,
+          "diffPct": 0.34,
           "passPct": 1,
           "diffPng": "diff/react/components/tag/56-9885.png",
           "triptychPng": "diff/react/components/tag/56-9885.triptych.png"
@@ -5074,8 +5204,8 @@
             "dw": 0,
             "dh": 0
           },
-          "diffPixels": 32,
-          "diffPct": 0.37,
+          "diffPixels": 6,
+          "diffPct": 0.07,
           "passPct": 1,
           "diffPng": "diff/react/components/tag/56-9867.png",
           "triptychPng": "diff/react/components/tag/56-9867.triptych.png"
@@ -5128,10 +5258,10 @@
         "unsupported": 0,
         "ignored": 0,
         "slotHug": 0,
-        "meanDiffPct": 0.23,
-        "maxDiffPct": 0.26,
+        "meanDiffPct": 0.52,
+        "maxDiffPct": 0.85,
         "worstPair": "157:10319",
-        "generatedAt": "2026-12-08T10:09:12.903Z"
+        "generatedAt": "2026-12-08T16:48:17.293Z"
       },
       "pairs": [
         {
@@ -5227,7 +5357,7 @@
         "meanDiffPct": 0.1,
         "maxDiffPct": 0.1,
         "worstPair": "2087:8487",
-        "generatedAt": "2026-12-08T10:09:12.903Z"
+        "generatedAt": "2026-12-08T16:48:17.293Z"
       },
       "pairs": [
         {
@@ -5294,7 +5424,7 @@
         "meanDiffPct": 0.04,
         "maxDiffPct": 0.04,
         "worstPair": "2087:8486",
-        "generatedAt": "2026-12-08T10:09:12.903Z"
+        "generatedAt": "2026-12-08T16:48:17.293Z"
       },
       "pairs": [
         {
@@ -5334,19 +5464,35 @@
         "passPct": 1,
         "variants": 1,
         "diffed": 1,
-        "pass": 0,
-        "fail": 1,
+        "pass": 1,
+        "fail": 0,
         "noStory": 0,
         "noBaseline": 0,
         "deferred": 0,
         "unsupported": 0,
         "ignored": 0,
         "slotHug": 0,
-        "meanDiffPct": 1.74,
-        "maxDiffPct": 1.74,
+        "meanDiffPct": 0,
+        "maxDiffPct": 0,
         "worstPair": "6062:16211"
       },
-      "previous": null,
+      "previous": {
+        "passPct": 1,
+        "variants": 1,
+        "diffed": 1,
+        "pass": 1,
+        "fail": 0,
+        "noStory": 0,
+        "noBaseline": 0,
+        "deferred": 0,
+        "unsupported": 0,
+        "ignored": 0,
+        "slotHug": 0,
+        "meanDiffPct": 0,
+        "maxDiffPct": 0,
+        "worstPair": "6062:16211",
+        "generatedAt": "2026-12-08T16:48:17.293Z"
+      },
       "pairs": [
         {
           "nodeId": "6062:16211",
@@ -5354,7 +5500,7 @@
           "storyId": "components-card-slot--default",
           "url": "http://localhost:6007/iframe.html?id=components-card-slot--default&viewMode=story",
           "status": "diffed",
-          "pass": false,
+          "pass": true,
           "dims": {
             "baseline": [
               480,
@@ -5362,13 +5508,13 @@
             ],
             "render": [
               480,
-              96
+              336
             ],
             "dw": 0,
-            "dh": -240
+            "dh": 0
           },
-          "diffPixels": 2813,
-          "diffPct": 1.74,
+          "diffPixels": 0,
+          "diffPct": 0,
           "passPct": 1,
           "diffPng": "diff/react/components/cardSlot/6062-16211.png",
           "triptychPng": "diff/react/components/cardSlot/6062-16211.triptych.png"
@@ -5385,19 +5531,35 @@
         "passPct": 1,
         "variants": 1,
         "diffed": 1,
-        "pass": 0,
-        "fail": 1,
+        "pass": 1,
+        "fail": 0,
         "noStory": 0,
         "noBaseline": 0,
         "deferred": 0,
         "unsupported": 0,
         "ignored": 0,
         "slotHug": 0,
-        "meanDiffPct": 8.42,
-        "maxDiffPct": 8.42,
+        "meanDiffPct": 0.88,
+        "maxDiffPct": 0.88,
         "worstPair": "2236:16106"
       },
-      "previous": null,
+      "previous": {
+        "passPct": 1,
+        "variants": 1,
+        "diffed": 1,
+        "pass": 1,
+        "fail": 0,
+        "noStory": 0,
+        "noBaseline": 0,
+        "deferred": 0,
+        "unsupported": 0,
+        "ignored": 0,
+        "slotHug": 0,
+        "meanDiffPct": 0.88,
+        "maxDiffPct": 0.88,
+        "worstPair": "2236:16106",
+        "generatedAt": "2026-12-08T16:48:17.293Z"
+      },
       "pairs": [
         {
           "nodeId": "2236:16106",
@@ -5405,7 +5567,7 @@
           "storyId": "components-review-card--default",
           "url": "http://localhost:6007/iframe.html?id=components-review-card--default&viewMode=story",
           "status": "diffed",
-          "pass": false,
+          "pass": true,
           "dims": {
             "baseline": [
               480,
@@ -5413,13 +5575,13 @@
             ],
             "render": [
               480,
-              240
+              434
             ],
             "dw": 0,
-            "dh": -194
+            "dh": 0
           },
-          "diffPixels": 17534,
-          "diffPct": 8.42,
+          "diffPixels": 1843,
+          "diffPct": 0.88,
           "passPct": 1,
           "diffPng": "diff/react/components/reviewCard/2236-16106.png",
           "triptychPng": "diff/react/components/reviewCard/2236-16106.triptych.png"
@@ -5436,19 +5598,35 @@
         "passPct": 1,
         "variants": 1,
         "diffed": 1,
-        "pass": 0,
-        "fail": 1,
+        "pass": 1,
+        "fail": 0,
         "noStory": 0,
         "noBaseline": 0,
         "deferred": 0,
         "unsupported": 0,
         "ignored": 0,
         "slotHug": 0,
-        "meanDiffPct": 5.05,
-        "maxDiffPct": 5.05,
+        "meanDiffPct": 0.86,
+        "maxDiffPct": 0.86,
         "worstPair": "2236:15082"
       },
-      "previous": null,
+      "previous": {
+        "passPct": 1,
+        "variants": 1,
+        "diffed": 1,
+        "pass": 1,
+        "fail": 0,
+        "noStory": 0,
+        "noBaseline": 0,
+        "deferred": 0,
+        "unsupported": 0,
+        "ignored": 0,
+        "slotHug": 0,
+        "meanDiffPct": 0.12,
+        "maxDiffPct": 0.12,
+        "worstPair": "2236:15082",
+        "generatedAt": "2026-12-08T16:48:17.293Z"
+      },
       "pairs": [
         {
           "nodeId": "2236:15082",
@@ -5456,7 +5634,7 @@
           "storyId": "components-stats-card--default",
           "url": "http://localhost:6007/iframe.html?id=components-stats-card--default&viewMode=story&args=icon:clock",
           "status": "diffed",
-          "pass": false,
+          "pass": true,
           "dims": {
             "baseline": [
               480,
@@ -5464,13 +5642,13 @@
             ],
             "render": [
               480,
-              232
+              334
             ],
             "dw": 0,
-            "dh": -102
+            "dh": 0
           },
-          "diffPixels": 8091,
-          "diffPct": 5.05,
+          "diffPixels": 1375,
+          "diffPct": 0.86,
           "passPct": 1,
           "diffPng": "diff/react/components/statsCard/2236-15082.png",
           "triptychPng": "diff/react/components/statsCard/2236-15082.triptych.png"
@@ -5484,22 +5662,38 @@
         "leaf": false
       },
       "summary": {
-        "passPct": 1,
+        "passPct": 1.5,
         "variants": 1,
         "diffed": 1,
-        "pass": 0,
-        "fail": 1,
+        "pass": 1,
+        "fail": 0,
         "noStory": 0,
         "noBaseline": 0,
         "deferred": 0,
         "unsupported": 0,
         "ignored": 0,
         "slotHug": 0,
-        "meanDiffPct": 6.62,
-        "maxDiffPct": 6.62,
+        "meanDiffPct": 0,
+        "maxDiffPct": 0,
         "worstPair": "7717:3946"
       },
-      "previous": null,
+      "previous": {
+        "passPct": 1.5,
+        "variants": 1,
+        "diffed": 1,
+        "pass": 1,
+        "fail": 0,
+        "noStory": 0,
+        "noBaseline": 0,
+        "deferred": 0,
+        "unsupported": 0,
+        "ignored": 0,
+        "slotHug": 0,
+        "meanDiffPct": 1.17,
+        "maxDiffPct": 1.17,
+        "worstPair": "7717:3946",
+        "generatedAt": "2026-12-08T16:48:17.293Z"
+      },
       "pairs": [
         {
           "nodeId": "7717:3946",
@@ -5507,7 +5701,7 @@
           "storyId": "components-testimonial-card--default",
           "url": "http://localhost:6007/iframe.html?id=components-testimonial-card--default&viewMode=story",
           "status": "diffed",
-          "pass": false,
+          "pass": true,
           "dims": {
             "baseline": [
               480,
@@ -5515,16 +5709,1233 @@
             ],
             "render": [
               480,
-              144
+              294
             ],
             "dw": 0,
-            "dh": -150
+            "dh": 0
           },
-          "diffPixels": 9345,
-          "diffPct": 6.62,
-          "passPct": 1,
+          "diffPixels": 4,
+          "diffPct": 0,
+          "passPct": 1.5,
           "diffPng": "diff/react/components/testimonialCard/7717-3946.png",
           "triptychPng": "diff/react/components/testimonialCard/7717-3946.triptych.png"
+        }
+      ]
+    },
+    "card": {
+      "title": "Card",
+      "priority": {
+        "depth": 0,
+        "leaf": false
+      },
+      "summary": {
+        "passPct": 1,
+        "variants": 8,
+        "diffed": 0,
+        "pass": 0,
+        "fail": 0,
+        "noStory": 0,
+        "noBaseline": 0,
+        "deferred": 8,
+        "unsupported": 0,
+        "ignored": 0,
+        "slotHug": 0,
+        "meanDiffPct": null,
+        "maxDiffPct": null,
+        "worstPair": null
+      },
+      "previous": {
+        "passPct": 1,
+        "variants": 8,
+        "diffed": 0,
+        "pass": 0,
+        "fail": 0,
+        "noStory": 0,
+        "noBaseline": 0,
+        "deferred": 8,
+        "unsupported": 0,
+        "ignored": 0,
+        "slotHug": 0,
+        "meanDiffPct": null,
+        "maxDiffPct": null,
+        "worstPair": null,
+        "generatedAt": "2026-12-08T16:48:17.293Z"
+      },
+      "pairs": [
+        {
+          "nodeId": "2142:11381",
+          "config": {
+            "Asset Type": "Icon",
+            "Variant": "Default",
+            "Direction": "Horizontal"
+          },
+          "storyId": null,
+          "url": null,
+          "status": "deferred-unrepresentable",
+          "pass": null,
+          "note": "no story pins body; the value cannot travel in a Storybook args URL"
+        },
+        {
+          "nodeId": "2144:2945",
+          "config": {
+            "Asset Type": "Icon",
+            "Variant": "Default",
+            "Direction": "Vertical"
+          },
+          "storyId": null,
+          "url": null,
+          "status": "deferred-unrepresentable",
+          "pass": null,
+          "note": "no story pins body; the value cannot travel in a Storybook args URL"
+        },
+        {
+          "nodeId": "2142:11388",
+          "config": {
+            "Asset Type": "Icon",
+            "Variant": "Stroke",
+            "Direction": "Horizontal"
+          },
+          "storyId": null,
+          "url": null,
+          "status": "deferred-unrepresentable",
+          "pass": null,
+          "note": "no story pins body; the value cannot travel in a Storybook args URL"
+        },
+        {
+          "nodeId": "2144:2952",
+          "config": {
+            "Asset Type": "Icon",
+            "Variant": "Stroke",
+            "Direction": "Vertical"
+          },
+          "storyId": null,
+          "url": null,
+          "status": "deferred-unrepresentable",
+          "pass": null,
+          "note": "no story pins body; the value cannot travel in a Storybook args URL"
+        },
+        {
+          "nodeId": "2142:11395",
+          "config": {
+            "Asset Type": "Image",
+            "Variant": "Default",
+            "Direction": "Horizontal"
+          },
+          "storyId": null,
+          "url": null,
+          "status": "deferred-unrepresentable",
+          "pass": null,
+          "note": "no story pins body; the value cannot travel in a Storybook args URL"
+        },
+        {
+          "nodeId": "2144:2966",
+          "config": {
+            "Asset Type": "Image",
+            "Variant": "Default",
+            "Direction": "Vertical"
+          },
+          "storyId": null,
+          "url": null,
+          "status": "deferred-unrepresentable",
+          "pass": null,
+          "note": "no story pins body; the value cannot travel in a Storybook args URL"
+        },
+        {
+          "nodeId": "2142:11402",
+          "config": {
+            "Asset Type": "Image",
+            "Variant": "Stroke",
+            "Direction": "Horizontal"
+          },
+          "storyId": null,
+          "url": null,
+          "status": "deferred-unrepresentable",
+          "pass": null,
+          "note": "no story pins body; the value cannot travel in a Storybook args URL"
+        },
+        {
+          "nodeId": "2144:2973",
+          "config": {
+            "Asset Type": "Image",
+            "Variant": "Stroke",
+            "Direction": "Vertical"
+          },
+          "storyId": null,
+          "url": null,
+          "status": "deferred-unrepresentable",
+          "pass": null,
+          "note": "no story pins body; the value cannot travel in a Storybook args URL"
+        }
+      ]
+    },
+    "pricingCard": {
+      "title": "Pricing Card",
+      "priority": {
+        "depth": 0,
+        "leaf": false
+      },
+      "summary": {
+        "passPct": 2.5,
+        "variants": 4,
+        "diffed": 4,
+        "pass": 4,
+        "fail": 0,
+        "noStory": 0,
+        "noBaseline": 0,
+        "deferred": 0,
+        "unsupported": 0,
+        "ignored": 0,
+        "slotHug": 0,
+        "meanDiffPct": 0.74,
+        "maxDiffPct": 1.2,
+        "worstPair": "7722:3736"
+      },
+      "previous": {
+        "passPct": 2.5,
+        "variants": 4,
+        "diffed": 4,
+        "pass": 4,
+        "fail": 0,
+        "noStory": 0,
+        "noBaseline": 0,
+        "deferred": 0,
+        "unsupported": 0,
+        "ignored": 0,
+        "slotHug": 0,
+        "meanDiffPct": 0.99,
+        "maxDiffPct": 1.2,
+        "worstPair": "7722:3736",
+        "generatedAt": "2026-12-08T16:48:17.293Z"
+      },
+      "pairs": [
+        {
+          "nodeId": "7722:3736",
+          "config": {
+            "Device": "Desktop",
+            "Variant": "Stroke"
+          },
+          "storyId": "components-pricing-card--default",
+          "url": "http://localhost:6007/iframe.html?id=components-pricing-card--default&viewMode=story",
+          "status": "diffed",
+          "pass": true,
+          "dims": {
+            "baseline": [
+              600,
+              790
+            ],
+            "render": [
+              600,
+              790
+            ],
+            "dw": 0,
+            "dh": 0
+          },
+          "diffPixels": 5697,
+          "diffPct": 1.2,
+          "passPct": 2.5,
+          "diffPng": "diff/react/components/pricingCard/7722-3736.png",
+          "triptychPng": "diff/react/components/pricingCard/7722-3736.triptych.png"
+        },
+        {
+          "nodeId": "1444:13098",
+          "config": {
+            "Device": "Desktop",
+            "Variant": "Brand"
+          },
+          "storyId": "components-pricing-card--variant-brand",
+          "url": "http://localhost:6007/iframe.html?id=components-pricing-card--variant-brand&viewMode=story",
+          "status": "diffed",
+          "pass": true,
+          "dims": {
+            "baseline": [
+              600,
+              790
+            ],
+            "render": [
+              600,
+              790
+            ],
+            "dw": 0,
+            "dh": 0
+          },
+          "diffPixels": 3544,
+          "diffPct": 0.75,
+          "passPct": 2.5,
+          "diffPng": "diff/react/components/pricingCard/1444-13098.png",
+          "triptychPng": "diff/react/components/pricingCard/1444-13098.triptych.png"
+        },
+        {
+          "nodeId": "1444:11847",
+          "config": {
+            "Device": "Mobile",
+            "Variant": "Stroke"
+          },
+          "storyId": "components-pricing-card--device-mobile",
+          "url": "http://localhost:6007/iframe.html?id=components-pricing-card--device-mobile&viewMode=story",
+          "status": "diffed",
+          "pass": true,
+          "dims": {
+            "baseline": [
+              600,
+              598
+            ],
+            "render": [
+              600,
+              598
+            ],
+            "dw": 0,
+            "dh": 0
+          },
+          "diffPixels": 841,
+          "diffPct": 0.23,
+          "passPct": 2.5,
+          "diffPng": "diff/react/components/pricingCard/1444-11847.png",
+          "triptychPng": "diff/react/components/pricingCard/1444-11847.triptych.png"
+        },
+        {
+          "nodeId": "1444:13104",
+          "config": {
+            "Device": "Mobile",
+            "Variant": "Brand"
+          },
+          "storyId": "components-pricing-card--variant-brand",
+          "url": "http://localhost:6007/iframe.html?id=components-pricing-card--variant-brand&viewMode=story&args=device:mobile",
+          "status": "diffed",
+          "pass": true,
+          "dims": {
+            "baseline": [
+              600,
+              598
+            ],
+            "render": [
+              600,
+              598
+            ],
+            "dw": 0,
+            "dh": 0
+          },
+          "diffPixels": 2800,
+          "diffPct": 0.78,
+          "passPct": 2.5,
+          "diffPng": "diff/react/components/pricingCard/1444-13104.png",
+          "triptychPng": "diff/react/components/pricingCard/1444-13104.triptych.png"
+        }
+      ]
+    },
+    "productInfoCard": {
+      "title": "Product Info Card",
+      "priority": {
+        "depth": 0,
+        "leaf": false
+      },
+      "summary": {
+        "passPct": 1,
+        "variants": 1,
+        "diffed": 1,
+        "pass": 1,
+        "fail": 0,
+        "noStory": 0,
+        "noBaseline": 0,
+        "deferred": 0,
+        "unsupported": 0,
+        "ignored": 0,
+        "slotHug": 0,
+        "meanDiffPct": 0.3,
+        "maxDiffPct": 0.3,
+        "worstPair": "7753:4465"
+      },
+      "previous": {
+        "passPct": 1,
+        "variants": 1,
+        "diffed": 1,
+        "pass": 1,
+        "fail": 0,
+        "noStory": 0,
+        "noBaseline": 0,
+        "deferred": 0,
+        "unsupported": 0,
+        "ignored": 0,
+        "slotHug": 0,
+        "meanDiffPct": 0.3,
+        "maxDiffPct": 0.3,
+        "worstPair": "7753:4465",
+        "generatedAt": "2026-12-08T16:48:17.293Z"
+      },
+      "pairs": [
+        {
+          "nodeId": "7753:4465",
+          "config": {},
+          "storyId": "components-product-info-card--default",
+          "url": "http://localhost:6007/iframe.html?id=components-product-info-card--default&viewMode=story&args=showDescription:!true",
+          "status": "diffed",
+          "pass": true,
+          "dims": {
+            "baseline": [
+              480,
+              750
+            ],
+            "render": [
+              480,
+              750
+            ],
+            "dw": 0,
+            "dh": 0
+          },
+          "diffPixels": 1072,
+          "diffPct": 0.3,
+          "passPct": 1,
+          "diffPng": "diff/react/components/productInfoCard/7753-4465.png",
+          "triptychPng": "diff/react/components/productInfoCard/7753-4465.triptych.png"
+        }
+      ]
+    },
+    "avatar": {
+      "title": "Avatar",
+      "priority": {
+        "depth": 0,
+        "leaf": false
+      },
+      "summary": {
+        "passPct": 1,
+        "variants": 12,
+        "diffed": 12,
+        "pass": 12,
+        "fail": 0,
+        "noStory": 0,
+        "noBaseline": 0,
+        "deferred": 0,
+        "unsupported": 0,
+        "ignored": 0,
+        "slotHug": 0,
+        "meanDiffPct": 0.12,
+        "maxDiffPct": 0.39,
+        "worstPair": "9762:1125"
+      },
+      "previous": {
+        "passPct": 1,
+        "variants": 12,
+        "diffed": 12,
+        "pass": 12,
+        "fail": 0,
+        "noStory": 0,
+        "noBaseline": 0,
+        "deferred": 0,
+        "unsupported": 0,
+        "ignored": 0,
+        "slotHug": 0,
+        "meanDiffPct": 0.12,
+        "maxDiffPct": 0.39,
+        "worstPair": "9762:1125",
+        "generatedAt": "2026-12-08T16:48:17.293Z"
+      },
+      "pairs": [
+        {
+          "nodeId": "9762:1119",
+          "config": {
+            "Type": "Initial",
+            "Size": "Large",
+            "Shape": "Square"
+          },
+          "storyId": "components-avatar--shape-square",
+          "url": "http://localhost:6007/iframe.html?id=components-avatar--shape-square&viewMode=story&args=initials:F;type:initial",
+          "status": "diffed",
+          "pass": true,
+          "dims": {
+            "baseline": [
+              80,
+              80
+            ],
+            "render": [
+              80,
+              80
+            ],
+            "dw": 0,
+            "dh": 0
+          },
+          "diffPixels": 0,
+          "diffPct": 0,
+          "passPct": 1,
+          "diffPng": "diff/react/components/avatar/9762-1119.png",
+          "triptychPng": "diff/react/components/avatar/9762-1119.triptych.png"
+        },
+        {
+          "nodeId": "9762:1122",
+          "config": {
+            "Type": "Initial",
+            "Size": "Medium",
+            "Shape": "Square"
+          },
+          "storyId": "components-avatar--size-medium-shape-square",
+          "url": "http://localhost:6007/iframe.html?id=components-avatar--size-medium-shape-square&viewMode=story&args=initials:F;type:initial",
+          "status": "diffed",
+          "pass": true,
+          "dims": {
+            "baseline": [
+              64,
+              64
+            ],
+            "render": [
+              64,
+              64
+            ],
+            "dw": 0,
+            "dh": 0
+          },
+          "diffPixels": 10,
+          "diffPct": 0.24,
+          "passPct": 1,
+          "diffPng": "diff/react/components/avatar/9762-1122.png",
+          "triptychPng": "diff/react/components/avatar/9762-1122.triptych.png"
+        },
+        {
+          "nodeId": "9762:1125",
+          "config": {
+            "Type": "Initial",
+            "Size": "Small",
+            "Shape": "Square"
+          },
+          "storyId": "components-avatar--size-small-shape-square",
+          "url": "http://localhost:6007/iframe.html?id=components-avatar--size-small-shape-square&viewMode=story&args=initials:F;type:initial",
+          "status": "diffed",
+          "pass": true,
+          "dims": {
+            "baseline": [
+              48,
+              48
+            ],
+            "render": [
+              48,
+              48
+            ],
+            "dw": 0,
+            "dh": 0
+          },
+          "diffPixels": 9,
+          "diffPct": 0.39,
+          "passPct": 1,
+          "diffPng": "diff/react/components/avatar/9762-1125.png",
+          "triptychPng": "diff/react/components/avatar/9762-1125.triptych.png"
+        },
+        {
+          "nodeId": "9762:1128",
+          "config": {
+            "Type": "Image",
+            "Size": "Large",
+            "Shape": "Square"
+          },
+          "storyId": "components-avatar--shape-square",
+          "url": "http://localhost:6007/iframe.html?id=components-avatar--shape-square&viewMode=story&args=initials:F",
+          "status": "diffed",
+          "pass": true,
+          "dims": {
+            "baseline": [
+              80,
+              80
+            ],
+            "render": [
+              80,
+              80
+            ],
+            "dw": 0,
+            "dh": 0
+          },
+          "diffPixels": 2,
+          "diffPct": 0.03,
+          "passPct": 1,
+          "diffPng": "diff/react/components/avatar/9762-1128.png",
+          "triptychPng": "diff/react/components/avatar/9762-1128.triptych.png"
+        },
+        {
+          "nodeId": "9762:1130",
+          "config": {
+            "Type": "Image",
+            "Size": "Medium",
+            "Shape": "Square"
+          },
+          "storyId": "components-avatar--size-medium-shape-square",
+          "url": "http://localhost:6007/iframe.html?id=components-avatar--size-medium-shape-square&viewMode=story&args=initials:F",
+          "status": "diffed",
+          "pass": true,
+          "dims": {
+            "baseline": [
+              64,
+              64
+            ],
+            "render": [
+              64,
+              64
+            ],
+            "dw": 0,
+            "dh": 0
+          },
+          "diffPixels": 0,
+          "diffPct": 0,
+          "passPct": 1,
+          "diffPng": "diff/react/components/avatar/9762-1130.png",
+          "triptychPng": "diff/react/components/avatar/9762-1130.triptych.png"
+        },
+        {
+          "nodeId": "9762:1132",
+          "config": {
+            "Type": "Image",
+            "Size": "Small",
+            "Shape": "Square"
+          },
+          "storyId": "components-avatar--size-small-shape-square",
+          "url": "http://localhost:6007/iframe.html?id=components-avatar--size-small-shape-square&viewMode=story&args=initials:F",
+          "status": "diffed",
+          "pass": true,
+          "dims": {
+            "baseline": [
+              48,
+              48
+            ],
+            "render": [
+              48,
+              48
+            ],
+            "dw": 0,
+            "dh": 0
+          },
+          "diffPixels": 0,
+          "diffPct": 0,
+          "passPct": 1,
+          "diffPng": "diff/react/components/avatar/9762-1132.png",
+          "triptychPng": "diff/react/components/avatar/9762-1132.triptych.png"
+        },
+        {
+          "nodeId": "9762:1104",
+          "config": {
+            "Type": "Initial",
+            "Size": "Large",
+            "Shape": "Circle"
+          },
+          "storyId": "components-avatar--type-initial",
+          "url": "http://localhost:6007/iframe.html?id=components-avatar--type-initial&viewMode=story&args=initials:F",
+          "status": "diffed",
+          "pass": true,
+          "dims": {
+            "baseline": [
+              80,
+              80
+            ],
+            "render": [
+              80,
+              80
+            ],
+            "dw": 0,
+            "dh": 0
+          },
+          "diffPixels": 0,
+          "diffPct": 0,
+          "passPct": 1,
+          "diffPng": "diff/react/components/avatar/9762-1104.png",
+          "triptychPng": "diff/react/components/avatar/9762-1104.triptych.png"
+        },
+        {
+          "nodeId": "9762:1107",
+          "config": {
+            "Type": "Initial",
+            "Size": "Medium",
+            "Shape": "Circle"
+          },
+          "storyId": "components-avatar--type-initial-size-medium",
+          "url": "http://localhost:6007/iframe.html?id=components-avatar--type-initial-size-medium&viewMode=story&args=initials:F",
+          "status": "diffed",
+          "pass": true,
+          "dims": {
+            "baseline": [
+              64,
+              64
+            ],
+            "render": [
+              64,
+              64
+            ],
+            "dw": 0,
+            "dh": 0
+          },
+          "diffPixels": 10,
+          "diffPct": 0.24,
+          "passPct": 1,
+          "diffPng": "diff/react/components/avatar/9762-1107.png",
+          "triptychPng": "diff/react/components/avatar/9762-1107.triptych.png"
+        },
+        {
+          "nodeId": "9762:1110",
+          "config": {
+            "Type": "Initial",
+            "Size": "Small",
+            "Shape": "Circle"
+          },
+          "storyId": "components-avatar--type-initial-size-small",
+          "url": "http://localhost:6007/iframe.html?id=components-avatar--type-initial-size-small&viewMode=story&args=initials:F",
+          "status": "diffed",
+          "pass": true,
+          "dims": {
+            "baseline": [
+              48,
+              48
+            ],
+            "render": [
+              48,
+              48
+            ],
+            "dw": 0,
+            "dh": 0
+          },
+          "diffPixels": 9,
+          "diffPct": 0.39,
+          "passPct": 1,
+          "diffPng": "diff/react/components/avatar/9762-1110.png",
+          "triptychPng": "diff/react/components/avatar/9762-1110.triptych.png"
+        },
+        {
+          "nodeId": "9762:1113",
+          "config": {
+            "Type": "Image",
+            "Size": "Large",
+            "Shape": "Circle"
+          },
+          "storyId": "components-avatar--default",
+          "url": "http://localhost:6007/iframe.html?id=components-avatar--default&viewMode=story&args=initials:F",
+          "status": "diffed",
+          "pass": true,
+          "dims": {
+            "baseline": [
+              80,
+              80
+            ],
+            "render": [
+              80,
+              80
+            ],
+            "dw": 0,
+            "dh": 0
+          },
+          "diffPixels": 2,
+          "diffPct": 0.03,
+          "passPct": 1,
+          "diffPng": "diff/react/components/avatar/9762-1113.png",
+          "triptychPng": "diff/react/components/avatar/9762-1113.triptych.png"
+        },
+        {
+          "nodeId": "9762:1115",
+          "config": {
+            "Type": "Image",
+            "Size": "Medium",
+            "Shape": "Circle"
+          },
+          "storyId": "components-avatar--size-medium",
+          "url": "http://localhost:6007/iframe.html?id=components-avatar--size-medium&viewMode=story&args=initials:F",
+          "status": "diffed",
+          "pass": true,
+          "dims": {
+            "baseline": [
+              64,
+              64
+            ],
+            "render": [
+              64,
+              64
+            ],
+            "dw": 0,
+            "dh": 0
+          },
+          "diffPixels": 4,
+          "diffPct": 0.1,
+          "passPct": 1,
+          "diffPng": "diff/react/components/avatar/9762-1115.png",
+          "triptychPng": "diff/react/components/avatar/9762-1115.triptych.png"
+        },
+        {
+          "nodeId": "9762:1117",
+          "config": {
+            "Type": "Image",
+            "Size": "Small",
+            "Shape": "Circle"
+          },
+          "storyId": "components-avatar--size-small",
+          "url": "http://localhost:6007/iframe.html?id=components-avatar--size-small&viewMode=story&args=initials:F",
+          "status": "diffed",
+          "pass": true,
+          "dims": {
+            "baseline": [
+              48,
+              48
+            ],
+            "render": [
+              48,
+              48
+            ],
+            "dw": 0,
+            "dh": 0
+          },
+          "diffPixels": 0,
+          "diffPct": 0,
+          "passPct": 1,
+          "diffPng": "diff/react/components/avatar/9762-1117.png",
+          "triptychPng": "diff/react/components/avatar/9762-1117.triptych.png"
+        }
+      ]
+    },
+    "avatarBlock": {
+      "title": "Avatar Block",
+      "priority": {
+        "depth": 0,
+        "leaf": false
+      },
+      "summary": {
+        "passPct": 1,
+        "variants": 1,
+        "diffed": 1,
+        "pass": 1,
+        "fail": 0,
+        "noStory": 0,
+        "noBaseline": 0,
+        "deferred": 0,
+        "unsupported": 0,
+        "ignored": 0,
+        "slotHug": 0,
+        "meanDiffPct": 0.01,
+        "maxDiffPct": 0.01,
+        "worstPair": "2010:15581"
+      },
+      "previous": {
+        "passPct": 1,
+        "variants": 1,
+        "diffed": 1,
+        "pass": 1,
+        "fail": 0,
+        "noStory": 0,
+        "noBaseline": 0,
+        "deferred": 0,
+        "unsupported": 0,
+        "ignored": 0,
+        "slotHug": 0,
+        "meanDiffPct": 0.01,
+        "maxDiffPct": 0.01,
+        "worstPair": "2010:15581",
+        "generatedAt": "2026-12-08T16:48:17.293Z"
+      },
+      "pairs": [
+        {
+          "nodeId": "2010:15581",
+          "config": {},
+          "storyId": "components-avatar-block--default",
+          "url": "http://localhost:6007/iframe.html?id=components-avatar-block--default&viewMode=story&args=title:Title;description:Description",
+          "status": "diffed",
+          "pass": true,
+          "dims": {
+            "baseline": [
+              278,
+              92
+            ],
+            "render": [
+              278,
+              92
+            ],
+            "dw": 0,
+            "dh": 0
+          },
+          "diffPixels": 3,
+          "diffPct": 0.01,
+          "passPct": 1,
+          "diffPng": "diff/react/components/avatarBlock/2010-15581.png",
+          "triptychPng": "diff/react/components/avatarBlock/2010-15581.triptych.png"
+        }
+      ]
+    },
+    "textHeading": {
+      "title": "Text Heading",
+      "priority": {
+        "depth": 0,
+        "leaf": false
+      },
+      "summary": {
+        "passPct": 1,
+        "variants": 1,
+        "diffed": 0,
+        "pass": 0,
+        "fail": 0,
+        "noStory": 0,
+        "noBaseline": 0,
+        "deferred": 0,
+        "unsupported": 0,
+        "ignored": 0,
+        "slotHug": 1,
+        "meanDiffPct": null,
+        "maxDiffPct": null,
+        "worstPair": null
+      },
+      "previous": {
+        "passPct": 1,
+        "variants": 1,
+        "diffed": 0,
+        "pass": 0,
+        "fail": 0,
+        "noStory": 0,
+        "noBaseline": 0,
+        "deferred": 0,
+        "unsupported": 0,
+        "ignored": 0,
+        "slotHug": 1,
+        "meanDiffPct": null,
+        "maxDiffPct": null,
+        "worstPair": null,
+        "generatedAt": "2026-12-08T16:48:17.293Z"
+      },
+      "pairs": [
+        {
+          "nodeId": "2087:8488",
+          "config": {},
+          "storyId": "components-text-heading--default",
+          "url": "http://localhost:6007/iframe.html?id=components-text-heading--default&viewMode=story&args=text:Text%20Heading",
+          "status": "slot-hug",
+          "pass": null,
+          "dims": {
+            "baseline": [
+              298,
+              58
+            ],
+            "render": [
+              298,
+              56
+            ],
+            "dw": 0,
+            "dh": -2
+          },
+          "diffPixels": 0,
+          "diffPct": 0,
+          "passPct": 1,
+          "diffPng": "diff/react/components/textHeading/2087-8488.png",
+          "triptychPng": "diff/react/components/textHeading/2087-8488.triptych.png"
+        }
+      ]
+    },
+    "textList": {
+      "title": "Text List",
+      "priority": {
+        "depth": 0,
+        "leaf": false
+      },
+      "summary": {
+        "passPct": 1,
+        "variants": 2,
+        "diffed": 2,
+        "pass": 0,
+        "fail": 2,
+        "noStory": 0,
+        "noBaseline": 0,
+        "deferred": 0,
+        "unsupported": 0,
+        "ignored": 0,
+        "slotHug": 0,
+        "meanDiffPct": 0,
+        "maxDiffPct": 0,
+        "worstPair": "2010:10204"
+      },
+      "previous": {
+        "passPct": 1,
+        "variants": 2,
+        "diffed": 2,
+        "pass": 0,
+        "fail": 2,
+        "noStory": 0,
+        "noBaseline": 0,
+        "deferred": 0,
+        "unsupported": 0,
+        "ignored": 0,
+        "slotHug": 0,
+        "meanDiffPct": 0,
+        "maxDiffPct": 0,
+        "worstPair": "2010:10204",
+        "generatedAt": "2026-12-08T16:48:17.293Z"
+      },
+      "pairs": [
+        {
+          "nodeId": "2010:10204",
+          "config": {
+            "Density": "Default"
+          },
+          "storyId": "components-text-list--default",
+          "url": "http://localhost:6007/iframe.html?id=components-text-list--default&viewMode=story&args=hasTitle:!false",
+          "status": "diffed",
+          "pass": false,
+          "dims": {
+            "baseline": [
+              178,
+              452
+            ],
+            "render": [
+              178,
+              456
+            ],
+            "dw": 0,
+            "dh": 4
+          },
+          "diffPixels": 0,
+          "diffPct": 0,
+          "passPct": 1,
+          "diffPng": "diff/react/components/textList/2010-10204.png",
+          "triptychPng": "diff/react/components/textList/2010-10204.triptych.png"
+        },
+        {
+          "nodeId": "480:6150",
+          "config": {
+            "Density": "Tight"
+          },
+          "storyId": "components-text-list--density-tight",
+          "url": "http://localhost:6007/iframe.html?id=components-text-list--density-tight&viewMode=story&args=hasTitle:!false",
+          "status": "diffed",
+          "pass": false,
+          "dims": {
+            "baseline": [
+              178,
+              404
+            ],
+            "render": [
+              178,
+              408
+            ],
+            "dw": 0,
+            "dh": 4
+          },
+          "diffPixels": 0,
+          "diffPct": 0,
+          "passPct": 1,
+          "diffPng": "diff/react/components/textList/480-6150.png",
+          "triptychPng": "diff/react/components/textList/480-6150.triptych.png"
+        }
+      ]
+    },
+    "textListItem": {
+      "title": "Text List Item",
+      "priority": {
+        "depth": 0,
+        "leaf": false
+      },
+      "summary": {
+        "passPct": 1,
+        "variants": 1,
+        "diffed": 1,
+        "pass": 1,
+        "fail": 0,
+        "noStory": 0,
+        "noBaseline": 0,
+        "deferred": 0,
+        "unsupported": 0,
+        "ignored": 0,
+        "slotHug": 0,
+        "meanDiffPct": 0,
+        "maxDiffPct": 0,
+        "worstPair": "2077:11663"
+      },
+      "previous": {
+        "passPct": 1,
+        "variants": 1,
+        "diffed": 1,
+        "pass": 1,
+        "fail": 0,
+        "noStory": 0,
+        "noBaseline": 0,
+        "deferred": 0,
+        "unsupported": 0,
+        "ignored": 0,
+        "slotHug": 0,
+        "meanDiffPct": 0,
+        "maxDiffPct": 0,
+        "worstPair": "2077:11663",
+        "generatedAt": "2026-12-08T16:48:17.293Z"
+      },
+      "pairs": [
+        {
+          "nodeId": "2077:11663",
+          "config": {},
+          "storyId": "components-text-list-item--default",
+          "url": "http://localhost:6007/iframe.html?id=components-text-list-item--default&viewMode=story&args=text:List%20item",
+          "status": "diffed",
+          "pass": true,
+          "dims": {
+            "baseline": [
+              178,
+              44
+            ],
+            "render": [
+              178,
+              44
+            ],
+            "dw": 0,
+            "dh": 0
+          },
+          "diffPixels": 0,
+          "diffPct": 0,
+          "passPct": 1,
+          "diffPng": "diff/react/components/textListItem/2077-11663.png",
+          "triptychPng": "diff/react/components/textListItem/2077-11663.triptych.png"
+        }
+      ]
+    },
+    "textPrice": {
+      "title": "Text Price",
+      "priority": {
+        "depth": 0,
+        "leaf": false
+      },
+      "summary": {
+        "passPct": 1,
+        "variants": 2,
+        "diffed": 2,
+        "pass": 1,
+        "fail": 1,
+        "noStory": 0,
+        "noBaseline": 0,
+        "deferred": 0,
+        "unsupported": 0,
+        "ignored": 0,
+        "slotHug": 0,
+        "meanDiffPct": 1.7,
+        "maxDiffPct": 3.4,
+        "worstPair": "1444:10496"
+      },
+      "previous": {
+        "passPct": 1,
+        "variants": 2,
+        "diffed": 2,
+        "pass": 2,
+        "fail": 0,
+        "noStory": 0,
+        "noBaseline": 0,
+        "deferred": 0,
+        "unsupported": 0,
+        "ignored": 0,
+        "slotHug": 0,
+        "meanDiffPct": 0,
+        "maxDiffPct": 0,
+        "worstPair": "2142:11622",
+        "generatedAt": "2026-12-08T16:48:17.293Z"
+      },
+      "pairs": [
+        {
+          "nodeId": "2142:11622",
+          "config": {
+            "Size": "Large"
+          },
+          "storyId": "components-text-price--default",
+          "url": "http://localhost:6007/iframe.html?id=components-text-price--default&viewMode=story&args=price:50;label:%2F%20mo;currency:%24",
+          "status": "diffed",
+          "pass": true,
+          "dims": {
+            "baseline": [
+              220,
+              96
+            ],
+            "render": [
+              220,
+              96
+            ],
+            "dw": 0,
+            "dh": 0
+          },
+          "diffPixels": 0,
+          "diffPct": 0,
+          "passPct": 1,
+          "diffPng": "diff/react/components/textPrice/2142-11622.png",
+          "triptychPng": "diff/react/components/textPrice/2142-11622.triptych.png"
+        },
+        {
+          "nodeId": "1444:10496",
+          "config": {
+            "Size": "Small"
+          },
+          "storyId": "components-text-price--size-small",
+          "url": "http://localhost:6007/iframe.html?id=components-text-price--size-small&viewMode=story&args=price:50;label:%2F%20mo;currency:%24",
+          "status": "diffed",
+          "pass": false,
+          "dims": {
+            "baseline": [
+              144,
+              48
+            ],
+            "render": [
+              144,
+              48
+            ],
+            "dw": 0,
+            "dh": 0
+          },
+          "diffPixels": 235,
+          "diffPct": 3.4,
+          "passPct": 1,
+          "diffPng": "diff/react/components/textPrice/1444-10496.png",
+          "triptychPng": "diff/react/components/textPrice/1444-10496.triptych.png"
+        }
+      ]
+    },
+    "textSmall": {
+      "title": "Text Small",
+      "priority": {
+        "depth": 0,
+        "leaf": false
+      },
+      "summary": {
+        "passPct": 1,
+        "variants": 1,
+        "diffed": 0,
+        "pass": 0,
+        "fail": 0,
+        "noStory": 0,
+        "noBaseline": 0,
+        "deferred": 0,
+        "unsupported": 0,
+        "ignored": 0,
+        "slotHug": 1,
+        "meanDiffPct": null,
+        "maxDiffPct": null,
+        "worstPair": null
+      },
+      "previous": {
+        "passPct": 1,
+        "variants": 1,
+        "diffed": 0,
+        "pass": 0,
+        "fail": 0,
+        "noStory": 0,
+        "noBaseline": 0,
+        "deferred": 0,
+        "unsupported": 0,
+        "ignored": 0,
+        "slotHug": 1,
+        "meanDiffPct": null,
+        "maxDiffPct": null,
+        "worstPair": null,
+        "generatedAt": "2026-12-08T16:48:17.293Z"
+      },
+      "pairs": [
+        {
+          "nodeId": "2087:8484",
+          "config": {},
+          "storyId": "components-text-small--default",
+          "url": "http://localhost:6007/iframe.html?id=components-text-small--default&viewMode=story&args=text:Text%20Small",
+          "status": "slot-hug",
+          "pass": null,
+          "dims": {
+            "baseline": [
+              138,
+              40
+            ],
+            "render": [
+              138,
+              38
+            ],
+            "dw": 0,
+            "dh": -2
+          },
+          "diffPixels": 11,
+          "diffPct": 0.2,
+          "passPct": 1,
+          "diffPng": "diff/react/components/textSmall/2087-8484.png",
+          "triptychPng": "diff/react/components/textSmall/2087-8484.triptych.png"
         }
       ]
     }
@@ -5567,7 +6978,7 @@
         "meanDiffPct": 6.82,
         "maxDiffPct": 6.82,
         "worstPair": "321:9427",
-        "generatedAt": "2026-12-08T10:09:12.903Z"
+        "generatedAt": "2026-12-08T16:48:17.293Z"
       },
       "pairs": [
         {
@@ -5638,7 +7049,7 @@
         "meanDiffPct": 44.17,
         "maxDiffPct": 44.17,
         "worstPair": "321:9970",
-        "generatedAt": "2026-12-08T10:09:12.903Z"
+        "generatedAt": "2026-12-08T16:48:17.293Z"
       },
       "pairs": [
         {
@@ -5709,7 +7120,7 @@
         "meanDiffPct": 2.85,
         "maxDiffPct": 2.85,
         "worstPair": "321:9718",
-        "generatedAt": "2026-12-08T10:09:12.903Z"
+        "generatedAt": "2026-12-08T16:48:17.293Z"
       },
       "pairs": [
         {
@@ -5780,7 +7191,7 @@
         "meanDiffPct": 33.47,
         "maxDiffPct": 33.47,
         "worstPair": "321:9974",
-        "generatedAt": "2026-12-08T10:09:12.903Z"
+        "generatedAt": "2026-12-08T16:48:17.293Z"
       },
       "pairs": [
         {
@@ -5851,7 +7262,7 @@
         "meanDiffPct": 2.03,
         "maxDiffPct": 2.03,
         "worstPair": "227:18235",
-        "generatedAt": "2026-12-08T10:09:12.903Z"
+        "generatedAt": "2026-12-08T16:48:17.293Z"
       },
       "pairs": [
         {
@@ -5922,7 +7333,7 @@
         "meanDiffPct": 8.53,
         "maxDiffPct": 8.53,
         "worstPair": "315:30280",
-        "generatedAt": "2026-12-08T10:09:12.903Z"
+        "generatedAt": "2026-12-08T16:48:17.293Z"
       },
       "pairs": [
         {
@@ -5993,7 +7404,7 @@
         "meanDiffPct": 8.69,
         "maxDiffPct": 8.69,
         "worstPair": "321:9967",
-        "generatedAt": "2026-12-08T10:09:12.903Z"
+        "generatedAt": "2026-12-08T16:48:17.293Z"
       },
       "pairs": [
         {

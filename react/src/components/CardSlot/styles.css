@@ -1,0 +1,38 @@
+/* Generated. Do not edit — regenerate with `specs react`. */
+
+@layer specs {
+
+.card-slot, .card-slot * {
+  box-sizing: border-box;
+}
+
+.card-slot {
+  display: flex;
+  flex-direction: column;
+  gap: var(--size-space-600);
+  width: fit-content;
+  height: fit-content;
+  background: var(--color-background-default-default);
+  outline-color: var(--color-border-default-default);
+  outline-style: solid;
+  outline-width: var(--size-stroke-border);
+  outline-offset: calc(-1 * var(--size-stroke-border));
+  border-radius: var(--size-radius-200);
+  min-width: 240px;
+  padding: var(--size-space-600);
+}
+
+.card-slot__slot {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  flex-shrink: 0;
+  width: 192px;
+}
+
+.card-slot__slot:empty,
+.card-slot__slot[data-empty] {
+  display: none;
+}
+
+}

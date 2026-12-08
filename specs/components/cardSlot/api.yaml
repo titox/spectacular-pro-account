@@ -1,0 +1,22 @@
+title: Card (Slot)
+anatomy:
+  root:
+    type: container
+  slot:
+    type: slot
+    $extensions:
+      com.figma:
+        name: Slot
+props:
+  slot:
+    type: slot
+    $extensions:
+      com.figma:
+        name: Slot
+metadata:
+  source:
+    pageId: 2143:13485
+    nodeId: 6062:16211
+    nodeType: COMPONENT
+  lastUpdated: 2026-12-08T16:15:31.000Z
+  concern: api

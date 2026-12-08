@@ -1,0 +1,76 @@
+metadata:
+  source:
+    pageId: 2143:13485
+    nodeId: 2142:11380
+    nodeType: COMPONENT_SET
+  lastUpdated: 2026-12-08T16:15:31.000Z
+  concern: examples
+slotContentExamples:
+  card__body2__default:
+    anatomy:
+      text:
+        type: container
+        $extensions:
+          com.figma:
+            name: Text
+      title:
+        type: text
+        $extensions:
+          com.figma:
+            name: Title
+      bodyTextForWhateverYouDLikeToSayAddMainTakeawayPointsQuotesAnecdotesOrEvenAVeryVeryShortStory:
+        type: text
+        $extensions:
+          com.figma:
+            name: Body text for whatever you’d like to say. Add main takeaway points, quotes, anecdotes, or even a very very short story.
+      buttonGroup:
+        type: instance
+        instanceOf: buttonGroup
+        $extensions:
+          com.figma:
+            name: Button Group
+    elements:
+      text:
+        styles:
+          layoutMode: VERTICAL
+          layoutSizingHorizontal: FILL
+          layoutSizingVertical: HUG
+          itemSpacing:
+            $token: Size/Space/200
+            $type: dimension
+      title:
+        styles:
+          layoutSizingHorizontal: FILL
+          layoutSizingVertical: HUG
+          textColor:
+            $token: Color/Text/Default/Default
+            $type: color
+          typography:
+            $token: Heading
+            $type: typography
+        content: Title
+      bodyTextForWhateverYouDLikeToSayAddMainTakeawayPointsQuotesAnecdotesOrEvenAVeryVeryShortStory:
+        styles:
+          layoutSizingHorizontal: FILL
+          layoutSizingVertical: HUG
+          textColor:
+            $token: Color/Text/Default/Secondary
+            $type: color
+          typography:
+            $token: Body Base
+            $type: typography
+        content: "Body text for whatever you’d like to say. Add main takeaway points, quotes, anecdotes, or even a very very short story. "
+      buttonGroup:
+        styles:
+          layoutSizingHorizontal: FILL
+          layoutSizingVertical: HUG
+        propConfigurations:
+          buttonEnd: true
+          buttonStart: false
+          align: Start
+        instanceOf: buttonGroup
+    layout:
+      - text:
+          - title
+          - bodyTextForWhateverYouDLikeToSayAddMainTakeawayPointsQuotesAnecdotesOrEvenAVeryVeryShortStory
+      - buttonGroup

@@ -1,0 +1,24 @@
+@layer specs {
+  :host([device="mobile"]) .pricing-card__title text-heading { width: auto; flex: 1; }
+  :host([variant="brand"]) :is(text-heading, text-price, text-list-item) {
+    color: var(--color-text-brand-on-brand);
+  }
+  text-list-item {
+    position: relative;
+    display: block;
+    padding-inline-start: 24px;
+  }
+  text-list-item::before {
+    content: "";
+    position: absolute;
+    inset-inline-start: 9px;
+    inset-block-start: 50%;
+    width: 6px;
+    height: 6px;
+    margin-block-start: -3px;
+    border-radius: 50%;
+    background: currentColor;
+  }
+  text-heading { line-height: 29px; }
+  text-list-item { line-height: 22px; }
+}

@@ -1,0 +1,146 @@
+default:
+  layout:
+    - root:
+        - top:
+            - textHeading
+            - textPrice
+            - textList
+        - button
+  elements:
+    root:
+      styles:
+        clipsContent: true
+        cornerRadius:
+          $token: Size/Radius/200
+          $type: dimension
+        width: 300
+        minWidth: 240
+        crossAxisAlignment: CENTER
+        layoutMode: VERTICAL
+        layoutSizingVertical: HUG
+        strokes:
+          $token: Color/Border/Default/Default
+          $type: color
+        strokeWeight:
+          $token: Size/Stroke/Border
+          $type: dimension
+        itemSpacing:
+          $token: Size/Space/600
+          $type: dimension
+        padding:
+          $token: Size/Space/800
+          $type: dimension
+        backgroundColor:
+          $token: Color/Background/Default/Default
+          $type: color
+    top:
+      styles:
+        mainAxisAlignment: END
+        crossAxisAlignment: CENTER
+        layoutMode: VERTICAL
+        layoutSizingHorizontal: FILL
+        layoutSizingVertical: HUG
+        itemSpacing:
+          $token: Size/Space/400
+          $type: dimension
+    textHeading:
+      styles:
+        width: 149
+        height: 29
+      propConfigurations:
+        text: Title
+      instanceOf: textHeading
+    textPrice:
+      styles:
+        layoutSizingHorizontal: HUG
+        layoutSizingVertical: HUG
+      propConfigurations:
+        price: "50"
+        currency: $
+        label: / mo
+        size: Large
+      instanceOf: textPrice
+    textList:
+      styles:
+        layoutSizingHorizontal: FILL
+        layoutSizingVertical: HUG
+      propConfigurations:
+        hasTitle: false
+        density: Default
+      instanceOf: textList
+    button:
+      styles:
+        layoutSizingHorizontal: FILL
+        layoutSizingVertical: HUG
+      propConfigurations:
+        iconEnd: x
+        hasIconStart: false
+        hasIconEnd: false
+        iconStart: star
+        label: Button
+        variant: Primary
+        state: Default
+        size: Medium
+      instanceOf: button
+    title:
+      styles:
+        mainAxisAlignment: SPACE_BETWEEN
+        primaryAxisSizingMode: FIXED
+        layoutMode: HORIZONTAL
+        layoutSizingHorizontal: FILL
+        layoutSizingVertical: HUG
+        itemSpacing: 8
+variants:
+  - configuration:
+      variant: Brand
+    elements:
+      root:
+        styles:
+          strokes:
+            $token: Color/Border/Brand/Default
+            $type: color
+          backgroundColor:
+            $token: Color/Background/Brand/Default
+            $type: color
+      button:
+        propConfigurations:
+          variant: Neutral
+  - configuration:
+      device: Mobile
+    layout:
+      - root:
+          - top:
+              - title:
+                  - textHeading
+                  - textPrice
+              - textList
+          - button
+    elements:
+      root:
+        styles:
+          crossAxisAlignment: START
+          padding:
+            $token: Size/Space/600
+            $type: dimension
+      top:
+        styles:
+          crossAxisAlignment: START
+      textHeading:
+        styles:
+          width: null
+          layoutSizingHorizontal: FILL
+          layoutSizingVertical: HUG
+          height: null
+      textPrice:
+        propConfigurations:
+          size: Small
+      textList:
+        propConfigurations:
+          density: Tight
+metadata:
+  source:
+    pageId: 2143:13485
+    nodeId: 1444:11846
+    nodeType: COMPONENT_SET
+  lastUpdated: 2026-12-08T16:15:31.000Z
+  concern: variants

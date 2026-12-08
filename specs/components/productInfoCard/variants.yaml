@@ -1,0 +1,62 @@
+default:
+  layout:
+    - root:
+        - image
+        - body
+  elements:
+    root:
+      styles:
+        cornerRadius:
+          $token: Size/Radius/200
+          $type: dimension
+        minWidth: 240
+        layoutMode: VERTICAL
+        layoutSizingHorizontal: HUG
+        layoutSizingVertical: HUG
+        strokes:
+          $token: Color/Border/Default/Default
+          $type: color
+        strokeWeight:
+          $token: Size/Stroke/Border
+          $type: dimension
+        itemSpacing:
+          $token: Size/Space/400
+          $type: dimension
+        padding:
+          $token: Size/Space/400
+          $type: dimension
+        backgroundColor:
+          $token: Color/Background/Default/Default
+          $type: color
+    image:
+      styles:
+        clipsContent: true
+        height: 247
+        mainAxisAlignment: CENTER
+        primaryAxisSizingMode: FIXED
+        crossAxisAlignment: CENTER
+        layoutMode: VERTICAL
+        layoutSizingHorizontal: FILL
+        backgroundColor:
+          $token: Image Placeholder
+          $type: colorStack
+    body:
+      children:
+        $binding: "#/props/body"
+        examples:
+          - $slotContent: "#/components/productInfoCard/slotContentExamples/productInfoCard__body__default"
+      styles:
+        width: 208
+        layoutMode: VERTICAL
+        layoutSizingVertical: HUG
+        itemSpacing:
+          $token: Size/Space/200
+          $type: dimension
+variants: []
+metadata:
+  source:
+    pageId: 2143:13485
+    nodeId: 7753:4465
+    nodeType: COMPONENT
+  lastUpdated: 2026-12-08T16:15:31.000Z
+  concern: variants

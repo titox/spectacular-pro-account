@@ -1,0 +1,49 @@
+/* Generated. Do not edit — regenerate with `specs react`. */
+
+@layer specs {
+
+.product-info-card, .product-info-card * {
+  box-sizing: border-box;
+}
+
+.product-info-card {
+  display: flex;
+  flex-direction: column;
+  gap: var(--size-space-400);
+  width: fit-content;
+  height: fit-content;
+  background: var(--color-background-default-default);
+  outline-color: var(--color-border-default-default);
+  outline-style: solid;
+  outline-width: var(--size-stroke-border);
+  outline-offset: calc(-1 * var(--size-stroke-border));
+  border-radius: var(--size-radius-200);
+  min-width: 240px;
+  padding: var(--size-space-400);
+}
+
+.product-info-card__image {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  flex-shrink: 0;
+  background: var(--image-placeholder);
+  height: 247px;
+  overflow: hidden;
+}
+
+.product-info-card__body {
+  display: flex;
+  flex-direction: column;
+  gap: var(--size-space-200);
+  flex-shrink: 0;
+  width: 208px;
+}
+
+.product-info-card__body:empty,
+.product-info-card__body[data-empty] {
+  display: none;
+}
+
+}

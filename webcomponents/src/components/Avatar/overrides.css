@@ -1,0 +1,12 @@
+@layer specs {
+  /* The emit drops Figma's image fill; the photo is exported to assets/images (cover, like Figma's FILL). */
+  :host([type="image"]) .avatar__shape {
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    translate: none;
+    background: var(--avatar-photo) center / cover no-repeat;
+  }
+  /* Medium initials: the emit drops the horizontal centring. */
+  :host([type="initial"][size="medium"]) .avatar__initials { translate: -50% -50%; }
+}

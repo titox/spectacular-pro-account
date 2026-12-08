@@ -1,0 +1,18 @@
+/* Generated. Do not edit — regenerate with `specs react`. */
+
+@layer specs {
+
+.text-small, .text-small * {
+  box-sizing: border-box;
+}
+
+.text-small {
+  width: fit-content;
+  height: fit-content;
+  color: var(--color-text-default-default);
+  font: var(--body-small);
+  letter-spacing: var(--body-small-letter-spacing, normal);
+  display: inline-block;
+}
+
+}

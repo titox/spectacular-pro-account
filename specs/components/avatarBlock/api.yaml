@@ -1,0 +1,47 @@
+title: Avatar Block
+anatomy:
+  root:
+    type: container
+  avatar:
+    type: instance
+    instanceOf: avatar
+    $extensions:
+      com.figma:
+        name: Avatar
+  info:
+    type: container
+    $extensions:
+      com.figma:
+        name: Info
+  title:
+    type: text
+    $extensions:
+      com.figma:
+        name: Title
+  description:
+    type: text
+    $extensions:
+      com.figma:
+        name: Description
+props:
+  title:
+    type: string
+    examples:
+      - Title
+    $extensions:
+      com.figma:
+        name: Title
+  description:
+    type: string
+    examples:
+      - Description
+    $extensions:
+      com.figma:
+        name: Description
+metadata:
+  source:
+    pageId: 128:10526
+    nodeId: 2010:15581
+    nodeType: COMPONENT
+  lastUpdated: 2026-12-08T16:15:31.000Z
+  concern: api
