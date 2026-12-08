@@ -1,6 +1,6 @@
 # React: fidelity to Figma
 
-Generated 2026-12-08T10:09:12.903Z · platform: React · baseline: Figma exports · scale 2 · default threshold 0.12 · default passPct 1%
+Generated 2026-12-08T16:14:13.357Z · platform: React · baseline: Figma exports · scale 2 · default threshold 0.12 · default passPct 1%
 
 ## Components
 
@@ -8,6 +8,7 @@ Generated 2026-12-08T10:09:12.903Z · platform: React · baseline: Figma exports
 |---|---|---|---|---|---|---|---|---|---|---|
 | button | 0 | 18 | 0 | 0% | 18 |  | 0.47 | 0.65 | 1.5% | 0.00 |
 | Group | 1 | 2 | 3 | 60% | 5 |  | 10.03 | 45.33 | 1% | 0.00 |
+| Slot | 0 | 0 | 1 | 100% | 1 |  | 1.74 | 1.74 | 1% | — |
 | Field | 0 | 9 | 0 | 0% | 9 |  | 0.55 | 1.98 | 2.5% | 0.00 |
 | InputField | 0 | 6 | 0 | 0% | 6 |  | 3.12 | 3.77 | 4.5% | 0.00 |
 | PickerField | 0 | 6 | 0 | 0% | 6 |  | 3.58 | 4.15 | 5% | 0.00 |
@@ -19,15 +20,18 @@ Generated 2026-12-08T10:09:12.903Z · platform: React · baseline: Figma exports
 | Field | 0 | 6 | 0 | 0% | 6 |  | 2.25 | 2.72 | 3.5% | 0.00 |
 | ProductResults | 1 | 0 | 2 | 100% | 2 |  | 7.14 | 8.04 | 1% | 0.00 |
 | Field | 0 | 6 | 0 | 0% | 6 |  | 1.12 | 2.17 | 2.5% | 0.00 |
+| Card | 0 | 0 | 1 | 100% | 1 |  | 8.42 | 8.42 | 1% | — |
 | search | 0 | 4 | 0 | 0% | 4 |  | 2.99 | 3.07 | 5.5% | 0.00 |
+| Card | 0 | 0 | 1 | 100% | 1 |  | 5.05 | 5.05 | 1% | — |
 | Field | 0 | 3 | 1 | 13% | 4 |  | 0.3 | 1.14 | 1% | 0.00 |
 | tag | 0 | 10 | 0 | 0% | 10 |  | 0.15 | 0.37 | 1% | 0.00 |
 | Toggle | 0 | 2 | 0 | 0% | 2 |  | 0.23 | 0.26 | 1% | 0.00 |
 | ToggleGroup | 0 | 1 | 0 | 0% | 1 |  | 5.2 | 5.2 | 6% | 0.00 |
+| Card | 0 | 0 | 1 | 100% | 1 |  | 6.62 | 6.62 | 1% | — |
 | text | 0 | 1 | 0 | 0% | 1 |  | 0.1 | 0.1 | 1% | 0.00 |
 | Field | 0 | 6 | 0 | 0% | 6 |  | 1.74 | 2.07 | 3% | 0.00 |
 | ContentTitle | 0 | 2 | 0 | 0% | 2 |  | 0.16 | 0.24 | 1% | 0.00 |
-| Strong | 0 | 1 | 0 | 0% | 1 |  | 0.04 | 0.04 | 1% | 0.04 |
+| Strong | 0 | 1 | 0 | 0% | 1 |  | 0.04 | 0.04 | 1% | 0.00 |
 
 ## Compositions (informational)
 
@@ -64,6 +68,11 @@ Exported larger than the component; the baseline is cropped to the node box befo
 - 2.12% (dw 0, dh 0) — {"Align":"Center"}
   - diff/react/components/buttonGroup/2072-9446.triptych.png
 
+## Slot — worst failures
+
+- 1.74% (dw 0, dh -240) — {}
+  - diff/react/components/cardSlot/6062-16211.triptych.png
+
 ## Body — worst failures
 
 - 4.94% (dw 0, dh -128) — {"Type":"Card"}
@@ -95,10 +104,25 @@ Exported larger than the component; the baseline is cropped to the node box befo
 - 6.25% (dw 0, dh -1340) — {"Platform":"Desktop"}
   - diff/react/components/pageProductResults/2261-25363.triptych.png
 
+## Card — worst failures
+
+- 8.42% (dw 0, dh -194) — {}
+  - diff/react/components/reviewCard/2236-16106.triptych.png
+
+## Card — worst failures
+
+- 5.05% (dw 0, dh -102) — {}
+  - diff/react/components/statsCard/2236-15082.triptych.png
+
 ## Field — worst failures
 
 - 1.14% (dw 0, dh 0) — {"State":"Default","Value Type":"Checked"}
   - diff/react/components/switchField/9762-1903.triptych.png
+
+## Card — worst failures
+
+- 6.62% (dw 0, dh -150) — {}
+  - diff/react/components/testimonialCard/7717-3946.triptych.png
 
 ## CookiesDesktop — worst failures
 

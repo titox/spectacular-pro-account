@@ -43,4 +43,25 @@ type Story = StoryObj<Args>;
 export const Default: Story = {};
 
 
-// Sticker sheet available with Pro.
+const sheetCell = 'display: flex; flex-direction: column; align-items: flex-start; gap: 8px';
+const sheetLabel = 'font: 11px system-ui; color: #666';
+const sheetRow = 'display: flex; flex-wrap: wrap; gap: 24px 32px; align-items: flex-start';
+const sheetRowTitle = 'font: 600 12px system-ui; color: #111; text-transform: capitalize';
+const sheetSection = 'display: flex; flex-direction: column; gap: 12px';
+
+export const StickerSheet: Story = {
+  parameters: { layout: 'padded', controls: { disable: true } },
+  render: (args) => React.createElement(LitHost, { template: html`
+    <div style="display: flex; flex-direction: column; gap: 40px">
+      <div style=${sheetSection}>
+        <span style=${sheetRowTitle}>Default</span>
+        <div style=${sheetRow}>
+          <div style=${sheetCell}>
+            <span style=${sheetLabel}>Default</span>
+            ${renderComponent(assembleArgs(args))}
+          </div>
+        </div>
+      </div>
+    </div>
+  ` }),
+};
