@@ -7,7 +7,7 @@ import './scaffold';
 import { PageProductResultsDefaults, type PageProductResultsProps } from './contract';
 import '../Text/scaffold';
 import '../Tag/scaffold';
-import '../ProductInfoCard/scaffold';
+import '../ProductInfoCard/component';
 import '../TextStrong/component';
 import '../CheckboxField/scaffold';
 
