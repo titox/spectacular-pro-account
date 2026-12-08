@@ -4,7 +4,6 @@ import { LitElement, html, css, unsafeCSS, nothing } from 'lit';
 import styles0 from './host.css?inline';
 import './light.css';
 import { type DialogProps } from './contract';
-import '../DialogBody/scaffold';
 
 const TAG = 'dialog-el';
 
@@ -22,7 +21,7 @@ export class Dialog extends LitElement {
 
   render() {
     return html`
-        <dialog-body class="dialog__dialog-body" part="dialogBody" data-element="dialogBody" .body=${"Body text"} .heading=${"Text Heading"} .dismissible=${true} .type=${"card"}></dialog-body>
+        <div class="dialog__dialog-body" part="dialogBody" data-element="dialogBody"><!-- instance composition available with Pro --></div>
     `;
   }
 }

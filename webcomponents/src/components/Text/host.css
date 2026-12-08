@@ -1,0 +1,19 @@
+/* Generated. Do not edit — regenerate with `specs webcomponents`. */
+
+@layer specs {
+
+:host, :host * {
+  box-sizing: border-box;
+}
+
+:host {
+  width: fit-content;
+  height: fit-content;
+  color: #1E1E1EFF;
+  font-family: Inter;
+  font-weight: 400;
+  line-height: 140%;
+  display: inline-block;
+}
+
+}

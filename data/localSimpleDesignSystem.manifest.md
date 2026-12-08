@@ -2,7 +2,7 @@
 
 **Scan format version:** 2  
 **Generated:** 2026-12-07T22:06:02.382Z  
-**File:** /Users/voliverm/Library/Mobile Documents/com~apple~CloudDocs/verisure-poc/spectacular-pro-account/data/localSimpleDesignSystem.file
+**File:** <workspace>/data/localSimpleDesignSystem.file
 **File last modified:** 2026-12-07T14:55:08Z
 
 ---

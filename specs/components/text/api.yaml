@@ -1,0 +1,22 @@
+title: Text
+anatomy:
+  root:
+    type: text
+    $extensions:
+      com.figma:
+        name: Text
+props:
+  text:
+    type: string
+    examples:
+      - Text
+    $extensions:
+      com.figma:
+        name: Text
+metadata:
+  source:
+    pageId: 368:11410
+    nodeId: 2087:8487
+    nodeType: COMPONENT
+  lastUpdated: 2026-12-08T08:35:25.000Z
+  concern: api

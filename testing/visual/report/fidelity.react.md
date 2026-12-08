@@ -1,6 +1,6 @@
 # React: fidelity to Figma
 
-Generated 2026-12-07T20:06:02.580Z · platform: React · baseline: Figma exports · scale 2 · default threshold 0.12 · default passPct 1%
+Generated 2026-12-08T10:09:12.903Z · platform: React · baseline: Figma exports · scale 2 · default threshold 0.12 · default passPct 1%
 
 ## Components
 
@@ -24,8 +24,10 @@ Generated 2026-12-07T20:06:02.580Z · platform: React · baseline: Figma exports
 | tag | 0 | 10 | 0 | 0% | 10 |  | 0.15 | 0.37 | 1% | 0.00 |
 | Toggle | 0 | 2 | 0 | 0% | 2 |  | 0.23 | 0.26 | 1% | 0.00 |
 | ToggleGroup | 0 | 1 | 0 | 0% | 1 |  | 5.2 | 5.2 | 6% | 0.00 |
+| text | 0 | 1 | 0 | 0% | 1 |  | 0.1 | 0.1 | 1% | 0.00 |
 | Field | 0 | 6 | 0 | 0% | 6 |  | 1.74 | 2.07 | 3% | 0.00 |
 | ContentTitle | 0 | 2 | 0 | 0% | 2 |  | 0.16 | 0.24 | 1% | 0.00 |
+| Strong | 0 | 1 | 0 | 0% | 1 |  | 0.04 | 0.04 | 1% | 0.04 |
 
 ## Compositions (informational)
 

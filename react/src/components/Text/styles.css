@@ -1,0 +1,19 @@
+/* Generated. Do not edit — regenerate with `specs react`. */
+
+@layer specs {
+
+.text, .text * {
+  box-sizing: border-box;
+}
+
+.text {
+  width: fit-content;
+  height: fit-content;
+  color: #1E1E1EFF;
+  font-family: Inter;
+  font-weight: 400;
+  line-height: 140%;
+  display: inline-block;
+}
+
+}

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T20:06:02.580Z",
+  "generatedAt": "2026-12-08T10:09:12.903Z",
   "workspace": "spectacular-pro-account",
   "mode": "figma",
   "target": "react",
@@ -249,6 +249,19 @@
       "maxDiffPct": 5.2
     },
     {
+      "key": "text",
+      "depth": 0,
+      "pass": 1,
+      "fail": 0,
+      "diffed": 1,
+      "unsupported": 0,
+      "ignored": 0,
+      "slotHug": 0,
+      "passPct": 1,
+      "meanDiffPct": 0.1,
+      "maxDiffPct": 0.1
+    },
+    {
       "key": "textareaField",
       "depth": 0,
       "pass": 6,
@@ -273,6 +286,19 @@
       "passPct": 1,
       "meanDiffPct": 0.16,
       "maxDiffPct": 0.24
+    },
+    {
+      "key": "textStrong",
+      "depth": 0,
+      "pass": 1,
+      "fail": 0,
+      "diffed": 1,
+      "unsupported": 0,
+      "ignored": 0,
+      "slotHug": 0,
+      "passPct": 1,
+      "meanDiffPct": 0.04,
+      "maxDiffPct": 0.04
     }
   ],
   "compositionRanking": [
@@ -392,7 +418,7 @@
         "worstPair": "3168:13233"
       },
       "previous": {
-        "passPct": 4,
+        "passPct": 2.5,
         "variants": 18,
         "diffed": 9,
         "pass": 9,
@@ -406,7 +432,7 @@
         "meanDiffPct": 0.55,
         "maxDiffPct": 1.98,
         "worstPair": "3168:13233",
-        "generatedAt": "2026-12-07T20:04:30.176Z"
+        "generatedAt": "2026-12-08T10:08:16.169Z"
       },
       "pairs": [
         {
@@ -797,7 +823,7 @@
         "worstPair": "587:17088"
       },
       "previous": {
-        "passPct": 4,
+        "passPct": 3.5,
         "variants": 10,
         "diffed": 6,
         "pass": 6,
@@ -811,7 +837,7 @@
         "meanDiffPct": 2.25,
         "maxDiffPct": 2.72,
         "worstPair": "587:17088",
-        "generatedAt": "2026-12-07T20:04:30.176Z"
+        "generatedAt": "2026-12-08T10:08:16.169Z"
       },
       "pairs": [
         {
@@ -1089,7 +1115,7 @@
         "meanDiffPct": 0.3,
         "maxDiffPct": 1.14,
         "worstPair": "9762:1903",
-        "generatedAt": "2026-12-07T20:04:30.176Z"
+        "generatedAt": "2026-12-08T10:08:16.169Z"
       },
       "pairs": [
         {
@@ -1273,7 +1299,7 @@
         "worstPair": "4302:7525"
       },
       "previous": {
-        "passPct": 4,
+        "passPct": 4.5,
         "variants": 10,
         "diffed": 6,
         "pass": 6,
@@ -1287,7 +1313,7 @@
         "meanDiffPct": 3.12,
         "maxDiffPct": 3.77,
         "worstPair": "4302:7525",
-        "generatedAt": "2026-12-07T20:04:30.176Z"
+        "generatedAt": "2026-12-08T10:08:16.169Z"
       },
       "pairs": [
         {
@@ -1565,7 +1591,7 @@
         "meanDiffPct": 3.58,
         "maxDiffPct": 4.15,
         "worstPair": "4300:6967",
-        "generatedAt": "2026-12-07T20:04:30.176Z"
+        "generatedAt": "2026-12-08T10:08:16.169Z"
       },
       "pairs": [
         {
@@ -1829,7 +1855,7 @@
         "worstPair": "9762:1413"
       },
       "previous": {
-        "passPct": 4,
+        "passPct": 2.5,
         "variants": 10,
         "diffed": 6,
         "pass": 6,
@@ -1843,7 +1869,7 @@
         "meanDiffPct": 1.12,
         "maxDiffPct": 2.17,
         "worstPair": "9762:1413",
-        "generatedAt": "2026-12-07T20:04:30.176Z"
+        "generatedAt": "2026-12-08T10:08:16.169Z"
       },
       "pairs": [
         {
@@ -2083,7 +2109,7 @@
         "worstPair": "2236:15000"
       },
       "previous": {
-        "passPct": 5,
+        "passPct": 5.5,
         "variants": 8,
         "diffed": 4,
         "pass": 4,
@@ -2097,7 +2123,7 @@
         "meanDiffPct": 2.99,
         "maxDiffPct": 3.07,
         "worstPair": "2236:15000",
-        "generatedAt": "2026-12-07T20:04:30.176Z"
+        "generatedAt": "2026-12-08T10:08:16.169Z"
       },
       "pairs": [
         {
@@ -2297,7 +2323,7 @@
         "worstPair": "589:17890"
       },
       "previous": {
-        "passPct": 4,
+        "passPct": 3,
         "variants": 10,
         "diffed": 6,
         "pass": 6,
@@ -2311,7 +2337,7 @@
         "meanDiffPct": 1.74,
         "maxDiffPct": 2.07,
         "worstPair": "589:17890",
-        "generatedAt": "2026-12-07T20:04:30.176Z"
+        "generatedAt": "2026-12-08T10:08:16.169Z"
       },
       "pairs": [
         {
@@ -2589,7 +2615,7 @@
         "meanDiffPct": 0.47,
         "maxDiffPct": 0.65,
         "worstPair": "4185:3815",
-        "generatedAt": "2026-12-07T20:04:30.176Z"
+        "generatedAt": "2026-12-08T10:08:16.169Z"
       },
       "pairs": [
         {
@@ -3297,7 +3323,7 @@
         "meanDiffPct": 10.03,
         "maxDiffPct": 45.33,
         "worstPair": "108:12663",
-        "generatedAt": "2026-12-07T20:04:30.176Z"
+        "generatedAt": "2026-12-08T10:08:16.169Z"
       },
       "pairs": [
         {
@@ -3474,7 +3500,7 @@
         "meanDiffPct": 0.89,
         "maxDiffPct": 0.89,
         "worstPair": "192:31534",
-        "generatedAt": "2026-12-07T20:04:30.176Z"
+        "generatedAt": "2026-12-08T10:08:16.169Z"
       },
       "pairs": [
         {
@@ -3541,7 +3567,7 @@
         "meanDiffPct": 4.02,
         "maxDiffPct": 4.94,
         "worstPair": "9762:697",
-        "generatedAt": "2026-12-07T20:04:30.176Z"
+        "generatedAt": "2026-12-08T10:08:16.169Z"
       },
       "pairs": [
         {
@@ -3645,7 +3671,7 @@
         "meanDiffPct": 3.73,
         "maxDiffPct": 3.73,
         "worstPair": "197:19741",
-        "generatedAt": "2026-12-07T20:04:30.176Z"
+        "generatedAt": "2026-12-08T10:08:16.169Z"
       },
       "pairs": [
         {
@@ -3712,7 +3738,7 @@
         "meanDiffPct": 4.19,
         "maxDiffPct": 7.65,
         "worstPair": "348:15934",
-        "generatedAt": "2026-12-07T20:04:30.176Z"
+        "generatedAt": "2026-12-08T10:08:16.169Z"
       },
       "pairs": [
         {
@@ -3808,7 +3834,7 @@
         "meanDiffPct": 0.11,
         "maxDiffPct": 1.12,
         "worstPair": "11:11541",
-        "generatedAt": "2026-12-07T20:04:30.176Z"
+        "generatedAt": "2026-12-08T10:08:16.169Z"
       },
       "pairs": [
         {
@@ -4342,7 +4368,7 @@
         "meanDiffPct": 7.14,
         "maxDiffPct": 8.04,
         "worstPair": "348:13518",
-        "generatedAt": "2026-12-07T20:04:30.176Z"
+        "generatedAt": "2026-12-08T10:08:16.169Z"
       },
       "pairs": [
         {
@@ -4438,7 +4464,7 @@
         "meanDiffPct": 5.2,
         "maxDiffPct": 5.2,
         "worstPair": "157:10352",
-        "generatedAt": "2026-12-07T20:04:30.176Z"
+        "generatedAt": "2026-12-08T10:08:16.169Z"
       },
       "pairs": [
         {
@@ -4505,7 +4531,7 @@
         "meanDiffPct": 0.16,
         "maxDiffPct": 0.24,
         "worstPair": "2153:7839",
-        "generatedAt": "2026-12-07T20:04:30.176Z"
+        "generatedAt": "2026-12-08T10:08:16.169Z"
       },
       "pairs": [
         {
@@ -4601,7 +4627,7 @@
         "meanDiffPct": 0.15,
         "maxDiffPct": 0.37,
         "worstPair": "56:9867",
-        "generatedAt": "2026-12-07T20:04:30.176Z"
+        "generatedAt": "2026-12-08T10:08:16.169Z"
       },
       "pairs": [
         {
@@ -5053,7 +5079,7 @@
         "meanDiffPct": 0.23,
         "maxDiffPct": 0.26,
         "worstPair": "157:10319",
-        "generatedAt": "2026-12-07T20:04:30.176Z"
+        "generatedAt": "2026-12-08T10:08:16.169Z"
       },
       "pairs": [
         {
@@ -5111,6 +5137,140 @@
           "triptychPng": "diff/react/components/tagToggle/157-10319.triptych.png"
         }
       ]
+    },
+    "text": {
+      "title": "Text",
+      "priority": {
+        "depth": 0,
+        "leaf": false
+      },
+      "summary": {
+        "passPct": 1,
+        "variants": 1,
+        "diffed": 1,
+        "pass": 1,
+        "fail": 0,
+        "noStory": 0,
+        "noBaseline": 0,
+        "deferred": 0,
+        "unsupported": 0,
+        "ignored": 0,
+        "slotHug": 0,
+        "meanDiffPct": 0.1,
+        "maxDiffPct": 0.1,
+        "worstPair": "2087:8487"
+      },
+      "previous": {
+        "passPct": 1,
+        "variants": 1,
+        "diffed": 1,
+        "pass": 1,
+        "fail": 0,
+        "noStory": 0,
+        "noBaseline": 0,
+        "deferred": 0,
+        "unsupported": 0,
+        "ignored": 0,
+        "slotHug": 0,
+        "meanDiffPct": 0.1,
+        "maxDiffPct": 0.1,
+        "worstPair": "2087:8487",
+        "generatedAt": "2026-12-08T10:08:16.169Z"
+      },
+      "pairs": [
+        {
+          "nodeId": "2087:8487",
+          "config": {},
+          "storyId": "components-text--default",
+          "url": "http://localhost:6007/iframe.html?id=components-text--default&viewMode=story&args=text:Text",
+          "status": "diffed",
+          "pass": true,
+          "dims": {
+            "baseline": [
+              66,
+              44
+            ],
+            "render": [
+              66,
+              44
+            ],
+            "dw": 0,
+            "dh": 0
+          },
+          "diffPixels": 3,
+          "diffPct": 0.1,
+          "passPct": 1,
+          "diffPng": "diff/react/components/text/2087-8487.png",
+          "triptychPng": "diff/react/components/text/2087-8487.triptych.png"
+        }
+      ]
+    },
+    "textStrong": {
+      "title": "Text Strong",
+      "priority": {
+        "depth": 0,
+        "leaf": false
+      },
+      "summary": {
+        "passPct": 1,
+        "variants": 1,
+        "diffed": 1,
+        "pass": 1,
+        "fail": 0,
+        "noStory": 0,
+        "noBaseline": 0,
+        "deferred": 0,
+        "unsupported": 0,
+        "ignored": 0,
+        "slotHug": 0,
+        "meanDiffPct": 0.04,
+        "maxDiffPct": 0.04,
+        "worstPair": "2087:8486"
+      },
+      "previous": {
+        "passPct": 1,
+        "variants": 1,
+        "diffed": 1,
+        "pass": 0,
+        "fail": 1,
+        "noStory": 0,
+        "noBaseline": 0,
+        "deferred": 0,
+        "unsupported": 0,
+        "ignored": 0,
+        "slotHug": 0,
+        "meanDiffPct": 0,
+        "maxDiffPct": 0,
+        "worstPair": "2087:8486",
+        "generatedAt": "2026-12-08T10:08:16.169Z"
+      },
+      "pairs": [
+        {
+          "nodeId": "2087:8486",
+          "config": {},
+          "storyId": "components-text-strong--default",
+          "url": "http://localhost:6007/iframe.html?id=components-text-strong--default&viewMode=story&args=text:Text%20Strong",
+          "status": "diffed",
+          "pass": true,
+          "dims": {
+            "baseline": [
+              180,
+              44
+            ],
+            "render": [
+              180,
+              44
+            ],
+            "dw": 0,
+            "dh": 0
+          },
+          "diffPixels": 3,
+          "diffPct": 0.04,
+          "passPct": 1,
+          "diffPng": "diff/react/components/textStrong/2087-8486.png",
+          "triptychPng": "diff/react/components/textStrong/2087-8486.triptych.png"
+        }
+      ]
     }
   },
   "compositions": {
@@ -5151,7 +5311,7 @@
         "meanDiffPct": 6.82,
         "maxDiffPct": 6.82,
         "worstPair": "321:9427",
-        "generatedAt": "2026-12-07T20:04:30.176Z"
+        "generatedAt": "2026-12-08T10:08:16.169Z"
       },
       "pairs": [
         {
@@ -5222,7 +5382,7 @@
         "meanDiffPct": 44.17,
         "maxDiffPct": 44.17,
         "worstPair": "321:9970",
-        "generatedAt": "2026-12-07T20:04:30.176Z"
+        "generatedAt": "2026-12-08T10:08:16.169Z"
       },
       "pairs": [
         {
@@ -5293,7 +5453,7 @@
         "meanDiffPct": 2.85,
         "maxDiffPct": 2.85,
         "worstPair": "321:9718",
-        "generatedAt": "2026-12-07T20:04:30.176Z"
+        "generatedAt": "2026-12-08T10:08:16.169Z"
       },
       "pairs": [
         {
@@ -5364,7 +5524,7 @@
         "meanDiffPct": 33.47,
         "maxDiffPct": 33.47,
         "worstPair": "321:9974",
-        "generatedAt": "2026-12-07T20:04:30.176Z"
+        "generatedAt": "2026-12-08T10:08:16.169Z"
       },
       "pairs": [
         {
@@ -5435,7 +5595,7 @@
         "meanDiffPct": 2.03,
         "maxDiffPct": 2.03,
         "worstPair": "227:18235",
-        "generatedAt": "2026-12-07T20:04:30.176Z"
+        "generatedAt": "2026-12-08T10:08:16.169Z"
       },
       "pairs": [
         {
@@ -5506,7 +5666,7 @@
         "meanDiffPct": 8.53,
         "maxDiffPct": 8.53,
         "worstPair": "315:30280",
-        "generatedAt": "2026-12-07T20:04:30.176Z"
+        "generatedAt": "2026-12-08T10:08:16.169Z"
       },
       "pairs": [
         {
@@ -5577,7 +5737,7 @@
         "meanDiffPct": 8.69,
         "maxDiffPct": 8.69,
         "worstPair": "321:9967",
-        "generatedAt": "2026-12-07T20:04:30.176Z"
+        "generatedAt": "2026-12-08T10:08:16.169Z"
       },
       "pairs": [
         {
