@@ -1,0 +1,13 @@
+/* Hand-written. Emit never overwrites this file. Imported by component.tsx.
+   The textarea keeps the placeholder colour (Text/Default/Tertiary) for its Value text,
+   as the input fields do. */
+.form-contact__textarea-field .textarea-field__value {
+  color: var(--color-text-default-tertiary);
+}
+
+/* Figma rounds the 22.4 px label line height to 22 px per text node; without this the
+   four fields drift by 0.4 px each. */
+.form-contact .input-field__label,
+.form-contact .textarea-field__label {
+  line-height: 22px;
+}

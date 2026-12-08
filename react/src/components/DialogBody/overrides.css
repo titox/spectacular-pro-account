@@ -26,3 +26,23 @@
 .dialog-body__body {
   font: var(--body-base);
 }
+
+/* Figma rounds the heading (28.8) and body (22.4) line heights to 29 and 22 px per text node. */
+.dialog-body__heading {
+  line-height: 29px;
+}
+.dialog-body__body {
+  line-height: 22px;
+}
+
+/* Sheet: Figma gives it a fixed height of 288 px; the text block takes the free space and the
+   actions sit at the bottom. */
+.dialog-body[data-type="sheet"] {
+  min-height: 288px;
+}
+.dialog-body[data-type="sheet"] .dialog-body__layer {
+  flex: 1;
+}
+.dialog-body[data-type="sheet"] .dialog-body__text {
+  flex: 1;
+}

@@ -1,7 +1,7 @@
 // Generated. Do not edit — regenerate with `specs react`.
 import type { Meta, StoryObj } from '@storybook/react';
 import * as React from 'react';
-import { FormContact } from './scaffold';
+import { FormContact } from './component';
 
 const meta = {
   title: 'Components/Form Contact/React',

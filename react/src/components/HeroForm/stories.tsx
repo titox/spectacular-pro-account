@@ -1,7 +1,7 @@
 // Generated. Do not edit — regenerate with `specs react`.
 import type { Meta, StoryObj } from '@storybook/react';
 import * as React from 'react';
-import { HeroForm } from './scaffold';
+import { HeroForm } from './component';
 import { HeroFormDefaults } from './contract';
 
 const meta = {

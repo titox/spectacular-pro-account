@@ -1,0 +1,12 @@
+/* Hand-written. Emit never overwrites this file. Imported by component.tsx.
+   The nested Text Content Title carries instance overrides the emit drops: the subtitle
+   uses Text/Default/Default (not Secondary), and on Mobile the title is Title Page
+   (48/57.6) instead of Title Hero (72/86.4). */
+.hero-form .text-content-title__subtitle {
+  color: var(--color-text-default-default);
+}
+
+.hero-form[data-platform="mobile"] .text-content-title__title {
+  font: var(--title-page);
+  letter-spacing: var(--title-page-letter-spacing, normal);
+}

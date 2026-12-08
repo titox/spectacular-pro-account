@@ -2,8 +2,11 @@
 // The emitted body never draws its heading and body props, and has no place for the
 // action buttons. This version renders heading, body and actions into the slot that the
 // type variant shows (slot for card, layer for sheet).
+// When a slot or layer is passed without actions (the stories do), Figma's default action
+// row is drawn: a bordered and a primary button, aligned to the end.
 import * as React from 'react';
 import './overrides.css';
+import { ButtonGroup } from '../ButtonGroup/component';
 import { DialogBody as DialogBodyScaffold, type DialogBodyScaffoldProps } from './scaffold';
 
 export type { DialogBodyScaffoldProps } from './scaffold';
@@ -13,7 +16,12 @@ export interface DialogBodyOverrideProps extends DialogBodyScaffoldProps {
   actions?: React.ReactNode;
 }
 
-export function DialogBody({ heading, body, actions, slot, layer, ...rest }: DialogBodyOverrideProps) {
+export function DialogBody({ heading, body, actions: actionsProp, slot, layer, ...rest }: DialogBodyOverrideProps) {
+  const actions =
+    actionsProp ??
+    (slot != null || layer != null ? (
+      <ButtonGroup buttonStart buttonEnd align="end" startVariant="neutral" style={{ width: '100%', flexShrink: 0 }} />
+    ) : undefined);
   const content =
     heading != null || body != null || actions != null ? (
       <>

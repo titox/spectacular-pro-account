@@ -4,3 +4,11 @@
   flex: 0 0 auto;
   width: auto;
 }
+
+/* Hand-written: in the start, end and center layouts the buttons hug their text, as in
+   Figma. The emitted rules set the width and shrink but leave `flex-grow: 1` from the base rule. */
+.button-group[data-align="start"] .button-group__button.button-group__button,
+.button-group[data-align="end"] .button-group__button.button-group__button,
+.button-group[data-align="center"] .button-group__button.button-group__button {
+  flex: 0 0 auto;
+}
