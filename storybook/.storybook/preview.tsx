@@ -8,6 +8,22 @@ import './overrides.css';
 // Mode toolbar controls (specs#636): published from conventions/storybook.yaml
 // `modes.collections`, driving the attributes the emitted stylesheet switches on.
 import modesJson from '../content/components/modes.json';
+import { setGlyphBase as setReactGlyphBase } from '../../react/src/_runtime';
+import { setGlyphBase as setWebGlyphBase } from '../../webcomponents/src/_runtime';
+
+// Served from a sub-path (GitHub Pages: /<repo>/): the generated pages and glyph helpers use
+// root-absolute URLs (/assets, /specs, /baselines). Prefix them with the folder that holds
+// iframe.html. At the site root the prefix is "/" and nothing changes.
+const siteBase = new URL('.', window.location.href).pathname;
+if (siteBase !== '/') {
+  setReactGlyphBase(`${siteBase}assets/icons`);
+  setWebGlyphBase(`${siteBase}assets/icons`);
+  const nativeFetch = window.fetch.bind(window);
+  window.fetch = (input, init) =>
+    typeof input === 'string' && /^\/(specs|baselines|assets)\//.test(input)
+      ? nativeFetch(`${siteBase}${input.slice(1)}`, init)
+      : nativeFetch(input, init);
+}
 
 interface ModeControl {
   name: string;
