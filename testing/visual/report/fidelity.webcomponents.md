@@ -1,6 +1,6 @@
 # Web Components: fidelity to Figma
 
-Generated 2026-12-08T16:49:31.574Z · platform: Web Components · baseline: Figma exports · scale 2 · default threshold 0.12 · default passPct 1%
+Generated 2026-12-08T18:56:19.279Z · platform: Web Components · baseline: Figma exports · scale 2 · default threshold 0.12 · default passPct 1%
 
 ## Components
 
@@ -9,33 +9,33 @@ Generated 2026-12-08T16:49:31.574Z · platform: Web Components · baseline: Figm
 | avatar | 0 | 12 | 0 | 0% | 12 |  | 0.12 | 0.39 | 1% | 0.00 |
 | Block | 0 | 1 | 0 | 0% | 1 |  | 0.01 | 0.01 | 1% | 0.00 |
 | button | 0 | 18 | 0 | 0% | 18 |  | 0.57 | 1.12 | 1.5% | 0.00 |
-| Group | 1 | 2 | 3 | 60% | 5 |  | 10.03 | 45.33 | 1% | 0.00 |
+| Group | 1 | 3 | 2 | 40% | 5 |  | 1.02 | 2.89 | 1% | 0.00 |
 | card | 0 | 0 | 0 | 0% | 0 |  | — | — | 1% | — |
 | Slot | 0 | 1 | 0 | 0% | 1 |  | 0 | 0 | 1% | 0.00 |
 | Field | 0 | 9 | 0 | 0% | 9 |  | 0.55 | 1.98 | 2.5% | 0.00 |
 | InputField | 0 | 6 | 0 | 0% | 6 |  | 3.12 | 3.77 | 4.5% | 0.00 |
 | PickerField | 0 | 6 | 0 | 0% | 6 |  | 3.69 | 4.4 | 5% | 0.00 |
 | dialog | 2 | 1 | 0 | 0% | 1 |  | 0.79 | 0.79 | 1% | 0.00 |
-| Body | 1 | 0 | 2 | 100% | 2 |  | 7.96 | 9.19 | 1% | 0.00 |
-| Contact | 2 | 0 | 1 | 100% | 1 |  | 8.54 | 8.54 | 1% | 0.00 |
-| Form | 3 | 0 | 2 | 100% | 2 |  | 5.08 | 8.85 | 1% | 0.00 |
-| Button | 0 | 10 | 2 | 8% | 12 |  | 0.23 | 1.49 | 1% | 0.00 |
-| Field | 0 | 6 | 0 | 0% | 6 |  | 2.36 | 2.87 | 3.5% | -0.04 |
+| Body | 1 | 0 | 2 | 100% | 2 |  | 1.46 | 1.67 | 1% | -0.54 |
+| Contact | 2 | 0 | 1 | 100% | 1 |  | 1.47 | 1.47 | 1% | 0.00 |
+| Form | 3 | 2 | 0 | 0% | 2 |  | 0.59 | 0.73 | 1% | 0.00 |
+| Button | 0 | 11 | 1 | 4% | 12 |  | 0.15 | 1.58 | 1% | 0.01 |
+| Field | 0 | 6 | 0 | 0% | 6 |  | 2.56 | 2.87 | 3.5% | 0.00 |
 | ProductResults | 1 | 0 | 2 | 100% | 2 |  | 7.24 | 8.04 | 1% | 0.00 |
-| Card | 0 | 4 | 0 | 0% | 4 |  | 1.07 | 1.92 | 2.5% | -0.15 |
-| InfoCard | 0 | 1 | 0 | 0% | 1 |  | 0.16 | 0.16 | 1% | -0.24 |
-| Field | 0 | 6 | 0 | 0% | 6 |  | 1.21 | 2.17 | 2.5% | 0.06 |
-| Card | 0 | 1 | 0 | 0% | 1 |  | 0.88 | 0.88 | 1% | 0.00 |
-| search | 0 | 3 | 1 | 13% | 4 |  | 4.32 | 5.56 | 5.5% | 0.00 |
-| Card | 0 | 1 | 0 | 0% | 1 |  | 0.12 | 0.12 | 1% | -0.74 |
-| Field | 0 | 3 | 1 | 13% | 4 |  | 0.39 | 1.14 | 1% | -0.42 |
-| tag | 0 | 10 | 0 | 0% | 10 |  | 0.15 | 0.33 | 1% | 0.00 |
-| Toggle | 0 | 2 | 0 | 0% | 2 |  | 0.24 | 0.44 | 1% | 0.18 |
-| ToggleGroup | 0 | 1 | 0 | 0% | 1 |  | 4.77 | 4.77 | 6% | -0.43 |
-| Card | 0 | 1 | 0 | 0% | 1 |  | 0 | 0 | 1.5% | -1.17 |
+| Card | 0 | 4 | 0 | 0% | 4 |  | 1.07 | 1.92 | 2.5% | 0.00 |
+| InfoCard | 0 | 1 | 0 | 0% | 1 |  | 0.4 | 0.4 | 1% | 0.00 |
+| Field | 0 | 6 | 0 | 0% | 6 |  | 1.33 | 2.17 | 2.5% | 0.13 |
+| Card | 0 | 1 | 0 | 0% | 1 |  | 0.01 | 0.01 | 1% | -0.87 |
+| search | 0 | 4 | 0 | 0% | 4 |  | 4.36 | 5.2 | 5.5% | -0.01 |
+| Card | 0 | 1 | 0 | 0% | 1 |  | 0.86 | 0.86 | 1% | 0.00 |
+| Field | 0 | 4 | 0 | 0% | 4 |  | 0.12 | 0.34 | 1% | -0.35 |
+| tag | 0 | 10 | 0 | 0% | 10 |  | 0.15 | 0.36 | 1% | 0.00 |
+| Toggle | 0 | 2 | 0 | 0% | 2 |  | 0.27 | 0.48 | 1% | 0.21 |
+| ToggleGroup | 0 | 1 | 0 | 0% | 1 |  | 4.77 | 4.77 | 6% | 0.00 |
+| Card | 0 | 1 | 0 | 0% | 1 |  | 1.17 | 1.17 | 1.5% | 1.17 |
 | text | 0 | 1 | 0 | 0% | 1 |  | 0.1 | 0.1 | 1% | 0.00 |
-| Field | 0 | 6 | 0 | 0% | 6 |  | 1.94 | 2.54 | 3% | 0.18 |
-| ContentTitle | 0 | 2 | 0 | 0% | 2 |  | 0.06 | 0.11 | 1% | 0.00 |
+| Field | 0 | 6 | 0 | 0% | 6 |  | 1.92 | 2.54 | 3% | -0.14 |
+| ContentTitle | 0 | 2 | 0 | 0% | 2 |  | 0.1 | 0.11 | 1% | 0.00 |
 | Heading | 0 | 0 | 0 | 0% | 0 |  | — | — | 1% | — |
 | List | 0 | 0 | 2 | 100% | 2 |  | 0 | 0 | 1% | 0.00 |
 | ListItem | 0 | 1 | 0 | 0% | 1 |  | 0 | 0 | 1% | 0.00 |
@@ -49,13 +49,13 @@ These results don't fail a run. A page is built from components, so when a compo
 
 | spec | depth | pass | fail | fail % | diffed | ignored | mean % | max % | pass at | Δ mean vs prev |
 |---|---|---|---|---|---|---|---|---|---|---|
-| CookiesDesktop | 2 | 0 | 1 | 100% | 1 |  | 6.82 | 6.82 | 1% | 0.00 |
+| CookiesDesktop | 2 | 0 | 1 | 100% | 1 |  | 5.96 | 5.96 | 1% | 0.00 |
 | CookiesMobileDark | 2 | 0 | 1 | 100% | 1 |  | 44.98 | 44.98 | 1% | 0.00 |
 | CookiesMobileLight | 2 | 0 | 1 | 100% | 1 |  | 3.32 | 3.32 | 1% | 0.00 |
-| UpgradeDesktopDark | 2 | 0 | 1 | 100% | 1 |  | 35.21 | 35.21 | 1% | 0.00 |
-| UpgradeDesktopLight | 2 | 0 | 1 | 100% | 1 |  | 3.9 | 3.9 | 1% | 0.00 |
-| UpgradeMobileDark | 4 | 0 | 1 | 100% | 1 |  | 9.97 | 9.97 | 1% | 0.00 |
-| UpgradeMobileOverride | 4 | 0 | 1 | 100% | 1 |  | 9.76 | 9.76 | 1% | 0.00 |
+| UpgradeDesktopDark | 2 | 0 | 1 | 100% | 1 |  | 34.51 | 34.51 | 1% | 0.00 |
+| UpgradeDesktopLight | 2 | 0 | 1 | 100% | 1 |  | 3.2 | 3.2 | 1% | 0.00 |
+| UpgradeMobileDark | 4 | 0 | 1 | 100% | 1 |  | 9.44 | 9.44 | 1% | -0.48 |
+| UpgradeMobileOverride | 4 | 0 | 1 | 100% | 1 |  | 9.28 | 9.28 | 1% | -0.35 |
 
 ## Nodes whose content overflows their frame
 
@@ -71,38 +71,27 @@ Exported larger than the component; the baseline is cropped to the node box befo
 
 ## Group — worst failures
 
-- 45.33% (dw 0, dh 0) — {"Align":"Start"}
-  - diff/webcomponents/components/buttonGroup/108-12663.triptych.png
-- 2.28% (dw 0, dh 0) — {"Align":"End"}
+- 2.89% (dw 0, dh 0) — {"Align":"End"}
   - diff/webcomponents/components/buttonGroup/2072-9433.triptych.png
-- 2.12% (dw 0, dh 0) — {"Align":"Center"}
+- 1.1% (dw 0, dh 0) — {"Align":"Center"}
   - diff/webcomponents/components/buttonGroup/2072-9446.triptych.png
 
 ## Body — worst failures
 
-- 9.19% (dw 0, dh -194) — {"Type":"Sheet"}
-  - diff/webcomponents/components/dialogBody/228-12297.triptych.png
-- 6.73% (dw 0, dh 0) — {"Type":"Card"}
+- 1.67% (dw 0, dh 0) — {"Type":"Card"}
   - diff/webcomponents/components/dialogBody/9762-697.triptych.png
+- 1.25% (dw 0, dh 0) — {"Type":"Sheet"}
+  - diff/webcomponents/components/dialogBody/228-12297.triptych.png
 
 ## Contact — worst failures
 
-- 8.54% (dw 0, dh 26) — {}
+- 1.47% (dw 0, dh 0) — {}
   - diff/webcomponents/components/formContact/197-19741.triptych.png
-
-## Form — worst failures
-
-- 8.85% (dw 0, dh 84) — {"Platform":"Mobile"}
-  - diff/webcomponents/components/heroForm/348-15934.triptych.png
-- 1.32% (dw 0, dh 28) — {"Platform":"Desktop"}
-  - diff/webcomponents/components/heroForm/2143-13799.triptych.png
 
 ## Button — worst failures
 
-- 1.49% (dw 0, dh 0) — {"Variant":"Primary","State":"Disabled","Size":"Small"}
+- 1.58% (dw 0, dh 0) — {"Variant":"Primary","State":"Disabled","Size":"Small"}
   - diff/webcomponents/components/iconButton/34-12271.triptych.png
-- 1.11% (dw 0, dh 0) — {"Variant":"Neutral","State":"Disabled","Size":"Medium"}
-  - diff/webcomponents/components/iconButton/11-11545.triptych.png
 
 ## ProductResults — worst failures
 
@@ -110,16 +99,6 @@ Exported larger than the component; the baseline is cropped to the node box befo
   - diff/webcomponents/components/pageProductResults/348-13518.triptych.png
 - 6.44% (dw 0, dh -136) — {"Platform":"Desktop"}
   - diff/webcomponents/components/pageProductResults/2261-25363.triptych.png
-
-## search — worst failures
-
-- 5.56% (dw 0, dh 0) — {"State":"Default","Value Type":"Filled"}
-  - diff/webcomponents/components/search/2236-14990.triptych.png
-
-## Field — worst failures
-
-- 1.14% (dw 0, dh 0) — {"State":"Default","Value Type":"Checked"}
-  - diff/webcomponents/components/switchField/9762-1903.triptych.png
 
 ## List — worst failures
 
@@ -130,7 +109,7 @@ Exported larger than the component; the baseline is cropped to the node box befo
 
 ## CookiesDesktop — worst failures
 
-- 6.82% (dw 0, dh 0) — {}
+- 5.96% (dw 0, dh 0) — {}
   - diff/webcomponents/compositions/dialogCookiesDesktop/321-9427.triptych.png
 
 ## CookiesMobileDark — worst failures
@@ -145,21 +124,21 @@ Exported larger than the component; the baseline is cropped to the node box befo
 
 ## UpgradeDesktopDark — worst failures
 
-- 35.21% (dw 0, dh 0) — {}
+- 34.51% (dw 0, dh 0) — {}
   - diff/webcomponents/compositions/dialogUpgradeDesktopDark/321-9974.triptych.png
 
 ## UpgradeDesktopLight — worst failures
 
-- 3.9% (dw 0, dh 0) — {}
+- 3.2% (dw 0, dh 0) — {}
   - diff/webcomponents/compositions/dialogUpgradeDesktopLight/227-18235.triptych.png
 
 ## UpgradeMobileDark — worst failures
 
-- 9.97% (dw 0, dh 0) — {}
+- 9.44% (dw 0, dh 0) — {}
   - diff/webcomponents/compositions/dialogUpgradeMobileDark/321-9967.triptych.png
 
 ## UpgradeMobileOverride — worst failures
 
-- 9.76% (dw 0, dh 0) — {}
+- 9.28% (dw 0, dh 0) — {}
   - diff/webcomponents/compositions/dialogUpgradeMobileOverride/315-30280.triptych.png
 

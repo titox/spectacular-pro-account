@@ -5,7 +5,7 @@ import styles0 from './host.css?inline';
 import './light.css';
 import { HeroFormDefaults, type HeroFormProps } from './contract';
 import '../TextContentTitle/scaffold';
-import '../FormContact/scaffold';
+import '../FormContact/component';
 
 const TAG = 'hero-form';
 

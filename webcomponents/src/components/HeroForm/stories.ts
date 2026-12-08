@@ -3,7 +3,7 @@ import type { Meta, StoryObj } from '@storybook/react';
 import * as React from 'react';
 import { html, nothing } from 'lit';
 import { LitHost } from '../../../../storybook/lib/LitHost';
-import './scaffold';
+import './component';
 import { HeroFormDefaults, type HeroFormProps } from './contract';
 
 type Args = HeroFormProps & {

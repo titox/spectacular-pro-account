@@ -1,0 +1,9 @@
+/* Hand-written. Emit never overwrites this file. Loaded by component.ts.
+   Sheet: Figma gives it a fixed height of 288 px; the text block takes the free space (see
+   light-overrides.css) and the actions sit at the bottom. */
+:host([type="sheet"]) {
+  min-height: 288px;
+}
+:host([type="sheet"]) .dialog-body__layer {
+  flex: 1;
+}

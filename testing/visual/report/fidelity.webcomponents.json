@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T16:49:31.574Z",
+  "generatedAt": "2026-12-08T18:56:19.279Z",
   "workspace": "spectacular-pro-account",
   "mode": "figma",
   "target": "webcomponents",
@@ -56,15 +56,15 @@
     {
       "key": "buttonGroup",
       "depth": 1,
-      "pass": 2,
-      "fail": 3,
+      "pass": 3,
+      "fail": 2,
       "diffed": 5,
       "unsupported": 0,
       "ignored": 0,
       "slotHug": 0,
       "passPct": 1,
-      "meanDiffPct": 10.03,
-      "maxDiffPct": 45.33
+      "meanDiffPct": 1.02,
+      "maxDiffPct": 2.89
     },
     {
       "key": "card",
@@ -154,8 +154,8 @@
       "ignored": 0,
       "slotHug": 0,
       "passPct": 1,
-      "meanDiffPct": 7.96,
-      "maxDiffPct": 9.19
+      "meanDiffPct": 1.46,
+      "maxDiffPct": 1.67
     },
     {
       "key": "formContact",
@@ -167,34 +167,34 @@
       "ignored": 0,
       "slotHug": 0,
       "passPct": 1,
-      "meanDiffPct": 8.54,
-      "maxDiffPct": 8.54
+      "meanDiffPct": 1.47,
+      "maxDiffPct": 1.47
     },
     {
       "key": "heroForm",
       "depth": 3,
-      "pass": 0,
-      "fail": 2,
+      "pass": 2,
+      "fail": 0,
       "diffed": 2,
       "unsupported": 0,
       "ignored": 0,
       "slotHug": 0,
       "passPct": 1,
-      "meanDiffPct": 5.08,
-      "maxDiffPct": 8.85
+      "meanDiffPct": 0.59,
+      "maxDiffPct": 0.73
     },
     {
       "key": "iconButton",
       "depth": 0,
-      "pass": 10,
-      "fail": 2,
+      "pass": 11,
+      "fail": 1,
       "diffed": 12,
       "unsupported": 0,
       "ignored": 0,
       "slotHug": 0,
       "passPct": 1,
-      "meanDiffPct": 0.23,
-      "maxDiffPct": 1.49
+      "meanDiffPct": 0.15,
+      "maxDiffPct": 1.58
     },
     {
       "key": "inputField",
@@ -206,7 +206,7 @@
       "ignored": 0,
       "slotHug": 0,
       "passPct": 3.5,
-      "meanDiffPct": 2.36,
+      "meanDiffPct": 2.56,
       "maxDiffPct": 2.87
     },
     {
@@ -245,8 +245,8 @@
       "ignored": 0,
       "slotHug": 0,
       "passPct": 1,
-      "meanDiffPct": 0.16,
-      "maxDiffPct": 0.16
+      "meanDiffPct": 0.4,
+      "maxDiffPct": 0.4
     },
     {
       "key": "radioField",
@@ -258,7 +258,7 @@
       "ignored": 0,
       "slotHug": 0,
       "passPct": 2.5,
-      "meanDiffPct": 1.21,
+      "meanDiffPct": 1.33,
       "maxDiffPct": 2.17
     },
     {
@@ -271,21 +271,21 @@
       "ignored": 0,
       "slotHug": 0,
       "passPct": 1,
-      "meanDiffPct": 0.88,
-      "maxDiffPct": 0.88
+      "meanDiffPct": 0.01,
+      "maxDiffPct": 0.01
     },
     {
       "key": "search",
       "depth": 0,
-      "pass": 3,
-      "fail": 1,
+      "pass": 4,
+      "fail": 0,
       "diffed": 4,
       "unsupported": 0,
       "ignored": 0,
       "slotHug": 0,
       "passPct": 5.5,
-      "meanDiffPct": 4.32,
-      "maxDiffPct": 5.56
+      "meanDiffPct": 4.36,
+      "maxDiffPct": 5.2
     },
     {
       "key": "statsCard",
@@ -297,21 +297,21 @@
       "ignored": 0,
       "slotHug": 0,
       "passPct": 1,
-      "meanDiffPct": 0.12,
-      "maxDiffPct": 0.12
+      "meanDiffPct": 0.86,
+      "maxDiffPct": 0.86
     },
     {
       "key": "switchField",
       "depth": 0,
-      "pass": 3,
-      "fail": 1,
+      "pass": 4,
+      "fail": 0,
       "diffed": 4,
       "unsupported": 0,
       "ignored": 0,
       "slotHug": 0,
       "passPct": 1,
-      "meanDiffPct": 0.39,
-      "maxDiffPct": 1.14
+      "meanDiffPct": 0.12,
+      "maxDiffPct": 0.34
     },
     {
       "key": "tag",
@@ -324,7 +324,7 @@
       "slotHug": 0,
       "passPct": 1,
       "meanDiffPct": 0.15,
-      "maxDiffPct": 0.33
+      "maxDiffPct": 0.36
     },
     {
       "key": "tagToggle",
@@ -336,8 +336,8 @@
       "ignored": 0,
       "slotHug": 0,
       "passPct": 1,
-      "meanDiffPct": 0.24,
-      "maxDiffPct": 0.44
+      "meanDiffPct": 0.27,
+      "maxDiffPct": 0.48
     },
     {
       "key": "tagToggleGroup",
@@ -362,8 +362,8 @@
       "ignored": 0,
       "slotHug": 0,
       "passPct": 1.5,
-      "meanDiffPct": 0,
-      "maxDiffPct": 0
+      "meanDiffPct": 1.17,
+      "maxDiffPct": 1.17
     },
     {
       "key": "text",
@@ -388,7 +388,7 @@
       "ignored": 0,
       "slotHug": 0,
       "passPct": 3,
-      "meanDiffPct": 1.94,
+      "meanDiffPct": 1.92,
       "maxDiffPct": 2.54
     },
     {
@@ -401,7 +401,7 @@
       "ignored": 0,
       "slotHug": 0,
       "passPct": 1,
-      "meanDiffPct": 0.06,
+      "meanDiffPct": 0.1,
       "maxDiffPct": 0.11
     },
     {
@@ -494,8 +494,8 @@
       "ignored": 0,
       "slotHug": 0,
       "passPct": 1,
-      "meanDiffPct": 6.82,
-      "maxDiffPct": 6.82
+      "meanDiffPct": 5.96,
+      "maxDiffPct": 5.96
     },
     {
       "key": "dialogCookiesMobileDark",
@@ -533,8 +533,8 @@
       "ignored": 0,
       "slotHug": 0,
       "passPct": 1,
-      "meanDiffPct": 35.21,
-      "maxDiffPct": 35.21
+      "meanDiffPct": 34.51,
+      "maxDiffPct": 34.51
     },
     {
       "key": "dialogUpgradeDesktopLight",
@@ -546,8 +546,8 @@
       "ignored": 0,
       "slotHug": 0,
       "passPct": 1,
-      "meanDiffPct": 3.9,
-      "maxDiffPct": 3.9
+      "meanDiffPct": 3.2,
+      "maxDiffPct": 3.2
     },
     {
       "key": "dialogUpgradeMobileDark",
@@ -559,8 +559,8 @@
       "ignored": 0,
       "slotHug": 0,
       "passPct": 1,
-      "meanDiffPct": 9.97,
-      "maxDiffPct": 9.97
+      "meanDiffPct": 9.44,
+      "maxDiffPct": 9.44
     },
     {
       "key": "dialogUpgradeMobileOverride",
@@ -572,8 +572,8 @@
       "ignored": 0,
       "slotHug": 0,
       "passPct": 1,
-      "meanDiffPct": 9.76,
-      "maxDiffPct": 9.76
+      "meanDiffPct": 9.28,
+      "maxDiffPct": 9.28
     }
   ],
   "components": {
@@ -614,7 +614,7 @@
         "meanDiffPct": 0.55,
         "maxDiffPct": 1.98,
         "worstPair": "3168:13233",
-        "generatedAt": "2026-12-08T16:48:30.352Z"
+        "generatedAt": "2026-12-08T18:55:41.128Z"
       },
       "pairs": [
         {
@@ -1019,7 +1019,7 @@
         "meanDiffPct": 3.12,
         "maxDiffPct": 3.77,
         "worstPair": "4302:7525",
-        "generatedAt": "2026-12-08T16:48:30.352Z"
+        "generatedAt": "2026-12-08T18:55:41.128Z"
       },
       "pairs": [
         {
@@ -1297,7 +1297,7 @@
         "meanDiffPct": 3.69,
         "maxDiffPct": 4.4,
         "worstPair": "4300:6967",
-        "generatedAt": "2026-12-08T16:48:30.352Z"
+        "generatedAt": "2026-12-08T18:55:41.128Z"
       },
       "pairs": [
         {
@@ -1556,9 +1556,9 @@
         "unsupported": 0,
         "ignored": 0,
         "slotHug": 0,
-        "meanDiffPct": 2.36,
+        "meanDiffPct": 2.56,
         "maxDiffPct": 2.87,
-        "worstPair": "589:17386"
+        "worstPair": "2136:2269"
       },
       "previous": {
         "passPct": 3.5,
@@ -1572,10 +1572,10 @@
         "unsupported": 0,
         "ignored": 0,
         "slotHug": 0,
-        "meanDiffPct": 2.4,
+        "meanDiffPct": 2.56,
         "maxDiffPct": 2.87,
         "worstPair": "2136:2269",
-        "generatedAt": "2026-12-08T16:48:30.352Z"
+        "generatedAt": "2026-12-08T18:55:41.128Z"
       },
       "pairs": [
         {
@@ -1668,8 +1668,8 @@
             1,
             1
           ],
-          "diffPixels": 901,
-          "diffPct": 2.68,
+          "diffPixels": 557,
+          "diffPct": 1.66,
           "passPct": 3.5,
           "diffPng": "diff/webcomponents/components/inputField/587-17070.png",
           "triptychPng": "diff/webcomponents/components/inputField/587-17070.triptych.png"
@@ -1700,8 +1700,8 @@
             1,
             1
           ],
-          "diffPixels": 577,
-          "diffPct": 1.72,
+          "diffPixels": 910,
+          "diffPct": 2.71,
           "passPct": 3.5,
           "diffPng": "diff/webcomponents/components/inputField/587-17088.png",
           "triptychPng": "diff/webcomponents/components/inputField/587-17088.triptych.png"
@@ -1732,8 +1732,8 @@
             1,
             1
           ],
-          "diffPixels": 539,
-          "diffPct": 1.6,
+          "diffPixels": 964,
+          "diffPct": 2.87,
           "passPct": 3.5,
           "diffPng": "diff/webcomponents/components/inputField/2136-2269.png",
           "triptychPng": "diff/webcomponents/components/inputField/2136-2269.triptych.png"
@@ -1834,7 +1834,7 @@
         "unsupported": 0,
         "ignored": 0,
         "slotHug": 0,
-        "meanDiffPct": 1.21,
+        "meanDiffPct": 1.33,
         "maxDiffPct": 2.17,
         "worstPair": "9762:1413"
       },
@@ -1850,10 +1850,10 @@
         "unsupported": 0,
         "ignored": 0,
         "slotHug": 0,
-        "meanDiffPct": 1.15,
+        "meanDiffPct": 1.2,
         "maxDiffPct": 2.17,
         "worstPair": "9762:1413",
-        "generatedAt": "2026-12-08T16:48:30.352Z"
+        "generatedAt": "2026-12-08T18:55:41.128Z"
       },
       "pairs": [
         {
@@ -1906,8 +1906,8 @@
             "dw": 0,
             "dh": 0
           },
-          "diffPixels": 223,
-          "diffPct": 1.06,
+          "diffPixels": 112,
+          "diffPct": 0.53,
           "passPct": 2.5,
           "diffPng": "diff/webcomponents/components/radioField/587-16950.png",
           "triptychPng": "diff/webcomponents/components/radioField/587-16950.triptych.png"
@@ -1934,8 +1934,8 @@
             "dw": 0,
             "dh": 0
           },
-          "diffPixels": 0,
-          "diffPct": 0,
+          "diffPixels": 100,
+          "diffPct": 0.47,
           "passPct": 2.5,
           "diffPng": "diff/webcomponents/components/radioField/587-16968.png",
           "triptychPng": "diff/webcomponents/components/radioField/587-16968.triptych.png"
@@ -2023,8 +2023,8 @@
             "dw": 0,
             "dh": 0
           },
-          "diffPixels": 287,
-          "diffPct": 1.36,
+          "diffPixels": 459,
+          "diffPct": 2.17,
           "passPct": 2.5,
           "diffPng": "diff/webcomponents/components/radioField/3174-12708.png",
           "triptychPng": "diff/webcomponents/components/radioField/3174-12708.triptych.png"
@@ -2062,8 +2062,8 @@
             "dw": 0,
             "dh": 0
           },
-          "diffPixels": 175,
-          "diffPct": 0.83,
+          "diffPixels": 174,
+          "diffPct": 0.82,
           "passPct": 2.5,
           "diffPng": "diff/webcomponents/components/radioField/3174-12716.png",
           "triptychPng": "diff/webcomponents/components/radioField/3174-12716.triptych.png"
@@ -2080,34 +2080,34 @@
         "passPct": 5.5,
         "variants": 8,
         "diffed": 4,
-        "pass": 3,
-        "fail": 1,
+        "pass": 4,
+        "fail": 0,
         "noStory": 0,
         "noBaseline": 0,
         "deferred": 4,
         "unsupported": 0,
         "ignored": 0,
         "slotHug": 0,
-        "meanDiffPct": 4.32,
-        "maxDiffPct": 5.56,
-        "worstPair": "2236:14990"
+        "meanDiffPct": 4.36,
+        "maxDiffPct": 5.2,
+        "worstPair": "2236:14996"
       },
       "previous": {
         "passPct": 5.5,
         "variants": 8,
         "diffed": 4,
-        "pass": 3,
-        "fail": 1,
+        "pass": 4,
+        "fail": 0,
         "noStory": 0,
         "noBaseline": 0,
         "deferred": 4,
         "unsupported": 0,
         "ignored": 0,
         "slotHug": 0,
-        "meanDiffPct": 4.32,
-        "maxDiffPct": 5.56,
-        "worstPair": "2236:14990",
-        "generatedAt": "2026-12-08T16:48:30.352Z"
+        "meanDiffPct": 4.37,
+        "maxDiffPct": 5.2,
+        "worstPair": "2236:14996",
+        "generatedAt": "2026-12-08T18:55:41.128Z"
       },
       "pairs": [
         {
@@ -2119,7 +2119,7 @@
           "storyId": "web-components-search--value-type-filled",
           "url": "http://localhost:6007/iframe.html?id=web-components-search--value-type-filled&viewMode=story&args=value:Value",
           "status": "diffed",
-          "pass": false,
+          "pass": true,
           "dims": {
             "baseline": [
               412,
@@ -2136,8 +2136,8 @@
             1,
             1
           ],
-          "diffPixels": 1831,
-          "diffPct": 5.56,
+          "diffPixels": 1493,
+          "diffPct": 4.53,
           "passPct": 5.5,
           "diffPng": "diff/webcomponents/components/search/2236-14990.png",
           "triptychPng": "diff/webcomponents/components/search/2236-14990.triptych.png"
@@ -2200,8 +2200,8 @@
             1,
             1
           ],
-          "diffPixels": 1313,
-          "diffPct": 3.98,
+          "diffPixels": 1713,
+          "diffPct": 5.2,
           "passPct": 5.5,
           "diffPng": "diff/webcomponents/components/search/2236-14996.png",
           "triptychPng": "diff/webcomponents/components/search/2236-14996.triptych.png"
@@ -2232,8 +2232,8 @@
             1,
             1
           ],
-          "diffPixels": 1306,
-          "diffPct": 3.96,
+          "diffPixels": 1302,
+          "diffPct": 3.95,
           "passPct": 5.5,
           "diffPng": "diff/webcomponents/components/search/2236-15000.png",
           "triptychPng": "diff/webcomponents/components/search/2236-15000.triptych.png"
@@ -2294,6 +2294,22 @@
         "passPct": 1,
         "variants": 8,
         "diffed": 4,
+        "pass": 4,
+        "fail": 0,
+        "noStory": 0,
+        "noBaseline": 0,
+        "deferred": 4,
+        "unsupported": 0,
+        "ignored": 0,
+        "slotHug": 0,
+        "meanDiffPct": 0.12,
+        "maxDiffPct": 0.34,
+        "worstPair": "9762:1912"
+      },
+      "previous": {
+        "passPct": 1,
+        "variants": 8,
+        "diffed": 4,
         "pass": 3,
         "fail": 1,
         "noStory": 0,
@@ -2302,26 +2318,10 @@
         "unsupported": 0,
         "ignored": 0,
         "slotHug": 0,
-        "meanDiffPct": 0.39,
-        "maxDiffPct": 1.14,
-        "worstPair": "9762:1903"
-      },
-      "previous": {
-        "passPct": 1,
-        "variants": 8,
-        "diffed": 4,
-        "pass": 2,
-        "fail": 2,
-        "noStory": 0,
-        "noBaseline": 0,
-        "deferred": 4,
-        "unsupported": 0,
-        "ignored": 0,
-        "slotHug": 0,
-        "meanDiffPct": 0.81,
+        "meanDiffPct": 0.47,
         "maxDiffPct": 1.76,
         "worstPair": "587:17032",
-        "generatedAt": "2026-12-08T16:48:30.352Z"
+        "generatedAt": "2026-12-08T18:55:41.128Z"
       },
       "pairs": [
         {
@@ -2333,7 +2333,7 @@
           "storyId": "web-components-switch-field--default",
           "url": "http://localhost:6007/iframe.html?id=web-components-switch-field--default&viewMode=story&args=description:Description;label:Label",
           "status": "diffed",
-          "pass": false,
+          "pass": true,
           "dims": {
             "baseline": [
               240,
@@ -2346,8 +2346,8 @@
             "dw": 0,
             "dh": 0
           },
-          "diffPixels": 252,
-          "diffPct": 1.14,
+          "diffPixels": 17,
+          "diffPct": 0.08,
           "passPct": 1,
           "diffPng": "diff/webcomponents/components/switchField/9762-1903.png",
           "triptychPng": "diff/webcomponents/components/switchField/9762-1903.triptych.png"
@@ -2402,8 +2402,8 @@
             "dw": 0,
             "dh": 0
           },
-          "diffPixels": 3,
-          "diffPct": 0.01,
+          "diffPixels": 74,
+          "diffPct": 0.34,
           "passPct": 1,
           "diffPng": "diff/webcomponents/components/switchField/9762-1912.png",
           "triptychPng": "diff/webcomponents/components/switchField/9762-1912.triptych.png"
@@ -2430,8 +2430,8 @@
             "dw": 0,
             "dh": 0
           },
-          "diffPixels": 74,
-          "diffPct": 0.34,
+          "diffPixels": 3,
+          "diffPct": 0.01,
           "passPct": 1,
           "diffPng": "diff/webcomponents/components/switchField/587-17038.png",
           "triptychPng": "diff/webcomponents/components/switchField/587-17038.triptych.png"
@@ -2500,7 +2500,7 @@
         "unsupported": 0,
         "ignored": 0,
         "slotHug": 0,
-        "meanDiffPct": 1.94,
+        "meanDiffPct": 1.92,
         "maxDiffPct": 2.54,
         "worstPair": "589:17760"
       },
@@ -2516,10 +2516,10 @@
         "unsupported": 0,
         "ignored": 0,
         "slotHug": 0,
-        "meanDiffPct": 1.76,
+        "meanDiffPct": 2.06,
         "maxDiffPct": 2.54,
         "worstPair": "589:17760",
-        "generatedAt": "2026-12-08T16:48:30.352Z"
+        "generatedAt": "2026-12-08T18:55:41.128Z"
       },
       "pairs": [
         {
@@ -2548,8 +2548,8 @@
             1,
             1
           ],
-          "diffPixels": 1305,
-          "diffPct": 2.47,
+          "diffPixels": 897,
+          "diffPct": 1.7,
           "passPct": 3,
           "diffPng": "diff/webcomponents/components/textareaField/9762-3109.png",
           "triptychPng": "diff/webcomponents/components/textareaField/9762-3109.triptych.png"
@@ -2580,8 +2580,8 @@
             1,
             1
           ],
-          "diffPixels": 684,
-          "diffPct": 1.3,
+          "diffPixels": 1052,
+          "diffPct": 1.99,
           "passPct": 3,
           "diffPng": "diff/webcomponents/components/textareaField/589-17838.png",
           "triptychPng": "diff/webcomponents/components/textareaField/589-17838.triptych.png"
@@ -2797,7 +2797,7 @@
         "meanDiffPct": 0.57,
         "maxDiffPct": 1.12,
         "worstPair": "4185:3827",
-        "generatedAt": "2026-12-08T16:48:30.352Z"
+        "generatedAt": "2026-12-08T18:55:41.128Z"
       },
       "pairs": [
         {
@@ -3478,34 +3478,34 @@
         "passPct": 1,
         "variants": 5,
         "diffed": 5,
-        "pass": 2,
-        "fail": 3,
+        "pass": 3,
+        "fail": 2,
         "noStory": 0,
         "noBaseline": 0,
         "deferred": 0,
         "unsupported": 0,
         "ignored": 0,
         "slotHug": 0,
-        "meanDiffPct": 10.03,
-        "maxDiffPct": 45.33,
-        "worstPair": "108:12663"
+        "meanDiffPct": 1.02,
+        "maxDiffPct": 2.89,
+        "worstPair": "2072:9433"
       },
       "previous": {
         "passPct": 1,
         "variants": 5,
         "diffed": 5,
-        "pass": 2,
-        "fail": 3,
+        "pass": 3,
+        "fail": 2,
         "noStory": 0,
         "noBaseline": 0,
         "deferred": 0,
         "unsupported": 0,
         "ignored": 0,
         "slotHug": 0,
-        "meanDiffPct": 10.03,
-        "maxDiffPct": 45.33,
-        "worstPair": "108:12663",
-        "generatedAt": "2026-12-08T16:48:30.352Z"
+        "meanDiffPct": 1.02,
+        "maxDiffPct": 2.89,
+        "worstPair": "2072:9433",
+        "generatedAt": "2026-12-08T18:55:41.128Z"
       },
       "pairs": [
         {
@@ -3516,7 +3516,7 @@
           "storyId": "web-components-button-group--align-start",
           "url": "http://localhost:6007/iframe.html?id=web-components-button-group--align-start&viewMode=story&args=buttonStart:!true;buttonEnd:!true",
           "status": "diffed",
-          "pass": false,
+          "pass": true,
           "dims": {
             "baseline": [
               480,
@@ -3529,8 +3529,8 @@
             "dw": 0,
             "dh": 0
           },
-          "diffPixels": 17407,
-          "diffPct": 45.33,
+          "diffPixels": 264,
+          "diffPct": 0.69,
           "passPct": 1,
           "diffPng": "diff/webcomponents/components/buttonGroup/108-12663.png",
           "triptychPng": "diff/webcomponents/components/buttonGroup/108-12663.triptych.png"
@@ -3556,8 +3556,8 @@
             "dw": 0,
             "dh": 0
           },
-          "diffPixels": 875,
-          "diffPct": 2.28,
+          "diffPixels": 1108,
+          "diffPct": 2.89,
           "passPct": 1,
           "diffPng": "diff/webcomponents/components/buttonGroup/2072-9433.png",
           "triptychPng": "diff/webcomponents/components/buttonGroup/2072-9433.triptych.png"
@@ -3583,8 +3583,8 @@
             "dw": 0,
             "dh": 0
           },
-          "diffPixels": 815,
-          "diffPct": 2.12,
+          "diffPixels": 423,
+          "diffPct": 1.1,
           "passPct": 1,
           "diffPng": "diff/webcomponents/components/buttonGroup/2072-9446.png",
           "triptychPng": "diff/webcomponents/components/buttonGroup/2072-9446.triptych.png"
@@ -3682,7 +3682,7 @@
         "meanDiffPct": 0.79,
         "maxDiffPct": 0.79,
         "worstPair": "192:31534",
-        "generatedAt": "2026-12-08T16:48:30.352Z"
+        "generatedAt": "2026-12-08T18:55:41.128Z"
       },
       "pairs": [
         {
@@ -3730,9 +3730,9 @@
         "unsupported": 0,
         "ignored": 0,
         "slotHug": 0,
-        "meanDiffPct": 7.96,
-        "maxDiffPct": 9.19,
-        "worstPair": "228:12297"
+        "meanDiffPct": 1.46,
+        "maxDiffPct": 1.67,
+        "worstPair": "9762:697"
       },
       "previous": {
         "passPct": 1,
@@ -3746,10 +3746,10 @@
         "unsupported": 0,
         "ignored": 0,
         "slotHug": 0,
-        "meanDiffPct": 7.96,
-        "maxDiffPct": 9.19,
-        "worstPair": "228:12297",
-        "generatedAt": "2026-12-08T16:48:30.352Z"
+        "meanDiffPct": 2,
+        "maxDiffPct": 2.27,
+        "worstPair": "9762:697",
+        "generatedAt": "2026-12-08T18:55:41.128Z"
       },
       "pairs": [
         {
@@ -3777,8 +3777,8 @@
             56,
             56
           ],
-          "diffPixels": 23977,
-          "diffPct": 6.73,
+          "diffPixels": 5943,
+          "diffPct": 1.67,
           "passPct": 1,
           "diffPng": "diff/webcomponents/components/dialogBody/9762-697.png",
           "triptychPng": "diff/webcomponents/components/dialogBody/9762-697.triptych.png"
@@ -3799,17 +3799,17 @@
             ],
             "render": [
               932,
-              382
+              576
             ],
             "dw": 0,
-            "dh": -194
+            "dh": 0
           },
           "nodeOverflow": [
             56,
             56
           ],
-          "diffPixels": 49354,
-          "diffPct": 9.19,
+          "diffPixels": 6707,
+          "diffPct": 1.25,
           "passPct": 1,
           "diffPng": "diff/webcomponents/components/dialogBody/228-12297.png",
           "triptychPng": "diff/webcomponents/components/dialogBody/228-12297.triptych.png"
@@ -3834,8 +3834,8 @@
         "unsupported": 0,
         "ignored": 0,
         "slotHug": 0,
-        "meanDiffPct": 8.54,
-        "maxDiffPct": 8.54,
+        "meanDiffPct": 1.47,
+        "maxDiffPct": 1.47,
         "worstPair": "197:19741"
       },
       "previous": {
@@ -3850,10 +3850,10 @@
         "unsupported": 0,
         "ignored": 0,
         "slotHug": 0,
-        "meanDiffPct": 8.54,
-        "maxDiffPct": 8.54,
+        "meanDiffPct": 1.47,
+        "maxDiffPct": 1.47,
         "worstPair": "197:19741",
-        "generatedAt": "2026-12-08T16:48:30.352Z"
+        "generatedAt": "2026-12-08T18:55:41.128Z"
       },
       "pairs": [
         {
@@ -3870,13 +3870,13 @@
             ],
             "render": [
               640,
-              1034
+              1008
             ],
             "dw": 0,
-            "dh": 26
+            "dh": 0
           },
-          "diffPixels": 56511,
-          "diffPct": 8.54,
+          "diffPixels": 9471,
+          "diffPct": 1.47,
           "passPct": 1,
           "diffPng": "diff/webcomponents/components/formContact/197-19741.png",
           "triptychPng": "diff/webcomponents/components/formContact/197-19741.triptych.png"
@@ -3893,34 +3893,34 @@
         "passPct": 1,
         "variants": 2,
         "diffed": 2,
-        "pass": 0,
-        "fail": 2,
+        "pass": 2,
+        "fail": 0,
         "noStory": 0,
         "noBaseline": 0,
         "deferred": 0,
         "unsupported": 0,
         "ignored": 0,
         "slotHug": 0,
-        "meanDiffPct": 5.08,
-        "maxDiffPct": 8.85,
+        "meanDiffPct": 0.59,
+        "maxDiffPct": 0.73,
         "worstPair": "348:15934"
       },
       "previous": {
         "passPct": 1,
         "variants": 2,
         "diffed": 2,
-        "pass": 0,
-        "fail": 2,
+        "pass": 2,
+        "fail": 0,
         "noStory": 0,
         "noBaseline": 0,
         "deferred": 0,
         "unsupported": 0,
         "ignored": 0,
         "slotHug": 0,
-        "meanDiffPct": 5.08,
-        "maxDiffPct": 8.85,
+        "meanDiffPct": 0.59,
+        "maxDiffPct": 0.73,
         "worstPair": "348:15934",
-        "generatedAt": "2026-12-08T16:48:30.352Z"
+        "generatedAt": "2026-12-08T18:55:41.128Z"
       },
       "pairs": [
         {
@@ -3931,7 +3931,7 @@
           "storyId": "web-components-hero-form--default",
           "url": "http://localhost:6007/iframe.html?id=web-components-hero-form--default&viewMode=story",
           "status": "diffed",
-          "pass": false,
+          "pass": true,
           "dims": {
             "baseline": [
               2400,
@@ -3939,13 +3939,13 @@
             ],
             "render": [
               2400,
-              2004
+              1976
             ],
             "dw": 0,
-            "dh": 28
+            "dh": 0
           },
-          "diffPixels": 63367,
-          "diffPct": 1.32,
+          "diffPixels": 21645,
+          "diffPct": 0.46,
           "passPct": 1,
           "diffPng": "diff/webcomponents/components/heroForm/2143-13799.png",
           "triptychPng": "diff/webcomponents/components/heroForm/2143-13799.triptych.png"
@@ -3958,7 +3958,7 @@
           "storyId": "web-components-hero-form--platform-mobile",
           "url": "http://localhost:6007/iframe.html?id=web-components-hero-form--platform-mobile&viewMode=story",
           "status": "diffed",
-          "pass": false,
+          "pass": true,
           "dims": {
             "baseline": [
               750,
@@ -3966,13 +3966,13 @@
             ],
             "render": [
               750,
-              2004
+              1920
             ],
             "dw": 0,
-            "dh": 84
+            "dh": 0
           },
-          "diffPixels": 132982,
-          "diffPct": 8.85,
+          "diffPixels": 10517,
+          "diffPct": 0.73,
           "passPct": 1,
           "diffPng": "diff/webcomponents/components/heroForm/348-15934.png",
           "triptychPng": "diff/webcomponents/components/heroForm/348-15934.triptych.png"
@@ -3989,34 +3989,34 @@
         "passPct": 1,
         "variants": 24,
         "diffed": 12,
-        "pass": 10,
-        "fail": 2,
+        "pass": 11,
+        "fail": 1,
         "noStory": 0,
         "noBaseline": 0,
         "deferred": 12,
         "unsupported": 0,
         "ignored": 0,
         "slotHug": 0,
-        "meanDiffPct": 0.23,
-        "maxDiffPct": 1.49,
+        "meanDiffPct": 0.15,
+        "maxDiffPct": 1.58,
         "worstPair": "34:12271"
       },
       "previous": {
         "passPct": 1,
         "variants": 24,
         "diffed": 12,
-        "pass": 10,
-        "fail": 2,
+        "pass": 11,
+        "fail": 1,
         "noStory": 0,
         "noBaseline": 0,
         "deferred": 12,
         "unsupported": 0,
         "ignored": 0,
         "slotHug": 0,
-        "meanDiffPct": 0.23,
-        "maxDiffPct": 1.49,
+        "meanDiffPct": 0.14,
+        "maxDiffPct": 1.52,
         "worstPair": "34:12271",
-        "generatedAt": "2026-12-08T16:48:30.352Z"
+        "generatedAt": "2026-12-08T18:55:41.128Z"
       },
       "pairs": [
         {
@@ -4317,8 +4317,8 @@
             "dw": 0,
             "dh": 0
           },
-          "diffPixels": 77,
-          "diffPct": 1.49,
+          "diffPixels": 82,
+          "diffPct": 1.58,
           "passPct": 1,
           "diffPng": "diff/webcomponents/components/iconButton/34-12271.png",
           "triptychPng": "diff/webcomponents/components/iconButton/34-12271.triptych.png"
@@ -4333,7 +4333,7 @@
           "storyId": "web-components-icon-button--variant-neutral-state-disabled",
           "url": "http://localhost:6007/iframe.html?id=web-components-icon-button--variant-neutral-state-disabled&viewMode=story&args=icon:star",
           "status": "diffed",
-          "pass": false,
+          "pass": true,
           "dims": {
             "baseline": [
               88,
@@ -4346,8 +4346,8 @@
             "dw": 0,
             "dh": 0
           },
-          "diffPixels": 86,
-          "diffPct": 1.11,
+          "diffPixels": 0,
+          "diffPct": 0,
           "passPct": 1,
           "diffPng": "diff/webcomponents/components/iconButton/11-11545.png",
           "triptychPng": "diff/webcomponents/components/iconButton/11-11545.triptych.png"
@@ -4550,7 +4550,7 @@
         "meanDiffPct": 7.24,
         "maxDiffPct": 8.04,
         "worstPair": "348:13518",
-        "generatedAt": "2026-12-08T16:48:30.352Z"
+        "generatedAt": "2026-12-08T18:55:41.128Z"
       },
       "pairs": [
         {
@@ -4643,10 +4643,10 @@
         "unsupported": 0,
         "ignored": 0,
         "slotHug": 0,
-        "meanDiffPct": 5.2,
-        "maxDiffPct": 5.2,
+        "meanDiffPct": 4.77,
+        "maxDiffPct": 4.77,
         "worstPair": "157:10352",
-        "generatedAt": "2026-12-08T16:48:30.352Z"
+        "generatedAt": "2026-12-08T18:55:41.128Z"
       },
       "pairs": [
         {
@@ -4694,7 +4694,7 @@
         "unsupported": 0,
         "ignored": 0,
         "slotHug": 0,
-        "meanDiffPct": 0.06,
+        "meanDiffPct": 0.1,
         "maxDiffPct": 0.11,
         "worstPair": "2153:7839"
       },
@@ -4710,10 +4710,10 @@
         "unsupported": 0,
         "ignored": 0,
         "slotHug": 0,
-        "meanDiffPct": 0.06,
+        "meanDiffPct": 0.1,
         "maxDiffPct": 0.11,
         "worstPair": "2153:7839",
-        "generatedAt": "2026-12-08T16:48:30.352Z"
+        "generatedAt": "2026-12-08T18:55:41.128Z"
       },
       "pairs": [
         {
@@ -4737,8 +4737,8 @@
             "dw": 0,
             "dh": 0
           },
-          "diffPixels": 0,
-          "diffPct": 0,
+          "diffPixels": 73,
+          "diffPct": 0.09,
           "passPct": 1,
           "diffPng": "diff/webcomponents/components/textContentTitle/2153-5851.png",
           "triptychPng": "diff/webcomponents/components/textContentTitle/2153-5851.triptych.png"
@@ -4791,8 +4791,8 @@
         "ignored": 0,
         "slotHug": 0,
         "meanDiffPct": 0.15,
-        "maxDiffPct": 0.33,
-        "worstPair": "56:9879"
+        "maxDiffPct": 0.36,
+        "worstPair": "56:9873"
       },
       "previous": {
         "passPct": 1,
@@ -4807,9 +4807,9 @@
         "ignored": 0,
         "slotHug": 0,
         "meanDiffPct": 0.15,
-        "maxDiffPct": 0.33,
-        "worstPair": "56:9885",
-        "generatedAt": "2026-12-08T16:48:30.352Z"
+        "maxDiffPct": 0.36,
+        "worstPair": "56:9873",
+        "generatedAt": "2026-12-08T18:55:41.128Z"
       },
       "pairs": [
         {
@@ -4876,8 +4876,8 @@
             "dw": 0,
             "dh": 0
           },
-          "diffPixels": 6,
-          "diffPct": 0.07,
+          "diffPixels": 31,
+          "diffPct": 0.36,
           "passPct": 1,
           "diffPng": "diff/webcomponents/components/tag/56-9873.png",
           "triptychPng": "diff/webcomponents/components/tag/56-9873.triptych.png"
@@ -4958,8 +4958,8 @@
             "dw": 0,
             "dh": 0
           },
-          "diffPixels": 29,
-          "diffPct": 0.33,
+          "diffPixels": 5,
+          "diffPct": 0.06,
           "passPct": 1,
           "diffPng": "diff/webcomponents/components/tag/56-9879.png",
           "triptychPng": "diff/webcomponents/components/tag/56-9879.triptych.png"
@@ -5081,8 +5081,8 @@
             "dw": 0,
             "dh": 0
           },
-          "diffPixels": 27,
-          "diffPct": 0.31,
+          "diffPixels": 4,
+          "diffPct": 0.05,
           "passPct": 1,
           "diffPng": "diff/webcomponents/components/tag/56-8839.png",
           "triptychPng": "diff/webcomponents/components/tag/56-8839.triptych.png"
@@ -5204,8 +5204,8 @@
             "dw": 0,
             "dh": 0
           },
-          "diffPixels": 6,
-          "diffPct": 0.07,
+          "diffPixels": 31,
+          "diffPct": 0.36,
           "passPct": 1,
           "diffPng": "diff/webcomponents/components/tag/56-9867.png",
           "triptychPng": "diff/webcomponents/components/tag/56-9867.triptych.png"
@@ -5242,9 +5242,9 @@
         "unsupported": 0,
         "ignored": 0,
         "slotHug": 0,
-        "meanDiffPct": 0.24,
-        "maxDiffPct": 0.44,
-        "worstPair": "157:10317"
+        "meanDiffPct": 0.27,
+        "maxDiffPct": 0.48,
+        "worstPair": "157:10319"
       },
       "previous": {
         "passPct": 1,
@@ -5261,7 +5261,7 @@
         "meanDiffPct": 0.06,
         "maxDiffPct": 0.06,
         "worstPair": "157:10317",
-        "generatedAt": "2026-12-08T16:48:30.352Z"
+        "generatedAt": "2026-12-08T18:55:41.128Z"
       },
       "pairs": [
         {
@@ -5285,8 +5285,8 @@
             "dw": 0,
             "dh": 0
           },
-          "diffPixels": 46,
-          "diffPct": 0.44,
+          "diffPixels": 6,
+          "diffPct": 0.06,
           "passPct": 1,
           "diffPng": "diff/webcomponents/components/tagToggle/157-10317.png",
           "triptychPng": "diff/webcomponents/components/tagToggle/157-10317.triptych.png"
@@ -5312,8 +5312,8 @@
             "dw": 0,
             "dh": 0
           },
-          "diffPixels": 4,
-          "diffPct": 0.05,
+          "diffPixels": 36,
+          "diffPct": 0.48,
           "passPct": 1,
           "diffPng": "diff/webcomponents/components/tagToggle/157-10319.png",
           "triptychPng": "diff/webcomponents/components/tagToggle/157-10319.triptych.png"
@@ -5357,7 +5357,7 @@
         "meanDiffPct": 0.1,
         "maxDiffPct": 0.1,
         "worstPair": "2087:8487",
-        "generatedAt": "2026-12-08T16:48:30.352Z"
+        "generatedAt": "2026-12-08T18:55:41.128Z"
       },
       "pairs": [
         {
@@ -5424,7 +5424,7 @@
         "meanDiffPct": 0.04,
         "maxDiffPct": 0.04,
         "worstPair": "2087:8486",
-        "generatedAt": "2026-12-08T16:48:30.352Z"
+        "generatedAt": "2026-12-08T18:55:41.128Z"
       },
       "pairs": [
         {
@@ -5491,7 +5491,7 @@
         "meanDiffPct": 0,
         "maxDiffPct": 0,
         "worstPair": "6062:16211",
-        "generatedAt": "2026-12-08T16:48:30.352Z"
+        "generatedAt": "2026-12-08T18:55:41.128Z"
       },
       "pairs": [
         {
@@ -5539,8 +5539,8 @@
         "unsupported": 0,
         "ignored": 0,
         "slotHug": 0,
-        "meanDiffPct": 0.88,
-        "maxDiffPct": 0.88,
+        "meanDiffPct": 0.01,
+        "maxDiffPct": 0.01,
         "worstPair": "2236:16106"
       },
       "previous": {
@@ -5558,7 +5558,7 @@
         "meanDiffPct": 0.88,
         "maxDiffPct": 0.88,
         "worstPair": "2236:16106",
-        "generatedAt": "2026-12-08T16:48:30.352Z"
+        "generatedAt": "2026-12-08T18:55:41.128Z"
       },
       "pairs": [
         {
@@ -5580,8 +5580,8 @@
             "dw": 0,
             "dh": 0
           },
-          "diffPixels": 1843,
-          "diffPct": 0.88,
+          "diffPixels": 29,
+          "diffPct": 0.01,
           "passPct": 1,
           "diffPng": "diff/webcomponents/components/reviewCard/2236-16106.png",
           "triptychPng": "diff/webcomponents/components/reviewCard/2236-16106.triptych.png"
@@ -5606,8 +5606,8 @@
         "unsupported": 0,
         "ignored": 0,
         "slotHug": 0,
-        "meanDiffPct": 0.12,
-        "maxDiffPct": 0.12,
+        "meanDiffPct": 0.86,
+        "maxDiffPct": 0.86,
         "worstPair": "2236:15082"
       },
       "previous": {
@@ -5625,7 +5625,7 @@
         "meanDiffPct": 0.86,
         "maxDiffPct": 0.86,
         "worstPair": "2236:15082",
-        "generatedAt": "2026-12-08T16:48:30.352Z"
+        "generatedAt": "2026-12-08T18:55:41.128Z"
       },
       "pairs": [
         {
@@ -5647,8 +5647,8 @@
             "dw": 0,
             "dh": 0
           },
-          "diffPixels": 185,
-          "diffPct": 0.12,
+          "diffPixels": 1375,
+          "diffPct": 0.86,
           "passPct": 1,
           "diffPng": "diff/webcomponents/components/statsCard/2236-15082.png",
           "triptychPng": "diff/webcomponents/components/statsCard/2236-15082.triptych.png"
@@ -5673,8 +5673,8 @@
         "unsupported": 0,
         "ignored": 0,
         "slotHug": 0,
-        "meanDiffPct": 0,
-        "maxDiffPct": 0,
+        "meanDiffPct": 1.17,
+        "maxDiffPct": 1.17,
         "worstPair": "7717:3946"
       },
       "previous": {
@@ -5689,10 +5689,10 @@
         "unsupported": 0,
         "ignored": 0,
         "slotHug": 0,
-        "meanDiffPct": 1.17,
-        "maxDiffPct": 1.17,
+        "meanDiffPct": 0,
+        "maxDiffPct": 0,
         "worstPair": "7717:3946",
-        "generatedAt": "2026-12-08T16:48:30.352Z"
+        "generatedAt": "2026-12-08T18:55:41.128Z"
       },
       "pairs": [
         {
@@ -5714,8 +5714,8 @@
             "dw": 0,
             "dh": 0
           },
-          "diffPixels": 4,
-          "diffPct": 0,
+          "diffPixels": 1647,
+          "diffPct": 1.17,
           "passPct": 1.5,
           "diffPng": "diff/webcomponents/components/testimonialCard/7717-3946.png",
           "triptychPng": "diff/webcomponents/components/testimonialCard/7717-3946.triptych.png"
@@ -5759,7 +5759,7 @@
         "meanDiffPct": null,
         "maxDiffPct": null,
         "worstPair": null,
-        "generatedAt": "2026-12-08T16:48:30.352Z"
+        "generatedAt": "2026-12-08T18:55:41.128Z"
       },
       "pairs": [
         {
@@ -5902,10 +5902,10 @@
         "unsupported": 0,
         "ignored": 0,
         "slotHug": 0,
-        "meanDiffPct": 1.22,
+        "meanDiffPct": 1.07,
         "maxDiffPct": 1.92,
         "worstPair": "1444:13098",
-        "generatedAt": "2026-12-08T16:48:30.352Z"
+        "generatedAt": "2026-12-08T18:55:41.128Z"
       },
       "pairs": [
         {
@@ -5986,8 +5986,8 @@
             "dw": 0,
             "dh": 0
           },
-          "diffPixels": 2957,
-          "diffPct": 0.82,
+          "diffPixels": 841,
+          "diffPct": 0.23,
           "passPct": 2.5,
           "diffPng": "diff/webcomponents/components/pricingCard/1444-11847.png",
           "triptychPng": "diff/webcomponents/components/pricingCard/1444-11847.triptych.png"
@@ -6014,8 +6014,8 @@
             "dw": 0,
             "dh": 0
           },
-          "diffPixels": 1215,
-          "diffPct": 0.34,
+          "diffPixels": 3354,
+          "diffPct": 0.93,
           "passPct": 2.5,
           "diffPng": "diff/webcomponents/components/pricingCard/1444-13104.png",
           "triptychPng": "diff/webcomponents/components/pricingCard/1444-13104.triptych.png"
@@ -6040,8 +6040,8 @@
         "unsupported": 0,
         "ignored": 0,
         "slotHug": 0,
-        "meanDiffPct": 0.16,
-        "maxDiffPct": 0.16,
+        "meanDiffPct": 0.4,
+        "maxDiffPct": 0.4,
         "worstPair": "7753:4465"
       },
       "previous": {
@@ -6059,7 +6059,7 @@
         "meanDiffPct": 0.4,
         "maxDiffPct": 0.4,
         "worstPair": "7753:4465",
-        "generatedAt": "2026-12-08T16:48:30.352Z"
+        "generatedAt": "2026-12-08T18:55:41.128Z"
       },
       "pairs": [
         {
@@ -6081,8 +6081,8 @@
             "dw": 0,
             "dh": 0
           },
-          "diffPixels": 561,
-          "diffPct": 0.16,
+          "diffPixels": 1441,
+          "diffPct": 0.4,
           "passPct": 1,
           "diffPng": "diff/webcomponents/components/productInfoCard/7753-4465.png",
           "triptychPng": "diff/webcomponents/components/productInfoCard/7753-4465.triptych.png"
@@ -6126,7 +6126,7 @@
         "meanDiffPct": 0.12,
         "maxDiffPct": 0.39,
         "worstPair": "9762:1125",
-        "generatedAt": "2026-12-08T16:48:30.352Z"
+        "generatedAt": "2026-12-08T18:55:41.128Z"
       },
       "pairs": [
         {
@@ -6516,7 +6516,7 @@
         "meanDiffPct": 0.01,
         "maxDiffPct": 0.01,
         "worstPair": "2010:15581",
-        "generatedAt": "2026-12-08T16:48:30.352Z"
+        "generatedAt": "2026-12-08T18:55:41.128Z"
       },
       "pairs": [
         {
@@ -6583,7 +6583,7 @@
         "meanDiffPct": null,
         "maxDiffPct": null,
         "worstPair": null,
-        "generatedAt": "2026-12-08T16:48:30.352Z"
+        "generatedAt": "2026-12-08T18:55:41.128Z"
       },
       "pairs": [
         {
@@ -6650,7 +6650,7 @@
         "meanDiffPct": 0,
         "maxDiffPct": 0,
         "worstPair": "2010:10204",
-        "generatedAt": "2026-12-08T16:48:30.352Z"
+        "generatedAt": "2026-12-08T18:55:41.128Z"
       },
       "pairs": [
         {
@@ -6746,7 +6746,7 @@
         "meanDiffPct": 0,
         "maxDiffPct": 0,
         "worstPair": "2077:11663",
-        "generatedAt": "2026-12-08T16:48:30.352Z"
+        "generatedAt": "2026-12-08T18:55:41.128Z"
       },
       "pairs": [
         {
@@ -6813,7 +6813,7 @@
         "meanDiffPct": 0,
         "maxDiffPct": 0,
         "worstPair": "2142:11622",
-        "generatedAt": "2026-12-08T16:48:30.352Z"
+        "generatedAt": "2026-12-08T18:55:41.128Z"
       },
       "pairs": [
         {
@@ -6897,19 +6897,19 @@
       "previous": {
         "passPct": 1,
         "variants": 1,
-        "diffed": 0,
+        "diffed": 1,
         "pass": 0,
-        "fail": 0,
+        "fail": 1,
         "noStory": 0,
         "noBaseline": 0,
         "deferred": 0,
         "unsupported": 0,
         "ignored": 0,
-        "slotHug": 1,
-        "meanDiffPct": null,
-        "maxDiffPct": null,
-        "worstPair": null,
-        "generatedAt": "2026-12-08T16:48:30.352Z"
+        "slotHug": 0,
+        "meanDiffPct": 2.26,
+        "maxDiffPct": 2.26,
+        "worstPair": "2087:8484",
+        "generatedAt": "2026-12-08T18:55:41.128Z"
       },
       "pairs": [
         {
@@ -6959,8 +6959,8 @@
         "unsupported": 0,
         "ignored": 0,
         "slotHug": 0,
-        "meanDiffPct": 6.82,
-        "maxDiffPct": 6.82,
+        "meanDiffPct": 5.96,
+        "maxDiffPct": 5.96,
         "worstPair": "321:9427"
       },
       "previous": {
@@ -6975,10 +6975,10 @@
         "unsupported": 0,
         "ignored": 0,
         "slotHug": 0,
-        "meanDiffPct": 6.82,
-        "maxDiffPct": 6.82,
+        "meanDiffPct": 5.96,
+        "maxDiffPct": 5.96,
         "worstPair": "321:9427",
-        "generatedAt": "2026-12-08T16:48:30.352Z"
+        "generatedAt": "2026-12-08T18:55:41.128Z"
       },
       "pairs": [
         {
@@ -7004,8 +7004,8 @@
             56,
             56
           ],
-          "diffPixels": 100531,
-          "diffPct": 6.82,
+          "diffPixels": 87918,
+          "diffPct": 5.96,
           "passPct": 1,
           "diffPng": "diff/webcomponents/compositions/dialogCookiesDesktop/321-9427.png",
           "triptychPng": "diff/webcomponents/compositions/dialogCookiesDesktop/321-9427.triptych.png"
@@ -7049,7 +7049,7 @@
         "meanDiffPct": 44.98,
         "maxDiffPct": 44.98,
         "worstPair": "321:9970",
-        "generatedAt": "2026-12-08T16:48:30.352Z"
+        "generatedAt": "2026-12-08T18:55:41.128Z"
       },
       "pairs": [
         {
@@ -7120,7 +7120,7 @@
         "meanDiffPct": 3.32,
         "maxDiffPct": 3.32,
         "worstPair": "321:9718",
-        "generatedAt": "2026-12-08T16:48:30.352Z"
+        "generatedAt": "2026-12-08T18:55:41.128Z"
       },
       "pairs": [
         {
@@ -7172,8 +7172,8 @@
         "unsupported": 0,
         "ignored": 0,
         "slotHug": 0,
-        "meanDiffPct": 35.21,
-        "maxDiffPct": 35.21,
+        "meanDiffPct": 34.51,
+        "maxDiffPct": 34.51,
         "worstPair": "321:9974"
       },
       "previous": {
@@ -7188,10 +7188,10 @@
         "unsupported": 0,
         "ignored": 0,
         "slotHug": 0,
-        "meanDiffPct": 35.21,
-        "maxDiffPct": 35.21,
+        "meanDiffPct": 34.51,
+        "maxDiffPct": 34.51,
         "worstPair": "321:9974",
-        "generatedAt": "2026-12-08T16:48:30.352Z"
+        "generatedAt": "2026-12-08T18:55:41.128Z"
       },
       "pairs": [
         {
@@ -7217,8 +7217,8 @@
             56,
             56
           ],
-          "diffPixels": 519185,
-          "diffPct": 35.21,
+          "diffPixels": 508843,
+          "diffPct": 34.51,
           "passPct": 1,
           "diffPng": "diff/webcomponents/compositions/dialogUpgradeDesktopDark/321-9974.png",
           "triptychPng": "diff/webcomponents/compositions/dialogUpgradeDesktopDark/321-9974.triptych.png"
@@ -7243,8 +7243,8 @@
         "unsupported": 0,
         "ignored": 0,
         "slotHug": 0,
-        "meanDiffPct": 3.9,
-        "maxDiffPct": 3.9,
+        "meanDiffPct": 3.2,
+        "maxDiffPct": 3.2,
         "worstPair": "227:18235"
       },
       "previous": {
@@ -7259,10 +7259,10 @@
         "unsupported": 0,
         "ignored": 0,
         "slotHug": 0,
-        "meanDiffPct": 3.9,
-        "maxDiffPct": 3.9,
+        "meanDiffPct": 3.2,
+        "maxDiffPct": 3.2,
         "worstPair": "227:18235",
-        "generatedAt": "2026-12-08T16:48:30.352Z"
+        "generatedAt": "2026-12-08T18:55:41.128Z"
       },
       "pairs": [
         {
@@ -7288,8 +7288,8 @@
             56,
             56
           ],
-          "diffPixels": 57505,
-          "diffPct": 3.9,
+          "diffPixels": 47165,
+          "diffPct": 3.2,
           "passPct": 1,
           "diffPng": "diff/webcomponents/compositions/dialogUpgradeDesktopLight/227-18235.png",
           "triptychPng": "diff/webcomponents/compositions/dialogUpgradeDesktopLight/227-18235.triptych.png"
@@ -7314,8 +7314,8 @@
         "unsupported": 0,
         "ignored": 0,
         "slotHug": 0,
-        "meanDiffPct": 9.76,
-        "maxDiffPct": 9.76,
+        "meanDiffPct": 9.28,
+        "maxDiffPct": 9.28,
         "worstPair": "315:30280"
       },
       "previous": {
@@ -7330,10 +7330,10 @@
         "unsupported": 0,
         "ignored": 0,
         "slotHug": 0,
-        "meanDiffPct": 9.76,
-        "maxDiffPct": 9.76,
+        "meanDiffPct": 9.63,
+        "maxDiffPct": 9.63,
         "worstPair": "315:30280",
-        "generatedAt": "2026-12-08T16:48:30.352Z"
+        "generatedAt": "2026-12-08T18:55:41.128Z"
       },
       "pairs": [
         {
@@ -7359,8 +7359,8 @@
             56,
             56
           ],
-          "diffPixels": 118930,
-          "diffPct": 9.76,
+          "diffPixels": 113085,
+          "diffPct": 9.28,
           "passPct": 1,
           "diffPng": "diff/webcomponents/compositions/dialogUpgradeMobileOverride/315-30280.png",
           "triptychPng": "diff/webcomponents/compositions/dialogUpgradeMobileOverride/315-30280.triptych.png"
@@ -7385,8 +7385,8 @@
         "unsupported": 0,
         "ignored": 0,
         "slotHug": 0,
-        "meanDiffPct": 9.97,
-        "maxDiffPct": 9.97,
+        "meanDiffPct": 9.44,
+        "maxDiffPct": 9.44,
         "worstPair": "321:9967"
       },
       "previous": {
@@ -7401,10 +7401,10 @@
         "unsupported": 0,
         "ignored": 0,
         "slotHug": 0,
-        "meanDiffPct": 9.97,
-        "maxDiffPct": 9.97,
+        "meanDiffPct": 9.92,
+        "maxDiffPct": 9.92,
         "worstPair": "321:9967",
-        "generatedAt": "2026-12-08T16:48:30.352Z"
+        "generatedAt": "2026-12-08T18:55:41.128Z"
       },
       "pairs": [
         {
@@ -7430,8 +7430,8 @@
             56,
             56
           ],
-          "diffPixels": 121416,
-          "diffPct": 9.97,
+          "diffPixels": 114983,
+          "diffPct": 9.44,
           "passPct": 1,
           "diffPng": "diff/webcomponents/compositions/dialogUpgradeMobileDark/321-9967.png",
           "triptychPng": "diff/webcomponents/compositions/dialogUpgradeMobileDark/321-9967.triptych.png"

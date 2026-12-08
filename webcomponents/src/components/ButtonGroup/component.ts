@@ -26,6 +26,8 @@ export class ButtonGroup extends LitElement {
     css`@layer specs { :host { display: block; } }`,
     unsafeCSS(styles0),
     css`@layer specs { :host([align="stack"]) .button-group__button { align-self: stretch; flex: 0 0 auto; width: auto; } }`,
+    // Start, end and center hug the buttons, as in Figma: the emitted rules leave flex-grow: 1.
+    css`@layer specs { :host([align="start"]) .button-group__button, :host([align="end"]) .button-group__button, :host([align="center"]) .button-group__button { flex: 0 0 auto; } }`,
   ];
 
   static properties = {

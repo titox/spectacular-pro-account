@@ -1,0 +1,13 @@
+/* Hand-written. Emit never overwrites this file. Imported by component.ts as a global sheet,
+   because the text and the actions are slotted light-DOM content.
+   Figma rounds the heading (28.8) and body (22.4) line heights to 29 and 22 px per text node. */
+dialog-body [data-element="textHeading"] {
+  line-height: 29px;
+  letter-spacing: var(--heading-letter-spacing);
+}
+dialog-body [data-element="bodyText"] {
+  line-height: 22px;
+}
+dialog-body[type="sheet"] [data-element="containerTextHeading"] {
+  flex: 1;
+}

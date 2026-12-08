@@ -1,0 +1,16 @@
+/* Hand-written. Emit never overwrites this file. Loaded by component.ts.
+   The nested Text Content Title carries instance overrides the emit drops: the subtitle uses
+   Text/Default/Default, and on Mobile the title is Title Page (48/57.6) instead of Title Hero. */
+text-content-title::part(subtitle) {
+  color: var(--color-text-default-default);
+}
+:host([platform="mobile"]) text-content-title::part(title) {
+  font: var(--title-page);
+  letter-spacing: var(--title-page-letter-spacing, normal);
+}
+
+/* The Mobile variant is a 375 px frame: the Web Components host does not get the mobile
+   responsive theme from an ancestor, so it takes the theme's device width itself. */
+:host([platform="mobile"]) {
+  --responsive-device-width: 375px;
+}
