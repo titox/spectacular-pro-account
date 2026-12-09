@@ -1,0 +1,17 @@
+title: Menu Separator
+anatomy:
+  root:
+    type: container
+  rule:
+    type: rectangle
+    $extensions:
+      com.figma:
+        name: Rule
+props: {}
+metadata:
+  source:
+    pageId: 87:18810
+    nodeId: 9762:731
+    nodeType: COMPONENT
+  lastUpdated: 2026-12-08T16:15:31.000Z
+  concern: api

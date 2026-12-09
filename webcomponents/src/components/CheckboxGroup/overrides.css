@@ -1,0 +1,5 @@
+@layer specs {
+  /* Figma rounds the 22.4px line heights of the fields to 22px; fractional heights add up over the rows.
+     The fields keep their text in their own shadow roots, so the font token is redefined on the host. */
+  .checkbox-group__checkbox-field { --body-base: 400 16px/22px "Inter", sans-serif; }
+}

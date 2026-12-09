@@ -1,0 +1,211 @@
+metadata:
+  source:
+    pageId: 516:12822
+    nodeId: 2194:14984
+    nodeType: COMPONENT_SET
+  lastUpdated: 2026-12-08T16:15:31.000Z
+  concern: examples
+slotContentExamples:
+  navigationPillList__slot__default:
+    anatomy:
+      navigationPill:
+        type: instance
+        instanceOf: navigationPill
+        $extensions:
+          com.figma:
+            name: Navigation Pill
+      navigationPill2:
+        type: instance
+        instanceOf: navigationPill
+        $extensions:
+          com.figma:
+            name: Navigation Pill__2
+      navigationPill3:
+        type: instance
+        instanceOf: navigationPill
+        $extensions:
+          com.figma:
+            name: Navigation Pill__3
+      navigationPill4:
+        type: instance
+        instanceOf: navigationPill
+        $extensions:
+          com.figma:
+            name: Navigation Pill__4
+      navigationPill5:
+        type: instance
+        instanceOf: navigationPill
+        $extensions:
+          com.figma:
+            name: Navigation Pill__5
+      navigationPill6:
+        type: instance
+        instanceOf: navigationPill
+        $extensions:
+          com.figma:
+            name: Navigation Pill__6
+      navigationPill7:
+        type: instance
+        instanceOf: navigationPill
+        $extensions:
+          com.figma:
+            name: Navigation Pill__7
+    elements:
+      navigationPill:
+        styles:
+          layoutSizingHorizontal: HUG
+          layoutSizingVertical: HUG
+        propConfigurations:
+          label: Link
+          state: Active
+        instanceOf: navigationPill
+      navigationPill2:
+        styles:
+          layoutSizingHorizontal: HUG
+          layoutSizingVertical: HUG
+        propConfigurations:
+          label: Link
+          state: Default
+        instanceOf: navigationPill
+      navigationPill3:
+        styles:
+          layoutSizingHorizontal: HUG
+          layoutSizingVertical: HUG
+        propConfigurations:
+          label: Link
+          state: Default
+        instanceOf: navigationPill
+      navigationPill4:
+        styles:
+          layoutSizingHorizontal: HUG
+          layoutSizingVertical: HUG
+        propConfigurations:
+          label: Link
+          state: Default
+        instanceOf: navigationPill
+      navigationPill5:
+        styles:
+          layoutSizingHorizontal: HUG
+          layoutSizingVertical: HUG
+        propConfigurations:
+          label: Link
+          state: Default
+        instanceOf: navigationPill
+      navigationPill6:
+        styles:
+          layoutSizingHorizontal: HUG
+          layoutSizingVertical: HUG
+        propConfigurations:
+          label: Link
+          state: Default
+        instanceOf: navigationPill
+      navigationPill7:
+        styles:
+          layoutSizingHorizontal: HUG
+          layoutSizingVertical: HUG
+        propConfigurations:
+          label: Link
+          state: Default
+        instanceOf: navigationPill
+    layout:
+      - navigationPill
+      - navigationPill2
+      - navigationPill3
+      - navigationPill4
+      - navigationPill5
+      - navigationPill6
+      - navigationPill7
+  navigationPillList__slot2__column:
+    anatomy:
+      navigationPill:
+        type: instance
+        instanceOf: navigationPill
+        $extensions:
+          com.figma:
+            name: Navigation Pill
+      navigationPill2:
+        type: instance
+        instanceOf: navigationPill
+        $extensions:
+          com.figma:
+            name: Navigation Pill__2
+      navigationPill3:
+        type: instance
+        instanceOf: navigationPill
+        $extensions:
+          com.figma:
+            name: Navigation Pill__3
+      navigationPill4:
+        type: instance
+        instanceOf: navigationPill
+        $extensions:
+          com.figma:
+            name: Navigation Pill__4
+      navigationPill5:
+        type: instance
+        instanceOf: navigationPill
+        $extensions:
+          com.figma:
+            name: Navigation Pill__5
+      navigationPill6:
+        type: instance
+        instanceOf: navigationPill
+        $extensions:
+          com.figma:
+            name: Navigation Pill__6
+    elements:
+      navigationPill:
+        styles:
+          layoutSizingHorizontal: FILL
+          layoutSizingVertical: HUG
+        propConfigurations:
+          label: Link
+          state: Default
+        instanceOf: navigationPill
+      navigationPill2:
+        styles:
+          layoutSizingHorizontal: FILL
+          layoutSizingVertical: HUG
+        propConfigurations:
+          label: Link
+          state: Active
+        instanceOf: navigationPill
+      navigationPill3:
+        styles:
+          layoutSizingHorizontal: FILL
+          layoutSizingVertical: HUG
+        propConfigurations:
+          label: Link
+          state: Default
+        instanceOf: navigationPill
+      navigationPill4:
+        styles:
+          layoutSizingHorizontal: FILL
+          layoutSizingVertical: HUG
+        propConfigurations:
+          label: Link
+          state: Default
+        instanceOf: navigationPill
+      navigationPill5:
+        styles:
+          layoutSizingHorizontal: FILL
+          layoutSizingVertical: HUG
+        propConfigurations:
+          label: Link
+          state: Default
+        instanceOf: navigationPill
+      navigationPill6:
+        styles:
+          layoutSizingHorizontal: FILL
+          layoutSizingVertical: HUG
+        propConfigurations:
+          label: Link
+          state: Default
+        instanceOf: navigationPill
+    layout:
+      - navigationPill
+      - navigationPill2
+      - navigationPill3
+      - navigationPill4
+      - navigationPill5
+      - navigationPill6

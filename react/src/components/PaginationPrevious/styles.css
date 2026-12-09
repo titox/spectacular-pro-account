@@ -1,0 +1,64 @@
+/* Generated. Do not edit — regenerate with `specs react`. */
+
+@layer specs {
+
+.pagination-previous, .pagination-previous * {
+  box-sizing: border-box;
+}
+
+.pagination-previous {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  gap: var(--size-space-200);
+  width: fit-content;
+  height: fit-content;
+  border-radius: var(--size-radius-200);
+  padding-block: var(--size-space-200);
+  padding-inline: var(--size-space-300);
+}
+
+.pagination-previous__arrow-left {
+  flex-shrink: 0;
+  background-color: var(--color-icon-default-default);
+  width: 16px;
+  height: 16px;
+  mask: var(--glyph, none) no-repeat center / contain;
+  -webkit-mask: var(--glyph, none) no-repeat center / contain;
+  display: block;
+}
+
+.pagination-previous__previous {
+  height: fit-content;
+  flex-shrink: 0;
+  color: var(--color-text-default-default);
+  font: var(--single-line-body-base);
+  letter-spacing: var(--single-line-body-base-letter-spacing, normal);
+  display: inline-block;
+}
+
+/* Variant: state=Hover */
+.pagination-previous:hover:not(:disabled):not([aria-disabled="true"]) {
+  background: var(--color-background-default-default-hover);
+}
+
+/* Variant: state=Disabled */
+.pagination-previous:disabled,
+.pagination-previous[aria-disabled="true"] {
+  opacity: 0.5;
+}
+
+/* Variant: state=Disabled — previous */
+.pagination-previous:disabled .pagination-previous__previous,
+.pagination-previous[aria-disabled="true"] .pagination-previous__previous {
+  color: var(--color-text-default-secondary);
+}
+
+/* Disabled affordance: the states convention names a disabled concept. */
+.pagination-previous:disabled,
+.pagination-previous[aria-disabled="true"] {
+  cursor: not-allowed;
+}
+
+}

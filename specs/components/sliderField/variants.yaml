@@ -1,0 +1,189 @@
+default:
+  layout:
+    - root:
+        - label:
+            - label
+            - sliderOutput:
+                - prefix
+                - value
+        - slider:
+            - block:
+                - knobStart
+                - slider
+                - knobEnd
+        - description
+  elements:
+    root:
+      styles:
+        minWidth: 120
+        layoutMode: VERTICAL
+        layoutSizingHorizontal: HUG
+        layoutSizingVertical: HUG
+        itemSpacing:
+          $token: Size/Space/300
+          $type: dimension
+    label:
+      styles:
+        layoutSizingHorizontal: FILL
+        layoutSizingVertical: HUG
+        textColor:
+          $token: Color/Text/Default/Default
+          $type: color
+        typography:
+          $token: Body Base
+          $type: typography
+      content:
+        $binding: "#/props/label"
+    sliderOutput:
+      styles:
+        crossAxisAlignment: CENTER
+        layoutMode: HORIZONTAL
+        layoutSizingHorizontal: HUG
+        layoutSizingVertical: HUG
+    prefix:
+      styles:
+        layoutSizingHorizontal: HUG
+        layoutSizingVertical: HUG
+        textColor:
+          $token: Color/Text/Default/Default
+          $type: color
+        typography:
+          $token: Body Small
+          $type: typography
+        textAlignHorizontal: END
+      content: $
+    value:
+      styles:
+        layoutSizingHorizontal: HUG
+        layoutSizingVertical: HUG
+        textColor:
+          $token: Color/Text/Default/Default
+          $type: color
+        typography:
+          $token: Body Small
+          $type: typography
+        textAlignHorizontal: END
+      content: 0-100
+    slider:
+      styles:
+        clipsContent: true
+        primaryAxisSizingMode: FIXED
+        layoutMode: HORIZONTAL
+        layoutSizingHorizontal: FILL
+        layoutSizingVertical: HUG
+    block:
+      styles:
+        cornerRadius:
+          $token: Size/Radius/Full
+          $type: dimension
+        height: 8
+        primaryAxisSizingMode: FIXED
+        crossAxisAlignment: CENTER
+        layoutMode: HORIZONTAL
+        layoutSizingHorizontal: FILL
+        backgroundColor:
+          $token: Color/Background/Brand/Secondary
+          $type: color
+    knobStart:
+      styles:
+        clipsContent: true
+        cornerRadius:
+          $token: Size/Radius/Full
+          $type: dimension
+        width: 16
+        height: 16
+        backgroundColor:
+          $token: Color/Background/Brand/Default
+          $type: color
+    knobEnd:
+      styles:
+        clipsContent: true
+        cornerRadius:
+          $token: Size/Radius/Full
+          $type: dimension
+        width: 16
+        height: 16
+        backgroundColor:
+          $token: Color/Background/Brand/Default
+          $type: color
+    description:
+      styles:
+        visible:
+          if:
+            condition:
+              operation: isNull
+              args:
+                value:
+                  $binding: "#/props/description"
+            then: false
+            else: true
+        layoutSizingHorizontal: FILL
+        layoutSizingVertical: HUG
+        textColor:
+          $token: Color/Text/Default/Secondary
+          $type: color
+        typography:
+          $token: Body Base
+          $type: typography
+      content:
+        $binding: "#/props/description"
+variants:
+  - configuration:
+      state: Disabled
+    elements:
+      knobStart:
+        styles:
+          strokes:
+            $token: Color/Border/Disabled/default
+            $type: color
+          strokeWeight:
+            $token: Size/Stroke/Border
+            $type: dimension
+          backgroundColor:
+            $token: Color/Background/Disabled/Default
+            $type: color
+      knobEnd:
+        styles:
+          strokes:
+            $token: Color/Border/Disabled/default
+            $type: color
+          strokeWeight:
+            $token: Size/Stroke/Border
+            $type: dimension
+          backgroundColor:
+            $token: Color/Background/Disabled/Default
+            $type: color
+  - configuration:
+      state: Hover
+    elements:
+      label:
+        content: Label
+      description:
+        styles:
+          visible: true
+        content: Description
+  - configuration:
+      state: Focus
+    elements:
+      label:
+        content: Label
+      knobStart:
+        styles:
+          strokes:
+            $token: Color/Border/Focus/Default
+            $type: color
+          strokeAlign: OUTSIDE
+          strokeWeight:
+            $token: Size/Stroke/Focus Ring
+            $type: dimension
+      description:
+        styles:
+          visible: true
+        content: Description
+metadata:
+  source:
+    pageId: 128:10423
+    nodeId: 589:17676
+    nodeType: COMPONENT_SET
+  lastUpdated: 2026-12-08T16:15:31.000Z
+  concern: variants

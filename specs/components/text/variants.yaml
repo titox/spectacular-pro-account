@@ -4,11 +4,12 @@ default:
       styles:
         layoutSizingHorizontal: HUG
         layoutSizingVertical: HUG
-        textColor: "#1E1E1EFF"
+        textColor:
+          $token: Color/Text/Default/Default
+          $type: color
         typography:
-          fontFamily: Inter
-          fontStyle: Regular
-          lineHeight: 140%
+          $token: Body Base
+          $type: typography
       content:
         $binding: "#/props/text"
 variants: []
@@ -17,5 +18,5 @@ metadata:
     pageId: 368:11410
     nodeId: 2087:8487
     nodeType: COMPONENT
-  lastUpdated: 2026-12-08T08:35:25.000Z
+  lastUpdated: 2026-12-08T16:15:31.000Z
   concern: variants

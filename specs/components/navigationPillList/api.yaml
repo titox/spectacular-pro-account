@@ -1,0 +1,85 @@
+title: Navigation Pill List
+anatomy:
+  root:
+    type: container
+  slot:
+    type: slot
+    $extensions:
+      com.figma:
+        name: Slot
+  slot2:
+    type: slot
+    detectedIn: Direction=Column
+    $extensions:
+      com.figma:
+        name: Slot 2
+props:
+  direction:
+    type: string
+    default: Row
+    enum:
+      - Row
+      - Column
+    nullable: false
+    $extensions:
+      com.figma:
+        name: Direction
+  link6:
+    type: boolean
+    default: true
+    $extensions:
+      com.figma:
+        name: Link 6
+  link2:
+    type: boolean
+    default: true
+    $extensions:
+      com.figma:
+        name: Link 2
+  link5:
+    type: boolean
+    default: true
+    $extensions:
+      com.figma:
+        name: Link 5
+  link4:
+    type: boolean
+    default: true
+    $extensions:
+      com.figma:
+        name: Link 4
+  link3:
+    type: boolean
+    default: true
+    $extensions:
+      com.figma:
+        name: Link 3
+  link1:
+    type: boolean
+    default: true
+    $extensions:
+      com.figma:
+        name: Link 1
+  link7:
+    type: boolean
+    default: true
+    $extensions:
+      com.figma:
+        name: Link 7
+  slot:
+    type: slot
+    $extensions:
+      com.figma:
+        name: Slot
+  slot2:
+    type: slot
+    $extensions:
+      com.figma:
+        name: Slot 2
+metadata:
+  source:
+    pageId: 516:12822
+    nodeId: 2194:14984
+    nodeType: COMPONENT_SET
+  lastUpdated: 2026-12-08T16:15:31.000Z
+  concern: api

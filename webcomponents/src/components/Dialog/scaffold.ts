@@ -4,7 +4,7 @@ import { LitElement, html, css, unsafeCSS, nothing } from 'lit';
 import styles0 from './host.css?inline';
 import './light.css';
 import { type DialogProps } from './contract';
-import '../DialogBody/scaffold';
+import '../DialogBody/component';
 
 const TAG = 'dialog-el';
 

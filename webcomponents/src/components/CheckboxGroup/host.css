@@ -1,0 +1,30 @@
+/* Generated. Do not edit — regenerate with `specs webcomponents`. */
+
+@layer specs {
+
+:host, :host * {
+  box-sizing: border-box;
+}
+
+:host {
+  display: flex;
+  flex-direction: row;
+  gap: var(--size-space-300);
+  width: fit-content;
+  height: fit-content;
+}
+
+.checkbox-group__checkbox-field.checkbox-group__checkbox-field {
+  width: fit-content;
+  height: fit-content;
+  flex-shrink: 0;
+}
+
+/* Variant: orientation=vertical */
+:host([orientation="vertical"]) {
+  display: flex;
+  flex-direction: column;
+  height: 268px;
+}
+
+}

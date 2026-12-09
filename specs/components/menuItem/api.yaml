@@ -1,0 +1,85 @@
+title: Menu Item
+anatomy:
+  root:
+    type: container
+  star:
+    type: glyph
+    $extensions:
+      com.figma:
+        name: Star
+  body:
+    type: container
+    $extensions:
+      com.figma:
+        name: Body
+  row:
+    type: container
+    $extensions:
+      com.figma:
+        name: Row
+  label:
+    type: text
+    $extensions:
+      com.figma:
+        name: Label
+  menuShortcut:
+    type: instance
+    instanceOf: menuShortcut
+    $extensions:
+      com.figma:
+        name: Menu Shortcut
+  description:
+    type: text
+    $extensions:
+      com.figma:
+        name: Description
+props:
+  state:
+    type: string
+    default: Default
+    enum:
+      - Default
+      - Hover
+      - Disabled
+    nullable: false
+    $extensions:
+      com.figma:
+        name: State
+  icon:
+    type: string
+    examples:
+      - star
+    nullable: true
+    $extensions:
+      com.figma:
+        visibilityProp: Has Icon
+        name: Icon
+  hasShortcut:
+    type: boolean
+    default: true
+    $extensions:
+      com.figma:
+        name: Has Shortcut
+  label:
+    type: string
+    examples:
+      - Menu Label
+    $extensions:
+      com.figma:
+        name: Label
+  description:
+    type: string
+    examples:
+      - Menu description.
+    nullable: true
+    $extensions:
+      com.figma:
+        visibilityProp: Has Description
+        name: Description
+metadata:
+  source:
+    pageId: 87:18810
+    nodeId: 9762:743
+    nodeType: COMPONENT_SET
+  lastUpdated: 2026-12-08T16:15:31.000Z
+  concern: api

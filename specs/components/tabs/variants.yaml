@@ -1,0 +1,21 @@
+default:
+  elements:
+    root:
+      children:
+        $binding: "#/props/slot"
+        examples:
+          - $slotContent: "#/components/tabs/slotContentExamples/tabs__slot__default"
+      styles:
+        crossAxisAlignment: CENTER
+        layoutMode: HORIZONTAL
+        layoutSizingHorizontal: HUG
+        layoutSizingVertical: HUG
+        clipsContent: true
+variants: []
+metadata:
+  source:
+    pageId: 128:11109
+    nodeId: 3729:13362
+    nodeType: COMPONENT
+  lastUpdated: 2026-12-08T16:15:31.000Z
+  concern: variants

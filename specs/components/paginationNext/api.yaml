@@ -1,0 +1,33 @@
+title: Pagination Next
+anatomy:
+  root:
+    type: container
+  next:
+    type: text
+    $extensions:
+      com.figma:
+        name: Next
+  arrowRight:
+    type: glyph
+    $extensions:
+      com.figma:
+        name: Arrow right
+props:
+  state:
+    type: string
+    default: Default
+    enum:
+      - Default
+      - Hover
+      - Disabled
+    nullable: false
+    $extensions:
+      com.figma:
+        name: State
+metadata:
+  source:
+    pageId: 128:10525
+    nodeId: 9762:870
+    nodeType: COMPONENT_SET
+  lastUpdated: 2026-12-08T16:15:31.000Z
+  concern: api

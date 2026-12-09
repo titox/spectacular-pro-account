@@ -1,0 +1,9 @@
+@layer specs {
+  /* The emit drops the Current states. */
+  :host([state="current"]),
+  :host([state="current hover"]) { background: var(--color-background-brand-default); }
+  :host([state="current hover"]) { background: var(--color-background-brand-hover); }
+  :host([state="current"]) .pagination-page__1,
+  :host([state="current hover"]) .pagination-page__1 { color: var(--color-text-brand-on-brand); }
+  :host([state="current"]:hover) { background: var(--color-background-brand-hover); }
+}

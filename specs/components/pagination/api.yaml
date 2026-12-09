@@ -1,0 +1,30 @@
+title: Pagination
+anatomy:
+  root:
+    type: container
+  paginationPrevious:
+    type: instance
+    instanceOf: paginationPrevious
+    $extensions:
+      com.figma:
+        name: Pagination Previous
+  paginationList:
+    type: instance
+    instanceOf: paginationList
+    $extensions:
+      com.figma:
+        name: Pagination List
+  paginationNext:
+    type: instance
+    instanceOf: paginationNext
+    $extensions:
+      com.figma:
+        name: Pagination Next
+props: {}
+metadata:
+  source:
+    pageId: 128:10525
+    nodeId: 9762:899
+    nodeType: COMPONENT
+  lastUpdated: 2026-12-08T16:15:31.000Z
+  concern: api

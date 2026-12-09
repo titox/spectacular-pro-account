@@ -1,0 +1,20 @@
+title: Pagination List
+anatomy:
+  root:
+    type: container
+    $extensions:
+      com.figma:
+        name: Slot
+props:
+  slot:
+    type: slot
+    $extensions:
+      com.figma:
+        name: Slot
+metadata:
+  source:
+    pageId: 128:10525
+    nodeId: 9762:903
+    nodeType: COMPONENT
+  lastUpdated: 2026-12-08T16:15:31.000Z
+  concern: api

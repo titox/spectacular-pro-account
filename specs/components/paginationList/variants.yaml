@@ -1,0 +1,21 @@
+default:
+  elements:
+    root:
+      children:
+        $binding: "#/props/slot"
+        examples:
+          - $slotContent: "#/components/paginationList/slotContentExamples/paginationList__slot__default"
+      styles:
+        crossAxisAlignment: CENTER
+        layoutMode: HORIZONTAL
+        layoutSizingHorizontal: HUG
+        layoutSizingVertical: HUG
+        itemSpacing: 8
+variants: []
+metadata:
+  source:
+    pageId: 128:10525
+    nodeId: 9762:903
+    nodeType: COMPONENT
+  lastUpdated: 2026-12-08T16:15:31.000Z
+  concern: variants

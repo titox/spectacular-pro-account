@@ -1,5 +1,5 @@
 {
-  "shotAt": "2026-12-08T18:24:46.978Z",
+  "shotAt": "2026-12-08T21:32:29.518Z",
   "target": "react",
   "shots": [
     {
@@ -43,20 +43,12 @@
       "status": "deferred-interaction"
     },
     {
-      "nodeId": "56:8833",
+      "nodeId": "56:9879",
       "status": "shot",
-      "storyId": "components-tag--default",
+      "storyId": "components-tag--scheme-danger-variant-secondary",
       "join": "exact",
       "overlay": {},
-      "url": "http://localhost:6007/iframe.html?id=components-tag--default&viewMode=story&args=removable:!true;label:Tag"
-    },
-    {
-      "nodeId": "56:9873",
-      "status": "shot",
-      "storyId": "components-tag--variant-secondary",
-      "join": "exact",
-      "overlay": {},
-      "url": "http://localhost:6007/iframe.html?id=components-tag--variant-secondary&viewMode=story&args=removable:!true;label:Tag"
+      "url": "http://localhost:6007/iframe.html?id=components-tag--scheme-danger-variant-secondary&viewMode=story&args=removable:!true;label:Tag"
     },
     {
       "nodeId": "56:8835",
@@ -67,12 +59,20 @@
       "url": "http://localhost:6007/iframe.html?id=components-tag--scheme-danger&viewMode=story&args=removable:!true;label:Tag"
     },
     {
-      "nodeId": "56:9879",
+      "nodeId": "56:9873",
       "status": "shot",
-      "storyId": "components-tag--scheme-danger-variant-secondary",
+      "storyId": "components-tag--variant-secondary",
       "join": "exact",
       "overlay": {},
-      "url": "http://localhost:6007/iframe.html?id=components-tag--scheme-danger-variant-secondary&viewMode=story&args=removable:!true;label:Tag"
+      "url": "http://localhost:6007/iframe.html?id=components-tag--variant-secondary&viewMode=story&args=removable:!true;label:Tag"
+    },
+    {
+      "nodeId": "56:8833",
+      "status": "shot",
+      "storyId": "components-tag--default",
+      "join": "exact",
+      "overlay": {},
+      "url": "http://localhost:6007/iframe.html?id=components-tag--default&viewMode=story&args=removable:!true;label:Tag"
     },
     {
       "nodeId": "56:8837",
@@ -83,20 +83,20 @@
       "url": "http://localhost:6007/iframe.html?id=components-tag--scheme-positive&viewMode=story&args=removable:!true;label:Tag"
     },
     {
-      "nodeId": "56:9885",
-      "status": "shot",
-      "storyId": "components-tag--scheme-positive-variant-secondary",
-      "join": "exact",
-      "overlay": {},
-      "url": "http://localhost:6007/iframe.html?id=components-tag--scheme-positive-variant-secondary&viewMode=story&args=removable:!true;label:Tag"
-    },
-    {
       "nodeId": "56:8839",
       "status": "shot",
       "storyId": "components-tag--scheme-warning",
       "join": "exact",
       "overlay": {},
       "url": "http://localhost:6007/iframe.html?id=components-tag--scheme-warning&viewMode=story&args=removable:!true;label:Tag"
+    },
+    {
+      "nodeId": "56:9885",
+      "status": "shot",
+      "storyId": "components-tag--scheme-positive-variant-secondary",
+      "join": "exact",
+      "overlay": {},
+      "url": "http://localhost:6007/iframe.html?id=components-tag--scheme-positive-variant-secondary&viewMode=story&args=removable:!true;label:Tag"
     },
     {
       "nodeId": "56:9891",
@@ -107,20 +107,20 @@
       "url": "http://localhost:6007/iframe.html?id=components-tag--scheme-warning-variant-secondary&viewMode=story&args=removable:!true;label:Tag"
     },
     {
-      "nodeId": "56:8831",
-      "status": "shot",
-      "storyId": "components-tag--scheme-neutral",
-      "join": "exact",
-      "overlay": {},
-      "url": "http://localhost:6007/iframe.html?id=components-tag--scheme-neutral&viewMode=story&args=removable:!true;label:Tag"
-    },
-    {
       "nodeId": "56:9867",
       "status": "shot",
       "storyId": "components-tag--scheme-neutral-variant-secondary",
       "join": "exact",
       "overlay": {},
       "url": "http://localhost:6007/iframe.html?id=components-tag--scheme-neutral-variant-secondary&viewMode=story&args=removable:!true;label:Tag"
+    },
+    {
+      "nodeId": "56:8831",
+      "status": "shot",
+      "storyId": "components-tag--scheme-neutral",
+      "join": "exact",
+      "overlay": {},
+      "url": "http://localhost:6007/iframe.html?id=components-tag--scheme-neutral&viewMode=story&args=removable:!true;label:Tag"
     }
   ]
 }

@@ -1,0 +1,18 @@
+/* Generated. Do not edit — regenerate with `specs react`. */
+
+@layer specs {
+
+.pagination-list, .pagination-list * {
+  box-sizing: border-box;
+}
+
+.pagination-list {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 8px;
+  width: fit-content;
+  height: fit-content;
+}
+
+}

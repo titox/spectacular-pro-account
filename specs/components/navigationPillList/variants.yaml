@@ -1,0 +1,63 @@
+default:
+  layout:
+    - root:
+        - slot
+  elements:
+    root:
+      styles:
+        layoutMode: HORIZONTAL
+        wrap: true
+        layoutSizingHorizontal: HUG
+        layoutSizingVertical: HUG
+        itemSpacing:
+          horizontal:
+            $token: Size/Space/200
+            $type: dimension
+          vertical: 8
+    slot:
+      children:
+        $binding: "#/props/slot"
+        examples:
+          - $slotContent: "#/components/navigationPillList/slotContentExamples/navigationPillList__slot__default"
+      styles:
+        crossAxisAlignment: CENTER
+        layoutMode: HORIZONTAL
+        layoutSizingHorizontal: HUG
+        layoutSizingVertical: HUG
+        itemSpacing: 8
+    slot2:
+      children:
+        $binding: "#/props/slot2"
+      styles:
+        layoutMode: VERTICAL
+        layoutSizingHorizontal: FILL
+        layoutSizingVertical: HUG
+        itemSpacing: 8
+variants:
+  - configuration:
+      direction: Column
+    layout:
+      - root:
+          - slot2
+    elements:
+      root:
+        styles:
+          width: 115
+          layoutMode: VERTICAL
+          wrap: false
+          layoutSizingHorizontal: FIXED
+          itemSpacing:
+            $token: Size/Space/200
+            $type: dimension
+      slot2:
+        children:
+          $binding: "#/props/slot2"
+          examples:
+            - $slotContent: "#/components/navigationPillList/slotContentExamples/navigationPillList__slot2__column"
+metadata:
+  source:
+    pageId: 516:12822
+    nodeId: 2194:14984
+    nodeType: COMPONENT_SET
+  lastUpdated: 2026-12-08T16:15:31.000Z
+  concern: variants

@@ -1,0 +1,28 @@
+/* Generated. Do not edit — regenerate with `specs webcomponents`. */
+
+@layer specs {
+
+:host, :host * {
+  box-sizing: border-box;
+}
+
+:host {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  height: fit-content;
+  border-radius: 8px;
+  width: 284px;
+  padding-block: 8px;
+  padding-inline: 16px;
+}
+
+.menu-separator__rule {
+  width: 100%;
+  flex-shrink: 0;
+  background: var(--color-border-default-default);
+  height: 1px;
+}
+
+}

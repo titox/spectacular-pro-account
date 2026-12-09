@@ -1,0 +1,108 @@
+metadata:
+  source:
+    pageId: 128:11109
+    nodeId: 3729:13362
+    nodeType: COMPONENT
+  lastUpdated: 2026-12-08T16:15:31.000Z
+  concern: examples
+slotContentExamples:
+  tabs__slot__default:
+    anatomy:
+      tab:
+        type: instance
+        instanceOf: tab
+        $extensions:
+          com.figma:
+            name: Tab
+      tab2:
+        type: instance
+        instanceOf: tab
+        $extensions:
+          com.figma:
+            name: Tab__2
+      tab3:
+        type: instance
+        instanceOf: tab
+        $extensions:
+          com.figma:
+            name: Tab__3
+      tab4:
+        type: instance
+        instanceOf: tab
+        $extensions:
+          com.figma:
+            name: Tab__4
+      tab5:
+        type: instance
+        instanceOf: tab
+        $extensions:
+          com.figma:
+            name: Tab__5
+      tab6:
+        type: instance
+        instanceOf: tab
+        $extensions:
+          com.figma:
+            name: Tab__6
+    elements:
+      tab:
+        styles:
+          layoutSizingHorizontal: HUG
+          layoutSizingVertical: HUG
+        propConfigurations:
+          label: Label
+          state: Default
+          active: On
+        instanceOf: tab
+      tab2:
+        styles:
+          layoutSizingHorizontal: HUG
+          layoutSizingVertical: HUG
+        propConfigurations:
+          label: Label
+          state: Default
+          active: Off
+        instanceOf: tab
+      tab3:
+        styles:
+          layoutSizingHorizontal: HUG
+          layoutSizingVertical: HUG
+        propConfigurations:
+          label: Label
+          state: Default
+          active: Off
+        instanceOf: tab
+      tab4:
+        styles:
+          layoutSizingHorizontal: HUG
+          layoutSizingVertical: HUG
+        propConfigurations:
+          label: Label
+          state: Default
+          active: Off
+        instanceOf: tab
+      tab5:
+        styles:
+          layoutSizingHorizontal: HUG
+          layoutSizingVertical: HUG
+        propConfigurations:
+          label: Label
+          state: Default
+          active: Off
+        instanceOf: tab
+      tab6:
+        styles:
+          layoutSizingHorizontal: HUG
+          layoutSizingVertical: HUG
+        propConfigurations:
+          label: Label
+          state: Default
+          active: Off
+        instanceOf: tab
+    layout:
+      - tab
+      - tab2
+      - tab3
+      - tab4
+      - tab5
+      - tab6

@@ -1,0 +1,14 @@
+{
+  "shotAt": "2026-12-08T21:33:46.762Z",
+  "target": "webcomponents",
+  "shots": [
+    {
+      "nodeId": "9762:739",
+      "status": "shot",
+      "storyId": "web-components-menu-shortcut--default",
+      "join": "exact",
+      "overlay": {},
+      "url": "http://localhost:6007/iframe.html?id=web-components-menu-shortcut--default&viewMode=story&args=shortcut:%E2%87%A7A"
+    }
+  ]
+}

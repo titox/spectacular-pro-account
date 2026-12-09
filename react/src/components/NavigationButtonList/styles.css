@@ -1,0 +1,31 @@
+/* Generated. Do not edit — regenerate with `specs react`. */
+
+@layer specs {
+
+.navigation-button-list, .navigation-button-list * {
+  box-sizing: border-box;
+}
+
+.navigation-button-list {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0 var(--size-space-0);
+  width: fit-content;
+  height: 68px;
+}
+
+/* Variant: direction=Column */
+.navigation-button-list[data-direction="column"] {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  flex-wrap: nowrap;
+  gap: var(--size-space-0);
+  width: 100%;
+  height: fit-content;
+  width: 115px;
+}
+
+}

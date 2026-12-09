@@ -1,0 +1,22 @@
+{
+  "shotAt": "2026-12-08T21:32:05.921Z",
+  "target": "react",
+  "shots": [
+    {
+      "nodeId": "7753:4609",
+      "status": "shot",
+      "storyId": "components-navigation-pill-list--default",
+      "join": "exact",
+      "overlay": {},
+      "url": "http://localhost:6007/iframe.html?id=components-navigation-pill-list--default&viewMode=story&args=link6:!true;link2:!true;link5:!true;link4:!true;link3:!true;link1:!true;link7:!true"
+    },
+    {
+      "nodeId": "2194:14985",
+      "status": "shot",
+      "storyId": "components-navigation-pill-list--direction-column",
+      "join": "exact",
+      "overlay": {},
+      "url": "http://localhost:6007/iframe.html?id=components-navigation-pill-list--direction-column&viewMode=story&args=link6:!true;link2:!true;link5:!true;link4:!true;link3:!true;link1:!true;link7:!true"
+    }
+  ]
+}

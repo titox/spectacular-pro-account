@@ -43,7 +43,7 @@
 | [ ] | Card Grid Reviews | 348:15213 | COMPONENT_SET | NONE |
 | [ ] | Card Grid Testimonials | 348:13347 | COMPONENT_SET | NONE |
 | [x] | Checkbox Field | 9762:1441 | COMPONENT_SET | READY_FOR_DEV |
-| [ ] | Checkbox Group | 3119:10423 | COMPONENT_SET | NONE |
+| [x] | Checkbox Group | 3119:10423 | COMPONENT_SET | NONE |
 | [x] | Date Input Field | 4302:7505 | COMPONENT_SET | READY_FOR_DEV |
 | [x] | Date Picker Field | 4300:6892 | COMPONENT_SET | READY_FOR_DEV |
 | [x] | Dialog | 192:31534 | COMPONENT | READY_FOR_DEV |
@@ -78,27 +78,27 @@
 | [ ] | Hero Newsletter | 348:15919 | COMPONENT_SET | READY_FOR_DEV |
 | [x] | Icon Button | 11:11508 | COMPONENT_SET | NONE |
 | [x] | Input Field | 2136:2263 | COMPONENT_SET | READY_FOR_DEV |
-| [ ] | Menu | 9762:720 | COMPONENT | READY_FOR_DEV |
-| [ ] | Menu Header | 9762:728 | COMPONENT | READY_FOR_DEV |
-| [ ] | Menu Heading | 9762:760 | COMPONENT | READY_FOR_DEV |
-| [ ] | Menu Item | 9762:743 | COMPONENT_SET | READY_FOR_DEV |
-| [ ] | Menu Separator | 9762:731 | COMPONENT | READY_FOR_DEV |
-| [ ] | Menu Shortcut | 9762:739 | COMPONENT | NONE |
-| [ ] | Navigation Button | 515:5459 | COMPONENT_SET | READY_FOR_DEV |
-| [ ] | Navigation Button List | 524:503 | COMPONENT_SET | READY_FOR_DEV |
-| [ ] | Navigation Pill | 7768:19970 | COMPONENT_SET | READY_FOR_DEV |
-| [ ] | Navigation Pill List | 2194:14984 | COMPONENT_SET | READY_FOR_DEV |
+| [x] | Menu | 9762:720 | COMPONENT | READY_FOR_DEV |
+| [x] | Menu Header | 9762:728 | COMPONENT | READY_FOR_DEV |
+| [x] | Menu Heading | 9762:760 | COMPONENT | READY_FOR_DEV |
+| [x] | Menu Item | 9762:743 | COMPONENT_SET | READY_FOR_DEV |
+| [x] | Menu Separator | 9762:731 | COMPONENT | READY_FOR_DEV |
+| [x] | Menu Shortcut | 9762:739 | COMPONENT | NONE |
+| [x] | Navigation Button | 515:5459 | COMPONENT_SET | READY_FOR_DEV |
+| [x] | Navigation Button List | 524:503 | COMPONENT_SET | READY_FOR_DEV |
+| [x] | Navigation Pill | 7768:19970 | COMPONENT_SET | READY_FOR_DEV |
+| [x] | Navigation Pill List | 2194:14984 | COMPONENT_SET | READY_FOR_DEV |
 | [ ] | Notification | 124:8256 | COMPONENT_SET | READY_FOR_DEV |
 | [ ] | Page Accordion | 348:13173 | COMPONENT_SET | READY_FOR_DEV |
 | [ ] | Page Newsletter | 348:15133 | COMPONENT_SET | NONE |
 | [ ] | Page Product | 348:15147 | COMPONENT_SET | READY_FOR_DEV |
 | [x] | Page Product Results | 348:13517 | COMPONENT_SET | READY_FOR_DEV |
-| [ ] | Pagination | 9762:899 | COMPONENT | READY_FOR_DEV |
-| [ ] | Pagination Gap | 9762:868 | COMPONENT | NONE |
-| [ ] | Pagination List | 9762:903 | COMPONENT | NONE |
-| [ ] | Pagination Next | 9762:870 | COMPONENT_SET | READY_FOR_DEV |
-| [ ] | Pagination Page | 9762:890 | COMPONENT_SET | READY_FOR_DEV |
-| [ ] | Pagination Previous | 9762:880 | COMPONENT_SET | READY_FOR_DEV |
+| [x] | Pagination | 9762:899 | COMPONENT | READY_FOR_DEV |
+| [x] | Pagination Gap | 9762:868 | COMPONENT | NONE |
+| [x] | Pagination List | 9762:903 | COMPONENT | NONE |
+| [x] | Pagination Next | 9762:870 | COMPONENT_SET | READY_FOR_DEV |
+| [x] | Pagination Page | 9762:890 | COMPONENT_SET | READY_FOR_DEV |
+| [x] | Pagination Previous | 9762:880 | COMPONENT_SET | READY_FOR_DEV |
 | [ ] | Panel Image | 348:15098 | COMPONENT_SET | READY_FOR_DEV |
 | [ ] | Panel Image Content | 348:13474 | COMPONENT_SET | READY_FOR_DEV |
 | [ ] | Panel Image Content Reverse | 348:15101 | COMPONENT_SET | READY_FOR_DEV |
@@ -110,16 +110,16 @@
 | [x] | Review Card | 2236:16106 | COMPONENT | READY_FOR_DEV |
 | [x] | Search | 2236:14989 | COMPONENT_SET | READY_FOR_DEV |
 | [ ] | Select Field | 2136:2336 | COMPONENT_SET | NONE |
-| [ ] | Slider Field | 589:17676 | COMPONENT_SET | NONE |
+| [x] | Slider Field | 589:17676 | COMPONENT_SET | NONE |
 | [x] | Stats Card | 2236:15082 | COMPONENT | READY_FOR_DEV |
 | [x] | Switch Field | 9762:1902 | COMPONENT_SET | READY_FOR_DEV |
-| [ ] | Tab | 3729:12963 | COMPONENT_SET | READY_FOR_DEV |
-| [ ] | Tabs | 3729:13362 | COMPONENT | READY_FOR_DEV |
+| [x] | Tab | 3729:12963 | COMPONENT_SET | READY_FOR_DEV |
+| [x] | Tabs | 3729:13362 | COMPONENT | READY_FOR_DEV |
 | [x] | Tag | 56:8830 | COMPONENT_SET | READY_FOR_DEV |
 | [x] | Tag Toggle | 157:10316 | COMPONENT_SET | READY_FOR_DEV |
 | [x] | Tag Toggle Group | 157:10352 | COMPONENT | READY_FOR_DEV |
 | [x] | Testimonial Card | 7717:3946 | COMPONENT | READY_FOR_DEV |
-| [ ] | Text | 2087:8487 | COMPONENT | READY_FOR_DEV |
+| [x] | Text | 2087:8487 | COMPONENT | READY_FOR_DEV |
 | [ ] | Text Code | 2104:22325 | COMPONENT | NONE |
 | [ ] | Text Content Heading | 2153:7834 | COMPONENT_SET | NONE |
 | [x] | Text Content Title | 2153:7838 | COMPONENT_SET | READY_FOR_DEV |
@@ -132,7 +132,7 @@
 | [x] | Text List Item | 2077:11663 | COMPONENT | NONE |
 | [x] | Text Price | 1443:10386 | COMPONENT_SET | NONE |
 | [x] | Text Small | 2087:8484 | COMPONENT | NONE |
-| [ ] | Text Strong | 2087:8486 | COMPONENT | READY_FOR_DEV |
+| [x] | Text Strong | 2087:8486 | COMPONENT | READY_FOR_DEV |
 | [ ] | Text Subheading | 2103:22303 | COMPONENT | NONE |
 | [ ] | Text Subtitle | 2103:22298 | COMPONENT | NONE |
 | [ ] | Text Title Hero | 2087:8491 | COMPONENT | NONE |

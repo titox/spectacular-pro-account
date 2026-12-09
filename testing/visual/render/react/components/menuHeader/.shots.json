@@ -1,0 +1,14 @@
+{
+  "shotAt": "2026-12-08T21:31:47.348Z",
+  "target": "react",
+  "shots": [
+    {
+      "nodeId": "9762:728",
+      "status": "shot",
+      "storyId": "components-menu-header--default",
+      "join": "exact",
+      "overlay": {},
+      "url": "http://localhost:6007/iframe.html?id=components-menu-header--default&viewMode=story"
+    }
+  ]
+}

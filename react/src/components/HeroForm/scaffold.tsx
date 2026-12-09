@@ -4,7 +4,7 @@ import './styles.css';
 import { HeroFormDefaults, type HeroFormProps } from './contract';
 import { definedProps, restProps } from '../../_runtime';
 import { TextContentTitle } from '../TextContentTitle/scaffold';
-import { FormContact } from '../FormContact/scaffold';
+import { FormContact } from '../FormContact/component';
 
 export interface HeroFormScaffoldProps
   extends HeroFormProps,

@@ -1,0 +1,41 @@
+title: Tab
+anatomy:
+  root:
+    type: container
+  label:
+    type: text
+props:
+  state:
+    type: string
+    default: Default
+    enum:
+      - Default
+      - Hover
+    nullable: false
+    $extensions:
+      com.figma:
+        name: State
+  active:
+    type: string
+    default: Off
+    enum:
+      - Off
+      - On
+    nullable: false
+    $extensions:
+      com.figma:
+        name: Active
+  label:
+    type: string
+    examples:
+      - Label
+    $extensions:
+      com.figma:
+        name: Label
+metadata:
+  source:
+    pageId: 128:11109
+    nodeId: 3729:12963
+    nodeType: COMPONENT_SET
+  lastUpdated: 2026-12-08T16:15:31.000Z
+  concern: api

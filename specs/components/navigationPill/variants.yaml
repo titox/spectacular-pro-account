@@ -1,0 +1,85 @@
+default:
+  layout:
+    - root:
+        - title
+  elements:
+    root:
+      styles:
+        cornerRadius:
+          $token: Size/Radius/200
+          $type: dimension
+        mainAxisAlignment: CENTER
+        crossAxisAlignment: CENTER
+        layoutMode: HORIZONTAL
+        layoutSizingHorizontal: HUG
+        layoutSizingVertical: HUG
+        itemSpacing:
+          $token: Size/Space/200
+          $type: dimension
+        padding:
+          $token: Size/Space/200
+          $type: dimension
+    title:
+      styles:
+        layoutSizingHorizontal: HUG
+        layoutSizingVertical: HUG
+        textColor:
+          $token: Color/Text/Default/Default
+          $type: color
+        typography:
+          $token: Single Line/Body Base
+          $type: typography
+        textAlignVertical: CENTER
+      content:
+        $binding: "#/props/label"
+variants:
+  - configuration:
+      state: Active
+    elements:
+      root:
+        styles:
+          backgroundColor:
+            $token: Color/Background/Brand/Tertiary
+            $type: color
+      title:
+        styles:
+          textColor:
+            $token: Color/Text/Brand/On Brand Secondary
+            $type: color
+  - configuration:
+      state: Hover
+    elements:
+      root:
+        styles:
+          backgroundColor:
+            $token: Color/Background/Default/Default Hover
+            $type: color
+  - configuration:
+      state: Focus
+    elements:
+      root:
+        styles:
+          strokes:
+            $token: Color/Border/Focus/Default
+            $type: color
+          strokeAlign: OUTSIDE
+          strokeWeight:
+            $token: Size/Stroke/Focus Ring
+            $type: dimension
+      title:
+        content: Link
+  - configuration:
+      state: Disabled
+    elements:
+      root:
+        styles:
+          opacity: 0.4
+      title:
+        content: Link
+metadata:
+  source:
+    pageId: 516:12822
+    nodeId: 7768:19970
+    nodeType: COMPONENT_SET
+  lastUpdated: 2026-12-08T16:15:31.000Z
+  concern: variants

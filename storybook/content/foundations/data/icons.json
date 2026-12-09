@@ -386,7 +386,7 @@
     },
     {
       "name": "arrow-left",
-      "referenced": false
+      "referenced": true
     },
     {
       "name": "arrow-left-4039-11498",
@@ -434,7 +434,7 @@
     },
     {
       "name": "arrow-right",
-      "referenced": false
+      "referenced": true
     },
     {
       "name": "arrow-right-4039-11691",

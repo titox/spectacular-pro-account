@@ -1,0 +1,5 @@
+@layer specs {
+  /* Figma draws the heading in the secondary text colour. */
+  .menu-heading__text-strong { color: var(--color-text-default-secondary); }
+  .menu-heading__text-strong::part(text) { color: var(--color-text-default-secondary); }
+}

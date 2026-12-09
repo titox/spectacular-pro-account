@@ -1,0 +1,17 @@
+title: Pagination Gap
+anatomy:
+  root:
+    type: container
+  "":
+    type: text
+    $extensions:
+      com.figma:
+        name: ...
+props: {}
+metadata:
+  source:
+    pageId: 128:10525
+    nodeId: 9762:868
+    nodeType: COMPONENT
+  lastUpdated: 2026-12-08T16:15:31.000Z
+  concern: api

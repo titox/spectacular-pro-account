@@ -1,0 +1,91 @@
+title: Slider Field
+anatomy:
+  root:
+    type: container
+  label:
+    type: text
+    $extensions:
+      com.figma:
+        name: Label
+  sliderOutput:
+    type: container
+    $extensions:
+      com.figma:
+        name: Slider Output
+  prefix:
+    type: text
+    $extensions:
+      com.figma:
+        name: Prefix
+  value:
+    type: text
+    $extensions:
+      com.figma:
+        name: Value
+  slider:
+    type: container
+    $extensions:
+      com.figma:
+        name: Slider
+  block:
+    type: container
+    $extensions:
+      com.figma:
+        name: Block
+  knobStart:
+    type: container
+    $extensions:
+      com.figma:
+        name: Knob Start
+  knobEnd:
+    type: container
+    $extensions:
+      com.figma:
+        name: Knob End
+  description:
+    type: text
+    $extensions:
+      com.figma:
+        name: Description
+props:
+  state:
+    type: string
+    default: Default
+    enum:
+      - Default
+      - Disabled
+      - Hover
+      - Focus
+    nullable: false
+    $extensions:
+      com.figma:
+        name: State
+  label:
+    type: string
+    examples:
+      - Label
+    $extensions:
+      com.figma:
+        name: Label
+  description:
+    type: string
+    examples:
+      - Description
+    nullable: true
+    $extensions:
+      com.figma:
+        visibilityProp: Has Description
+        name: Description
+  hasLabel:
+    type: boolean
+    default: true
+    $extensions:
+      com.figma:
+        name: Has Label
+metadata:
+  source:
+    pageId: 128:10423
+    nodeId: 589:17676
+    nodeType: COMPONENT_SET
+  lastUpdated: 2026-12-08T16:15:31.000Z
+  concern: api

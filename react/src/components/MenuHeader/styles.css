@@ -1,0 +1,32 @@
+/* Generated. Do not edit — regenerate with `specs react`. */
+
+@layer specs {
+
+.menu-header, .menu-header * {
+  box-sizing: border-box;
+}
+
+.menu-header {
+  display: flex;
+  flex-direction: column;
+  height: fit-content;
+  border-radius: 8px;
+  width: 256px;
+  padding-block: 8px 4px;
+  padding-inline: 16px;
+  overflow: hidden;
+}
+
+.menu-header__text-small.menu-header__text-small {
+  width: fit-content;
+  height: fit-content;
+  flex-shrink: 0;
+}
+
+.menu-header__text-strong.menu-header__text-strong {
+  width: fit-content;
+  height: fit-content;
+  flex-shrink: 0;
+}
+
+}

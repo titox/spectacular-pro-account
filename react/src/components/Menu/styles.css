@@ -1,0 +1,38 @@
+/* Generated. Do not edit — regenerate with `specs react`. */
+
+@layer specs {
+
+.menu, .menu * {
+  box-sizing: border-box;
+}
+
+.menu {
+  display: flex;
+  flex-direction: column;
+  height: fit-content;
+  background: var(--color-background-default-default);
+  outline-color: var(--color-border-default-default);
+  outline-style: solid;
+  outline-width: var(--size-stroke-border);
+  outline-offset: calc(-1 * var(--size-stroke-border));
+  border-radius: var(--size-radius-200);
+  box-shadow: var(--drop-shadow-300-shadows, none) /* effects */;
+  filter: var(--drop-shadow-300-layer-blur, none) /* effects */;
+  backdrop-filter: var(--drop-shadow-300-background-blur, none) /* effects */;
+  width: 301px;
+  padding: var(--size-space-200);
+  overflow: hidden;
+}
+
+.menu__slot {
+  display: flex;
+  flex-direction: column;
+  flex-shrink: 0;
+}
+
+.menu__slot:empty,
+.menu__slot[data-empty] {
+  display: none;
+}
+
+}

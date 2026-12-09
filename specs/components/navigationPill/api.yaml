@@ -1,0 +1,37 @@
+title: Navigation Pill
+anatomy:
+  root:
+    type: container
+  title:
+    type: text
+    $extensions:
+      com.figma:
+        name: Title
+props:
+  state:
+    type: string
+    default: Default
+    enum:
+      - Default
+      - Active
+      - Hover
+      - Focus
+      - Disabled
+    nullable: false
+    $extensions:
+      com.figma:
+        name: State
+  label:
+    type: string
+    examples:
+      - Link
+    $extensions:
+      com.figma:
+        name: Label
+metadata:
+  source:
+    pageId: 516:12822
+    nodeId: 7768:19970
+    nodeType: COMPONENT_SET
+  lastUpdated: 2026-12-08T16:15:31.000Z
+  concern: api

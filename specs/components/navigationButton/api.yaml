@@ -1,0 +1,71 @@
+title: Navigation Button
+anatomy:
+  root:
+    type: container
+  star:
+    type: glyph
+    $extensions:
+      com.figma:
+        name: Star
+  label:
+    type: text
+    $extensions:
+      com.figma:
+        name: Label
+props:
+  state:
+    type: string
+    default: Default
+    enum:
+      - Default
+      - Hover
+      - Active
+    nullable: false
+    $extensions:
+      com.figma:
+        name: State
+  direction:
+    type: string
+    default: Column
+    enum:
+      - Column
+      - Row
+    nullable: false
+    $extensions:
+      com.figma:
+        name: Direction
+  type:
+    type: string
+    default: Small
+    enum:
+      - Small
+      - Medium
+    nullable: false
+    $extensions:
+      com.figma:
+        name: Type
+  label:
+    type: string
+    examples:
+      - Label
+    nullable: true
+    $extensions:
+      com.figma:
+        visibilityProp: Has Label
+        name: Label
+  icon:
+    type: string
+    examples:
+      - star
+    nullable: true
+    $extensions:
+      com.figma:
+        visibilityProp: Has Icon
+        name: Icon
+metadata:
+  source:
+    pageId: 516:12822
+    nodeId: 515:5459
+    nodeType: COMPONENT_SET
+  lastUpdated: 2026-12-08T16:15:31.000Z
+  concern: api

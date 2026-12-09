@@ -1,0 +1,196 @@
+metadata:
+  source:
+    pageId: 516:12822
+    nodeId: 524:503
+    nodeType: COMPONENT_SET
+  lastUpdated: 2026-12-08T16:15:31.000Z
+  concern: examples
+slotContentExamples:
+  navigationButtonList__slot__default:
+    anatomy:
+      navigationButton:
+        type: instance
+        instanceOf: navigationButton
+        $extensions:
+          com.figma:
+            name: Navigation Button
+      navigationButton2:
+        type: instance
+        instanceOf: navigationButton
+        $extensions:
+          com.figma:
+            name: Navigation Button__2
+      navigationButton3:
+        type: instance
+        instanceOf: navigationButton
+        $extensions:
+          com.figma:
+            name: Navigation Button__3
+      navigationButton4:
+        type: instance
+        instanceOf: navigationButton
+        $extensions:
+          com.figma:
+            name: Navigation Button__4
+      navigationButton5:
+        type: instance
+        instanceOf: navigationButton
+        $extensions:
+          com.figma:
+            name: Navigation Button__5
+    elements:
+      navigationButton:
+        styles:
+          layoutSizingHorizontal: HUG
+          layoutSizingVertical: FILL
+        propConfigurations:
+          icon: star
+          label: Label
+          state: Default
+          direction: Column
+          type: Small
+        instanceOf: navigationButton
+      navigationButton2:
+        styles:
+          layoutSizingHorizontal: HUG
+          layoutSizingVertical: FILL
+        propConfigurations:
+          icon: star
+          label: Label
+          state: Active
+          direction: Column
+          type: Small
+        instanceOf: navigationButton
+      navigationButton3:
+        styles:
+          layoutSizingHorizontal: HUG
+          layoutSizingVertical: FILL
+        propConfigurations:
+          icon: star
+          label: Label
+          state: Default
+          direction: Column
+          type: Small
+        instanceOf: navigationButton
+      navigationButton4:
+        styles:
+          layoutSizingHorizontal: HUG
+          layoutSizingVertical: FILL
+        propConfigurations:
+          icon: star
+          label: Label
+          state: Default
+          direction: Column
+          type: Small
+        instanceOf: navigationButton
+      navigationButton5:
+        styles:
+          layoutSizingHorizontal: HUG
+          layoutSizingVertical: FILL
+        propConfigurations:
+          icon: star
+          label: Label
+          state: Default
+          direction: Column
+          type: Small
+        instanceOf: navigationButton
+    layout:
+      - navigationButton
+      - navigationButton2
+      - navigationButton3
+      - navigationButton4
+      - navigationButton5
+  navigationButtonList__slot__column:
+    anatomy:
+      navigationButton:
+        type: instance
+        instanceOf: navigationButton
+        $extensions:
+          com.figma:
+            name: Navigation Button
+      navigationButton2:
+        type: instance
+        instanceOf: navigationButton
+        $extensions:
+          com.figma:
+            name: Navigation Button__2
+      navigationButton3:
+        type: instance
+        instanceOf: navigationButton
+        $extensions:
+          com.figma:
+            name: Navigation Button__3
+      navigationButton4:
+        type: instance
+        instanceOf: navigationButton
+        $extensions:
+          com.figma:
+            name: Navigation Button__4
+      navigationButton5:
+        type: instance
+        instanceOf: navigationButton
+        $extensions:
+          com.figma:
+            name: Navigation Button__5
+    elements:
+      navigationButton:
+        styles:
+          layoutSizingHorizontal: FILL
+          layoutSizingVertical: HUG
+        propConfigurations:
+          icon: star
+          label: Label
+          state: Default
+          direction: Row
+          type: Small
+        instanceOf: navigationButton
+      navigationButton2:
+        styles:
+          layoutSizingHorizontal: FILL
+          layoutSizingVertical: HUG
+        propConfigurations:
+          icon: star
+          label: Label
+          state: Active
+          direction: Row
+          type: Small
+        instanceOf: navigationButton
+      navigationButton3:
+        styles:
+          layoutSizingHorizontal: FILL
+          layoutSizingVertical: HUG
+        propConfigurations:
+          icon: star
+          label: Label
+          state: Default
+          direction: Row
+          type: Small
+        instanceOf: navigationButton
+      navigationButton4:
+        styles:
+          layoutSizingHorizontal: FILL
+          layoutSizingVertical: HUG
+        propConfigurations:
+          icon: star
+          label: Label
+          state: Default
+          direction: Row
+          type: Small
+        instanceOf: navigationButton
+      navigationButton5:
+        styles:
+          layoutSizingHorizontal: FILL
+          layoutSizingVertical: HUG
+        propConfigurations:
+          icon: star
+          label: Label
+          state: Default
+          direction: Row
+          type: Small
+        instanceOf: navigationButton
+    layout:
+      - navigationButton
+      - navigationButton2
+      - navigationButton3
+      - navigationButton4
+      - navigationButton5

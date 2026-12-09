@@ -1,6 +1,6 @@
 # React: fidelity to Figma
 
-Generated 2026-12-08T18:58:33.451Z · platform: React · baseline: Figma exports · scale 2 · default threshold 0.12 · default passPct 1%
+Generated 2026-12-09T06:39:48.504Z · platform: React · baseline: Figma exports · scale 2 · default threshold 0.12 · default passPct 1%
 
 ## Components
 
@@ -13,6 +13,7 @@ Generated 2026-12-08T18:58:33.451Z · platform: React · baseline: Figma exports
 | card | 0 | 0 | 0 | 0% | 0 |  | — | — | 1% | — |
 | Slot | 0 | 1 | 0 | 0% | 1 |  | 0 | 0 | 1% | 0.00 |
 | Field | 0 | 9 | 0 | 0% | 9 |  | 0.55 | 1.98 | 2.5% | 0.00 |
+| Group | 0 | 2 | 0 | 0% | 2 |  | 0.06 | 0.06 | 1% | 0.00 |
 | InputField | 0 | 6 | 0 | 0% | 6 |  | 3.12 | 3.77 | 4.5% | 0.00 |
 | PickerField | 0 | 6 | 0 | 0% | 6 |  | 3.58 | 4.15 | 5% | 0.00 |
 | dialog | 2 | 1 | 0 | 0% | 1 |  | 0.88 | 0.88 | 1% | 0.00 |
@@ -21,19 +22,38 @@ Generated 2026-12-08T18:58:33.451Z · platform: React · baseline: Figma exports
 | Form | 3 | 2 | 0 | 0% | 2 |  | 0.59 | 0.73 | 1% | 0.00 |
 | Button | 0 | 11 | 1 | 4% | 12 |  | 0.11 | 1.14 | 1% | 0.00 |
 | Field | 0 | 6 | 0 | 0% | 6 |  | 2.43 | 2.72 | 3.5% | 0.00 |
-| ProductResults | 1 | 0 | 2 | 100% | 2 |  | 3.17 | 4.67 | 1% | -1.80 |
+| menu | 0 | 1 | 0 | 0% | 1 |  | 0.17 | 0.17 | 1% | 0.00 |
+| Header | 0 | 1 | 0 | 0% | 1 |  | 0.84 | 0.84 | 1% | 0.00 |
+| Heading | 0 | 1 | 0 | 0% | 1 |  | 0.01 | 0.01 | 1% | 0.00 |
+| Item | 0 | 2 | 0 | 0% | 2 |  | 0.04 | 0.07 | 1% | 0.00 |
+| Separator | 0 | 1 | 0 | 0% | 1 |  | 0 | 0 | 1% | 0.00 |
+| Shortcut | 0 | 1 | 0 | 0% | 1 |  | 0 | 0 | 1% | 0.00 |
+| Button | 0 | 8 | 0 | 0% | 8 |  | 0.05 | 0.08 | 1% | 0.00 |
+| ButtonList | 0 | 2 | 0 | 0% | 2 |  | 0.02 | 0.03 | 1% | 0.00 |
+| Pill | 0 | 3 | 0 | 0% | 3 |  | 0.03 | 0.05 | 1% | 0.00 |
+| PillList | 0 | 2 | 0 | 0% | 2 |  | 0.3 | 0.6 | 1% | 0.00 |
+| ProductResults | 1 | 0 | 2 | 100% | 2 |  | 3.17 | 4.67 | 1% | 0.00 |
+| pagination | 0 | 0 | 1 | 100% | 1 |  | 2.02 | 2.02 | 1% | 0.00 |
+| Gap | 0 | 1 | 0 | 0% | 1 |  | 0 | 0 | 1% | 0.00 |
+| List | 0 | 0 | 1 | 100% | 1 |  | 2 | 2 | 1% | 0.00 |
+| Next | 0 | 2 | 0 | 0% | 2 |  | 0.06 | 0.1 | 1% | 0.00 |
+| Page | 0 | 3 | 0 | 0% | 3 |  | 0.05 | 0.05 | 1% | 0.00 |
+| Previous | 0 | 2 | 0 | 0% | 2 |  | 0.02 | 0.03 | 1% | 0.00 |
 | Card | 0 | 4 | 0 | 0% | 4 |  | 0.84 | 1.2 | 2.5% | 0.00 |
 | InfoCard | 0 | 1 | 0 | 0% | 1 |  | 0.3 | 0.3 | 1% | 0.00 |
 | Field | 0 | 6 | 0 | 0% | 6 |  | 1.42 | 2.17 | 2.5% | 0.00 |
 | Card | 0 | 1 | 0 | 0% | 1 |  | 0.01 | 0.01 | 1% | 0.00 |
 | search | 0 | 4 | 0 | 0% | 4 |  | 2.99 | 3.07 | 5.5% | 0.00 |
+| Field | 0 | 2 | 0 | 0% | 2 |  | 0.02 | 0.03 | 1% | 0.00 |
 | Card | 0 | 1 | 0 | 0% | 1 |  | 0.86 | 0.86 | 1% | 0.00 |
 | Field | 0 | 4 | 0 | 0% | 4 |  | 0.12 | 0.34 | 1% | 0.00 |
-| tag | 0 | 10 | 0 | 0% | 10 |  | 0.1 | 0.32 | 1% | 0.00 |
+| tab | 0 | 2 | 0 | 0% | 2 |  | 0.24 | 0.24 | 1% | 0.00 |
+| tabs | 0 | 1 | 0 | 0% | 1 |  | 0.06 | 0.06 | 1% | 0.00 |
+| tag | 0 | 10 | 0 | 0% | 10 |  | 0.07 | 0.1 | 1% | 0.00 |
 | Toggle | 0 | 2 | 0 | 0% | 2 |  | 0.23 | 0.26 | 1% | 0.00 |
 | ToggleGroup | 0 | 1 | 0 | 0% | 1 |  | 4.77 | 4.77 | 6% | 0.00 |
 | Card | 0 | 1 | 0 | 0% | 1 |  | 1.17 | 1.17 | 1.5% | 0.00 |
-| text | 0 | 0 | 1 | 100% | 1 |  | 1.27 | 1.27 | 1% | 0.00 |
+| text | 0 | 1 | 0 | 0% | 1 |  | 0.1 | 0.1 | 1% | 0.00 |
 | Field | 0 | 6 | 0 | 0% | 6 |  | 1.87 | 2.07 | 3% | 0.00 |
 | ContentTitle | 0 | 2 | 0 | 0% | 2 |  | 0.16 | 0.24 | 1% | 0.00 |
 | Heading | 0 | 0 | 0 | 0% | 0 |  | — | — | 1% | — |
@@ -66,6 +86,7 @@ Exported larger than the component; the baseline is cropped to the node box befo
 - PickerField — 6 variants, up to 1×1px beyond the node
 - Body — 2 variants, up to 56×56px beyond the node
 - Field — 6 variants, up to 1×1px beyond the node
+- menu — 1 variant, up to 6×7px beyond the node
 - search — 4 variants, up to 1×1px beyond the node
 - Field — 6 variants, up to 1×1px beyond the node
 
@@ -100,10 +121,15 @@ Exported larger than the component; the baseline is cropped to the node box befo
 - 1.67% (dw 0, dh -136) — {"Platform":"Desktop"}
   - diff/react/components/pageProductResults/2261-25363.triptych.png
 
-## text — worst failures
+## pagination — worst failures
 
-- 1.27% (dw 0, dh 0) — {}
-  - diff/react/components/text/2087-8487.triptych.png
+- 2.02% (dw 0, dh 0) — {}
+  - diff/react/components/pagination/9762-899.triptych.png
+
+## List — worst failures
+
+- 2% (dw 0, dh 0) — {}
+  - diff/react/components/paginationList/9762-903.triptych.png
 
 ## List — worst failures
 

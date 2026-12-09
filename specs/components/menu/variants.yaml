@@ -1,0 +1,46 @@
+default:
+  layout:
+    - root:
+        - slot
+  elements:
+    root:
+      styles:
+        clipsContent: true
+        cornerRadius:
+          $token: Size/Radius/200
+          $type: dimension
+        width: 301
+        layoutMode: VERTICAL
+        layoutSizingVertical: HUG
+        strokes:
+          $token: Color/Border/Default/Default
+          $type: color
+        strokeWeight:
+          $token: Size/Stroke/Border
+          $type: dimension
+        padding:
+          $token: Size/Space/200
+          $type: dimension
+        effects:
+          $token: Drop Shadow/300
+          $type: effects
+        backgroundColor:
+          $token: Color/Background/Default/Default
+          $type: color
+    slot:
+      children:
+        $binding: "#/props/slot"
+        examples:
+          - $slotContent: "#/components/menu/slotContentExamples/menu__slot__default"
+      styles:
+        layoutMode: VERTICAL
+        layoutSizingHorizontal: FILL
+        layoutSizingVertical: HUG
+variants: []
+metadata:
+  source:
+    pageId: 87:18810
+    nodeId: 9762:720
+    nodeType: COMPONENT
+  lastUpdated: 2026-12-08T16:15:31.000Z
+  concern: variants

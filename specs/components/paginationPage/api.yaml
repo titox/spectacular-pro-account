@@ -1,0 +1,33 @@
+title: Pagination Page
+anatomy:
+  "1":
+    type: text
+  root:
+    type: container
+props:
+  state:
+    type: string
+    default: Default
+    enum:
+      - Default
+      - Hover
+      - Current
+      - Current Hover
+    nullable: false
+    $extensions:
+      com.figma:
+        name: State
+  number:
+    type: string
+    examples:
+      - "1"
+    $extensions:
+      com.figma:
+        name: Number
+metadata:
+  source:
+    pageId: 128:10525
+    nodeId: 9762:890
+    nodeType: COMPONENT_SET
+  lastUpdated: 2026-12-08T16:15:31.000Z
+  concern: api

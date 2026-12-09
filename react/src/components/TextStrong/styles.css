@@ -9,10 +9,9 @@
 .text-strong {
   width: fit-content;
   height: fit-content;
-  color: #1E1E1EFF;
-  font-family: Inter;
-  font-weight: 700;
-  line-height: 140%;
+  color: var(--color-text-default-default);
+  font: var(--body-strong);
+  letter-spacing: var(--body-strong-letter-spacing, normal);
   display: inline-block;
 }
 

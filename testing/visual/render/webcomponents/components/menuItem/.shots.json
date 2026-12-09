@@ -1,0 +1,26 @@
+{
+  "shotAt": "2026-12-08T21:33:42.417Z",
+  "target": "webcomponents",
+  "shots": [
+    {
+      "nodeId": "9762:752",
+      "status": "deferred-interaction"
+    },
+    {
+      "nodeId": "6:11063",
+      "status": "shot",
+      "storyId": "web-components-menu-item--state-disabled",
+      "join": "exact",
+      "overlay": {},
+      "url": "http://localhost:6007/iframe.html?id=web-components-menu-item--state-disabled&viewMode=story&args=icon:star;hasShortcut:!true;label:Menu%20Label;description:Menu%20description."
+    },
+    {
+      "nodeId": "9762:744",
+      "status": "shot",
+      "storyId": "web-components-menu-item--default",
+      "join": "exact",
+      "overlay": {},
+      "url": "http://localhost:6007/iframe.html?id=web-components-menu-item--default&viewMode=story&args=icon:star;hasShortcut:!true;label:Menu%20Label;description:Menu%20description."
+    }
+  ]
+}

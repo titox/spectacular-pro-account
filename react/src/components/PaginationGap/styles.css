@@ -1,0 +1,32 @@
+/* Generated. Do not edit — regenerate with `specs react`. */
+
+@layer specs {
+
+.pagination-gap, .pagination-gap * {
+  box-sizing: border-box;
+}
+
+.pagination-gap {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  width: fit-content;
+  height: fit-content;
+  border-radius: 8px;
+  padding-block: var(--size-space-200);
+  padding-inline: var(--size-space-400);
+}
+
+.pagination-gap__ {
+  width: fit-content;
+  flex-shrink: 0;
+  color: #000000;
+  font-size: var(--typography-primitives-scale-03);
+  font-family: var(--typography-primitives-family-sans);
+  font-weight: 700;
+  line-height: 140%;
+  display: inline-block;
+}
+
+}

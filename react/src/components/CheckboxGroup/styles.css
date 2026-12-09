@@ -1,0 +1,30 @@
+/* Generated. Do not edit — regenerate with `specs react`. */
+
+@layer specs {
+
+.checkbox-group, .checkbox-group * {
+  box-sizing: border-box;
+}
+
+.checkbox-group {
+  display: flex;
+  flex-direction: row;
+  gap: var(--size-space-300);
+  width: fit-content;
+  height: fit-content;
+}
+
+.checkbox-group__checkbox-field.checkbox-group__checkbox-field {
+  width: fit-content;
+  height: fit-content;
+  flex-shrink: 0;
+}
+
+/* Variant: orientation=vertical */
+.checkbox-group[data-orientation="vertical"] {
+  display: flex;
+  flex-direction: column;
+  height: 268px;
+}
+
+}

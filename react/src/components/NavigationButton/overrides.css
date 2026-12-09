@@ -1,0 +1,5 @@
+@layer specs {
+  /* The emit drops the Active state's brand colours. */
+  .navigation-button[data-state="active"] .navigation-button__star { background-color: var(--color-icon-brand-default); }
+  .navigation-button[data-state="active"] .navigation-button__label { color: var(--color-text-brand-default); }
+}

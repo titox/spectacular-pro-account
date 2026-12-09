@@ -1,0 +1,105 @@
+default:
+  layout:
+    - root:
+        - star
+        - label
+  elements:
+    root:
+      styles:
+        crossAxisAlignment: CENTER
+        layoutMode: VERTICAL
+        layoutSizingHorizontal: HUG
+        layoutSizingVertical: HUG
+        itemSpacing:
+          $token: Size/Space/200
+          $type: dimension
+        padding:
+          $token: Size/Space/200
+          $type: dimension
+    star:
+      styles:
+        visible:
+          if:
+            condition:
+              operation: isNull
+              args:
+                value:
+                  $binding: "#/props/icon"
+            then: false
+            else: true
+        width: 24
+        height: 24
+        fillColor:
+          $token: Color/Icon/Default/Secondary
+          $type: color
+      content:
+        $binding: "#/props/icon"
+    label:
+      styles:
+        visible:
+          if:
+            condition:
+              operation: isNull
+              args:
+                value:
+                  $binding: "#/props/label"
+            then: false
+            else: true
+        layoutSizingHorizontal: HUG
+        layoutSizingVertical: HUG
+        textColor:
+          $token: Color/Text/Default/Secondary
+          $type: color
+        typography:
+          $token: Single Line/Body Small Strong
+          $type: typography
+        textAlignHorizontal: CENTER
+      content:
+        $binding: "#/props/label"
+variants:
+  - configuration:
+      type: Medium
+    elements:
+      label:
+        styles:
+          typography:
+            $token: Single Line/Body Base
+            $type: typography
+  - configuration:
+      direction: Row
+    elements:
+      root:
+        styles:
+          mainAxisAlignment: CENTER
+          layoutMode: HORIZONTAL
+          itemSpacing:
+            $token: Size/Space/150
+            $type: dimension
+  - configuration:
+      state: Hover
+    elements:
+      root:
+        styles:
+          backgroundColor:
+            $token: Color/Background/Default/Default Hover
+            $type: color
+  - configuration:
+      state: Active
+    elements:
+      star:
+        styles:
+          fillColor:
+            $token: Color/Icon/Brand/Default
+            $type: color
+      label:
+        styles:
+          textColor:
+            $token: Color/Text/Brand/Default
+            $type: color
+metadata:
+  source:
+    pageId: 516:12822
+    nodeId: 515:5459
+    nodeType: COMPONENT_SET
+  lastUpdated: 2026-12-08T16:15:31.000Z
+  concern: variants

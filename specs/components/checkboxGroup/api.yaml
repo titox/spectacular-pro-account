@@ -1,0 +1,25 @@
+title: Checkbox Group
+anatomy:
+  root:
+    type: container
+  checkboxField:
+    type: instance
+    instanceOf: checkboxField
+    $extensions:
+      com.figma:
+        name: Checkbox Field
+props:
+  orientation:
+    type: string
+    default: horizontal
+    enum:
+      - horizontal
+      - vertical
+    nullable: false
+metadata:
+  source:
+    pageId: 128:10423
+    nodeId: 3119:10423
+    nodeType: COMPONENT_SET
+  lastUpdated: 2026-12-08T16:15:31.000Z
+  concern: api

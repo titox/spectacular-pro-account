@@ -1,0 +1,37 @@
+/* Generated. Do not edit — regenerate with `specs react`. */
+
+@layer specs {
+
+.pagination, .pagination * {
+  box-sizing: border-box;
+}
+
+.pagination {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: var(--size-space-200);
+  width: fit-content;
+  height: fit-content;
+}
+
+.pagination__pagination-previous.pagination__pagination-previous {
+  width: fit-content;
+  height: fit-content;
+  flex-shrink: 0;
+  opacity: 0.5;
+}
+
+.pagination__pagination-list.pagination__pagination-list {
+  width: fit-content;
+  height: fit-content;
+  flex-shrink: 0;
+}
+
+.pagination__pagination-next.pagination__pagination-next {
+  width: fit-content;
+  height: fit-content;
+  flex-shrink: 0;
+}
+
+}

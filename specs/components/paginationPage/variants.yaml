@@ -1,0 +1,82 @@
+default:
+  layout:
+    - root:
+        - "1"
+  elements:
+    "1":
+      styles:
+        layoutSizingHorizontal: HUG
+        layoutSizingVertical: HUG
+        textColor:
+          $token: Color/Text/Default/Default
+          $type: color
+        typography:
+          $token: Single Line/Body Base
+          $type: typography
+      content:
+        $binding: "#/props/number"
+    root:
+      styles:
+        cornerRadius:
+          $token: Size/Radius/200
+          $type: dimension
+        mainAxisAlignment: CENTER
+        crossAxisAlignment: CENTER
+        layoutMode: VERTICAL
+        layoutSizingHorizontal: HUG
+        layoutSizingVertical: HUG
+        padding:
+          top:
+            $token: Size/Space/200
+            $type: dimension
+          bottom:
+            $token: Size/Space/200
+            $type: dimension
+          start:
+            $token: Size/Space/300
+            $type: dimension
+          end:
+            $token: Size/Space/300
+            $type: dimension
+variants:
+  - configuration:
+      state: Hover
+    elements:
+      root:
+        styles:
+          backgroundColor:
+            $token: Color/Background/Default/Default Hover
+            $type: color
+  - configuration:
+      state: Current
+    elements:
+      "1":
+        styles:
+          textColor:
+            $token: Color/Text/Brand/On Brand
+            $type: color
+      root:
+        styles:
+          backgroundColor:
+            $token: Color/Background/Brand/Default
+            $type: color
+  - configuration:
+      state: Current Hover
+    elements:
+      "1":
+        styles:
+          textColor:
+            $token: Color/Text/Brand/On Brand
+            $type: color
+      root:
+        styles:
+          backgroundColor:
+            $token: Color/Background/Brand/Hover
+            $type: color
+metadata:
+  source:
+    pageId: 128:10525
+    nodeId: 9762:890
+    nodeType: COMPONENT_SET
+  lastUpdated: 2026-12-08T16:15:31.000Z
+  concern: variants

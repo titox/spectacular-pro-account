@@ -7,6 +7,8 @@ import './scaffold';
 import { PageProductResultsDefaults, type PageProductResultsProps } from './contract';
 import '../Text/scaffold';
 import '../Tag/scaffold';
+import '../CheckboxGroup/scaffold';
+import '../SliderField/scaffold';
 import '../ProductInfoCard/component';
 import '../TextStrong/component';
 import '../CheckboxField/scaffold';
@@ -50,16 +52,16 @@ const meta = {
         </div>
       </div>
       <div data-element="section2" style="display: flex; flex-direction: column; gap: var(--size-space-400); flex-shrink: 0">
-        <!-- instance: checkboxGroup — no generated component found -->
+        <checkbox-group orientation="horizontal" data-element="checkboxGroup" style="flex-shrink: 0"></checkbox-group>
       </div>
-      <!-- instance: sliderField — no generated component found -->
+      <slider-field label="Label" .hasLabel=${true} state="default" data-element="sliderField" style="width: 100%; flex-shrink: 0"></slider-field>
       <div data-element="section3" style="display: flex; flex-direction: column; gap: var(--size-space-300); flex-shrink: 0">
         <text-el text="Color" data-element="text2" style="flex-shrink: 0"></text-el>
-        <!-- instance: checkboxGroup — no generated component found -->
+        <checkbox-group orientation="horizontal" data-element="checkboxGroup2" style="height: 202px; flex-shrink: 0"></checkbox-group>
       </div>
       <div data-element="section4" style="display: flex; flex-direction: column; gap: var(--size-space-300); flex-shrink: 0">
         <text-el text="Size" data-element="text3" style="flex-shrink: 0"></text-el>
-        <!-- instance: checkboxGroup — no generated component found -->
+        <checkbox-group orientation="horizontal" data-element="checkboxGroup3" style="height: 202px; flex-shrink: 0"></checkbox-group>
       </div>
     `,
     cardGrid: html`
@@ -104,7 +106,7 @@ export const PlatformMobile: Story = {
           <checkbox-field .required=${true} error="Error" .hasError=${false} label="Label" description="Description" .hasDescription=${false} state="default" value-type="checked" data-element="checkboxField2" style="flex-shrink: 0"></checkbox-field>
         </div>
       </div>
-      <!-- instance: sliderField — no generated component found -->
+      <slider-field label="Label" .hasLabel=${true} state="default" data-element="sliderField" style="width: 100%; flex-shrink: 0"></slider-field>
       <div data-element="section3" style="display: flex; flex-direction: column; gap: var(--size-space-300); flex-shrink: 0">
         <text-el text="Color" data-element="text2" style="flex-shrink: 0"></text-el>
         <div data-element="fieldset2" style="display: flex; flex-direction: column; gap: var(--size-space-300); flex-shrink: 0">
@@ -169,7 +171,7 @@ export const StickerSheet: Story = {
           <checkbox-field .required=${true} error="Error" .hasError=${false} label="Label" description="Description" .hasDescription=${false} state="default" value-type="checked" data-element="checkboxField2" style="flex-shrink: 0"></checkbox-field>
         </div>
       </div>
-      <!-- instance: sliderField — no generated component found -->
+      <slider-field label="Label" .hasLabel=${true} state="default" data-element="sliderField" style="width: 100%; flex-shrink: 0"></slider-field>
       <div data-element="section3" style="display: flex; flex-direction: column; gap: var(--size-space-300); flex-shrink: 0">
         <text-el text="Color" data-element="text2" style="flex-shrink: 0"></text-el>
         <div data-element="fieldset2" style="display: flex; flex-direction: column; gap: var(--size-space-300); flex-shrink: 0">

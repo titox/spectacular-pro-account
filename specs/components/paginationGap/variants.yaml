@@ -1,0 +1,62 @@
+default:
+  layout:
+    - root:
+        - ""
+  elements:
+    root:
+      styles:
+        cornerRadius: 8
+        mainAxisAlignment: CENTER
+        crossAxisAlignment: CENTER
+        layoutMode: VERTICAL
+        layoutSizingHorizontal: HUG
+        layoutSizingVertical: HUG
+        padding:
+          top:
+            $token: Size/Space/200
+            $type: dimension
+          bottom:
+            $token: Size/Space/200
+            $type: dimension
+          start:
+            $token: Size/Space/400
+            $type: dimension
+          end:
+            $token: Size/Space/400
+            $type: dimension
+    "":
+      styles:
+        layoutSizingHorizontal: HUG
+        layoutSizingVertical: HUG
+        textColor:
+          $token: "[collection-name-unresolved]/Unavailable variable"
+          $type: color
+          $extensions:
+            com.figma:
+              id: VariableID:18d126e27fdb6e0aec35f9d3ce16f7eb9dbb6d68/28:34528
+              rawValue:
+                colorSpace: srgb
+                components:
+                  - 0
+                  - 0
+                  - 0
+                hex: "#000000"
+              name: Unavailable variable
+        typography:
+          fontSize:
+            $token: Typography Primitives/Scale 03
+            $type: dimension
+          fontFamily:
+            $token: Typography Primitives/Family Sans
+            $type: string
+          fontStyle: Bold
+          lineHeight: 140%
+      content: ...
+variants: []
+metadata:
+  source:
+    pageId: 128:10525
+    nodeId: 9762:868
+    nodeType: COMPONENT
+  lastUpdated: 2026-12-08T16:15:31.000Z
+  concern: variants

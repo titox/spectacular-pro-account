@@ -1,0 +1,85 @@
+default:
+  layout:
+    - root:
+        - label
+  elements:
+    root:
+      styles:
+        cornerRadius:
+          topStart:
+            $token: Size/Radius/100
+            $type: dimension
+          topEnd:
+            $token: Size/Radius/100
+            $type: dimension
+          bottomEnd: 0
+          bottomStart: 0
+        mainAxisAlignment: CENTER
+        crossAxisAlignment: CENTER
+        layoutMode: HORIZONTAL
+        layoutSizingHorizontal: HUG
+        layoutSizingVertical: HUG
+        strokes:
+          $token: Color/Border/Neutral/tertiary
+          $type: color
+        strokeWeight:
+          top: 0
+          bottom:
+            $token: Size/Stroke/Border
+            $type: dimension
+          start: 0
+          end: 0
+        padding:
+          top:
+            $token: Size/Space/100
+            $type: dimension
+          bottom:
+            $token: Size/Space/100
+            $type: dimension
+          start:
+            $token: Size/Space/300
+            $type: dimension
+          end:
+            $token: Size/Space/300
+            $type: dimension
+    label:
+      styles:
+        layoutSizingHorizontal: HUG
+        layoutSizingVertical: HUG
+        textColor:
+          $token: Color/Text/Neutral/Tertiary
+          $type: color
+        typography:
+          $token: Body Base
+          $type: typography
+      content:
+        $binding: "#/props/label"
+variants:
+  - configuration:
+      active: On
+    elements:
+      root:
+        styles:
+          strokes:
+            $token: Color/Border/Neutral/Default
+            $type: color
+      label:
+        styles:
+          textColor:
+            $token: Color/Text/Neutral/Default
+            $type: color
+  - configuration:
+      state: Hover
+    elements:
+      root:
+        styles:
+          backgroundColor:
+            $token: Color/Background/Default/Default Hover
+            $type: color
+metadata:
+  source:
+    pageId: 128:11109
+    nodeId: 3729:12963
+    nodeType: COMPONENT_SET
+  lastUpdated: 2026-12-08T16:15:31.000Z
+  concern: variants

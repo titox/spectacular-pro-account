@@ -1,0 +1,126 @@
+/* Generated. Do not edit — regenerate with `specs webcomponents`. */
+
+@layer specs {
+
+:host, :host * {
+  box-sizing: border-box;
+}
+
+:host {
+  display: flex;
+  flex-direction: column;
+  gap: var(--size-space-300);
+  width: fit-content;
+  height: fit-content;
+  min-width: 120px;
+}
+
+.slider-field__label {
+  flex-shrink: 0;
+  color: var(--color-text-default-default);
+  font: var(--body-base);
+  letter-spacing: var(--body-base-letter-spacing, normal);
+}
+
+.slider-field__slider-output {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  width: fit-content;
+  height: fit-content;
+}
+
+.slider-field__prefix {
+  height: fit-content;
+  flex-shrink: 0;
+  color: var(--color-text-default-default);
+  font: var(--body-small);
+  letter-spacing: var(--body-small-letter-spacing, normal);
+  text-align: end;
+  display: inline-block;
+}
+
+.slider-field__value {
+  height: fit-content;
+  flex-shrink: 0;
+  color: var(--color-text-default-default);
+  font: var(--body-small);
+  letter-spacing: var(--body-small-letter-spacing, normal);
+  text-align: end;
+  display: inline-block;
+}
+
+.slider-field__slider {
+  display: flex;
+  flex-direction: row;
+  height: fit-content;
+  flex-shrink: 0;
+  overflow: hidden;
+}
+
+.slider-field__block {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  flex: 1 0 0;
+  background: var(--color-background-brand-secondary);
+  border-radius: var(--size-radius-full);
+  height: 8px;
+}
+
+.slider-field__knob-start {
+  flex-shrink: 0;
+  background: var(--color-background-brand-default);
+  border-radius: var(--size-radius-full);
+  width: 16px;
+  height: 16px;
+  overflow: hidden;
+}
+
+.slider-field__knob-end {
+  flex-shrink: 0;
+  background: var(--color-background-brand-default);
+  border-radius: var(--size-radius-full);
+  width: 16px;
+  height: 16px;
+  overflow: hidden;
+}
+
+.slider-field__description {
+  flex-shrink: 0;
+  color: var(--color-text-default-secondary);
+  font: var(--body-base);
+  letter-spacing: var(--body-base-letter-spacing, normal);
+}
+
+/* Variant: state=Disabled — knobStart */
+:host([aria-disabled="true"]) .slider-field__knob-start {
+  background: var(--color-background-disabled-default);
+  outline-color: var(--color-border-disabled-default);
+  outline-style: solid;
+  outline-width: var(--size-stroke-border);
+  outline-offset: calc(-1 * var(--size-stroke-border));
+}
+
+/* Variant: state=Disabled — knobEnd */
+:host([aria-disabled="true"]) .slider-field__knob-end {
+  background: var(--color-background-disabled-default);
+  outline-color: var(--color-border-disabled-default);
+  outline-style: solid;
+  outline-width: var(--size-stroke-border);
+  outline-offset: calc(-1 * var(--size-stroke-border));
+}
+
+/* Variant: state=Focus — knobStart */
+:host(:focus-within) .slider-field__knob-start {
+  outline-color: var(--color-border-focus-default);
+  outline-style: solid;
+  outline-width: var(--size-stroke-focus-ring);
+}
+
+/* Disabled affordance: the states convention names a disabled concept. */
+:host([aria-disabled="true"]) {
+  cursor: not-allowed;
+}
+
+}

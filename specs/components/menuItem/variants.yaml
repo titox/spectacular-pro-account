@@ -1,0 +1,170 @@
+default:
+  layout:
+    - root:
+        - star
+        - body:
+            - row:
+                - label
+                - menuShortcut
+            - description
+  elements:
+    root:
+      styles:
+        clipsContent: true
+        cornerRadius:
+          $token: "[collection-name-unresolved]/Unavailable variable"
+          $type: dimension
+          $extensions:
+            com.figma:
+              id: VariableID:3377:21273
+              rawValue: 8
+              name: Unavailable variable
+        width: 320
+        primaryAxisSizingMode: FIXED
+        layoutMode: HORIZONTAL
+        layoutSizingVertical: HUG
+        itemSpacing:
+          $token: Size/Space/300
+          $type: dimension
+        padding:
+          top:
+            $token: Size/Space/300
+            $type: dimension
+          bottom:
+            $token: Size/Space/300
+            $type: dimension
+          start:
+            $token: Size/Space/400
+            $type: dimension
+          end:
+            $token: Size/Space/400
+            $type: dimension
+    star:
+      styles:
+        visible:
+          if:
+            condition:
+              operation: isNull
+              args:
+                value:
+                  $binding: "#/props/icon"
+            then: false
+            else: true
+        width: 20
+        height: 20
+        fillColor:
+          $token: Color/Icon/Default/Default
+          $type: color
+      content:
+        $binding: "#/props/icon"
+    body:
+      styles:
+        layoutMode: VERTICAL
+        layoutSizingHorizontal: FILL
+        layoutSizingVertical: HUG
+        itemSpacing:
+          $token: Size/Space/100
+          $type: dimension
+    row:
+      styles:
+        mainAxisAlignment: SPACE_BETWEEN
+        primaryAxisSizingMode: FIXED
+        crossAxisAlignment: CENTER
+        layoutMode: HORIZONTAL
+        layoutSizingHorizontal: FILL
+        layoutSizingVertical: HUG
+        itemSpacing: 4
+    label:
+      styles:
+        layoutSizingHorizontal: FILL
+        layoutSizingVertical: HUG
+        textColor:
+          $token: Color/Text/Default/Default
+          $type: color
+        typography:
+          $token: Body Base
+          $type: typography
+      content:
+        $binding: "#/props/label"
+    menuShortcut:
+      styles:
+        visible:
+          $binding: "#/props/hasShortcut"
+        layoutSizingHorizontal: HUG
+        layoutSizingVertical: HUG
+      propConfigurations:
+        shortcut: ⇧A
+      instanceOf: menuShortcut
+    description:
+      styles:
+        visible:
+          if:
+            condition:
+              operation: isNull
+              args:
+                value:
+                  $binding: "#/props/description"
+            then: false
+            else: true
+        layoutSizingHorizontal: FILL
+        layoutSizingVertical: HUG
+        textColor:
+          $token: Color/Text/Default/Secondary
+          $type: color
+        typography:
+          $token: Body Small
+          $type: typography
+      content:
+        $binding: "#/props/description"
+variants:
+  - configuration:
+      state: Hover
+    elements:
+      root:
+        styles:
+          cornerRadius:
+            $token: Size/Radius/200
+            $type: dimension
+          backgroundColor:
+            $token: Color/Background/Brand/Default
+            $type: color
+      star:
+        styles:
+          fillColor:
+            $token: Color/Icon/Brand/On Brand
+            $type: color
+      label:
+        styles:
+          textColor:
+            $token: Color/Text/Brand/On Brand
+            $type: color
+      description:
+        styles:
+          textColor:
+            $token: Color/Text/Brand/On Brand
+            $type: color
+  - configuration:
+      state: Disabled
+    elements:
+      star:
+        styles:
+          fillColor:
+            $token: Color/Icon/Disabled/Default
+            $type: color
+      label:
+        styles:
+          textColor:
+            $token: Color/Text/Disabled/Default
+            $type: color
+      description:
+        styles:
+          textColor:
+            $token: Color/Text/Disabled/Default
+            $type: color
+metadata:
+  source:
+    pageId: 87:18810
+    nodeId: 9762:743
+    nodeType: COMPONENT_SET
+  lastUpdated: 2026-12-08T16:15:31.000Z
+  concern: variants

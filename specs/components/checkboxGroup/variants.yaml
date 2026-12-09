@@ -1,0 +1,48 @@
+default:
+  layout:
+    - root:
+        - checkboxField
+        - checkboxField
+        - checkboxField
+        - checkboxField
+        - checkboxField
+  elements:
+    root:
+      styles:
+        layoutMode: HORIZONTAL
+        layoutSizingHorizontal: HUG
+        layoutSizingVertical: HUG
+        itemSpacing:
+          $token: Size/Space/300
+          $type: dimension
+    checkboxField:
+      styles:
+        layoutSizingHorizontal: HUG
+        layoutSizingVertical: HUG
+      propConfigurations:
+        required: true
+        error: Error
+        hasError: false
+        label: Label
+        description: Description
+        hasDescription: true
+        state: Default
+        valueType: Checked
+      instanceOf: checkboxField
+variants:
+  - configuration:
+      orientation: vertical
+    elements:
+      root:
+        styles:
+          height: 268
+          primaryAxisSizingMode: FIXED
+          layoutMode: VERTICAL
+          layoutSizingVertical: FIXED
+metadata:
+  source:
+    pageId: 128:10423
+    nodeId: 3119:10423
+    nodeType: COMPONENT_SET
+  lastUpdated: 2026-12-08T16:15:31.000Z
+  concern: variants

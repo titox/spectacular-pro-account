@@ -1,0 +1,25 @@
+/* Generated. Do not edit — regenerate with `specs webcomponents`. */
+
+@layer specs {
+
+:host, :host * {
+  box-sizing: border-box;
+}
+
+:host {
+  display: flex;
+  flex-direction: row;
+  height: fit-content;
+  border-radius: 8px;
+  width: 284px;
+  padding-block: 8px 4px;
+  padding-inline: 16px;
+}
+
+.menu-heading__text-strong.menu-heading__text-strong {
+  width: fit-content;
+  height: fit-content;
+  flex-shrink: 0;
+}
+
+}

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T18:58:33.451Z",
+  "generatedAt": "2026-12-09T06:39:48.504Z",
   "workspace": "spectacular-pro-account",
   "mode": "figma",
   "target": "react",
@@ -106,6 +106,19 @@
       "maxDiffPct": 1.98
     },
     {
+      "key": "checkboxGroup",
+      "depth": 0,
+      "pass": 2,
+      "fail": 0,
+      "diffed": 2,
+      "unsupported": 0,
+      "ignored": 0,
+      "slotHug": 0,
+      "passPct": 1,
+      "meanDiffPct": 0.06,
+      "maxDiffPct": 0.06
+    },
+    {
       "key": "dateInputField",
       "depth": 0,
       "pass": 6,
@@ -210,6 +223,136 @@
       "maxDiffPct": 2.72
     },
     {
+      "key": "menu",
+      "depth": 0,
+      "pass": 1,
+      "fail": 0,
+      "diffed": 1,
+      "unsupported": 0,
+      "ignored": 0,
+      "slotHug": 0,
+      "passPct": 1,
+      "meanDiffPct": 0.17,
+      "maxDiffPct": 0.17
+    },
+    {
+      "key": "menuHeader",
+      "depth": 0,
+      "pass": 1,
+      "fail": 0,
+      "diffed": 1,
+      "unsupported": 0,
+      "ignored": 0,
+      "slotHug": 0,
+      "passPct": 1,
+      "meanDiffPct": 0.84,
+      "maxDiffPct": 0.84
+    },
+    {
+      "key": "menuHeading",
+      "depth": 0,
+      "pass": 1,
+      "fail": 0,
+      "diffed": 1,
+      "unsupported": 0,
+      "ignored": 0,
+      "slotHug": 0,
+      "passPct": 1,
+      "meanDiffPct": 0.01,
+      "maxDiffPct": 0.01
+    },
+    {
+      "key": "menuItem",
+      "depth": 0,
+      "pass": 2,
+      "fail": 0,
+      "diffed": 2,
+      "unsupported": 0,
+      "ignored": 0,
+      "slotHug": 0,
+      "passPct": 1,
+      "meanDiffPct": 0.04,
+      "maxDiffPct": 0.07
+    },
+    {
+      "key": "menuSeparator",
+      "depth": 0,
+      "pass": 1,
+      "fail": 0,
+      "diffed": 1,
+      "unsupported": 0,
+      "ignored": 0,
+      "slotHug": 0,
+      "passPct": 1,
+      "meanDiffPct": 0,
+      "maxDiffPct": 0
+    },
+    {
+      "key": "menuShortcut",
+      "depth": 0,
+      "pass": 1,
+      "fail": 0,
+      "diffed": 1,
+      "unsupported": 0,
+      "ignored": 0,
+      "slotHug": 0,
+      "passPct": 1,
+      "meanDiffPct": 0,
+      "maxDiffPct": 0
+    },
+    {
+      "key": "navigationButton",
+      "depth": 0,
+      "pass": 8,
+      "fail": 0,
+      "diffed": 8,
+      "unsupported": 0,
+      "ignored": 0,
+      "slotHug": 0,
+      "passPct": 1,
+      "meanDiffPct": 0.05,
+      "maxDiffPct": 0.08
+    },
+    {
+      "key": "navigationButtonList",
+      "depth": 0,
+      "pass": 2,
+      "fail": 0,
+      "diffed": 2,
+      "unsupported": 0,
+      "ignored": 0,
+      "slotHug": 0,
+      "passPct": 1,
+      "meanDiffPct": 0.02,
+      "maxDiffPct": 0.03
+    },
+    {
+      "key": "navigationPill",
+      "depth": 0,
+      "pass": 3,
+      "fail": 0,
+      "diffed": 3,
+      "unsupported": 0,
+      "ignored": 0,
+      "slotHug": 0,
+      "passPct": 1,
+      "meanDiffPct": 0.03,
+      "maxDiffPct": 0.05
+    },
+    {
+      "key": "navigationPillList",
+      "depth": 0,
+      "pass": 2,
+      "fail": 0,
+      "diffed": 2,
+      "unsupported": 0,
+      "ignored": 0,
+      "slotHug": 0,
+      "passPct": 1,
+      "meanDiffPct": 0.3,
+      "maxDiffPct": 0.6
+    },
+    {
       "key": "pageProductResults",
       "depth": 1,
       "pass": 0,
@@ -221,6 +364,84 @@
       "passPct": 1,
       "meanDiffPct": 3.17,
       "maxDiffPct": 4.67
+    },
+    {
+      "key": "pagination",
+      "depth": 0,
+      "pass": 0,
+      "fail": 1,
+      "diffed": 1,
+      "unsupported": 0,
+      "ignored": 0,
+      "slotHug": 0,
+      "passPct": 1,
+      "meanDiffPct": 2.02,
+      "maxDiffPct": 2.02
+    },
+    {
+      "key": "paginationGap",
+      "depth": 0,
+      "pass": 1,
+      "fail": 0,
+      "diffed": 1,
+      "unsupported": 0,
+      "ignored": 0,
+      "slotHug": 0,
+      "passPct": 1,
+      "meanDiffPct": 0,
+      "maxDiffPct": 0
+    },
+    {
+      "key": "paginationList",
+      "depth": 0,
+      "pass": 0,
+      "fail": 1,
+      "diffed": 1,
+      "unsupported": 0,
+      "ignored": 0,
+      "slotHug": 0,
+      "passPct": 1,
+      "meanDiffPct": 2,
+      "maxDiffPct": 2
+    },
+    {
+      "key": "paginationNext",
+      "depth": 0,
+      "pass": 2,
+      "fail": 0,
+      "diffed": 2,
+      "unsupported": 0,
+      "ignored": 0,
+      "slotHug": 0,
+      "passPct": 1,
+      "meanDiffPct": 0.06,
+      "maxDiffPct": 0.1
+    },
+    {
+      "key": "paginationPage",
+      "depth": 0,
+      "pass": 3,
+      "fail": 0,
+      "diffed": 3,
+      "unsupported": 0,
+      "ignored": 0,
+      "slotHug": 0,
+      "passPct": 1,
+      "meanDiffPct": 0.05,
+      "maxDiffPct": 0.05
+    },
+    {
+      "key": "paginationPrevious",
+      "depth": 0,
+      "pass": 2,
+      "fail": 0,
+      "diffed": 2,
+      "unsupported": 0,
+      "ignored": 0,
+      "slotHug": 0,
+      "passPct": 1,
+      "meanDiffPct": 0.02,
+      "maxDiffPct": 0.03
     },
     {
       "key": "pricingCard",
@@ -288,6 +509,19 @@
       "maxDiffPct": 3.07
     },
     {
+      "key": "sliderField",
+      "depth": 0,
+      "pass": 2,
+      "fail": 0,
+      "diffed": 2,
+      "unsupported": 0,
+      "ignored": 0,
+      "slotHug": 0,
+      "passPct": 1,
+      "meanDiffPct": 0.02,
+      "maxDiffPct": 0.03
+    },
+    {
       "key": "statsCard",
       "depth": 0,
       "pass": 1,
@@ -314,6 +548,32 @@
       "maxDiffPct": 0.34
     },
     {
+      "key": "tab",
+      "depth": 0,
+      "pass": 2,
+      "fail": 0,
+      "diffed": 2,
+      "unsupported": 0,
+      "ignored": 0,
+      "slotHug": 0,
+      "passPct": 1,
+      "meanDiffPct": 0.24,
+      "maxDiffPct": 0.24
+    },
+    {
+      "key": "tabs",
+      "depth": 0,
+      "pass": 1,
+      "fail": 0,
+      "diffed": 1,
+      "unsupported": 0,
+      "ignored": 0,
+      "slotHug": 0,
+      "passPct": 1,
+      "meanDiffPct": 0.06,
+      "maxDiffPct": 0.06
+    },
+    {
       "key": "tag",
       "depth": 0,
       "pass": 10,
@@ -323,8 +583,8 @@
       "ignored": 0,
       "slotHug": 0,
       "passPct": 1,
-      "meanDiffPct": 0.1,
-      "maxDiffPct": 0.32
+      "meanDiffPct": 0.07,
+      "maxDiffPct": 0.1
     },
     {
       "key": "tagToggle",
@@ -368,15 +628,15 @@
     {
       "key": "text",
       "depth": 0,
-      "pass": 0,
-      "fail": 1,
+      "pass": 1,
+      "fail": 0,
       "diffed": 1,
       "unsupported": 0,
       "ignored": 0,
       "slotHug": 0,
       "passPct": 1,
-      "meanDiffPct": 1.27,
-      "maxDiffPct": 1.27
+      "meanDiffPct": 0.1,
+      "maxDiffPct": 0.1
     },
     {
       "key": "textareaField",
@@ -614,7 +874,7 @@
         "meanDiffPct": 0.55,
         "maxDiffPct": 1.98,
         "worstPair": "3168:13233",
-        "generatedAt": "2026-12-08T18:25:28.873Z"
+        "generatedAt": "2026-12-09T06:39:32.194Z"
       },
       "pairs": [
         {
@@ -1019,7 +1279,7 @@
         "meanDiffPct": 2.43,
         "maxDiffPct": 2.72,
         "worstPair": "587:17088",
-        "generatedAt": "2026-12-08T18:25:28.873Z"
+        "generatedAt": "2026-12-09T06:39:32.194Z"
       },
       "pairs": [
         {
@@ -1297,7 +1557,7 @@
         "meanDiffPct": 0.12,
         "maxDiffPct": 0.34,
         "worstPair": "9762:1912",
-        "generatedAt": "2026-12-08T18:25:28.873Z"
+        "generatedAt": "2026-12-09T06:39:32.194Z"
       },
       "pairs": [
         {
@@ -1495,7 +1755,7 @@
         "meanDiffPct": 3.12,
         "maxDiffPct": 3.77,
         "worstPair": "4302:7525",
-        "generatedAt": "2026-12-08T18:25:28.873Z"
+        "generatedAt": "2026-12-09T06:39:32.194Z"
       },
       "pairs": [
         {
@@ -1773,7 +2033,7 @@
         "meanDiffPct": 3.58,
         "maxDiffPct": 4.15,
         "worstPair": "4300:6967",
-        "generatedAt": "2026-12-08T18:25:28.873Z"
+        "generatedAt": "2026-12-09T06:39:32.194Z"
       },
       "pairs": [
         {
@@ -2051,7 +2311,7 @@
         "meanDiffPct": 1.42,
         "maxDiffPct": 2.17,
         "worstPair": "9762:1413",
-        "generatedAt": "2026-12-08T18:25:28.873Z"
+        "generatedAt": "2026-12-09T06:39:32.194Z"
       },
       "pairs": [
         {
@@ -2305,7 +2565,7 @@
         "meanDiffPct": 2.99,
         "maxDiffPct": 3.07,
         "worstPair": "2236:15000",
-        "generatedAt": "2026-12-08T18:25:28.873Z"
+        "generatedAt": "2026-12-09T06:39:32.194Z"
       },
       "pairs": [
         {
@@ -2519,7 +2779,7 @@
         "meanDiffPct": 1.87,
         "maxDiffPct": 2.07,
         "worstPair": "589:17890",
-        "generatedAt": "2026-12-08T18:25:28.873Z"
+        "generatedAt": "2026-12-09T06:39:32.194Z"
       },
       "pairs": [
         {
@@ -2797,7 +3057,7 @@
         "meanDiffPct": 0.47,
         "maxDiffPct": 0.65,
         "worstPair": "4185:3815",
-        "generatedAt": "2026-12-08T18:25:28.873Z"
+        "generatedAt": "2026-12-09T06:39:32.194Z"
       },
       "pairs": [
         {
@@ -3505,7 +3765,7 @@
         "meanDiffPct": 1.02,
         "maxDiffPct": 2.89,
         "worstPair": "2072:9433",
-        "generatedAt": "2026-12-08T18:25:28.873Z"
+        "generatedAt": "2026-12-09T06:39:32.194Z"
       },
       "pairs": [
         {
@@ -3682,7 +3942,7 @@
         "meanDiffPct": 0.88,
         "maxDiffPct": 0.88,
         "worstPair": "192:31534",
-        "generatedAt": "2026-12-08T18:25:28.873Z"
+        "generatedAt": "2026-12-09T06:39:32.194Z"
       },
       "pairs": [
         {
@@ -3749,7 +4009,7 @@
         "meanDiffPct": 1.16,
         "maxDiffPct": 1.23,
         "worstPair": "9762:697",
-        "generatedAt": "2026-12-08T18:25:28.873Z"
+        "generatedAt": "2026-12-09T06:39:32.194Z"
       },
       "pairs": [
         {
@@ -3853,7 +4113,7 @@
         "meanDiffPct": 1.47,
         "maxDiffPct": 1.47,
         "worstPair": "197:19741",
-        "generatedAt": "2026-12-08T18:25:28.873Z"
+        "generatedAt": "2026-12-09T06:39:32.194Z"
       },
       "pairs": [
         {
@@ -3920,7 +4180,7 @@
         "meanDiffPct": 0.59,
         "maxDiffPct": 0.73,
         "worstPair": "348:15934",
-        "generatedAt": "2026-12-08T18:25:28.873Z"
+        "generatedAt": "2026-12-09T06:39:32.194Z"
       },
       "pairs": [
         {
@@ -4016,7 +4276,7 @@
         "meanDiffPct": 0.11,
         "maxDiffPct": 1.14,
         "worstPair": "11:11541",
-        "generatedAt": "2026-12-08T18:25:28.873Z"
+        "generatedAt": "2026-12-09T06:39:32.194Z"
       },
       "pairs": [
         {
@@ -4547,10 +4807,10 @@
         "unsupported": 0,
         "ignored": 0,
         "slotHug": 0,
-        "meanDiffPct": 4.97,
-        "maxDiffPct": 8.04,
+        "meanDiffPct": 3.17,
+        "maxDiffPct": 4.67,
         "worstPair": "348:13518",
-        "generatedAt": "2026-12-08T18:25:28.873Z"
+        "generatedAt": "2026-12-09T06:39:32.194Z"
       },
       "pairs": [
         {
@@ -4646,7 +4906,7 @@
         "meanDiffPct": 4.77,
         "maxDiffPct": 4.77,
         "worstPair": "157:10352",
-        "generatedAt": "2026-12-08T18:25:28.873Z"
+        "generatedAt": "2026-12-09T06:39:32.194Z"
       },
       "pairs": [
         {
@@ -4713,7 +4973,7 @@
         "meanDiffPct": 0.16,
         "maxDiffPct": 0.24,
         "worstPair": "2153:7839",
-        "generatedAt": "2026-12-08T18:25:28.873Z"
+        "generatedAt": "2026-12-09T06:39:32.194Z"
       },
       "pairs": [
         {
@@ -4790,9 +5050,9 @@
         "unsupported": 0,
         "ignored": 0,
         "slotHug": 0,
-        "meanDiffPct": 0.1,
-        "maxDiffPct": 0.32,
-        "worstPair": "56:8839"
+        "meanDiffPct": 0.07,
+        "maxDiffPct": 0.1,
+        "worstPair": "56:8833"
       },
       "previous": {
         "passPct": 1,
@@ -4806,10 +5066,10 @@
         "unsupported": 0,
         "ignored": 0,
         "slotHug": 0,
-        "meanDiffPct": 0.1,
-        "maxDiffPct": 0.32,
-        "worstPair": "56:8839",
-        "generatedAt": "2026-12-08T18:25:28.873Z"
+        "meanDiffPct": 0.07,
+        "maxDiffPct": 0.1,
+        "worstPair": "56:8833",
+        "generatedAt": "2026-12-09T06:39:32.194Z"
       },
       "pairs": [
         {
@@ -5081,8 +5341,8 @@
             "dw": 0,
             "dh": 0
           },
-          "diffPixels": 28,
-          "diffPct": 0.32,
+          "diffPixels": 4,
+          "diffPct": 0.05,
           "passPct": 1,
           "diffPng": "diff/react/components/tag/56-8839.png",
           "triptychPng": "diff/react/components/tag/56-8839.triptych.png"
@@ -5261,7 +5521,7 @@
         "meanDiffPct": 0.23,
         "maxDiffPct": 0.26,
         "worstPair": "157:10319",
-        "generatedAt": "2026-12-08T18:25:28.873Z"
+        "generatedAt": "2026-12-09T06:39:32.194Z"
       },
       "pairs": [
         {
@@ -5330,34 +5590,34 @@
         "passPct": 1,
         "variants": 1,
         "diffed": 1,
-        "pass": 0,
-        "fail": 1,
+        "pass": 1,
+        "fail": 0,
         "noStory": 0,
         "noBaseline": 0,
         "deferred": 0,
         "unsupported": 0,
         "ignored": 0,
         "slotHug": 0,
-        "meanDiffPct": 1.27,
-        "maxDiffPct": 1.27,
+        "meanDiffPct": 0.1,
+        "maxDiffPct": 0.1,
         "worstPair": "2087:8487"
       },
       "previous": {
         "passPct": 1,
         "variants": 1,
         "diffed": 1,
-        "pass": 0,
-        "fail": 1,
+        "pass": 1,
+        "fail": 0,
         "noStory": 0,
         "noBaseline": 0,
         "deferred": 0,
         "unsupported": 0,
         "ignored": 0,
         "slotHug": 0,
-        "meanDiffPct": 1.27,
-        "maxDiffPct": 1.27,
+        "meanDiffPct": 0.1,
+        "maxDiffPct": 0.1,
         "worstPair": "2087:8487",
-        "generatedAt": "2026-12-08T18:25:28.873Z"
+        "generatedAt": "2026-12-09T06:39:32.194Z"
       },
       "pairs": [
         {
@@ -5366,7 +5626,7 @@
           "storyId": "components-text--default",
           "url": "http://localhost:6007/iframe.html?id=components-text--default&viewMode=story&args=text:Text",
           "status": "diffed",
-          "pass": false,
+          "pass": true,
           "dims": {
             "baseline": [
               66,
@@ -5379,8 +5639,8 @@
             "dw": 0,
             "dh": 0
           },
-          "diffPixels": 37,
-          "diffPct": 1.27,
+          "diffPixels": 3,
+          "diffPct": 0.1,
           "passPct": 1,
           "diffPng": "diff/react/components/text/2087-8487.png",
           "triptychPng": "diff/react/components/text/2087-8487.triptych.png"
@@ -5424,7 +5684,7 @@
         "meanDiffPct": 0.04,
         "maxDiffPct": 0.04,
         "worstPair": "2087:8486",
-        "generatedAt": "2026-12-08T18:25:28.873Z"
+        "generatedAt": "2026-12-09T06:39:32.194Z"
       },
       "pairs": [
         {
@@ -5491,7 +5751,7 @@
         "meanDiffPct": 0,
         "maxDiffPct": 0,
         "worstPair": "6062:16211",
-        "generatedAt": "2026-12-08T18:25:28.873Z"
+        "generatedAt": "2026-12-09T06:39:32.194Z"
       },
       "pairs": [
         {
@@ -5558,7 +5818,7 @@
         "meanDiffPct": 0.01,
         "maxDiffPct": 0.01,
         "worstPair": "2236:16106",
-        "generatedAt": "2026-12-08T18:25:28.873Z"
+        "generatedAt": "2026-12-09T06:39:32.194Z"
       },
       "pairs": [
         {
@@ -5625,7 +5885,7 @@
         "meanDiffPct": 0.86,
         "maxDiffPct": 0.86,
         "worstPair": "2236:15082",
-        "generatedAt": "2026-12-08T18:25:28.873Z"
+        "generatedAt": "2026-12-09T06:39:32.194Z"
       },
       "pairs": [
         {
@@ -5692,7 +5952,7 @@
         "meanDiffPct": 1.17,
         "maxDiffPct": 1.17,
         "worstPair": "7717:3946",
-        "generatedAt": "2026-12-08T18:25:28.873Z"
+        "generatedAt": "2026-12-09T06:39:32.194Z"
       },
       "pairs": [
         {
@@ -5759,7 +6019,7 @@
         "meanDiffPct": null,
         "maxDiffPct": null,
         "worstPair": null,
-        "generatedAt": "2026-12-08T18:25:28.873Z"
+        "generatedAt": "2026-12-09T06:39:32.194Z"
       },
       "pairs": [
         {
@@ -5905,7 +6165,7 @@
         "meanDiffPct": 0.84,
         "maxDiffPct": 1.2,
         "worstPair": "7722:3736",
-        "generatedAt": "2026-12-08T18:25:28.873Z"
+        "generatedAt": "2026-12-09T06:39:32.194Z"
       },
       "pairs": [
         {
@@ -6059,7 +6319,7 @@
         "meanDiffPct": 0.3,
         "maxDiffPct": 0.3,
         "worstPair": "7753:4465",
-        "generatedAt": "2026-12-08T18:25:28.873Z"
+        "generatedAt": "2026-12-09T06:39:32.194Z"
       },
       "pairs": [
         {
@@ -6126,7 +6386,7 @@
         "meanDiffPct": 0.12,
         "maxDiffPct": 0.39,
         "worstPair": "9762:1125",
-        "generatedAt": "2026-12-08T18:25:28.873Z"
+        "generatedAt": "2026-12-09T06:39:32.194Z"
       },
       "pairs": [
         {
@@ -6516,7 +6776,7 @@
         "meanDiffPct": 0.01,
         "maxDiffPct": 0.01,
         "worstPair": "2010:15581",
-        "generatedAt": "2026-12-08T18:25:28.873Z"
+        "generatedAt": "2026-12-09T06:39:32.194Z"
       },
       "pairs": [
         {
@@ -6583,7 +6843,7 @@
         "meanDiffPct": null,
         "maxDiffPct": null,
         "worstPair": null,
-        "generatedAt": "2026-12-08T18:25:28.873Z"
+        "generatedAt": "2026-12-09T06:39:32.194Z"
       },
       "pairs": [
         {
@@ -6650,7 +6910,7 @@
         "meanDiffPct": 0,
         "maxDiffPct": 0,
         "worstPair": "2010:10204",
-        "generatedAt": "2026-12-08T18:25:28.873Z"
+        "generatedAt": "2026-12-09T06:39:32.194Z"
       },
       "pairs": [
         {
@@ -6746,7 +7006,7 @@
         "meanDiffPct": 0,
         "maxDiffPct": 0,
         "worstPair": "2077:11663",
-        "generatedAt": "2026-12-08T18:25:28.873Z"
+        "generatedAt": "2026-12-09T06:39:32.194Z"
       },
       "pairs": [
         {
@@ -6813,7 +7073,7 @@
         "meanDiffPct": 0,
         "maxDiffPct": 0,
         "worstPair": "2142:11622",
-        "generatedAt": "2026-12-08T18:25:28.873Z"
+        "generatedAt": "2026-12-09T06:39:32.194Z"
       },
       "pairs": [
         {
@@ -6909,7 +7169,7 @@
         "meanDiffPct": null,
         "maxDiffPct": null,
         "worstPair": null,
-        "generatedAt": "2026-12-08T18:25:28.873Z"
+        "generatedAt": "2026-12-09T06:39:32.194Z"
       },
       "pairs": [
         {
@@ -6936,6 +7196,2053 @@
           "passPct": 1,
           "diffPng": "diff/react/components/textSmall/2087-8484.png",
           "triptychPng": "diff/react/components/textSmall/2087-8484.triptych.png"
+        }
+      ]
+    },
+    "checkboxGroup": {
+      "title": "Checkbox Group",
+      "priority": {
+        "depth": 0,
+        "leaf": false
+      },
+      "summary": {
+        "passPct": 1,
+        "variants": 2,
+        "diffed": 2,
+        "pass": 2,
+        "fail": 0,
+        "noStory": 0,
+        "noBaseline": 0,
+        "deferred": 0,
+        "unsupported": 0,
+        "ignored": 0,
+        "slotHug": 0,
+        "meanDiffPct": 0.06,
+        "maxDiffPct": 0.06,
+        "worstPair": "9762:1426"
+      },
+      "previous": {
+        "passPct": 1,
+        "variants": 2,
+        "diffed": 2,
+        "pass": 2,
+        "fail": 0,
+        "noStory": 0,
+        "noBaseline": 0,
+        "deferred": 0,
+        "unsupported": 0,
+        "ignored": 0,
+        "slotHug": 0,
+        "meanDiffPct": 0.06,
+        "maxDiffPct": 0.06,
+        "worstPair": "9762:1426",
+        "generatedAt": "2026-12-09T06:39:32.194Z"
+      },
+      "pairs": [
+        {
+          "nodeId": "9762:1426",
+          "config": {
+            "orientation": "horizontal"
+          },
+          "storyId": "components-checkbox-group--default",
+          "url": "http://localhost:6007/iframe.html?id=components-checkbox-group--default&viewMode=story",
+          "status": "diffed",
+          "pass": true,
+          "dims": {
+            "baseline": [
+              1296,
+              88
+            ],
+            "render": [
+              1296,
+              88
+            ],
+            "dw": 0,
+            "dh": 0
+          },
+          "diffPixels": 65,
+          "diffPct": 0.06,
+          "passPct": 1,
+          "diffPng": "diff/react/components/checkboxGroup/9762-1426.png",
+          "triptychPng": "diff/react/components/checkboxGroup/9762-1426.triptych.png"
+        },
+        {
+          "nodeId": "3119:10424",
+          "config": {
+            "orientation": "vertical"
+          },
+          "storyId": "components-checkbox-group--orientation-vertical",
+          "url": "http://localhost:6007/iframe.html?id=components-checkbox-group--orientation-vertical&viewMode=story",
+          "status": "diffed",
+          "pass": true,
+          "dims": {
+            "baseline": [
+              240,
+              536
+            ],
+            "render": [
+              240,
+              536
+            ],
+            "dw": 0,
+            "dh": 0
+          },
+          "diffPixels": 65,
+          "diffPct": 0.05,
+          "passPct": 1,
+          "diffPng": "diff/react/components/checkboxGroup/3119-10424.png",
+          "triptychPng": "diff/react/components/checkboxGroup/3119-10424.triptych.png"
+        }
+      ]
+    },
+    "menu": {
+      "title": "Menu",
+      "priority": {
+        "depth": 0,
+        "leaf": false
+      },
+      "summary": {
+        "passPct": 1,
+        "variants": 1,
+        "diffed": 1,
+        "pass": 1,
+        "fail": 0,
+        "noStory": 0,
+        "noBaseline": 0,
+        "deferred": 0,
+        "unsupported": 0,
+        "ignored": 0,
+        "slotHug": 0,
+        "meanDiffPct": 0.17,
+        "maxDiffPct": 0.17,
+        "worstPair": "9762:720"
+      },
+      "previous": {
+        "passPct": 1,
+        "variants": 1,
+        "diffed": 1,
+        "pass": 1,
+        "fail": 0,
+        "noStory": 0,
+        "noBaseline": 0,
+        "deferred": 0,
+        "unsupported": 0,
+        "ignored": 0,
+        "slotHug": 0,
+        "meanDiffPct": 0.17,
+        "maxDiffPct": 0.17,
+        "worstPair": "9762:720",
+        "generatedAt": "2026-12-09T06:39:32.194Z"
+      },
+      "pairs": [
+        {
+          "nodeId": "9762:720",
+          "config": {},
+          "storyId": "components-menu--default",
+          "url": "http://localhost:6007/iframe.html?id=components-menu--default&viewMode=story",
+          "status": "diffed",
+          "pass": true,
+          "dims": {
+            "baseline": [
+              602,
+              908
+            ],
+            "render": [
+              602,
+              908
+            ],
+            "dw": 0,
+            "dh": 0
+          },
+          "nodeOverflow": [
+            6,
+            7
+          ],
+          "diffPixels": 953,
+          "diffPct": 0.17,
+          "passPct": 1,
+          "diffPng": "diff/react/components/menu/9762-720.png",
+          "triptychPng": "diff/react/components/menu/9762-720.triptych.png"
+        }
+      ]
+    },
+    "menuHeader": {
+      "title": "Menu Header",
+      "priority": {
+        "depth": 0,
+        "leaf": false
+      },
+      "summary": {
+        "passPct": 1,
+        "variants": 1,
+        "diffed": 1,
+        "pass": 1,
+        "fail": 0,
+        "noStory": 0,
+        "noBaseline": 0,
+        "deferred": 0,
+        "unsupported": 0,
+        "ignored": 0,
+        "slotHug": 0,
+        "meanDiffPct": 0.84,
+        "maxDiffPct": 0.84,
+        "worstPair": "9762:728"
+      },
+      "previous": {
+        "passPct": 1,
+        "variants": 1,
+        "diffed": 1,
+        "pass": 1,
+        "fail": 0,
+        "noStory": 0,
+        "noBaseline": 0,
+        "deferred": 0,
+        "unsupported": 0,
+        "ignored": 0,
+        "slotHug": 0,
+        "meanDiffPct": 0.84,
+        "maxDiffPct": 0.84,
+        "worstPair": "9762:728",
+        "generatedAt": "2026-12-09T06:39:32.194Z"
+      },
+      "pairs": [
+        {
+          "nodeId": "9762:728",
+          "config": {},
+          "storyId": "components-menu-header--default",
+          "url": "http://localhost:6007/iframe.html?id=components-menu-header--default&viewMode=story",
+          "status": "diffed",
+          "pass": true,
+          "dims": {
+            "baseline": [
+              512,
+              108
+            ],
+            "render": [
+              512,
+              108
+            ],
+            "dw": 0,
+            "dh": 0
+          },
+          "diffPixels": 464,
+          "diffPct": 0.84,
+          "passPct": 1,
+          "diffPng": "diff/react/components/menuHeader/9762-728.png",
+          "triptychPng": "diff/react/components/menuHeader/9762-728.triptych.png"
+        }
+      ]
+    },
+    "menuHeading": {
+      "title": "Menu Heading",
+      "priority": {
+        "depth": 0,
+        "leaf": false
+      },
+      "summary": {
+        "passPct": 1,
+        "variants": 1,
+        "diffed": 1,
+        "pass": 1,
+        "fail": 0,
+        "noStory": 0,
+        "noBaseline": 0,
+        "deferred": 0,
+        "unsupported": 0,
+        "ignored": 0,
+        "slotHug": 0,
+        "meanDiffPct": 0.01,
+        "maxDiffPct": 0.01,
+        "worstPair": "9762:760"
+      },
+      "previous": {
+        "passPct": 1,
+        "variants": 1,
+        "diffed": 1,
+        "pass": 1,
+        "fail": 0,
+        "noStory": 0,
+        "noBaseline": 0,
+        "deferred": 0,
+        "unsupported": 0,
+        "ignored": 0,
+        "slotHug": 0,
+        "meanDiffPct": 0.01,
+        "maxDiffPct": 0.01,
+        "worstPair": "9762:760",
+        "generatedAt": "2026-12-09T06:39:32.194Z"
+      },
+      "pairs": [
+        {
+          "nodeId": "9762:760",
+          "config": {},
+          "storyId": "components-menu-heading--default",
+          "url": "http://localhost:6007/iframe.html?id=components-menu-heading--default&viewMode=story",
+          "status": "diffed",
+          "pass": true,
+          "dims": {
+            "baseline": [
+              568,
+              68
+            ],
+            "render": [
+              568,
+              68
+            ],
+            "dw": 0,
+            "dh": 0
+          },
+          "diffPixels": 3,
+          "diffPct": 0.01,
+          "passPct": 1,
+          "diffPng": "diff/react/components/menuHeading/9762-760.png",
+          "triptychPng": "diff/react/components/menuHeading/9762-760.triptych.png"
+        }
+      ]
+    },
+    "menuItem": {
+      "title": "Menu Item",
+      "priority": {
+        "depth": 0,
+        "leaf": false
+      },
+      "summary": {
+        "passPct": 1,
+        "variants": 3,
+        "diffed": 2,
+        "pass": 2,
+        "fail": 0,
+        "noStory": 0,
+        "noBaseline": 0,
+        "deferred": 1,
+        "unsupported": 0,
+        "ignored": 0,
+        "slotHug": 0,
+        "meanDiffPct": 0.04,
+        "maxDiffPct": 0.07,
+        "worstPair": "6:11063"
+      },
+      "previous": {
+        "passPct": 1,
+        "variants": 3,
+        "diffed": 2,
+        "pass": 2,
+        "fail": 0,
+        "noStory": 0,
+        "noBaseline": 0,
+        "deferred": 1,
+        "unsupported": 0,
+        "ignored": 0,
+        "slotHug": 0,
+        "meanDiffPct": 0.04,
+        "maxDiffPct": 0.07,
+        "worstPair": "6:11063",
+        "generatedAt": "2026-12-09T06:39:32.194Z"
+      },
+      "pairs": [
+        {
+          "nodeId": "9762:744",
+          "config": {
+            "State": "Default"
+          },
+          "storyId": "components-menu-item--default",
+          "url": "http://localhost:6007/iframe.html?id=components-menu-item--default&viewMode=story&args=icon:star;hasShortcut:!true;label:Menu%20Label;description:Menu%20description.",
+          "status": "diffed",
+          "pass": true,
+          "dims": {
+            "baseline": [
+              640,
+              140
+            ],
+            "render": [
+              640,
+              140
+            ],
+            "dw": 0,
+            "dh": 0
+          },
+          "diffPixels": 3,
+          "diffPct": 0,
+          "passPct": 1,
+          "diffPng": "diff/react/components/menuItem/9762-744.png",
+          "triptychPng": "diff/react/components/menuItem/9762-744.triptych.png"
+        },
+        {
+          "nodeId": "9762:752",
+          "config": {
+            "State": "Hover"
+          },
+          "storyId": null,
+          "url": null,
+          "status": "deferred-interaction",
+          "pass": null
+        },
+        {
+          "nodeId": "6:11063",
+          "config": {
+            "State": "Disabled"
+          },
+          "storyId": "components-menu-item--state-disabled",
+          "url": "http://localhost:6007/iframe.html?id=components-menu-item--state-disabled&viewMode=story&args=icon:star;hasShortcut:!true;label:Menu%20Label;description:Menu%20description.",
+          "status": "diffed",
+          "pass": true,
+          "dims": {
+            "baseline": [
+              640,
+              140
+            ],
+            "render": [
+              640,
+              140
+            ],
+            "dw": 0,
+            "dh": 0
+          },
+          "diffPixels": 61,
+          "diffPct": 0.07,
+          "passPct": 1,
+          "diffPng": "diff/react/components/menuItem/6-11063.png",
+          "triptychPng": "diff/react/components/menuItem/6-11063.triptych.png"
+        }
+      ]
+    },
+    "menuSeparator": {
+      "title": "Menu Separator",
+      "priority": {
+        "depth": 0,
+        "leaf": false
+      },
+      "summary": {
+        "passPct": 1,
+        "variants": 1,
+        "diffed": 1,
+        "pass": 1,
+        "fail": 0,
+        "noStory": 0,
+        "noBaseline": 0,
+        "deferred": 0,
+        "unsupported": 0,
+        "ignored": 0,
+        "slotHug": 0,
+        "meanDiffPct": 0,
+        "maxDiffPct": 0,
+        "worstPair": "9762:731"
+      },
+      "previous": {
+        "passPct": 1,
+        "variants": 1,
+        "diffed": 1,
+        "pass": 1,
+        "fail": 0,
+        "noStory": 0,
+        "noBaseline": 0,
+        "deferred": 0,
+        "unsupported": 0,
+        "ignored": 0,
+        "slotHug": 0,
+        "meanDiffPct": 0,
+        "maxDiffPct": 0,
+        "worstPair": "9762:731",
+        "generatedAt": "2026-12-09T06:39:32.194Z"
+      },
+      "pairs": [
+        {
+          "nodeId": "9762:731",
+          "config": {},
+          "storyId": "components-menu-separator--default",
+          "url": "http://localhost:6007/iframe.html?id=components-menu-separator--default&viewMode=story",
+          "status": "diffed",
+          "pass": true,
+          "dims": {
+            "baseline": [
+              568,
+              34
+            ],
+            "render": [
+              568,
+              34
+            ],
+            "dw": 0,
+            "dh": 0
+          },
+          "diffPixels": 0,
+          "diffPct": 0,
+          "passPct": 1,
+          "diffPng": "diff/react/components/menuSeparator/9762-731.png",
+          "triptychPng": "diff/react/components/menuSeparator/9762-731.triptych.png"
+        }
+      ]
+    },
+    "menuShortcut": {
+      "title": "Menu Shortcut",
+      "priority": {
+        "depth": 0,
+        "leaf": false
+      },
+      "summary": {
+        "passPct": 1,
+        "variants": 1,
+        "diffed": 1,
+        "pass": 1,
+        "fail": 0,
+        "noStory": 0,
+        "noBaseline": 0,
+        "deferred": 0,
+        "unsupported": 0,
+        "ignored": 0,
+        "slotHug": 0,
+        "meanDiffPct": 0,
+        "maxDiffPct": 0,
+        "worstPair": "9762:739"
+      },
+      "previous": {
+        "passPct": 1,
+        "variants": 1,
+        "diffed": 1,
+        "pass": 1,
+        "fail": 0,
+        "noStory": 0,
+        "noBaseline": 0,
+        "deferred": 0,
+        "unsupported": 0,
+        "ignored": 0,
+        "slotHug": 0,
+        "meanDiffPct": 0,
+        "maxDiffPct": 0,
+        "worstPair": "9762:739",
+        "generatedAt": "2026-12-09T06:39:32.194Z"
+      },
+      "pairs": [
+        {
+          "nodeId": "9762:739",
+          "config": {},
+          "storyId": "components-menu-shortcut--default",
+          "url": "http://localhost:6007/iframe.html?id=components-menu-shortcut--default&viewMode=story&args=shortcut:%E2%87%A7A",
+          "status": "diffed",
+          "pass": true,
+          "dims": {
+            "baseline": [
+              56,
+              32
+            ],
+            "render": [
+              56,
+              32
+            ],
+            "dw": 0,
+            "dh": 0
+          },
+          "diffPixels": 0,
+          "diffPct": 0,
+          "passPct": 1,
+          "diffPng": "diff/react/components/menuShortcut/9762-739.png",
+          "triptychPng": "diff/react/components/menuShortcut/9762-739.triptych.png"
+        }
+      ]
+    },
+    "navigationButton": {
+      "title": "Navigation Button",
+      "priority": {
+        "depth": 0,
+        "leaf": false
+      },
+      "summary": {
+        "passPct": 1,
+        "variants": 12,
+        "diffed": 8,
+        "pass": 8,
+        "fail": 0,
+        "noStory": 0,
+        "noBaseline": 0,
+        "deferred": 4,
+        "unsupported": 0,
+        "ignored": 0,
+        "slotHug": 0,
+        "meanDiffPct": 0.05,
+        "maxDiffPct": 0.08,
+        "worstPair": "514:10844"
+      },
+      "previous": {
+        "passPct": 1,
+        "variants": 12,
+        "diffed": 8,
+        "pass": 8,
+        "fail": 0,
+        "noStory": 0,
+        "noBaseline": 0,
+        "deferred": 4,
+        "unsupported": 0,
+        "ignored": 0,
+        "slotHug": 0,
+        "meanDiffPct": 0.05,
+        "maxDiffPct": 0.08,
+        "worstPair": "514:10844",
+        "generatedAt": "2026-12-09T06:39:32.194Z"
+      },
+      "pairs": [
+        {
+          "nodeId": "515:5457",
+          "config": {
+            "State": "Default",
+            "Direction": "Column",
+            "Type": "Small"
+          },
+          "storyId": "components-navigation-button--default",
+          "url": "http://localhost:6007/iframe.html?id=components-navigation-button--default&viewMode=story&args=label:Label;icon:star",
+          "status": "diffed",
+          "pass": true,
+          "dims": {
+            "baseline": [
+              106,
+              124
+            ],
+            "render": [
+              106,
+              124
+            ],
+            "dw": 0,
+            "dh": 0
+          },
+          "diffPixels": 8,
+          "diffPct": 0.06,
+          "passPct": 1,
+          "diffPng": "diff/react/components/navigationButton/515-5457.png",
+          "triptychPng": "diff/react/components/navigationButton/515-5457.triptych.png"
+        },
+        {
+          "nodeId": "515:8818",
+          "config": {
+            "State": "Default",
+            "Direction": "Column",
+            "Type": "Medium"
+          },
+          "storyId": "components-navigation-button--type-medium",
+          "url": "http://localhost:6007/iframe.html?id=components-navigation-button--type-medium&viewMode=story&args=label:Label;icon:star",
+          "status": "diffed",
+          "pass": true,
+          "dims": {
+            "baseline": [
+              116,
+              128
+            ],
+            "render": [
+              116,
+              128
+            ],
+            "dw": 0,
+            "dh": 0
+          },
+          "diffPixels": 5,
+          "diffPct": 0.03,
+          "passPct": 1,
+          "diffPng": "diff/react/components/navigationButton/515-8818.png",
+          "triptychPng": "diff/react/components/navigationButton/515-8818.triptych.png"
+        },
+        {
+          "nodeId": "515:5544",
+          "config": {
+            "State": "Default",
+            "Direction": "Row",
+            "Type": "Small"
+          },
+          "storyId": "components-navigation-button--direction-row",
+          "url": "http://localhost:6007/iframe.html?id=components-navigation-button--direction-row&viewMode=story&args=label:Label;icon:star",
+          "status": "diffed",
+          "pass": true,
+          "dims": {
+            "baseline": [
+              166,
+              80
+            ],
+            "render": [
+              166,
+              80
+            ],
+            "dw": 0,
+            "dh": 0
+          },
+          "diffPixels": 4,
+          "diffPct": 0.03,
+          "passPct": 1,
+          "diffPng": "diff/react/components/navigationButton/515-5544.png",
+          "triptychPng": "diff/react/components/navigationButton/515-5544.triptych.png"
+        },
+        {
+          "nodeId": "515:8821",
+          "config": {
+            "State": "Default",
+            "Direction": "Row",
+            "Type": "Medium"
+          },
+          "storyId": "components-navigation-button--type-medium",
+          "url": "http://localhost:6007/iframe.html?id=components-navigation-button--type-medium&viewMode=story&args=label:Label;icon:star;direction:row",
+          "status": "diffed",
+          "pass": true,
+          "dims": {
+            "baseline": [
+              176,
+              80
+            ],
+            "render": [
+              176,
+              80
+            ],
+            "dw": 0,
+            "dh": 0
+          },
+          "diffPixels": 5,
+          "diffPct": 0.04,
+          "passPct": 1,
+          "diffPng": "diff/react/components/navigationButton/515-8821.png",
+          "triptychPng": "diff/react/components/navigationButton/515-8821.triptych.png"
+        },
+        {
+          "nodeId": "515:5460",
+          "config": {
+            "State": "Hover",
+            "Direction": "Column",
+            "Type": "Small"
+          },
+          "storyId": null,
+          "url": null,
+          "status": "deferred-interaction",
+          "pass": null
+        },
+        {
+          "nodeId": "515:8824",
+          "config": {
+            "State": "Hover",
+            "Direction": "Column",
+            "Type": "Medium"
+          },
+          "storyId": null,
+          "url": null,
+          "status": "deferred-interaction",
+          "pass": null
+        },
+        {
+          "nodeId": "514:10844",
+          "config": {
+            "State": "Active",
+            "Direction": "Column",
+            "Type": "Small"
+          },
+          "storyId": "components-navigation-button--state-active",
+          "url": "http://localhost:6007/iframe.html?id=components-navigation-button--state-active&viewMode=story&args=label:Label;icon:star",
+          "status": "diffed",
+          "pass": true,
+          "dims": {
+            "baseline": [
+              106,
+              124
+            ],
+            "render": [
+              106,
+              124
+            ],
+            "dw": 0,
+            "dh": 0
+          },
+          "diffPixels": 11,
+          "diffPct": 0.08,
+          "passPct": 1,
+          "diffPng": "diff/react/components/navigationButton/514-10844.png",
+          "triptychPng": "diff/react/components/navigationButton/514-10844.triptych.png"
+        },
+        {
+          "nodeId": "515:8827",
+          "config": {
+            "State": "Active",
+            "Direction": "Column",
+            "Type": "Medium"
+          },
+          "storyId": "components-navigation-button--type-medium",
+          "url": "http://localhost:6007/iframe.html?id=components-navigation-button--type-medium&viewMode=story&args=label:Label;icon:star;state:active",
+          "status": "diffed",
+          "pass": true,
+          "dims": {
+            "baseline": [
+              116,
+              128
+            ],
+            "render": [
+              116,
+              128
+            ],
+            "dw": 0,
+            "dh": 0
+          },
+          "diffPixels": 6,
+          "diffPct": 0.04,
+          "passPct": 1,
+          "diffPng": "diff/react/components/navigationButton/515-8827.png",
+          "triptychPng": "diff/react/components/navigationButton/515-8827.triptych.png"
+        },
+        {
+          "nodeId": "515:5553",
+          "config": {
+            "State": "Hover",
+            "Direction": "Row",
+            "Type": "Small"
+          },
+          "storyId": null,
+          "url": null,
+          "status": "deferred-interaction",
+          "pass": null
+        },
+        {
+          "nodeId": "515:8830",
+          "config": {
+            "State": "Hover",
+            "Direction": "Row",
+            "Type": "Medium"
+          },
+          "storyId": null,
+          "url": null,
+          "status": "deferred-interaction",
+          "pass": null
+        },
+        {
+          "nodeId": "514:10847",
+          "config": {
+            "State": "Active",
+            "Direction": "Row",
+            "Type": "Small"
+          },
+          "storyId": "components-navigation-button--direction-row",
+          "url": "http://localhost:6007/iframe.html?id=components-navigation-button--direction-row&viewMode=story&args=label:Label;icon:star;state:active",
+          "status": "diffed",
+          "pass": true,
+          "dims": {
+            "baseline": [
+              166,
+              80
+            ],
+            "render": [
+              166,
+              80
+            ],
+            "dw": 0,
+            "dh": 0
+          },
+          "diffPixels": 7,
+          "diffPct": 0.05,
+          "passPct": 1,
+          "diffPng": "diff/react/components/navigationButton/514-10847.png",
+          "triptychPng": "diff/react/components/navigationButton/514-10847.triptych.png"
+        },
+        {
+          "nodeId": "515:8833",
+          "config": {
+            "State": "Active",
+            "Direction": "Row",
+            "Type": "Medium"
+          },
+          "storyId": "components-navigation-button--type-medium",
+          "url": "http://localhost:6007/iframe.html?id=components-navigation-button--type-medium&viewMode=story&args=label:Label;icon:star;state:active;direction:row",
+          "status": "diffed",
+          "pass": true,
+          "dims": {
+            "baseline": [
+              176,
+              80
+            ],
+            "render": [
+              176,
+              80
+            ],
+            "dw": 0,
+            "dh": 0
+          },
+          "diffPixels": 6,
+          "diffPct": 0.04,
+          "passPct": 1,
+          "diffPng": "diff/react/components/navigationButton/515-8833.png",
+          "triptychPng": "diff/react/components/navigationButton/515-8833.triptych.png"
+        }
+      ]
+    },
+    "navigationButtonList": {
+      "title": "Navigation Button List",
+      "priority": {
+        "depth": 0,
+        "leaf": false
+      },
+      "summary": {
+        "passPct": 1,
+        "variants": 2,
+        "diffed": 2,
+        "pass": 2,
+        "fail": 0,
+        "noStory": 0,
+        "noBaseline": 0,
+        "deferred": 0,
+        "unsupported": 0,
+        "ignored": 0,
+        "slotHug": 0,
+        "meanDiffPct": 0.02,
+        "maxDiffPct": 0.03,
+        "worstPair": "524:511"
+      },
+      "previous": {
+        "passPct": 1,
+        "variants": 2,
+        "diffed": 2,
+        "pass": 2,
+        "fail": 0,
+        "noStory": 0,
+        "noBaseline": 0,
+        "deferred": 0,
+        "unsupported": 0,
+        "ignored": 0,
+        "slotHug": 0,
+        "meanDiffPct": 0.02,
+        "maxDiffPct": 0.03,
+        "worstPair": "524:511",
+        "generatedAt": "2026-12-09T06:39:32.194Z"
+      },
+      "pairs": [
+        {
+          "nodeId": "524:504",
+          "config": {
+            "Direction": "Row"
+          },
+          "storyId": "components-navigation-button-list--default",
+          "url": "http://localhost:6007/iframe.html?id=components-navigation-button-list--default&viewMode=story&args=link2:!true;link5:!true;link4:!true;link3:!true;link1:!true",
+          "status": "diffed",
+          "pass": true,
+          "dims": {
+            "baseline": [
+              530,
+              136
+            ],
+            "render": [
+              530,
+              136
+            ],
+            "dw": 0,
+            "dh": 0
+          },
+          "diffPixels": 10,
+          "diffPct": 0.01,
+          "passPct": 1,
+          "diffPng": "diff/react/components/navigationButtonList/524-504.png",
+          "triptychPng": "diff/react/components/navigationButtonList/524-504.triptych.png"
+        },
+        {
+          "nodeId": "524:511",
+          "config": {
+            "Direction": "Column"
+          },
+          "storyId": "components-navigation-button-list--direction-column",
+          "url": "http://localhost:6007/iframe.html?id=components-navigation-button-list--direction-column&viewMode=story&args=link2:!true;link5:!true;link4:!true;link3:!true;link1:!true",
+          "status": "diffed",
+          "pass": true,
+          "dims": {
+            "baseline": [
+              230,
+              400
+            ],
+            "render": [
+              230,
+              400
+            ],
+            "dw": 0,
+            "dh": 0
+          },
+          "diffPixels": 23,
+          "diffPct": 0.03,
+          "passPct": 1,
+          "diffPng": "diff/react/components/navigationButtonList/524-511.png",
+          "triptychPng": "diff/react/components/navigationButtonList/524-511.triptych.png"
+        }
+      ]
+    },
+    "navigationPill": {
+      "title": "Navigation Pill",
+      "priority": {
+        "depth": 0,
+        "leaf": false
+      },
+      "summary": {
+        "passPct": 1,
+        "variants": 5,
+        "diffed": 3,
+        "pass": 3,
+        "fail": 0,
+        "noStory": 0,
+        "noBaseline": 0,
+        "deferred": 2,
+        "unsupported": 0,
+        "ignored": 0,
+        "slotHug": 0,
+        "meanDiffPct": 0.03,
+        "maxDiffPct": 0.05,
+        "worstPair": "7768:19969"
+      },
+      "previous": {
+        "passPct": 1,
+        "variants": 5,
+        "diffed": 3,
+        "pass": 3,
+        "fail": 0,
+        "noStory": 0,
+        "noBaseline": 0,
+        "deferred": 2,
+        "unsupported": 0,
+        "ignored": 0,
+        "slotHug": 0,
+        "meanDiffPct": 0.03,
+        "maxDiffPct": 0.05,
+        "worstPair": "7768:19969",
+        "generatedAt": "2026-12-09T06:39:32.194Z"
+      },
+      "pairs": [
+        {
+          "nodeId": "7768:19969",
+          "config": {
+            "State": "Active"
+          },
+          "storyId": "components-navigation-pill--state-active",
+          "url": "http://localhost:6007/iframe.html?id=components-navigation-pill--state-active&viewMode=story&args=label:Link",
+          "status": "diffed",
+          "pass": true,
+          "dims": {
+            "baseline": [
+              94,
+              64
+            ],
+            "render": [
+              94,
+              64
+            ],
+            "dw": 0,
+            "dh": 0
+          },
+          "diffPixels": 3,
+          "diffPct": 0.05,
+          "passPct": 1,
+          "diffPng": "diff/react/components/navigationPill/7768-19969.png",
+          "triptychPng": "diff/react/components/navigationPill/7768-19969.triptych.png"
+        },
+        {
+          "nodeId": "7768:19968",
+          "config": {
+            "State": "Default"
+          },
+          "storyId": "components-navigation-pill--default",
+          "url": "http://localhost:6007/iframe.html?id=components-navigation-pill--default&viewMode=story&args=label:Link",
+          "status": "diffed",
+          "pass": true,
+          "dims": {
+            "baseline": [
+              94,
+              64
+            ],
+            "render": [
+              94,
+              64
+            ],
+            "dw": 0,
+            "dh": 0
+          },
+          "diffPixels": 2,
+          "diffPct": 0.03,
+          "passPct": 1,
+          "diffPng": "diff/react/components/navigationPill/7768-19968.png",
+          "triptychPng": "diff/react/components/navigationPill/7768-19968.triptych.png"
+        },
+        {
+          "nodeId": "524:5992",
+          "config": {
+            "State": "Hover"
+          },
+          "storyId": null,
+          "url": null,
+          "status": "deferred-interaction",
+          "pass": null
+        },
+        {
+          "nodeId": "3206:13870",
+          "config": {
+            "State": "Focus"
+          },
+          "storyId": null,
+          "url": null,
+          "status": "deferred-interaction",
+          "pass": null
+        },
+        {
+          "nodeId": "3206:13872",
+          "config": {
+            "State": "Disabled"
+          },
+          "storyId": "components-navigation-pill--state-disabled",
+          "url": "http://localhost:6007/iframe.html?id=components-navigation-pill--state-disabled&viewMode=story&args=label:Link",
+          "status": "diffed",
+          "pass": true,
+          "dims": {
+            "baseline": [
+              94,
+              64
+            ],
+            "render": [
+              94,
+              64
+            ],
+            "dw": 0,
+            "dh": 0
+          },
+          "diffPixels": 1,
+          "diffPct": 0.02,
+          "passPct": 1,
+          "diffPng": "diff/react/components/navigationPill/3206-13872.png",
+          "triptychPng": "diff/react/components/navigationPill/3206-13872.triptych.png"
+        }
+      ]
+    },
+    "navigationPillList": {
+      "title": "Navigation Pill List",
+      "priority": {
+        "depth": 0,
+        "leaf": false
+      },
+      "summary": {
+        "passPct": 1,
+        "variants": 2,
+        "diffed": 2,
+        "pass": 2,
+        "fail": 0,
+        "noStory": 0,
+        "noBaseline": 0,
+        "deferred": 0,
+        "unsupported": 0,
+        "ignored": 0,
+        "slotHug": 0,
+        "meanDiffPct": 0.3,
+        "maxDiffPct": 0.6,
+        "worstPair": "7753:4609"
+      },
+      "previous": {
+        "passPct": 1,
+        "variants": 2,
+        "diffed": 2,
+        "pass": 2,
+        "fail": 0,
+        "noStory": 0,
+        "noBaseline": 0,
+        "deferred": 0,
+        "unsupported": 0,
+        "ignored": 0,
+        "slotHug": 0,
+        "meanDiffPct": 0.3,
+        "maxDiffPct": 0.6,
+        "worstPair": "7753:4609",
+        "generatedAt": "2026-12-09T06:39:32.194Z"
+      },
+      "pairs": [
+        {
+          "nodeId": "7753:4609",
+          "config": {
+            "Direction": "Row"
+          },
+          "storyId": "components-navigation-pill-list--default",
+          "url": "http://localhost:6007/iframe.html?id=components-navigation-pill-list--default&viewMode=story&args=link6:!true;link2:!true;link5:!true;link4:!true;link3:!true;link1:!true;link7:!true",
+          "status": "diffed",
+          "pass": true,
+          "dims": {
+            "baseline": [
+              754,
+              64
+            ],
+            "render": [
+              754,
+              64
+            ],
+            "dw": 0,
+            "dh": 0
+          },
+          "diffPixels": 290,
+          "diffPct": 0.6,
+          "passPct": 1,
+          "diffPng": "diff/react/components/navigationPillList/7753-4609.png",
+          "triptychPng": "diff/react/components/navigationPillList/7753-4609.triptych.png"
+        },
+        {
+          "nodeId": "2194:14985",
+          "config": {
+            "Direction": "Column"
+          },
+          "storyId": "components-navigation-pill-list--direction-column",
+          "url": "http://localhost:6007/iframe.html?id=components-navigation-pill-list--direction-column&viewMode=story&args=link6:!true;link2:!true;link5:!true;link4:!true;link3:!true;link1:!true;link7:!true",
+          "status": "diffed",
+          "pass": true,
+          "dims": {
+            "baseline": [
+              230,
+              464
+            ],
+            "render": [
+              230,
+              464
+            ],
+            "dw": 0,
+            "dh": 0
+          },
+          "diffPixels": 13,
+          "diffPct": 0.01,
+          "passPct": 1,
+          "diffPng": "diff/react/components/navigationPillList/2194-14985.png",
+          "triptychPng": "diff/react/components/navigationPillList/2194-14985.triptych.png"
+        }
+      ]
+    },
+    "pagination": {
+      "title": "Pagination",
+      "priority": {
+        "depth": 0,
+        "leaf": false
+      },
+      "summary": {
+        "passPct": 1,
+        "variants": 1,
+        "diffed": 1,
+        "pass": 0,
+        "fail": 1,
+        "noStory": 0,
+        "noBaseline": 0,
+        "deferred": 0,
+        "unsupported": 0,
+        "ignored": 0,
+        "slotHug": 0,
+        "meanDiffPct": 2.02,
+        "maxDiffPct": 2.02,
+        "worstPair": "9762:899"
+      },
+      "previous": {
+        "passPct": 1,
+        "variants": 1,
+        "diffed": 1,
+        "pass": 0,
+        "fail": 1,
+        "noStory": 0,
+        "noBaseline": 0,
+        "deferred": 0,
+        "unsupported": 0,
+        "ignored": 0,
+        "slotHug": 0,
+        "meanDiffPct": 2.02,
+        "maxDiffPct": 2.02,
+        "worstPair": "9762:899",
+        "generatedAt": "2026-12-09T06:39:32.194Z"
+      },
+      "pairs": [
+        {
+          "nodeId": "9762:899",
+          "config": {},
+          "storyId": "components-pagination--default",
+          "url": "http://localhost:6007/iframe.html?id=components-pagination--default&viewMode=story",
+          "status": "diffed",
+          "pass": false,
+          "dims": {
+            "baseline": [
+              978,
+              76
+            ],
+            "render": [
+              978,
+              76
+            ],
+            "dw": 0,
+            "dh": 0
+          },
+          "diffPixels": 1503,
+          "diffPct": 2.02,
+          "passPct": 1,
+          "diffPng": "diff/react/components/pagination/9762-899.png",
+          "triptychPng": "diff/react/components/pagination/9762-899.triptych.png"
+        }
+      ]
+    },
+    "paginationGap": {
+      "title": "Pagination Gap",
+      "priority": {
+        "depth": 0,
+        "leaf": false
+      },
+      "summary": {
+        "passPct": 1,
+        "variants": 1,
+        "diffed": 1,
+        "pass": 1,
+        "fail": 0,
+        "noStory": 0,
+        "noBaseline": 0,
+        "deferred": 0,
+        "unsupported": 0,
+        "ignored": 0,
+        "slotHug": 0,
+        "meanDiffPct": 0,
+        "maxDiffPct": 0,
+        "worstPair": "9762:868"
+      },
+      "previous": {
+        "passPct": 1,
+        "variants": 1,
+        "diffed": 1,
+        "pass": 1,
+        "fail": 0,
+        "noStory": 0,
+        "noBaseline": 0,
+        "deferred": 0,
+        "unsupported": 0,
+        "ignored": 0,
+        "slotHug": 0,
+        "meanDiffPct": 0,
+        "maxDiffPct": 0,
+        "worstPair": "9762:868",
+        "generatedAt": "2026-12-09T06:39:32.194Z"
+      },
+      "pairs": [
+        {
+          "nodeId": "9762:868",
+          "config": {},
+          "storyId": "components-pagination-gap--default",
+          "url": "http://localhost:6007/iframe.html?id=components-pagination-gap--default&viewMode=story",
+          "status": "diffed",
+          "pass": true,
+          "dims": {
+            "baseline": [
+              94,
+              76
+            ],
+            "render": [
+              94,
+              76
+            ],
+            "dw": 0,
+            "dh": 0
+          },
+          "diffPixels": 0,
+          "diffPct": 0,
+          "passPct": 1,
+          "diffPng": "diff/react/components/paginationGap/9762-868.png",
+          "triptychPng": "diff/react/components/paginationGap/9762-868.triptych.png"
+        }
+      ]
+    },
+    "paginationList": {
+      "title": "Pagination List",
+      "priority": {
+        "depth": 0,
+        "leaf": false
+      },
+      "summary": {
+        "passPct": 1,
+        "variants": 1,
+        "diffed": 1,
+        "pass": 0,
+        "fail": 1,
+        "noStory": 0,
+        "noBaseline": 0,
+        "deferred": 0,
+        "unsupported": 0,
+        "ignored": 0,
+        "slotHug": 0,
+        "meanDiffPct": 2,
+        "maxDiffPct": 2,
+        "worstPair": "9762:903"
+      },
+      "previous": {
+        "passPct": 1,
+        "variants": 1,
+        "diffed": 1,
+        "pass": 0,
+        "fail": 1,
+        "noStory": 0,
+        "noBaseline": 0,
+        "deferred": 0,
+        "unsupported": 0,
+        "ignored": 0,
+        "slotHug": 0,
+        "meanDiffPct": 2,
+        "maxDiffPct": 2,
+        "worstPair": "9762:903",
+        "generatedAt": "2026-12-09T06:39:32.194Z"
+      },
+      "pairs": [
+        {
+          "nodeId": "9762:903",
+          "config": {},
+          "storyId": "components-pagination-list--default",
+          "url": "http://localhost:6007/iframe.html?id=components-pagination-list--default&viewMode=story",
+          "status": "diffed",
+          "pass": false,
+          "dims": {
+            "baseline": [
+              552,
+              76
+            ],
+            "render": [
+              552,
+              76
+            ],
+            "dw": 0,
+            "dh": 0
+          },
+          "diffPixels": 838,
+          "diffPct": 2,
+          "passPct": 1,
+          "diffPng": "diff/react/components/paginationList/9762-903.png",
+          "triptychPng": "diff/react/components/paginationList/9762-903.triptych.png"
+        }
+      ]
+    },
+    "paginationNext": {
+      "title": "Pagination Next",
+      "priority": {
+        "depth": 0,
+        "leaf": false
+      },
+      "summary": {
+        "passPct": 1,
+        "variants": 3,
+        "diffed": 2,
+        "pass": 2,
+        "fail": 0,
+        "noStory": 0,
+        "noBaseline": 0,
+        "deferred": 1,
+        "unsupported": 0,
+        "ignored": 0,
+        "slotHug": 0,
+        "meanDiffPct": 0.06,
+        "maxDiffPct": 0.1,
+        "worstPair": "9762:871"
+      },
+      "previous": {
+        "passPct": 1,
+        "variants": 3,
+        "diffed": 2,
+        "pass": 2,
+        "fail": 0,
+        "noStory": 0,
+        "noBaseline": 0,
+        "deferred": 1,
+        "unsupported": 0,
+        "ignored": 0,
+        "slotHug": 0,
+        "meanDiffPct": 0.06,
+        "maxDiffPct": 0.1,
+        "worstPair": "9762:871",
+        "generatedAt": "2026-12-09T06:39:32.194Z"
+      },
+      "pairs": [
+        {
+          "nodeId": "9762:871",
+          "config": {
+            "State": "Default"
+          },
+          "storyId": "components-pagination-next--default",
+          "url": "http://localhost:6007/iframe.html?id=components-pagination-next--default&viewMode=story",
+          "status": "diffed",
+          "pass": true,
+          "dims": {
+            "baseline": [
+              168,
+              64
+            ],
+            "render": [
+              168,
+              64
+            ],
+            "dw": 0,
+            "dh": 0
+          },
+          "diffPixels": 11,
+          "diffPct": 0.1,
+          "passPct": 1,
+          "diffPng": "diff/react/components/paginationNext/9762-871.png",
+          "triptychPng": "diff/react/components/paginationNext/9762-871.triptych.png"
+        },
+        {
+          "nodeId": "9762:874",
+          "config": {
+            "State": "Hover"
+          },
+          "storyId": null,
+          "url": null,
+          "status": "deferred-interaction",
+          "pass": null
+        },
+        {
+          "nodeId": "9762:877",
+          "config": {
+            "State": "Disabled"
+          },
+          "storyId": "components-pagination-next--state-disabled",
+          "url": "http://localhost:6007/iframe.html?id=components-pagination-next--state-disabled&viewMode=story",
+          "status": "diffed",
+          "pass": true,
+          "dims": {
+            "baseline": [
+              168,
+              64
+            ],
+            "render": [
+              168,
+              64
+            ],
+            "dw": 0,
+            "dh": 0
+          },
+          "diffPixels": 2,
+          "diffPct": 0.02,
+          "passPct": 1,
+          "diffPng": "diff/react/components/paginationNext/9762-877.png",
+          "triptychPng": "diff/react/components/paginationNext/9762-877.triptych.png"
+        }
+      ]
+    },
+    "paginationPage": {
+      "title": "Pagination Page",
+      "priority": {
+        "depth": 0,
+        "leaf": false
+      },
+      "summary": {
+        "passPct": 1,
+        "variants": 4,
+        "diffed": 3,
+        "pass": 3,
+        "fail": 0,
+        "noStory": 0,
+        "noBaseline": 0,
+        "deferred": 1,
+        "unsupported": 0,
+        "ignored": 0,
+        "slotHug": 0,
+        "meanDiffPct": 0.05,
+        "maxDiffPct": 0.05,
+        "worstPair": "9762:891"
+      },
+      "previous": {
+        "passPct": 1,
+        "variants": 4,
+        "diffed": 3,
+        "pass": 3,
+        "fail": 0,
+        "noStory": 0,
+        "noBaseline": 0,
+        "deferred": 1,
+        "unsupported": 0,
+        "ignored": 0,
+        "slotHug": 0,
+        "meanDiffPct": 0.05,
+        "maxDiffPct": 0.05,
+        "worstPair": "9762:891",
+        "generatedAt": "2026-12-09T06:39:32.194Z"
+      },
+      "pairs": [
+        {
+          "nodeId": "9762:891",
+          "config": {
+            "State": "Default"
+          },
+          "storyId": "components-pagination-page--default",
+          "url": "http://localhost:6007/iframe.html?id=components-pagination-page--default&viewMode=story&args=number:1",
+          "status": "diffed",
+          "pass": true,
+          "dims": {
+            "baseline": [
+              64,
+              64
+            ],
+            "render": [
+              64,
+              64
+            ],
+            "dw": 0,
+            "dh": 0
+          },
+          "diffPixels": 2,
+          "diffPct": 0.05,
+          "passPct": 1,
+          "diffPng": "diff/react/components/paginationPage/9762-891.png",
+          "triptychPng": "diff/react/components/paginationPage/9762-891.triptych.png"
+        },
+        {
+          "nodeId": "9762:893",
+          "config": {
+            "State": "Hover"
+          },
+          "storyId": null,
+          "url": null,
+          "status": "deferred-interaction",
+          "pass": null
+        },
+        {
+          "nodeId": "9762:895",
+          "config": {
+            "State": "Current"
+          },
+          "storyId": "components-pagination-page--state-current",
+          "url": "http://localhost:6007/iframe.html?id=components-pagination-page--state-current&viewMode=story&args=number:1",
+          "status": "diffed",
+          "pass": true,
+          "dims": {
+            "baseline": [
+              64,
+              64
+            ],
+            "render": [
+              64,
+              64
+            ],
+            "dw": 0,
+            "dh": 0
+          },
+          "diffPixels": 2,
+          "diffPct": 0.05,
+          "passPct": 1,
+          "diffPng": "diff/react/components/paginationPage/9762-895.png",
+          "triptychPng": "diff/react/components/paginationPage/9762-895.triptych.png"
+        },
+        {
+          "nodeId": "9762:897",
+          "config": {
+            "State": "Current Hover"
+          },
+          "storyId": "components-pagination-page--state-current-hover",
+          "url": "http://localhost:6007/iframe.html?id=components-pagination-page--state-current-hover&viewMode=story&args=number:1",
+          "status": "diffed",
+          "pass": true,
+          "dims": {
+            "baseline": [
+              64,
+              64
+            ],
+            "render": [
+              64,
+              64
+            ],
+            "dw": 0,
+            "dh": 0
+          },
+          "diffPixels": 2,
+          "diffPct": 0.05,
+          "passPct": 1,
+          "diffPng": "diff/react/components/paginationPage/9762-897.png",
+          "triptychPng": "diff/react/components/paginationPage/9762-897.triptych.png"
+        }
+      ]
+    },
+    "paginationPrevious": {
+      "title": "Pagination Previous",
+      "priority": {
+        "depth": 0,
+        "leaf": false
+      },
+      "summary": {
+        "passPct": 1,
+        "variants": 3,
+        "diffed": 2,
+        "pass": 2,
+        "fail": 0,
+        "noStory": 0,
+        "noBaseline": 0,
+        "deferred": 1,
+        "unsupported": 0,
+        "ignored": 0,
+        "slotHug": 0,
+        "meanDiffPct": 0.02,
+        "maxDiffPct": 0.03,
+        "worstPair": "9762:881"
+      },
+      "previous": {
+        "passPct": 1,
+        "variants": 3,
+        "diffed": 2,
+        "pass": 2,
+        "fail": 0,
+        "noStory": 0,
+        "noBaseline": 0,
+        "deferred": 1,
+        "unsupported": 0,
+        "ignored": 0,
+        "slotHug": 0,
+        "meanDiffPct": 0.02,
+        "maxDiffPct": 0.03,
+        "worstPair": "9762:881",
+        "generatedAt": "2026-12-09T06:39:32.194Z"
+      },
+      "pairs": [
+        {
+          "nodeId": "9762:881",
+          "config": {
+            "State": "Default"
+          },
+          "storyId": "components-pagination-previous--default",
+          "url": "http://localhost:6007/iframe.html?id=components-pagination-previous--default&viewMode=story",
+          "status": "diffed",
+          "pass": true,
+          "dims": {
+            "baseline": [
+              226,
+              64
+            ],
+            "render": [
+              226,
+              64
+            ],
+            "dw": 0,
+            "dh": 0
+          },
+          "diffPixels": 5,
+          "diffPct": 0.03,
+          "passPct": 1,
+          "diffPng": "diff/react/components/paginationPrevious/9762-881.png",
+          "triptychPng": "diff/react/components/paginationPrevious/9762-881.triptych.png"
+        },
+        {
+          "nodeId": "9762:884",
+          "config": {
+            "State": "Hover"
+          },
+          "storyId": null,
+          "url": null,
+          "status": "deferred-interaction",
+          "pass": null
+        },
+        {
+          "nodeId": "9762:887",
+          "config": {
+            "State": "Disabled"
+          },
+          "storyId": "components-pagination-previous--state-disabled",
+          "url": "http://localhost:6007/iframe.html?id=components-pagination-previous--state-disabled&viewMode=story",
+          "status": "diffed",
+          "pass": true,
+          "dims": {
+            "baseline": [
+              226,
+              64
+            ],
+            "render": [
+              226,
+              64
+            ],
+            "dw": 0,
+            "dh": 0
+          },
+          "diffPixels": 1,
+          "diffPct": 0.01,
+          "passPct": 1,
+          "diffPng": "diff/react/components/paginationPrevious/9762-887.png",
+          "triptychPng": "diff/react/components/paginationPrevious/9762-887.triptych.png"
+        }
+      ]
+    },
+    "sliderField": {
+      "title": "Slider Field",
+      "priority": {
+        "depth": 0,
+        "leaf": false
+      },
+      "summary": {
+        "passPct": 1,
+        "variants": 4,
+        "diffed": 2,
+        "pass": 2,
+        "fail": 0,
+        "noStory": 0,
+        "noBaseline": 0,
+        "deferred": 2,
+        "unsupported": 0,
+        "ignored": 0,
+        "slotHug": 0,
+        "meanDiffPct": 0.02,
+        "maxDiffPct": 0.03,
+        "worstPair": "589:17677"
+      },
+      "previous": {
+        "passPct": 1,
+        "variants": 4,
+        "diffed": 2,
+        "pass": 2,
+        "fail": 0,
+        "noStory": 0,
+        "noBaseline": 0,
+        "deferred": 2,
+        "unsupported": 0,
+        "ignored": 0,
+        "slotHug": 0,
+        "meanDiffPct": 0.02,
+        "maxDiffPct": 0.03,
+        "worstPair": "589:17677",
+        "generatedAt": "2026-12-09T06:39:32.194Z"
+      },
+      "pairs": [
+        {
+          "nodeId": "151:9617",
+          "config": {
+            "State": "Default"
+          },
+          "storyId": "components-slider-field--default",
+          "url": "http://localhost:6007/iframe.html?id=components-slider-field--default&viewMode=story&args=label:Label;description:Description;hasLabel:!true",
+          "status": "diffed",
+          "pass": true,
+          "dims": {
+            "baseline": [
+              240,
+              152
+            ],
+            "render": [
+              240,
+              152
+            ],
+            "dw": 0,
+            "dh": 0
+          },
+          "diffPixels": 4,
+          "diffPct": 0.01,
+          "passPct": 1,
+          "diffPng": "diff/react/components/sliderField/151-9617.png",
+          "triptychPng": "diff/react/components/sliderField/151-9617.triptych.png"
+        },
+        {
+          "nodeId": "589:17677",
+          "config": {
+            "State": "Disabled"
+          },
+          "storyId": "components-slider-field--state-disabled",
+          "url": "http://localhost:6007/iframe.html?id=components-slider-field--state-disabled&viewMode=story&args=label:Label;description:Description;hasLabel:!true",
+          "status": "diffed",
+          "pass": true,
+          "dims": {
+            "baseline": [
+              240,
+              152
+            ],
+            "render": [
+              240,
+              152
+            ],
+            "dw": 0,
+            "dh": 0
+          },
+          "diffPixels": 10,
+          "diffPct": 0.03,
+          "passPct": 1,
+          "diffPng": "diff/react/components/sliderField/589-17677.png",
+          "triptychPng": "diff/react/components/sliderField/589-17677.triptych.png"
+        },
+        {
+          "nodeId": "3115:6953",
+          "config": {
+            "State": "Hover"
+          },
+          "storyId": null,
+          "url": null,
+          "status": "deferred-interaction",
+          "pass": null
+        },
+        {
+          "nodeId": "3115:6965",
+          "config": {
+            "State": "Focus"
+          },
+          "storyId": null,
+          "url": null,
+          "status": "deferred-interaction",
+          "pass": null
+        }
+      ]
+    },
+    "tab": {
+      "title": "Tab",
+      "priority": {
+        "depth": 0,
+        "leaf": false
+      },
+      "summary": {
+        "passPct": 1,
+        "variants": 4,
+        "diffed": 2,
+        "pass": 2,
+        "fail": 0,
+        "noStory": 0,
+        "noBaseline": 0,
+        "deferred": 2,
+        "unsupported": 0,
+        "ignored": 0,
+        "slotHug": 0,
+        "meanDiffPct": 0.24,
+        "maxDiffPct": 0.24,
+        "worstPair": "3729:12962"
+      },
+      "previous": {
+        "passPct": 1,
+        "variants": 4,
+        "diffed": 2,
+        "pass": 2,
+        "fail": 0,
+        "noStory": 0,
+        "noBaseline": 0,
+        "deferred": 2,
+        "unsupported": 0,
+        "ignored": 0,
+        "slotHug": 0,
+        "meanDiffPct": 0.24,
+        "maxDiffPct": 0.24,
+        "worstPair": "3729:12962",
+        "generatedAt": "2026-12-09T06:39:32.194Z"
+      },
+      "pairs": [
+        {
+          "nodeId": "3729:12962",
+          "config": {
+            "State": "Default",
+            "Active": "Off"
+          },
+          "storyId": "components-tab--default",
+          "url": "http://localhost:6007/iframe.html?id=components-tab--default&viewMode=story&args=label:Label",
+          "status": "diffed",
+          "pass": true,
+          "dims": {
+            "baseline": [
+              132,
+              60
+            ],
+            "render": [
+              132,
+              60
+            ],
+            "dw": 0,
+            "dh": 0
+          },
+          "diffPixels": 19,
+          "diffPct": 0.24,
+          "passPct": 1,
+          "diffPng": "diff/react/components/tab/3729-12962.png",
+          "triptychPng": "diff/react/components/tab/3729-12962.triptych.png"
+        },
+        {
+          "nodeId": "4366:26794",
+          "config": {
+            "State": "Hover",
+            "Active": "Off"
+          },
+          "storyId": null,
+          "url": null,
+          "status": "deferred-interaction",
+          "pass": null
+        },
+        {
+          "nodeId": "3729:12961",
+          "config": {
+            "State": "Default",
+            "Active": "On"
+          },
+          "storyId": "components-tab--active-on",
+          "url": "http://localhost:6007/iframe.html?id=components-tab--active-on&viewMode=story&args=label:Label",
+          "status": "diffed",
+          "pass": true,
+          "dims": {
+            "baseline": [
+              132,
+              60
+            ],
+            "render": [
+              132,
+              60
+            ],
+            "dw": 0,
+            "dh": 0
+          },
+          "diffPixels": 19,
+          "diffPct": 0.24,
+          "passPct": 1,
+          "diffPng": "diff/react/components/tab/3729-12961.png",
+          "triptychPng": "diff/react/components/tab/3729-12961.triptych.png"
+        },
+        {
+          "nodeId": "4366:26803",
+          "config": {
+            "State": "Hover",
+            "Active": "On"
+          },
+          "storyId": null,
+          "url": null,
+          "status": "deferred-interaction",
+          "pass": null
+        }
+      ]
+    },
+    "tabs": {
+      "title": "Tabs",
+      "priority": {
+        "depth": 0,
+        "leaf": false
+      },
+      "summary": {
+        "passPct": 1,
+        "variants": 1,
+        "diffed": 1,
+        "pass": 1,
+        "fail": 0,
+        "noStory": 0,
+        "noBaseline": 0,
+        "deferred": 0,
+        "unsupported": 0,
+        "ignored": 0,
+        "slotHug": 0,
+        "meanDiffPct": 0.06,
+        "maxDiffPct": 0.06,
+        "worstPair": "3729:13362"
+      },
+      "previous": {
+        "passPct": 1,
+        "variants": 1,
+        "diffed": 1,
+        "pass": 1,
+        "fail": 0,
+        "noStory": 0,
+        "noBaseline": 0,
+        "deferred": 0,
+        "unsupported": 0,
+        "ignored": 0,
+        "slotHug": 0,
+        "meanDiffPct": 0.06,
+        "maxDiffPct": 0.06,
+        "worstPair": "3729:13362",
+        "generatedAt": "2026-12-09T06:39:32.194Z"
+      },
+      "pairs": [
+        {
+          "nodeId": "3729:13362",
+          "config": {},
+          "storyId": "components-tabs--default",
+          "url": "http://localhost:6007/iframe.html?id=components-tabs--default&viewMode=story",
+          "status": "diffed",
+          "pass": true,
+          "dims": {
+            "baseline": [
+              792,
+              60
+            ],
+            "render": [
+              792,
+              60
+            ],
+            "dw": 0,
+            "dh": 0
+          },
+          "diffPixels": 28,
+          "diffPct": 0.06,
+          "passPct": 1,
+          "diffPng": "diff/react/components/tabs/3729-13362.png",
+          "triptychPng": "diff/react/components/tabs/3729-13362.triptych.png"
         }
       ]
     }
@@ -6978,7 +9285,7 @@
         "meanDiffPct": 5.96,
         "maxDiffPct": 5.96,
         "worstPair": "321:9427",
-        "generatedAt": "2026-12-08T18:25:28.873Z"
+        "generatedAt": "2026-12-09T06:39:32.194Z"
       },
       "pairs": [
         {
@@ -7049,7 +9356,7 @@
         "meanDiffPct": 44.17,
         "maxDiffPct": 44.17,
         "worstPair": "321:9970",
-        "generatedAt": "2026-12-08T18:25:28.873Z"
+        "generatedAt": "2026-12-09T06:39:32.194Z"
       },
       "pairs": [
         {
@@ -7120,7 +9427,7 @@
         "meanDiffPct": 2.85,
         "maxDiffPct": 2.85,
         "worstPair": "321:9718",
-        "generatedAt": "2026-12-08T18:25:28.873Z"
+        "generatedAt": "2026-12-09T06:39:32.194Z"
       },
       "pairs": [
         {
@@ -7191,7 +9498,7 @@
         "meanDiffPct": 32.62,
         "maxDiffPct": 32.62,
         "worstPair": "321:9974",
-        "generatedAt": "2026-12-08T18:25:28.873Z"
+        "generatedAt": "2026-12-09T06:39:32.194Z"
       },
       "pairs": [
         {
@@ -7262,7 +9569,7 @@
         "meanDiffPct": 1.19,
         "maxDiffPct": 1.19,
         "worstPair": "227:18235",
-        "generatedAt": "2026-12-08T18:25:28.873Z"
+        "generatedAt": "2026-12-09T06:39:32.194Z"
       },
       "pairs": [
         {
@@ -7333,7 +9640,7 @@
         "meanDiffPct": 8.53,
         "maxDiffPct": 8.53,
         "worstPair": "315:30280",
-        "generatedAt": "2026-12-08T18:25:28.873Z"
+        "generatedAt": "2026-12-09T06:39:32.194Z"
       },
       "pairs": [
         {
@@ -7404,7 +9711,7 @@
         "meanDiffPct": 8.69,
         "maxDiffPct": 8.69,
         "worstPair": "321:9967",
-        "generatedAt": "2026-12-08T18:25:28.873Z"
+        "generatedAt": "2026-12-09T06:39:32.194Z"
       },
       "pairs": [
         {

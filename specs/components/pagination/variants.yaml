@@ -1,0 +1,44 @@
+default:
+  layout:
+    - root:
+        - paginationPrevious
+        - paginationList
+        - paginationNext
+  elements:
+    root:
+      styles:
+        crossAxisAlignment: CENTER
+        layoutMode: HORIZONTAL
+        layoutSizingHorizontal: HUG
+        layoutSizingVertical: HUG
+        itemSpacing:
+          $token: Size/Space/200
+          $type: dimension
+    paginationPrevious:
+      styles:
+        opacity: 0.5
+        layoutSizingHorizontal: HUG
+        layoutSizingVertical: HUG
+      propConfigurations:
+        state: Disabled
+      instanceOf: paginationPrevious
+    paginationList:
+      styles:
+        layoutSizingHorizontal: HUG
+        layoutSizingVertical: HUG
+      instanceOf: paginationList
+    paginationNext:
+      styles:
+        layoutSizingHorizontal: HUG
+        layoutSizingVertical: HUG
+      propConfigurations:
+        state: Default
+      instanceOf: paginationNext
+variants: []
+metadata:
+  source:
+    pageId: 128:10525
+    nodeId: 9762:899
+    nodeType: COMPONENT
+  lastUpdated: 2026-12-08T16:15:31.000Z
+  concern: variants

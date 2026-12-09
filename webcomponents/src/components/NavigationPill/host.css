@@ -1,0 +1,52 @@
+/* Generated. Do not edit — regenerate with `specs webcomponents`. */
+
+@layer specs {
+
+:host, :host * {
+  box-sizing: border-box;
+}
+
+:host {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  gap: var(--size-space-200);
+  width: fit-content;
+  height: fit-content;
+  border-radius: var(--size-radius-200);
+  padding: var(--size-space-200);
+}
+
+.navigation-pill__title {
+  height: fit-content;
+  flex-shrink: 0;
+  color: var(--color-text-default-default);
+  font: var(--single-line-body-base);
+  letter-spacing: var(--single-line-body-base-letter-spacing, normal);
+  display: inline-block;
+}
+
+/* Variant: state=Hover */
+:host(:hover:not([aria-disabled="true"])) {
+  background: var(--color-background-default-default-hover);
+}
+
+/* Variant: state=Focus */
+:host(:focus-within) {
+  outline-color: var(--color-border-focus-default);
+  outline-style: solid;
+  outline-width: var(--size-stroke-focus-ring);
+}
+
+/* Variant: state=Disabled */
+:host([aria-disabled="true"]) {
+  opacity: 0.4;
+}
+
+/* Disabled affordance: the states convention names a disabled concept. */
+:host([aria-disabled="true"]) {
+  cursor: not-allowed;
+}
+
+}

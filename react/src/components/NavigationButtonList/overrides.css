@@ -1,0 +1,4 @@
+@layer specs {
+  /* Figma centres the buttons of the vertical list; the emit left-aligns them. */
+  .navigation-button-list[data-direction="column"] { align-items: center; }
+}

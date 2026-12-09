@@ -1,0 +1,14 @@
+@layer specs {
+  .slider-field__header {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+  }
+  .slider-field__slider { width: 100%; height: 8px; align-items: center; overflow: visible; }
+  .slider-field__block { justify-content: space-between; }
+  /* Figma rounds the 22.4px and 19.6px line heights. */
+  .slider-field__label, .slider-field__description { line-height: 22px; }
+  .slider-field__prefix, .slider-field__value { line-height: 20px; }
+}

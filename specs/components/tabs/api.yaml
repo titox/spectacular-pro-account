@@ -1,0 +1,20 @@
+title: Tabs
+anatomy:
+  root:
+    type: container
+    $extensions:
+      com.figma:
+        name: Slot
+props:
+  slot:
+    type: slot
+    $extensions:
+      com.figma:
+        name: Slot
+metadata:
+  source:
+    pageId: 128:11109
+    nodeId: 3729:13362
+    nodeType: COMPONENT
+  lastUpdated: 2026-12-08T16:15:31.000Z
+  concern: api

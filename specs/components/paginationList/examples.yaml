@@ -1,0 +1,99 @@
+metadata:
+  source:
+    pageId: 128:10525
+    nodeId: 9762:903
+    nodeType: COMPONENT
+  lastUpdated: 2026-12-08T16:15:31.000Z
+  concern: examples
+slotContentExamples:
+  paginationList__slot__default:
+    anatomy:
+      paginationPage:
+        type: instance
+        instanceOf: paginationPage
+        $extensions:
+          com.figma:
+            name: Pagination Page
+      paginationPage2:
+        type: instance
+        instanceOf: paginationPage
+        $extensions:
+          com.figma:
+            name: Pagination Page__2
+      paginationPage3:
+        type: instance
+        instanceOf: paginationPage
+        $extensions:
+          com.figma:
+            name: Pagination Page__3
+      paginationGap:
+        type: instance
+        instanceOf: paginationGap
+        $extensions:
+          com.figma:
+            name: Pagination Gap
+      paginationPage4:
+        type: instance
+        instanceOf: paginationPage
+        $extensions:
+          com.figma:
+            name: Pagination Page__4
+      paginationPage5:
+        type: instance
+        instanceOf: paginationPage
+        $extensions:
+          com.figma:
+            name: Pagination Page__5
+    elements:
+      paginationPage:
+        styles:
+          layoutSizingHorizontal: HUG
+          layoutSizingVertical: HUG
+        propConfigurations:
+          number: "1"
+          state: Current
+        instanceOf: paginationPage
+      paginationPage2:
+        styles:
+          layoutSizingHorizontal: HUG
+          layoutSizingVertical: HUG
+        propConfigurations:
+          number: "2"
+          state: Default
+        instanceOf: paginationPage
+      paginationPage3:
+        styles:
+          layoutSizingHorizontal: HUG
+          layoutSizingVertical: HUG
+        propConfigurations:
+          number: "3"
+          state: Default
+        instanceOf: paginationPage
+      paginationGap:
+        styles:
+          layoutSizingHorizontal: HUG
+          layoutSizingVertical: HUG
+        instanceOf: paginationGap
+      paginationPage4:
+        styles:
+          layoutSizingHorizontal: HUG
+          layoutSizingVertical: HUG
+        propConfigurations:
+          number: "67"
+          state: Default
+        instanceOf: paginationPage
+      paginationPage5:
+        styles:
+          layoutSizingHorizontal: HUG
+          layoutSizingVertical: HUG
+        propConfigurations:
+          number: "68"
+          state: Default
+        instanceOf: paginationPage
+    layout:
+      - paginationPage
+      - paginationPage2
+      - paginationPage3
+      - paginationGap
+      - paginationPage4
+      - paginationPage5

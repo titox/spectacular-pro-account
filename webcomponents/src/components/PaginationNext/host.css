@@ -1,0 +1,61 @@
+/* Generated. Do not edit — regenerate with `specs webcomponents`. */
+
+@layer specs {
+
+:host, :host * {
+  box-sizing: border-box;
+}
+
+:host {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  gap: var(--size-space-200);
+  width: fit-content;
+  height: fit-content;
+  border-radius: var(--size-radius-200);
+  padding-block: var(--size-space-200);
+  padding-inline: var(--size-space-300);
+}
+
+.pagination-next__next {
+  height: fit-content;
+  flex-shrink: 0;
+  color: var(--color-text-default-default);
+  font: var(--single-line-body-base);
+  letter-spacing: var(--single-line-body-base-letter-spacing, normal);
+  display: inline-block;
+}
+
+.pagination-next__arrow-right {
+  flex-shrink: 0;
+  background-color: var(--color-icon-default-default);
+  width: 16px;
+  height: 16px;
+  mask: var(--glyph, none) no-repeat center / contain;
+  -webkit-mask: var(--glyph, none) no-repeat center / contain;
+  display: block;
+}
+
+/* Variant: state=Hover */
+:host(:hover:not([aria-disabled="true"])) {
+  background: var(--color-background-default-default-hover);
+}
+
+/* Variant: state=Disabled */
+:host([aria-disabled="true"]) {
+  opacity: 0.5;
+}
+
+/* Variant: state=Disabled — next */
+:host([aria-disabled="true"]) .pagination-next__next {
+  color: var(--color-text-default-secondary);
+}
+
+/* Disabled affordance: the states convention names a disabled concept. */
+:host([aria-disabled="true"]) {
+  cursor: not-allowed;
+}
+
+}

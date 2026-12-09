@@ -1,0 +1,33 @@
+default:
+  layout:
+    - root:
+        - a
+  elements:
+    root:
+      styles:
+        cornerRadius: 8
+        mainAxisAlignment: END
+        crossAxisAlignment: CENTER
+        layoutMode: HORIZONTAL
+        layoutSizingHorizontal: HUG
+        layoutSizingVertical: HUG
+    a:
+      styles:
+        layoutSizingHorizontal: HUG
+        layoutSizingVertical: HUG
+        textColor:
+          $token: Color/Text/Default/Default
+          $type: color
+        typography:
+          $token: Single Line/Body Base
+          $type: typography
+      content:
+        $binding: "#/props/shortcut"
+variants: []
+metadata:
+  source:
+    pageId: 87:18810
+    nodeId: 9762:739
+    nodeType: COMPONENT
+  lastUpdated: 2026-12-08T16:15:31.000Z
+  concern: variants

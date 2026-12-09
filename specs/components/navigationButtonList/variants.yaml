@@ -1,0 +1,45 @@
+default:
+  elements:
+    root:
+      children:
+        $binding: "#/props/slot"
+        examples:
+          - $slotContent: "#/components/navigationButtonList/slotContentExamples/navigationButtonList__slot__default"
+      styles:
+        height: 68
+        crossAxisAlignment: CENTER
+        layoutMode: HORIZONTAL
+        layoutSizingHorizontal: HUG
+        wrap: true
+        itemSpacing:
+          horizontal:
+            $token: Size/Space/0
+            $type: dimension
+          vertical: 0
+variants:
+  - configuration:
+      direction: Column
+    elements:
+      root:
+        children:
+          $binding: "#/props/slot"
+          examples:
+            - $slotContent: "#/components/navigationButtonList/slotContentExamples/navigationButtonList__slot__column"
+        styles:
+          height: null
+          crossAxisAlignment: START
+          layoutMode: VERTICAL
+          layoutSizingHorizontal: FILL
+          layoutSizingVertical: HUG
+          width: 115
+          wrap: false
+          itemSpacing:
+            $token: Size/Space/0
+            $type: dimension
+metadata:
+  source:
+    pageId: 516:12822
+    nodeId: 524:503
+    nodeType: COMPONENT_SET
+  lastUpdated: 2026-12-08T16:15:31.000Z
+  concern: variants

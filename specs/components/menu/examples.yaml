@@ -1,0 +1,209 @@
+metadata:
+  source:
+    pageId: 87:18810
+    nodeId: 9762:720
+    nodeType: COMPONENT
+  lastUpdated: 2026-12-08T16:15:31.000Z
+  concern: examples
+slotContentExamples:
+  menu__slot__default:
+    anatomy:
+      menuHeader:
+        type: container
+        $extensions:
+          com.figma:
+            name: Menu Header
+      heading:
+        type: text
+        $extensions:
+          com.figma:
+            name: Heading
+      heading2:
+        type: text
+        $extensions:
+          com.figma:
+            name: Heading__2
+      menuSeparator:
+        type: instance
+        instanceOf: menuSeparator
+        $extensions:
+          com.figma:
+            name: Menu Separator
+      menuSection:
+        type: container
+        $extensions:
+          com.figma:
+            name: Menu Section
+      menuItem:
+        type: instance
+        instanceOf: menuItem
+        $extensions:
+          com.figma:
+            name: Menu Item
+      menuItem2:
+        type: instance
+        instanceOf: menuItem
+        $extensions:
+          com.figma:
+            name: Menu Item__2
+      menuItem3:
+        type: instance
+        instanceOf: menuItem
+        $extensions:
+          com.figma:
+            name: Menu Item__3
+      menuSeparator2:
+        type: instance
+        instanceOf: menuSeparator
+        $extensions:
+          com.figma:
+            name: Menu Separator__2
+      menuSection2:
+        type: container
+        $extensions:
+          com.figma:
+            name: Menu Section__2
+      menuItem4:
+        type: instance
+        instanceOf: menuItem
+        $extensions:
+          com.figma:
+            name: Menu Item__4
+      menuItem5:
+        type: instance
+        instanceOf: menuItem
+        $extensions:
+          com.figma:
+            name: Menu Item__5
+    elements:
+      menuHeader:
+        styles:
+          clipsContent: true
+          layoutMode: VERTICAL
+          layoutSizingHorizontal: FILL
+          layoutSizingVertical: HUG
+          padding:
+            top:
+              $token: Size/Space/200
+              $type: dimension
+            bottom:
+              $token: Size/Space/100
+              $type: dimension
+            start:
+              $token: Size/Space/400
+              $type: dimension
+            end:
+              $token: Size/Space/400
+              $type: dimension
+      heading:
+        styles:
+          layoutSizingHorizontal: FILL
+          layoutSizingVertical: HUG
+          textColor:
+            $token: Color/Text/Default/Secondary
+            $type: color
+          typography:
+            $token: Body Small
+            $type: typography
+        content: Heading
+      heading2:
+        styles:
+          layoutSizingHorizontal: FILL
+          layoutSizingVertical: HUG
+          textColor:
+            $token: Color/Text/Default/Default
+            $type: color
+          typography:
+            $token: Body Strong
+            $type: typography
+        content: Heading
+      menuSeparator:
+        styles:
+          layoutSizingHorizontal: FILL
+          layoutSizingVertical: HUG
+        instanceOf: menuSeparator
+      menuSection:
+        styles:
+          clipsContent: true
+          cornerRadius: 8
+          layoutMode: VERTICAL
+          layoutSizingHorizontal: FILL
+          layoutSizingVertical: HUG
+      menuItem:
+        styles:
+          width: 285
+          layoutSizingVertical: HUG
+        propConfigurations:
+          icon: star
+          description: Menu description.
+          label: Menu Label
+          hasShortcut: true
+          state: Default
+        instanceOf: menuItem
+      menuItem2:
+        styles:
+          layoutSizingHorizontal: FILL
+          layoutSizingVertical: HUG
+        propConfigurations:
+          icon: star
+          description: Menu description.
+          label: Menu Label
+          hasShortcut: true
+          state: Default
+        instanceOf: menuItem
+      menuItem3:
+        styles:
+          layoutSizingHorizontal: FILL
+          layoutSizingVertical: HUG
+        propConfigurations:
+          icon: star
+          description: Menu description.
+          label: Menu Label
+          hasShortcut: true
+          state: Default
+        instanceOf: menuItem
+      menuSeparator2:
+        styles:
+          layoutSizingHorizontal: FILL
+          layoutSizingVertical: HUG
+        instanceOf: menuSeparator
+      menuSection2:
+        styles:
+          layoutMode: VERTICAL
+          layoutSizingHorizontal: FILL
+          layoutSizingVertical: HUG
+      menuItem4:
+        styles:
+          layoutSizingHorizontal: FILL
+          layoutSizingVertical: HUG
+        propConfigurations:
+          icon: star
+          description: Menu description.
+          label: Menu Label
+          hasShortcut: true
+          state: Default
+        instanceOf: menuItem
+      menuItem5:
+        styles:
+          width: 285
+          layoutSizingVertical: HUG
+        propConfigurations:
+          icon: star
+          description: Menu description.
+          label: Menu Label
+          hasShortcut: true
+          state: Default
+        instanceOf: menuItem
+    layout:
+      - menuHeader:
+          - heading
+          - heading2
+      - menuSeparator
+      - menuSection:
+          - menuItem
+          - menuItem2
+          - menuItem3
+      - menuSeparator2
+      - menuSection2:
+          - menuItem4
+          - menuItem5

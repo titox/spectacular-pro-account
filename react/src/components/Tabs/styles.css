@@ -1,0 +1,18 @@
+/* Generated. Do not edit — regenerate with `specs react`. */
+
+@layer specs {
+
+.tabs, .tabs * {
+  box-sizing: border-box;
+}
+
+.tabs {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  width: fit-content;
+  height: fit-content;
+  overflow: hidden;
+}
+
+}

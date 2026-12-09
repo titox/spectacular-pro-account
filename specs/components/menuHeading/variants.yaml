@@ -1,0 +1,60 @@
+default:
+  layout:
+    - root:
+        - textStrong
+  elements:
+    root:
+      styles:
+        cornerRadius: 8
+        width: 284
+        primaryAxisSizingMode: FIXED
+        layoutMode: HORIZONTAL
+        layoutSizingVertical: HUG
+        padding:
+          top:
+            $token: "[collection-name-unresolved]/Unavailable variable"
+            $type: dimension
+            $extensions:
+              com.figma:
+                id: VariableID:9:11269
+                rawValue: 8
+                name: Unavailable variable
+          bottom:
+            $token: "[collection-name-unresolved]/Unavailable variable"
+            $type: dimension
+            $extensions:
+              com.figma:
+                id: VariableID:9:11268
+                rawValue: 4
+                name: Unavailable variable
+          start:
+            $token: "[collection-name-unresolved]/Unavailable variable"
+            $type: dimension
+            $extensions:
+              com.figma:
+                id: VariableID:9:11271
+                rawValue: 16
+                name: Unavailable variable
+          end:
+            $token: "[collection-name-unresolved]/Unavailable variable"
+            $type: dimension
+            $extensions:
+              com.figma:
+                id: VariableID:9:11271
+                rawValue: 16
+                name: Unavailable variable
+    textStrong:
+      styles:
+        layoutSizingHorizontal: HUG
+        layoutSizingVertical: HUG
+      propConfigurations:
+        text: Heading
+      instanceOf: textStrong
+variants: []
+metadata:
+  source:
+    pageId: 87:18810
+    nodeId: 9762:760
+    nodeType: COMPONENT
+  lastUpdated: 2026-12-08T16:15:31.000Z
+  concern: variants

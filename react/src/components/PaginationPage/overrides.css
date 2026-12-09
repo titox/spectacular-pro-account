@@ -1,0 +1,9 @@
+@layer specs {
+  /* The emit drops the Current states. */
+  .pagination-page[data-state="current"],
+  .pagination-page[data-state="current hover"] { background: var(--color-background-brand-default); }
+  .pagination-page[data-state="current hover"] { background: var(--color-background-brand-hover); }
+  .pagination-page[data-state="current"] .pagination-page__1,
+  .pagination-page[data-state="current hover"] .pagination-page__1 { color: var(--color-text-brand-on-brand); }
+  .pagination-page[data-state="current"]:hover { background: var(--color-background-brand-hover); }
+}

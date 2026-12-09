@@ -1,0 +1,5 @@
+@layer specs {
+  /* Figma rounds the 22.4px line heights of the fields to 22px; fractional heights add up over the rows. */
+  .checkbox-group .checkbox-field__label,
+  .checkbox-group .checkbox-field__description { line-height: 22px; }
+}
