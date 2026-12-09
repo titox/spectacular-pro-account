@@ -1,0 +1,22 @@
+{
+  "shotAt": "2026-12-09T07:36:27.609Z",
+  "target": "webcomponents",
+  "shots": [
+    {
+      "nodeId": "4331:7192",
+      "status": "shot",
+      "storyId": "web-components-ai-chatbot--device-mobile",
+      "join": "exact",
+      "overlay": {},
+      "url": "http://localhost:6007/iframe.html?id=web-components-ai-chatbot--device-mobile&viewMode=story"
+    },
+    {
+      "nodeId": "4309:7517",
+      "status": "shot",
+      "storyId": "web-components-ai-chatbot--default",
+      "join": "exact",
+      "overlay": {},
+      "url": "http://localhost:6007/iframe.html?id=web-components-ai-chatbot--default&viewMode=story"
+    }
+  ]
+}

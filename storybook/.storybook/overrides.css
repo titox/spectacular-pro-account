@@ -27,3 +27,14 @@
   font-display: swap;
 }
 
+
+/* Figma rounds fractional line heights to whole pixels per text node; the tokens carry the
+   unrounded values (22.4, 19.6, ...), which makes stacked text rows drift by a pixel each. */
+:root {
+  --body-base: 400 16px/22px "Inter", sans-serif;
+  --body-link: 400 16px/22px "Inter", sans-serif;
+  --body-strong: 600 16px/22px "Inter", sans-serif;
+  --body-small: 400 14px/20px "Inter", sans-serif;
+  --body-small-strong: 600 14px/20px "Inter", sans-serif;
+  --body-code: 400 16px/21px "Roboto Mono", sans-serif;
+}

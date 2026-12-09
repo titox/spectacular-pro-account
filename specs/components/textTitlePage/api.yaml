@@ -1,0 +1,22 @@
+title: Text Title Page
+anatomy:
+  root:
+    type: text
+    $extensions:
+      com.figma:
+        name: Text Title Page
+props:
+  text:
+    type: string
+    examples:
+      - Text Title Page
+    $extensions:
+      com.figma:
+        name: Text
+metadata:
+  source:
+    pageId: 368:11410
+    nodeId: 2087:8490
+    nodeType: COMPONENT
+  lastUpdated: 2026-12-08T16:15:31.000Z
+  concern: api

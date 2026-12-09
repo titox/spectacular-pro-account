@@ -1,0 +1,49 @@
+/* Generated. Do not edit — regenerate with `specs webcomponents`. */
+
+@layer specs {
+
+:host, :host * {
+  box-sizing: border-box;
+}
+
+:host {
+  display: flex;
+  flex-direction: column;
+  gap: var(--size-space-1200);
+  height: fit-content;
+  background: var(--color-background-default-default);
+  width: var(--responsive-device-width);
+  padding: var(--size-space-1600);
+}
+
+.card-grid-icon__text-content-heading.card-grid-icon__text-content-heading {
+  width: fit-content;
+  height: fit-content;
+  flex-shrink: 0;
+}
+
+.card-grid-icon__cards {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: var(--size-space-1600) var(--size-space-1600);
+  flex-shrink: 0;
+}
+
+.card-grid-icon__cards:empty,
+.card-grid-icon__cards[data-empty] {
+  display: none;
+}
+
+/* Variant: platform=Mobile */
+:host([platform="mobile"]) {
+  padding: var(--size-space-600);
+}
+
+/* Variant: platform=Mobile — cards */
+:host([platform="mobile"]) .card-grid-icon__cards {
+  gap: var(--size-space-600) var(--size-space-600);
+}
+
+}

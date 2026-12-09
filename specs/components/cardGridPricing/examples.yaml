@@ -1,0 +1,238 @@
+metadata:
+  source:
+    pageId: 348:13000
+    nodeId: 348:14983
+    nodeType: COMPONENT_SET
+  lastUpdated: 2026-12-08T16:15:31.000Z
+  concern: examples
+slotContentExamples:
+  cardGridPricing__cardGrid__default:
+    anatomy:
+      pricingCard:
+        type: instance
+        instanceOf: pricingCard
+        $extensions:
+          com.figma:
+            name: Pricing Card
+      pricingCard2:
+        type: instance
+        instanceOf: pricingCard
+        $extensions:
+          com.figma:
+            name: Pricing Card__2
+      pricingCard3:
+        type: instance
+        instanceOf: pricingCard
+        $extensions:
+          com.figma:
+            name: Pricing Card__3
+    elements:
+      pricingCard:
+        styles:
+          minWidth: 300
+          layoutSizingHorizontal: FILL
+          layoutSizingVertical: HUG
+        propConfigurations:
+          device: Desktop
+          variant: Stroke
+          $nested:
+            - path:
+                - textList
+              slot:
+                $slotContent: "#/components/cardGridPricing/slotContentExamples/textList__slot__default"
+            - path:
+                - textList
+              slot:
+                $slotContent: "#/components/cardGridPricing/slotContentExamples/textList__slot__default"
+            - path:
+                - textList
+              slot:
+                $slotContent: "#/components/cardGridPricing/slotContentExamples/textList__slot__default"
+        instanceOf: pricingCard
+      pricingCard2:
+        styles:
+          minWidth: 300
+          layoutSizingHorizontal: FILL
+          layoutSizingVertical: HUG
+        propConfigurations:
+          device: Desktop
+          variant: Brand
+        instanceOf: pricingCard
+      pricingCard3:
+        styles:
+          minWidth: 300
+          layoutSizingHorizontal: FILL
+          layoutSizingVertical: HUG
+        propConfigurations:
+          device: Desktop
+          variant: Stroke
+        instanceOf: pricingCard
+    layout:
+      - pricingCard
+      - pricingCard2
+      - pricingCard3
+  textList__slot__default:
+    anatomy:
+      textListItem:
+        type: instance
+        instanceOf: textListItem
+        $extensions:
+          com.figma:
+            name: Text List Item
+      textListItem2:
+        type: instance
+        instanceOf: textListItem
+        $extensions:
+          com.figma:
+            name: Text List Item__2
+      textListItem3:
+        type: instance
+        instanceOf: textListItem
+        $extensions:
+          com.figma:
+            name: Text List Item__3
+      textListItem4:
+        type: instance
+        instanceOf: textListItem
+        $extensions:
+          com.figma:
+            name: Text List Item__4
+      textListItem5:
+        type: instance
+        instanceOf: textListItem
+        $extensions:
+          com.figma:
+            name: Text List Item__5
+      textListItem6:
+        type: instance
+        instanceOf: textListItem
+        $extensions:
+          com.figma:
+            name: Text List Item__6
+      textListItem7:
+        type: instance
+        instanceOf: textListItem
+        $extensions:
+          com.figma:
+            name: Text List Item__7
+    elements:
+      textListItem:
+        styles:
+          layoutSizingHorizontal: HUG
+          layoutSizingVertical: HUG
+        propConfigurations:
+          text: List item
+        instanceOf: textListItem
+      textListItem2:
+        styles:
+          layoutSizingHorizontal: HUG
+          layoutSizingVertical: HUG
+        propConfigurations:
+          text: List item
+        instanceOf: textListItem
+      textListItem3:
+        styles:
+          layoutSizingHorizontal: HUG
+          layoutSizingVertical: HUG
+        propConfigurations:
+          text: List item
+        instanceOf: textListItem
+      textListItem4:
+        styles:
+          layoutSizingHorizontal: HUG
+          layoutSizingVertical: HUG
+        propConfigurations:
+          text: List item
+        instanceOf: textListItem
+      textListItem5:
+        styles:
+          layoutSizingHorizontal: HUG
+          layoutSizingVertical: HUG
+        propConfigurations:
+          text: List item
+        instanceOf: textListItem
+      textListItem6:
+        styles:
+          visible: false
+        propConfigurations:
+          text: List item
+        instanceOf: textListItem
+      textListItem7:
+        styles:
+          visible: false
+        propConfigurations:
+          text: List item
+        instanceOf: textListItem
+    layout:
+      - textListItem
+      - textListItem2
+      - textListItem3
+      - textListItem4
+      - textListItem5
+      - textListItem6
+      - textListItem7
+  cardGridPricing__cardGrid__mobile:
+    anatomy:
+      pricingCard:
+        type: instance
+        instanceOf: pricingCard
+        $extensions:
+          com.figma:
+            name: Pricing Card
+      pricingCard2:
+        type: instance
+        instanceOf: pricingCard
+        $extensions:
+          com.figma:
+            name: Pricing Card__2
+      pricingCard3:
+        type: instance
+        instanceOf: pricingCard
+        $extensions:
+          com.figma:
+            name: Pricing Card__3
+    elements:
+      pricingCard:
+        styles:
+          minWidth: 300
+          layoutSizingHorizontal: FILL
+          layoutSizingVertical: HUG
+        propConfigurations:
+          device: Mobile
+          variant: Stroke
+          $nested:
+            - path:
+                - textList
+              slot:
+                $slotContent: "#/components/cardGridPricing/slotContentExamples/textList__slot__default"
+            - path:
+                - textList
+              slot:
+                $slotContent: "#/components/cardGridPricing/slotContentExamples/textList__slot__default"
+            - path:
+                - textList
+              slot:
+                $slotContent: "#/components/cardGridPricing/slotContentExamples/textList__slot__default"
+        instanceOf: pricingCard
+      pricingCard2:
+        styles:
+          minWidth: 300
+          layoutSizingHorizontal: FILL
+          layoutSizingVertical: HUG
+        propConfigurations:
+          device: Mobile
+          variant: Brand
+        instanceOf: pricingCard
+      pricingCard3:
+        styles:
+          minWidth: 300
+          layoutSizingHorizontal: FILL
+          layoutSizingVertical: HUG
+        propConfigurations:
+          device: Mobile
+          variant: Stroke
+        instanceOf: pricingCard
+    layout:
+      - pricingCard
+      - pricingCard2
+      - pricingCard3

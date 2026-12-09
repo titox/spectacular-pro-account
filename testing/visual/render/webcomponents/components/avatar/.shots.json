@@ -1,24 +1,16 @@
 {
-  "shotAt": "2026-12-08T18:56:10.034Z",
+  "shotAt": "2026-12-09T07:36:34.552Z",
   "target": "webcomponents",
   "shots": [
     {
-      "nodeId": "9762:1130",
+      "nodeId": "9762:1125",
       "status": "shot",
-      "storyId": "web-components-avatar--size-medium-shape-square",
-      "join": "exact",
-      "overlay": {},
-      "url": "http://localhost:6007/iframe.html?id=web-components-avatar--size-medium-shape-square&viewMode=story&args=initials:F"
-    },
-    {
-      "nodeId": "9762:1119",
-      "status": "shot",
-      "storyId": "web-components-avatar--shape-square",
+      "storyId": "web-components-avatar--size-small-shape-square",
       "join": "overlay",
       "overlay": {
         "type": "initial"
       },
-      "url": "http://localhost:6007/iframe.html?id=web-components-avatar--shape-square&viewMode=story&args=initials:F;type:initial"
+      "url": "http://localhost:6007/iframe.html?id=web-components-avatar--size-small-shape-square&viewMode=story&args=initials:F;type:initial"
     },
     {
       "nodeId": "9762:1122",
@@ -31,14 +23,30 @@
       "url": "http://localhost:6007/iframe.html?id=web-components-avatar--size-medium-shape-square&viewMode=story&args=initials:F;type:initial"
     },
     {
-      "nodeId": "9762:1125",
+      "nodeId": "9762:1119",
       "status": "shot",
-      "storyId": "web-components-avatar--size-small-shape-square",
+      "storyId": "web-components-avatar--shape-square",
       "join": "overlay",
       "overlay": {
         "type": "initial"
       },
-      "url": "http://localhost:6007/iframe.html?id=web-components-avatar--size-small-shape-square&viewMode=story&args=initials:F;type:initial"
+      "url": "http://localhost:6007/iframe.html?id=web-components-avatar--shape-square&viewMode=story&args=initials:F;type:initial"
+    },
+    {
+      "nodeId": "9762:1130",
+      "status": "shot",
+      "storyId": "web-components-avatar--size-medium-shape-square",
+      "join": "exact",
+      "overlay": {},
+      "url": "http://localhost:6007/iframe.html?id=web-components-avatar--size-medium-shape-square&viewMode=story&args=initials:F"
+    },
+    {
+      "nodeId": "9762:1132",
+      "status": "shot",
+      "storyId": "web-components-avatar--size-small-shape-square",
+      "join": "exact",
+      "overlay": {},
+      "url": "http://localhost:6007/iframe.html?id=web-components-avatar--size-small-shape-square&viewMode=story&args=initials:F"
     },
     {
       "nodeId": "9762:1104",
@@ -65,12 +73,12 @@
       "url": "http://localhost:6007/iframe.html?id=web-components-avatar--shape-square&viewMode=story&args=initials:F"
     },
     {
-      "nodeId": "9762:1132",
+      "nodeId": "9762:1113",
       "status": "shot",
-      "storyId": "web-components-avatar--size-small-shape-square",
+      "storyId": "web-components-avatar--default",
       "join": "exact",
       "overlay": {},
-      "url": "http://localhost:6007/iframe.html?id=web-components-avatar--size-small-shape-square&viewMode=story&args=initials:F"
+      "url": "http://localhost:6007/iframe.html?id=web-components-avatar--default&viewMode=story&args=initials:F"
     },
     {
       "nodeId": "9762:1110",
@@ -81,14 +89,6 @@
       "url": "http://localhost:6007/iframe.html?id=web-components-avatar--type-initial-size-small&viewMode=story&args=initials:F"
     },
     {
-      "nodeId": "9762:1117",
-      "status": "shot",
-      "storyId": "web-components-avatar--size-small",
-      "join": "exact",
-      "overlay": {},
-      "url": "http://localhost:6007/iframe.html?id=web-components-avatar--size-small&viewMode=story&args=initials:F"
-    },
-    {
       "nodeId": "9762:1115",
       "status": "shot",
       "storyId": "web-components-avatar--size-medium",
@@ -97,12 +97,12 @@
       "url": "http://localhost:6007/iframe.html?id=web-components-avatar--size-medium&viewMode=story&args=initials:F"
     },
     {
-      "nodeId": "9762:1113",
+      "nodeId": "9762:1117",
       "status": "shot",
-      "storyId": "web-components-avatar--default",
+      "storyId": "web-components-avatar--size-small",
       "join": "exact",
       "overlay": {},
-      "url": "http://localhost:6007/iframe.html?id=web-components-avatar--default&viewMode=story&args=initials:F"
+      "url": "http://localhost:6007/iframe.html?id=web-components-avatar--size-small&viewMode=story&args=initials:F"
     }
   ]
 }

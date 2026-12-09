@@ -1,0 +1,32 @@
+title: Hero (Slot)
+anatomy:
+  root:
+    type: container
+  slot:
+    type: slot
+    $extensions:
+      com.figma:
+        name: Slot
+props:
+  platform:
+    type: string
+    default: Desktop
+    enum:
+      - Desktop
+      - Mobile
+    nullable: false
+    $extensions:
+      com.figma:
+        name: Platform
+  slot:
+    type: slot
+    $extensions:
+      com.figma:
+        name: Slot
+metadata:
+  source:
+    pageId: 348:13000
+    nodeId: 6062:12592
+    nodeType: COMPONENT_SET
+  lastUpdated: 2026-12-08T16:15:31.000Z
+  concern: api

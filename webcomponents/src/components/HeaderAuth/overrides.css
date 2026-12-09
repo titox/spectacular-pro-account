@@ -1,0 +1,7 @@
+@layer specs {
+  /* The emit hides the avatar and chevron and never shows them again for the logged-in states. */
+  :host([state^="logged in"]) .header-auth__avatar { display: block; }
+  :host([state^="logged in"]) .header-auth__chevron-down { display: block; }
+  /* Figma centres the avatar in a 56px tall frame. */
+  :host([state^="logged in"]) { min-height: 56px; }
+}

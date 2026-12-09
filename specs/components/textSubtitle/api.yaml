@@ -1,0 +1,22 @@
+title: Text Subtitle
+anatomy:
+  root:
+    type: text
+    $extensions:
+      com.figma:
+        name: Text Subtitle
+props:
+  text:
+    type: string
+    examples:
+      - Text Subtitle
+    $extensions:
+      com.figma:
+        name: Text
+metadata:
+  source:
+    pageId: 368:11410
+    nodeId: 2103:22298
+    nodeType: COMPONENT
+  lastUpdated: 2026-12-08T16:15:31.000Z
+  concern: api

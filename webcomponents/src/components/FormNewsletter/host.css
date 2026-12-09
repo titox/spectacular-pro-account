@@ -1,0 +1,28 @@
+/* Generated. Do not edit — regenerate with `specs webcomponents`. */
+
+@layer specs {
+
+:host, :host * {
+  box-sizing: border-box;
+}
+
+:host {
+  display: flex;
+  flex-direction: row;
+  gap: var(--size-space-300);
+  height: fit-content;
+  width: 338px;
+}
+
+.form-newsletter__input-field.form-newsletter__input-field {
+  flex: 1 0 0;
+  height: fit-content;
+}
+
+.form-newsletter__button.form-newsletter__button {
+  width: fit-content;
+  height: fit-content;
+  flex-shrink: 0;
+}
+
+}

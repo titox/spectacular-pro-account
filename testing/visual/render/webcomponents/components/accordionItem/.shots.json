@@ -1,0 +1,22 @@
+{
+  "shotAt": "2026-12-09T07:36:22.866Z",
+  "target": "webcomponents",
+  "shots": [
+    {
+      "nodeId": "7723:4487",
+      "status": "deferred-unrepresentable",
+      "config": {
+        "State": "Open"
+      },
+      "note": "no story pins content; the value cannot travel in a Storybook args URL"
+    },
+    {
+      "nodeId": "7723:4485",
+      "status": "deferred-unrepresentable",
+      "config": {
+        "State": "Closed"
+      },
+      "note": "no story pins content; the value cannot travel in a Storybook args URL"
+    }
+  ]
+}

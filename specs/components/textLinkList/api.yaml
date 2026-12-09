@@ -1,0 +1,49 @@
+title: Text Link List
+anatomy:
+  root:
+    type: container
+  title:
+    type: container
+    $extensions:
+      com.figma:
+        name: Title
+  textStrong:
+    type: instance
+    instanceOf: textStrong
+    $extensions:
+      com.figma:
+        name: Text Strong
+  slot:
+    type: slot
+    $extensions:
+      com.figma:
+        name: Slot
+props:
+  density:
+    type: string
+    default: Default
+    enum:
+      - Default
+      - Tight
+    nullable: false
+    $extensions:
+      com.figma:
+        name: Density
+  hasTitle:
+    type: boolean
+    default: true
+    $extensions:
+      com.figma:
+        name: Has Title
+  slot:
+    type: slot
+    $extensions:
+      com.figma:
+        name: Slot
+metadata:
+  source:
+    pageId: 368:11410
+    nodeId: 322:9321
+    nodeType: COMPONENT_SET
+  lastUpdated: 2026-12-08T16:15:31.000Z
+  concern: api

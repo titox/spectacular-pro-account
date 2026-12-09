@@ -1,5 +1,5 @@
 {
-  "shotAt": "2026-12-08T18:24:46.981Z",
+  "shotAt": "2026-12-09T07:43:33.268Z",
   "target": "react",
   "shots": [
     {
@@ -53,14 +53,6 @@
       "url": "http://localhost:6007/iframe.html?id=components-textarea-field--state-error&viewMode=story&args=label:Label;error:!null;description:!null;value:Value"
     },
     {
-      "nodeId": "9762:3114",
-      "status": "shot",
-      "storyId": "components-textarea-field--state-disabled",
-      "join": "exact",
-      "overlay": {},
-      "url": "http://localhost:6007/iframe.html?id=components-textarea-field--state-disabled&viewMode=story&args=label:Label;error:!null;description:!null;value:Value"
-    },
-    {
       "nodeId": "622:21308",
       "status": "shot",
       "storyId": "components-textarea-field--value-type-placeholder",
@@ -69,6 +61,14 @@
         "state": "disabled"
       },
       "url": "http://localhost:6007/iframe.html?id=components-textarea-field--value-type-placeholder&viewMode=story&args=label:Label;error:!null;description:!null;value:Value;state:disabled"
+    },
+    {
+      "nodeId": "9762:3114",
+      "status": "shot",
+      "storyId": "components-textarea-field--state-disabled",
+      "join": "exact",
+      "overlay": {},
+      "url": "http://localhost:6007/iframe.html?id=components-textarea-field--state-disabled&viewMode=story&args=label:Label;error:!null;description:!null;value:Value"
     }
   ]
 }

@@ -1,0 +1,58 @@
+title: Form Shipping
+anatomy:
+  root:
+    type: container
+  legend:
+    type: container
+    $extensions:
+      com.figma:
+        name: Legend
+  shippingInformation:
+    type: text
+    $extensions:
+      com.figma:
+        name: Shipping information
+  text:
+    type: instance
+    instanceOf: text
+    $extensions:
+      com.figma:
+        name: Text
+  inputField:
+    type: instance
+    instanceOf: inputField
+    $extensions:
+      com.figma:
+        name: Input Field
+  selectField:
+    type: instance
+    instanceOf: selectField
+    $extensions:
+      com.figma:
+        name: Select Field
+  textareaField:
+    type: instance
+    instanceOf: textareaField
+    $extensions:
+      com.figma:
+        name: Textarea Field
+  checkboxField:
+    type: instance
+    instanceOf: checkboxField
+    $extensions:
+      com.figma:
+        name: Checkbox Field
+  buttonGroup:
+    type: instance
+    instanceOf: buttonGroup
+    $extensions:
+      com.figma:
+        name: Button Group
+props: {}
+metadata:
+  source:
+    pageId: 370:5433
+    nodeId: 197:23153
+    nodeType: COMPONENT
+  lastUpdated: 2026-12-08T16:15:31.000Z
+  concern: api

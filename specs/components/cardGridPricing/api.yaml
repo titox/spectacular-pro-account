@@ -1,0 +1,38 @@
+title: Card Grid Pricing
+anatomy:
+  root:
+    type: container
+  navigationPillList:
+    type: instance
+    instanceOf: navigationPillList
+    $extensions:
+      com.figma:
+        name: Navigation Pill List
+  cardGrid:
+    type: slot
+    $extensions:
+      com.figma:
+        name: Card Grid
+props:
+  platform:
+    type: string
+    default: Desktop
+    enum:
+      - Desktop
+      - Mobile
+    nullable: false
+    $extensions:
+      com.figma:
+        name: Platform
+  cardGrid:
+    type: slot
+    $extensions:
+      com.figma:
+        name: Card Grid
+metadata:
+  source:
+    pageId: 348:13000
+    nodeId: 348:14983
+    nodeType: COMPONENT_SET
+  lastUpdated: 2026-12-08T16:15:31.000Z
+  concern: api

@@ -1,0 +1,37 @@
+title: Panel Image Content Reverse
+anatomy:
+  root:
+    type: container
+  textContentFlow:
+    type: slot
+    $extensions:
+      com.figma:
+        name: Text Content Flow
+  image:
+    type: container
+    $extensions:
+      com.figma:
+        name: Image
+props:
+  platform:
+    type: string
+    default: Desktop
+    enum:
+      - Desktop
+      - Mobile
+    nullable: false
+    $extensions:
+      com.figma:
+        name: Platform
+  textContentFlow:
+    type: slot
+    $extensions:
+      com.figma:
+        name: Text Content Flow
+metadata:
+  source:
+    pageId: 348:13000
+    nodeId: 348:15101
+    nodeType: COMPONENT_SET
+  lastUpdated: 2026-12-08T16:15:31.000Z
+  concern: api

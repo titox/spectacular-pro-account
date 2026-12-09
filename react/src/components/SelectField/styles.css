@@ -1,0 +1,258 @@
+/* Generated. Do not edit — regenerate with `specs react`. */
+
+@layer specs {
+
+.select-field, .select-field * {
+  box-sizing: border-box;
+}
+
+.select-field {
+  display: flex;
+  flex-direction: column;
+  gap: var(--size-space-200);
+  width: fit-content;
+  height: fit-content;
+}
+
+.select-field__label {
+  flex-shrink: 0;
+  color: var(--color-text-default-default);
+  font: var(--body-base);
+  letter-spacing: var(--body-base-letter-spacing, normal);
+}
+
+.select-field__description {
+  flex-shrink: 0;
+  color: var(--color-text-default-secondary);
+  width: 240px;
+  height: 22px;
+  font: var(--body-base);
+  letter-spacing: var(--body-base-letter-spacing, normal);
+  display: inline-block;
+}
+
+.select-field__select {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: var(--size-space-200);
+  flex-shrink: 0;
+  background: var(--color-background-default-default);
+  outline-color: var(--color-border-default-default);
+  outline-style: solid;
+  outline-width: var(--size-stroke-border);
+  border-radius: var(--size-radius-200);
+  height: 40px;
+  min-width: 120px;
+  padding-block: var(--size-space-300);
+  padding-inline: var(--size-space-400) var(--size-space-300);
+  position: relative;
+}
+
+.select-field__value {
+  flex: 1 0 0;
+  height: fit-content;
+  color: var(--color-text-default-default);
+  font: var(--single-line-body-base);
+  letter-spacing: var(--single-line-body-base-letter-spacing, normal);
+  display: inline-block;
+  position: relative;
+}
+
+.select-field__chevron-down {
+  flex-shrink: 0;
+  background-color: var(--color-icon-default-default);
+  width: 16px;
+  height: 16px;
+  mask: var(--glyph, none) no-repeat center / contain;
+  -webkit-mask: var(--glyph, none) no-repeat center / contain;
+  display: block;
+  position: relative;
+}
+
+.select-field__options {
+  display: flex;
+  flex-direction: column;
+  gap: var(--size-space-200);
+  flex-shrink: 0;
+  background: var(--color-background-default-default);
+  outline-color: var(--color-border-default-default);
+  outline-style: solid;
+  outline-width: var(--size-stroke-border);
+  outline-offset: calc(-1 * var(--size-stroke-border));
+  border-radius: var(--size-radius-200);
+  box-shadow: var(--drop-shadow-200-shadows, none) /* effects */;
+  filter: var(--drop-shadow-200-layer-blur, none) /* effects */;
+  backdrop-filter: var(--drop-shadow-200-background-blur, none) /* effects */;
+  padding: var(--size-space-200);
+  position: absolute;
+  inset-block-start: 8px;
+  inset-inline-start: 8px;
+}
+
+.select-field__hello-world {
+  width: fit-content;
+  flex-shrink: 0;
+  color: var(--color-text-default-default);
+  font: var(--body-strong);
+  letter-spacing: var(--body-strong-letter-spacing, normal);
+  display: inline-block;
+}
+
+.select-field__text-option2 {
+  width: fit-content;
+  flex-shrink: 0;
+  color: var(--color-text-default-default);
+  font: var(--body-base);
+  letter-spacing: var(--body-base-letter-spacing, normal);
+  display: inline-block;
+}
+
+.select-field__text-option3 {
+  width: fit-content;
+  flex-shrink: 0;
+  color: var(--color-text-default-default);
+  font: var(--body-base);
+  letter-spacing: var(--body-base-letter-spacing, normal);
+  display: inline-block;
+}
+
+.select-field__text-option4 {
+  width: fit-content;
+  flex-shrink: 0;
+  color: var(--color-text-default-default);
+  font: var(--body-base);
+  letter-spacing: var(--body-base-letter-spacing, normal);
+  display: inline-block;
+}
+
+.select-field__text-option5 {
+  width: fit-content;
+  flex-shrink: 0;
+  color: var(--color-text-default-default);
+  font: var(--body-base);
+  letter-spacing: var(--body-base-letter-spacing, normal);
+  display: inline-block;
+}
+
+.select-field__error {
+  flex-shrink: 0;
+  color: var(--color-text-danger-default);
+  font: var(--body-base);
+  letter-spacing: var(--body-base-letter-spacing, normal);
+  display: none;
+}
+
+/* Variant: state=Error — select */
+.select-field[aria-invalid="true"] .select-field__select {
+  outline-color: var(--color-border-danger-default);
+  outline-style: solid;
+}
+
+/* Variant: state=Error — error */
+.select-field[aria-invalid="true"] .select-field__error {
+  display: block;
+}
+
+/* Variant: state=Disabled — label */
+.select-field:disabled .select-field__label,
+.select-field[aria-disabled="true"] .select-field__label {
+  color: var(--color-text-disabled-default);
+}
+
+/* Variant: state=Disabled — description */
+.select-field:disabled .select-field__description,
+.select-field[aria-disabled="true"] .select-field__description {
+  color: var(--color-text-disabled-default);
+}
+
+/* Variant: state=Disabled — select */
+.select-field:disabled .select-field__select,
+.select-field[aria-disabled="true"] .select-field__select {
+  background: var(--color-background-disabled-default);
+  outline-color: var(--color-border-disabled-default);
+  outline-style: solid;
+}
+
+/* Variant: state=Disabled — value */
+.select-field:disabled .select-field__value,
+.select-field[aria-disabled="true"] .select-field__value {
+  color: var(--color-text-disabled-default);
+}
+
+/* Variant: state=Disabled — chevronDown */
+.select-field:disabled .select-field__chevron-down,
+.select-field[aria-disabled="true"] .select-field__chevron-down {
+  background-color: var(--color-icon-disabled-on-disabled);
+}
+
+/* Variant: state=Disabled — options */
+.select-field:disabled .select-field__options,
+.select-field[aria-disabled="true"] .select-field__options {
+  display: none;
+}
+
+/* Variant: state=Disabled — helloWorld */
+.select-field:disabled .select-field__hello-world,
+.select-field[aria-disabled="true"] .select-field__hello-world {
+  display: none;
+}
+
+/* Variant: state=Disabled — textOption2 */
+.select-field:disabled .select-field__text-option2,
+.select-field[aria-disabled="true"] .select-field__text-option2 {
+  display: none;
+}
+
+/* Variant: state=Disabled — textOption3 */
+.select-field:disabled .select-field__text-option3,
+.select-field[aria-disabled="true"] .select-field__text-option3 {
+  display: none;
+}
+
+/* Variant: state=Disabled — textOption4 */
+.select-field:disabled .select-field__text-option4,
+.select-field[aria-disabled="true"] .select-field__text-option4 {
+  display: none;
+}
+
+/* Variant: state=Disabled — textOption5 */
+.select-field:disabled .select-field__text-option5,
+.select-field[aria-disabled="true"] .select-field__text-option5 {
+  display: none;
+}
+
+/* Variant: state=Hover — description */
+.select-field:hover:not(:disabled):not([aria-disabled="true"]) .select-field__description {
+  display: none;
+}
+
+/* Variant: state=Hover — options */
+.select-field:hover:not(:disabled):not([aria-disabled="true"]) .select-field__options {
+  display: none;
+}
+
+/* Variant: state=Focus — description */
+.select-field:has(:focus-visible) .select-field__description {
+  display: none;
+}
+
+/* Variant: state=Focus — select */
+.select-field:has(:focus-visible) .select-field__select {
+  outline-color: var(--color-border-focus-default);
+  outline-style: solid;
+  outline-width: var(--size-stroke-focus-ring);
+}
+
+/* Variant: state=Focus — options */
+.select-field:has(:focus-visible) .select-field__options {
+  display: none;
+}
+
+/* Disabled affordance: the states convention names a disabled concept. */
+.select-field:disabled,
+.select-field[aria-disabled="true"] {
+  cursor: not-allowed;
+}
+
+}

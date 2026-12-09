@@ -1,0 +1,65 @@
+/* Generated. Do not edit — regenerate with `specs react`. */
+
+@layer specs {
+
+.ai-chatbot, .ai-chatbot * {
+  box-sizing: border-box;
+}
+
+.ai-chatbot {
+  display: flex;
+  flex-direction: row;
+  gap: var(--size-space-800);
+  background: var(--color-background-default-secondary);
+  width: var(--responsive-device-width);
+  height: 1039px;
+}
+
+.ai-chatbot__sidebar.ai-chatbot__sidebar {
+  height: 100%;
+  flex-shrink: 0;
+  width: 320px;
+}
+
+.ai-chatbot__block {
+  display: flex;
+  flex-direction: column;
+  gap: var(--size-space-600);
+  flex: 1 0 0;
+  height: fit-content;
+  padding-block: var(--size-space-600);
+  padding-inline: 0 var(--size-space-600);
+}
+
+.ai-chatbot__conversation.ai-chatbot__conversation {
+  width: 100%;
+  height: fit-content;
+  flex-shrink: 0;
+}
+
+.ai-chatbot__ai-chat-box.ai-chatbot__ai-chat-box {
+  width: 100%;
+  height: fit-content;
+  flex-shrink: 0;
+}
+
+/* Variant: device=Mobile */
+.ai-chatbot[data-device="mobile"] {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+  height: fit-content;
+}
+
+/* Variant: device=Mobile — sidebar */
+.ai-chatbot[data-device="mobile"] .ai-chatbot__sidebar.ai-chatbot__sidebar {
+  flex: 1 0 0;
+  height: fit-content;
+}
+
+/* Variant: device=Mobile — block */
+.ai-chatbot[data-device="mobile"] .ai-chatbot__block {
+  padding: var(--size-space-600);
+}
+
+}

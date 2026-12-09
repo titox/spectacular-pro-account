@@ -1,0 +1,109 @@
+{
+  "shotAt": "2026-12-09T07:36:52.544Z",
+  "target": "webcomponents",
+  "shots": [
+    {
+      "nodeId": "185:873",
+      "status": "deferred-interaction"
+    },
+    {
+      "nodeId": "185:957",
+      "status": "deferred-interaction"
+    },
+    {
+      "nodeId": "185:985",
+      "status": "deferred-interaction"
+    },
+    {
+      "nodeId": "185:1069",
+      "status": "deferred-interaction"
+    },
+    {
+      "nodeId": "3050:6699",
+      "status": "deferred-interaction"
+    },
+    {
+      "nodeId": "3050:6703",
+      "status": "deferred-interaction"
+    },
+    {
+      "nodeId": "3050:6707",
+      "status": "deferred-interaction"
+    },
+    {
+      "nodeId": "3050:6711",
+      "status": "deferred-interaction"
+    },
+    {
+      "nodeId": "185:865",
+      "status": "shot",
+      "storyId": "web-components-button-danger--default",
+      "join": "exact",
+      "overlay": {},
+      "url": "http://localhost:6007/iframe.html?id=web-components-button-danger--default&viewMode=story&args=label:Button;iconEnd:!null;iconStart:!null"
+    },
+    {
+      "nodeId": "185:977",
+      "status": "shot",
+      "storyId": "web-components-button-danger--size-small",
+      "join": "exact",
+      "overlay": {},
+      "url": "http://localhost:6007/iframe.html?id=web-components-button-danger--size-small&viewMode=story&args=label:Button;iconEnd:!null;iconStart:!null"
+    },
+    {
+      "nodeId": "185:949",
+      "status": "shot",
+      "storyId": "web-components-button-danger--variant-subtle",
+      "join": "exact",
+      "overlay": {},
+      "url": "http://localhost:6007/iframe.html?id=web-components-button-danger--variant-subtle&viewMode=story&args=label:Button;iconEnd:!null;iconStart:!null"
+    },
+    {
+      "nodeId": "185:1061",
+      "status": "shot",
+      "storyId": "web-components-button-danger--size-small",
+      "join": "overlay",
+      "overlay": {
+        "variant": "subtle"
+      },
+      "url": "http://localhost:6007/iframe.html?id=web-components-button-danger--size-small&viewMode=story&args=label:Button;iconEnd:!null;iconStart:!null;variant:subtle"
+    },
+    {
+      "nodeId": "196:10071",
+      "status": "shot",
+      "storyId": "web-components-button-danger--variant-subtle-state-disabled",
+      "join": "exact",
+      "overlay": {},
+      "url": "http://localhost:6007/iframe.html?id=web-components-button-danger--variant-subtle-state-disabled&viewMode=story&args=label:Button;iconEnd:!null;iconStart:!null"
+    },
+    {
+      "nodeId": "196:10075",
+      "status": "shot",
+      "storyId": "web-components-button-danger--size-small",
+      "join": "overlay",
+      "overlay": {
+        "state": "disabled"
+      },
+      "url": "http://localhost:6007/iframe.html?id=web-components-button-danger--size-small&viewMode=story&args=label:Button;iconEnd:!null;iconStart:!null;state:disabled"
+    },
+    {
+      "nodeId": "196:10059",
+      "status": "shot",
+      "storyId": "web-components-button-danger--state-disabled",
+      "join": "exact",
+      "overlay": {},
+      "url": "http://localhost:6007/iframe.html?id=web-components-button-danger--state-disabled&viewMode=story&args=label:Button;iconEnd:!null;iconStart:!null"
+    },
+    {
+      "nodeId": "196:10087",
+      "status": "shot",
+      "storyId": "web-components-button-danger--size-small",
+      "join": "overlay",
+      "overlay": {
+        "variant": "subtle",
+        "state": "disabled"
+      },
+      "url": "http://localhost:6007/iframe.html?id=web-components-button-danger--size-small&viewMode=story&args=label:Button;iconEnd:!null;iconStart:!null;variant:subtle;state:disabled"
+    }
+  ]
+}

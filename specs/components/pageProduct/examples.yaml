@@ -1,0 +1,522 @@
+metadata:
+  source:
+    pageId: 348:13000
+    nodeId: 348:15147
+    nodeType: COMPONENT_SET
+  lastUpdated: 2026-12-08T16:15:31.000Z
+  concern: examples
+slotContentExamples:
+  pageProduct__column__default:
+    anatomy:
+      body:
+        type: container
+        $extensions:
+          com.figma:
+            name: Body
+      title:
+        type: container
+        $extensions:
+          com.figma:
+            name: Title
+      textHeading:
+        type: instance
+        instanceOf: textHeading
+        $extensions:
+          com.figma:
+            name: Text Heading
+      price:
+        type: container
+        $extensions:
+          com.figma:
+            name: Price
+      tag:
+        type: instance
+        instanceOf: tag
+        $extensions:
+          com.figma:
+            name: Tag
+      textPrice:
+        type: instance
+        instanceOf: textPrice
+        $extensions:
+          com.figma:
+            name: Text Price
+      text:
+        type: instance
+        instanceOf: text
+        $extensions:
+          com.figma:
+            name: Text
+      fields:
+        type: container
+        $extensions:
+          com.figma:
+            name: Fields
+      selectField:
+        type: instance
+        instanceOf: selectField
+        $extensions:
+          com.figma:
+            name: Select Field
+      selectField2:
+        type: instance
+        instanceOf: selectField
+        $extensions:
+          com.figma:
+            name: Select Field__2
+      button:
+        type: instance
+        instanceOf: button
+        $extensions:
+          com.figma:
+            name: Button
+      accordion:
+        type: instance
+        instanceOf: accordion
+        $extensions:
+          com.figma:
+            name: Accordion
+    elements:
+      body:
+        styles:
+          layoutMode: VERTICAL
+          layoutSizingHorizontal: FILL
+          layoutSizingVertical: HUG
+          itemSpacing:
+            $token: Size/Space/400
+            $type: dimension
+      title:
+        styles:
+          layoutMode: VERTICAL
+          layoutSizingHorizontal: FILL
+          layoutSizingVertical: HUG
+          itemSpacing:
+            $token: Size/Space/400
+            $type: dimension
+      textHeading:
+        styles:
+          layoutSizingHorizontal: FILL
+          layoutSizingVertical: HUG
+        propConfigurations:
+          text: Text Heading
+        instanceOf: textHeading
+      price:
+        styles:
+          mainAxisAlignment: CENTER
+          layoutMode: VERTICAL
+          layoutSizingHorizontal: FILL
+          layoutSizingVertical: HUG
+          itemSpacing:
+            $token: Size/Space/100
+            $type: dimension
+      tag:
+        styles:
+          layoutSizingHorizontal: HUG
+          layoutSizingVertical: HUG
+        propConfigurations:
+          label: Tag
+          removable: false
+          scheme: Positive
+          state: Default
+          variant: Secondary
+        instanceOf: tag
+      textPrice:
+        styles:
+          layoutSizingHorizontal: HUG
+          layoutSizingVertical: HUG
+        propConfigurations:
+          price: "50"
+          currency: $
+          label: null
+          size: Large
+        instanceOf: textPrice
+      text:
+        styles:
+          layoutSizingHorizontal: FILL
+          layoutSizingVertical: HUG
+        propConfigurations:
+          text: Text
+        instanceOf: text
+      fields:
+        styles:
+          primaryAxisSizingMode: FIXED
+          crossAxisAlignment: CENTER
+          layoutMode: HORIZONTAL
+          layoutSizingHorizontal: FILL
+          layoutSizingVertical: HUG
+          itemSpacing:
+            $token: Size/Space/600
+            $type: dimension
+      selectField:
+        styles:
+          layoutSizingHorizontal: FILL
+          layoutSizingVertical: HUG
+        propConfigurations:
+          error: Error
+          value: Value
+          open: false
+          label: Label
+          description: null
+          state: Default
+          valueType: Default
+        instanceOf: selectField
+      selectField2:
+        styles:
+          layoutSizingHorizontal: FILL
+          layoutSizingVertical: HUG
+        propConfigurations:
+          error: Error
+          value: Value
+          open: false
+          label: Label
+          description: null
+          state: Default
+          valueType: Default
+        instanceOf: selectField
+      button:
+        styles:
+          layoutSizingHorizontal: FILL
+          layoutSizingVertical: HUG
+        propConfigurations:
+          iconEnd: x
+          hasIconStart: false
+          hasIconEnd: false
+          iconStart: star
+          label: Button
+          variant: Primary
+          state: Default
+          size: Medium
+        instanceOf: button
+      accordion:
+        styles:
+          maxWidth: 640
+          layoutSizingHorizontal: FILL
+          layoutSizingVertical: HUG
+        instanceOf: accordion
+        propConfigurations:
+          items:
+            $slotContent: "#/components/pageProduct/slotContentExamples/accordion__items__default"
+    layout:
+      - body:
+          - title:
+              - textHeading
+              - price:
+                  - tag
+                  - textPrice
+          - text
+      - fields:
+          - selectField
+          - selectField2
+      - button
+      - accordion
+  accordion__items__default:
+    anatomy:
+      accordionItem:
+        type: instance
+        instanceOf: accordionItem
+        $extensions:
+          com.figma:
+            name: Accordion Item
+      accordionItem2:
+        type: instance
+        instanceOf: accordionItem
+        $extensions:
+          com.figma:
+            name: Accordion Item__2
+      accordionItem3:
+        type: instance
+        instanceOf: accordionItem
+        $extensions:
+          com.figma:
+            name: Accordion Item__3
+      accordionItem4:
+        type: instance
+        instanceOf: accordionItem
+        $extensions:
+          com.figma:
+            name: Accordion Item__4
+      accordionItem5:
+        type: instance
+        instanceOf: accordionItem
+        $extensions:
+          com.figma:
+            name: Accordion Item__5
+      accordionItem6:
+        type: instance
+        instanceOf: accordionItem
+        $extensions:
+          com.figma:
+            name: Accordion Item__6
+      accordionItem7:
+        type: instance
+        instanceOf: accordionItem
+        $extensions:
+          com.figma:
+            name: Accordion Item__7
+    elements:
+      accordionItem:
+        styles:
+          visible: false
+        propConfigurations:
+          content: Answer the frequently asked question in a simple sentence, a longish paragraph, or even in a list.
+          title: Title
+          state: Closed
+        instanceOf: accordionItem
+      accordionItem2:
+        styles:
+          visible: false
+        propConfigurations:
+          content: Answer the frequently asked question in a simple sentence, a longish paragraph, or even in a list.
+          title: Title
+          state: Closed
+        instanceOf: accordionItem
+      accordionItem3:
+        styles:
+          visible: false
+        propConfigurations:
+          content: Answer the frequently asked question in a simple sentence, a longish paragraph, or even in a list.
+          title: Title
+          state: Closed
+        instanceOf: accordionItem
+      accordionItem4:
+        styles:
+          visible: false
+        propConfigurations:
+          content: Answer the frequently asked question in a simple sentence, a longish paragraph, or even in a list.
+          title: Title
+          state: Closed
+        instanceOf: accordionItem
+      accordionItem5:
+        styles:
+          visible: false
+        propConfigurations:
+          content: Answer the frequently asked question in a simple sentence, a longish paragraph, or even in a list.
+          title: Title
+          state: Closed
+        instanceOf: accordionItem
+      accordionItem6:
+        styles:
+          visible: false
+        propConfigurations:
+          content: Answer the frequently asked question in a simple sentence, a longish paragraph, or even in a list.
+          title: Title
+          state: Closed
+        instanceOf: accordionItem
+      accordionItem7:
+        styles:
+          visible: false
+        propConfigurations:
+          content: Answer the frequently asked question in a simple sentence, a longish paragraph, or even in a list.
+          title: Title
+          state: Closed
+        instanceOf: accordionItem
+    layout:
+      - accordionItem
+      - accordionItem2
+      - accordionItem3
+      - accordionItem4
+      - accordionItem5
+      - accordionItem6
+      - accordionItem7
+  pageProduct__column__mobile:
+    anatomy:
+      body:
+        type: container
+        $extensions:
+          com.figma:
+            name: Body
+      title:
+        type: container
+        $extensions:
+          com.figma:
+            name: Title
+      textHeading:
+        type: instance
+        instanceOf: textHeading
+        $extensions:
+          com.figma:
+            name: Text Heading
+      price:
+        type: container
+        $extensions:
+          com.figma:
+            name: Price
+      tag:
+        type: instance
+        instanceOf: tag
+        $extensions:
+          com.figma:
+            name: Tag
+      textPrice:
+        type: instance
+        instanceOf: textPrice
+        $extensions:
+          com.figma:
+            name: Text Price
+      text:
+        type: instance
+        instanceOf: text
+        $extensions:
+          com.figma:
+            name: Text
+      fields:
+        type: container
+        $extensions:
+          com.figma:
+            name: Fields
+      selectField:
+        type: instance
+        instanceOf: selectField
+        $extensions:
+          com.figma:
+            name: Select Field
+      selectField2:
+        type: instance
+        instanceOf: selectField
+        $extensions:
+          com.figma:
+            name: Select Field__2
+      button:
+        type: instance
+        instanceOf: button
+        $extensions:
+          com.figma:
+            name: Button
+      accordion:
+        type: instance
+        instanceOf: accordion
+        $extensions:
+          com.figma:
+            name: Accordion
+    elements:
+      body:
+        styles:
+          layoutMode: VERTICAL
+          layoutSizingHorizontal: FILL
+          layoutSizingVertical: HUG
+          itemSpacing:
+            $token: Size/Space/400
+            $type: dimension
+      title:
+        styles:
+          layoutMode: VERTICAL
+          layoutSizingHorizontal: FILL
+          layoutSizingVertical: HUG
+          itemSpacing:
+            $token: Size/Space/400
+            $type: dimension
+      textHeading:
+        styles:
+          layoutSizingHorizontal: FILL
+          layoutSizingVertical: HUG
+        propConfigurations:
+          text: Text Heading
+        instanceOf: textHeading
+      price:
+        styles:
+          mainAxisAlignment: CENTER
+          layoutMode: VERTICAL
+          layoutSizingHorizontal: FILL
+          layoutSizingVertical: HUG
+          itemSpacing:
+            $token: Size/Space/100
+            $type: dimension
+      tag:
+        styles:
+          layoutSizingHorizontal: HUG
+          layoutSizingVertical: HUG
+        propConfigurations:
+          label: Tag
+          removable: false
+          scheme: Positive
+          state: Default
+          variant: Secondary
+        instanceOf: tag
+      textPrice:
+        styles:
+          layoutSizingHorizontal: HUG
+          layoutSizingVertical: HUG
+        propConfigurations:
+          price: "50"
+          currency: $
+          label: null
+          size: Large
+        instanceOf: textPrice
+      text:
+        styles:
+          layoutSizingHorizontal: FILL
+          layoutSizingVertical: HUG
+        propConfigurations:
+          text: Text
+        instanceOf: text
+      fields:
+        styles:
+          mainAxisAlignment: CENTER
+          layoutMode: VERTICAL
+          layoutSizingHorizontal: FILL
+          layoutSizingVertical: HUG
+          itemSpacing:
+            $token: Size/Space/400
+            $type: dimension
+      selectField:
+        styles:
+          layoutSizingHorizontal: FILL
+          layoutSizingVertical: HUG
+        propConfigurations:
+          error: Error
+          value: Value
+          open: false
+          label: Label
+          description: null
+          state: Default
+          valueType: Default
+        instanceOf: selectField
+      selectField2:
+        styles:
+          layoutSizingHorizontal: FILL
+          layoutSizingVertical: HUG
+        propConfigurations:
+          error: Error
+          value: Value
+          open: false
+          label: Label
+          description: null
+          state: Default
+          valueType: Default
+        instanceOf: selectField
+      button:
+        styles:
+          layoutSizingHorizontal: FILL
+          layoutSizingVertical: HUG
+        propConfigurations:
+          iconEnd: x
+          hasIconStart: false
+          hasIconEnd: false
+          iconStart: star
+          label: Button
+          variant: Primary
+          state: Default
+          size: Medium
+        instanceOf: button
+      accordion:
+        styles:
+          maxWidth: 640
+          layoutSizingHorizontal: FILL
+          layoutSizingVertical: HUG
+        instanceOf: accordion
+        propConfigurations:
+          items:
+            $slotContent: "#/components/pageProduct/slotContentExamples/accordion__items__default"
+    layout:
+      - body:
+          - title:
+              - textHeading
+              - price:
+                  - tag
+                  - textPrice
+          - text
+      - fields:
+          - selectField
+          - selectField2
+      - button
+      - accordion

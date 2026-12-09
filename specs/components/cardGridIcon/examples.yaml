@@ -1,0 +1,201 @@
+metadata:
+  source:
+    pageId: 348:13000
+    nodeId: 348:13221
+    nodeType: COMPONENT_SET
+  lastUpdated: 2026-12-08T16:15:31.000Z
+  concern: examples
+slotContentExamples:
+  cardGridIcon__cards__default:
+    anatomy:
+      card:
+        type: instance
+        instanceOf: card
+        $extensions:
+          com.figma:
+            name: Card
+      card2:
+        type: instance
+        instanceOf: card
+        $extensions:
+          com.figma:
+            name: Card__2
+      card3:
+        type: instance
+        instanceOf: card
+        $extensions:
+          com.figma:
+            name: Card__3
+      card4:
+        type: instance
+        instanceOf: card
+        $extensions:
+          com.figma:
+            name: Card__4
+      card5:
+        type: instance
+        instanceOf: card
+        $extensions:
+          com.figma:
+            name: Card__5
+      card6:
+        type: instance
+        instanceOf: card
+        $extensions:
+          com.figma:
+            name: Card__6
+    elements:
+      card:
+        styles:
+          width: 301.33
+          layoutSizingVertical: HUG
+        propConfigurations:
+          icon: info
+          body: "Body text for whatever you’d like to say. Add main takeaway points, quotes, anecdotes, or even a very very short story. "
+          heading: Title
+          button: false
+          assetType: Icon
+          variant: Default
+          direction: Horizontal
+          body2:
+            $slotContent: "#/components/cardGridIcon/slotContentExamples/card__body2__default"
+        instanceOf: card
+      card2:
+        styles:
+          layoutSizingHorizontal: FILL
+          layoutSizingVertical: HUG
+        propConfigurations:
+          icon: info
+          body: "Body text for whatever you’d like to say. Add main takeaway points, quotes, anecdotes, or even a very very short story. "
+          heading: Title
+          button: false
+          assetType: Icon
+          variant: Default
+          direction: Horizontal
+        instanceOf: card
+      card3:
+        styles:
+          layoutSizingHorizontal: FILL
+          layoutSizingVertical: HUG
+        propConfigurations:
+          icon: info
+          body: "Body text for whatever you’d like to say. Add main takeaway points, quotes, anecdotes, or even a very very short story. "
+          heading: Title
+          button: false
+          assetType: Icon
+          variant: Default
+          direction: Horizontal
+        instanceOf: card
+      card4:
+        styles:
+          layoutSizingHorizontal: FILL
+          layoutSizingVertical: HUG
+        propConfigurations:
+          icon: info
+          body: "Body text for whatever you’d like to say. Add main takeaway points, quotes, anecdotes, or even a very very short story. "
+          heading: Title
+          button: false
+          assetType: Icon
+          variant: Default
+          direction: Horizontal
+        instanceOf: card
+      card5:
+        styles:
+          layoutSizingHorizontal: FILL
+          layoutSizingVertical: HUG
+        propConfigurations:
+          icon: info
+          body: "Body text for whatever you’d like to say. Add main takeaway points, quotes, anecdotes, or even a very very short story. "
+          heading: Title
+          button: false
+          assetType: Icon
+          variant: Default
+          direction: Horizontal
+        instanceOf: card
+      card6:
+        styles:
+          layoutSizingHorizontal: FILL
+          layoutSizingVertical: HUG
+        propConfigurations:
+          icon: info
+          body: "Body text for whatever you’d like to say. Add main takeaway points, quotes, anecdotes, or even a very very short story. "
+          heading: Title
+          button: false
+          assetType: Icon
+          variant: Default
+          direction: Horizontal
+        instanceOf: card
+    layout:
+      - card
+      - card2
+      - card3
+      - card4
+      - card5
+      - card6
+  card__body2__default:
+    anatomy:
+      text:
+        type: container
+        $extensions:
+          com.figma:
+            name: Text
+      title:
+        type: text
+        $extensions:
+          com.figma:
+            name: Title
+      bodyTextForWhateverYouDLikeToSayAddMainTakeawayPointsQuotesAnecdotesOrEvenAVeryVeryShortStory:
+        type: text
+        $extensions:
+          com.figma:
+            name: Body text for whatever you’d like to say. Add main takeaway points, quotes, anecdotes, or even a very very short story.
+      buttonGroup:
+        type: instance
+        instanceOf: buttonGroup
+        $extensions:
+          com.figma:
+            name: Button Group
+    elements:
+      text:
+        styles:
+          layoutMode: VERTICAL
+          layoutSizingHorizontal: FILL
+          layoutSizingVertical: HUG
+          itemSpacing:
+            $token: Size/Space/200
+            $type: dimension
+      title:
+        styles:
+          layoutSizingHorizontal: FILL
+          layoutSizingVertical: HUG
+          textColor:
+            $token: Color/Text/Default/Default
+            $type: color
+          typography:
+            $token: Heading
+            $type: typography
+        content: Title
+      bodyTextForWhateverYouDLikeToSayAddMainTakeawayPointsQuotesAnecdotesOrEvenAVeryVeryShortStory:
+        styles:
+          layoutSizingHorizontal: FILL
+          layoutSizingVertical: HUG
+          textColor:
+            $token: Color/Text/Default/Secondary
+            $type: color
+          typography:
+            $token: Body Base
+            $type: typography
+        content: "Body text for whatever you’d like to say. Add main takeaway points, quotes, anecdotes, or even a very very short story. "
+      buttonGroup:
+        styles:
+          visible: false
+        propConfigurations:
+          buttonEnd: true
+          buttonStart: false
+          align: Start
+        instanceOf: buttonGroup
+    layout:
+      - text:
+          - title
+          - bodyTextForWhateverYouDLikeToSayAddMainTakeawayPointsQuotesAnecdotesOrEvenAVeryVeryShortStory
+      - buttonGroup

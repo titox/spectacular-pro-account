@@ -1,0 +1,75 @@
+default:
+  layout:
+    - root:
+        - textContentHeading
+        - cards
+  elements:
+    root:
+      styles:
+        width:
+          $token: Responsive/Device Width
+          $type: dimension
+        layoutMode: VERTICAL
+        layoutSizingVertical: HUG
+        itemSpacing:
+          $token: Size/Space/1200
+          $type: dimension
+        padding:
+          $token: Size/Space/1600
+          $type: dimension
+        backgroundColor:
+          $token: Color/Background/Default/Default
+          $type: color
+    textContentHeading:
+      styles:
+        layoutSizingHorizontal: HUG
+        layoutSizingVertical: HUG
+      propConfigurations:
+        subheading: Subheading
+        heading: Heading
+        align: Start
+      instanceOf: textContentHeading
+    cards:
+      children:
+        $binding: "#/props/cards"
+        examples:
+          - $slotContent: "#/components/cardGridIcon/slotContentExamples/cardGridIcon__cards__default"
+      styles:
+        primaryAxisSizingMode: FIXED
+        crossAxisAlignment: CENTER
+        layoutMode: HORIZONTAL
+        wrap: true
+        layoutSizingHorizontal: FILL
+        layoutSizingVertical: HUG
+        itemSpacing:
+          horizontal:
+            $token: Size/Space/1600
+            $type: dimension
+          vertical:
+            $token: Size/Space/1600
+            $type: dimension
+variants:
+  - configuration:
+      platform: Mobile
+    elements:
+      root:
+        styles:
+          padding:
+            $token: Size/Space/600
+            $type: dimension
+      cards:
+        styles:
+          itemSpacing:
+            horizontal:
+              $token: Size/Space/600
+              $type: dimension
+            vertical:
+              $token: Size/Space/600
+              $type: dimension
+metadata:
+  source:
+    pageId: 348:13000
+    nodeId: 348:13221
+    nodeType: COMPONENT_SET
+  lastUpdated: 2026-12-08T16:15:31.000Z
+  concern: variants

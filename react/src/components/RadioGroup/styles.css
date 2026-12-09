@@ -1,0 +1,29 @@
+/* Generated. Do not edit — regenerate with `specs react`. */
+
+@layer specs {
+
+.radio-group, .radio-group * {
+  box-sizing: border-box;
+}
+
+.radio-group {
+  display: flex;
+  flex-direction: row;
+  gap: var(--size-space-300);
+  width: fit-content;
+  height: fit-content;
+}
+
+.radio-group__radio-field.radio-group__radio-field {
+  width: fit-content;
+  height: fit-content;
+  flex-shrink: 0;
+}
+
+/* Variant: orientation=vertical */
+.radio-group[data-orientation="vertical"] {
+  display: flex;
+  flex-direction: column;
+}
+
+}

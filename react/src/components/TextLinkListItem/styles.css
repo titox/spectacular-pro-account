@@ -1,0 +1,18 @@
+/* Generated. Do not edit — regenerate with `specs react`. */
+
+@layer specs {
+
+.text-link-list-item, .text-link-list-item * {
+  box-sizing: border-box;
+}
+
+.text-link-list-item {
+  width: fit-content;
+  height: fit-content;
+  color: var(--color-text-default-default);
+  font: var(--body-base);
+  letter-spacing: var(--body-base-letter-spacing, normal);
+  display: inline-block;
+}
+
+}

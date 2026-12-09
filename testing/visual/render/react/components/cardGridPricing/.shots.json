@@ -1,0 +1,22 @@
+{
+  "shotAt": "2026-12-09T07:37:06.521Z",
+  "target": "react",
+  "shots": [
+    {
+      "nodeId": "2142:10786",
+      "status": "shot",
+      "storyId": "components-card-grid-pricing--default",
+      "join": "exact",
+      "overlay": {},
+      "url": "http://localhost:6007/iframe.html?id=components-card-grid-pricing--default&viewMode=story"
+    },
+    {
+      "nodeId": "348:14984",
+      "status": "shot",
+      "storyId": "components-card-grid-pricing--platform-mobile",
+      "join": "exact",
+      "overlay": {},
+      "url": "http://localhost:6007/iframe.html?id=components-card-grid-pricing--platform-mobile&viewMode=story"
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+title: Tooltip
+anatomy:
+  root:
+    type: container
+  beak:
+    type: vector
+    $extensions:
+      com.figma:
+        name: Beak
+  beakStroke:
+    type: vector
+    $extensions:
+      com.figma:
+        name: Beak (Stroke)
+  slot:
+    type: slot
+    $extensions:
+      com.figma:
+        name: Slot
+props:
+  placement:
+    type: string
+    default: Top
+    enum:
+      - Top
+      - Left
+      - Right
+      - Bottom
+    nullable: false
+    $extensions:
+      com.figma:
+        name: Placement
+  title:
+    type: string
+    examples:
+      - Title
+    $extensions:
+      com.figma:
+        name: Title
+  body:
+    type: string
+    examples:
+      - Body text
+    $extensions:
+      com.figma:
+        name: Body
+  hasBody:
+    type: boolean
+    default: true
+    $extensions:
+      com.figma:
+        name: Has Body
+  slot:
+    type: slot
+    $extensions:
+      com.figma:
+        name: Slot
+metadata:
+  source:
+    pageId: 280:23459
+    nodeId: 315:32700
+    nodeType: COMPONENT_SET
+  lastUpdated: 2026-12-08T16:15:31.000Z
+  concern: api

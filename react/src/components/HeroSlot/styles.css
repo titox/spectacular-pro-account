@@ -1,0 +1,39 @@
+/* Generated. Do not edit — regenerate with `specs react`. */
+
+@layer specs {
+
+.hero-slot, .hero-slot * {
+  box-sizing: border-box;
+}
+
+.hero-slot {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  height: fit-content;
+  background: var(--color-background-default-secondary);
+  width: var(--responsive-device-width);
+  padding-block: var(--size-space-4000);
+  padding-inline: var(--size-space-1600);
+}
+
+.hero-slot__slot {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  width: fit-content;
+  flex-shrink: 0;
+}
+
+.hero-slot__slot:empty,
+.hero-slot__slot[data-empty] {
+  display: none;
+}
+
+/* Variant: platform=Mobile */
+.hero-slot[data-platform="mobile"] {
+  padding-inline-end: var(--size-space-600);
+  padding-inline-start: var(--size-space-600);
+}
+
+}

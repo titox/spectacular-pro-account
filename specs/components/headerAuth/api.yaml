@@ -1,0 +1,42 @@
+title: Header Auth
+anatomy:
+  root:
+    type: container
+  button:
+    type: instance
+    instanceOf: button
+    $extensions:
+      com.figma:
+        name: Button
+  avatar:
+    type: instance
+    detectedIn: State=Logged In
+    instanceOf: avatar
+    $extensions:
+      com.figma:
+        name: Avatar
+  chevronDown:
+    type: glyph
+    detectedIn: State=Logged In
+    $extensions:
+      com.figma:
+        name: Chevron down
+props:
+  state:
+    type: string
+    default: Logged Out
+    enum:
+      - Logged In
+      - Logged Out
+      - Logged In - Hover
+    nullable: false
+    $extensions:
+      com.figma:
+        name: State
+metadata:
+  source:
+    pageId: 348:13000
+    nodeId: 18:9389
+    nodeType: COMPONENT_SET
+  lastUpdated: 2026-12-08T16:15:31.000Z
+  concern: api

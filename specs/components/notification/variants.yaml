@@ -1,0 +1,79 @@
+default:
+  layout:
+    - root:
+        - title2
+  elements:
+    root:
+      styles:
+        cornerRadius:
+          $token: Size/Radius/200
+          $type: dimension
+        width: 300
+        primaryAxisSizingMode: FIXED
+        crossAxisAlignment: CENTER
+        layoutMode: HORIZONTAL
+        layoutSizingVertical: HUG
+        strokes:
+          $token: Color/Border/Default/Secondary
+          $type: color
+        strokeWeight:
+          $token: Size/Stroke/Border
+          $type: dimension
+        itemSpacing:
+          $token: Size/Space/300
+          $type: dimension
+        padding:
+          $token: Size/Space/400
+          $type: dimension
+        backgroundColor:
+          $token: Color/Background/Default/Default
+          $type: color
+    title2:
+      children:
+        $binding: "#/props/title2"
+        examples:
+          - $slotContent: "#/components/notification/slotContentExamples/notification__title2__default"
+      styles:
+        primaryAxisSizingMode: FIXED
+        layoutMode: HORIZONTAL
+        layoutSizingHorizontal: FILL
+        layoutSizingVertical: HUG
+        itemSpacing:
+          $token: Size/Space/300
+          $type: dimension
+      contentStyles:
+        $glyph:
+          fillColor:
+            $token: Color/Icon/Default/Default
+            $type: color
+          width: 20
+          height: 20
+variants:
+  - configuration:
+      variant: Alert
+    elements:
+      root:
+        styles:
+          strokes:
+            $token: Color/Border/Danger/Tertiary
+            $type: color
+          backgroundColor:
+            $token: Color/Background/Danger/Tertiary
+            $type: color
+      title2:
+        children:
+          $binding: "#/props/title2"
+          examples:
+            - $slotContent: "#/components/notification/slotContentExamples/notification__title2__alert"
+        contentStyles:
+          $glyph:
+            fillColor:
+              $token: Color/Icon/Danger/On Danger Tertiary
+              $type: color
+metadata:
+  source:
+    pageId: 128:10527
+    nodeId: 124:8256
+    nodeType: COMPONENT_SET
+  lastUpdated: 2026-12-08T16:15:31.000Z
+  concern: variants

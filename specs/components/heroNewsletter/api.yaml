@@ -1,0 +1,34 @@
+title: Hero Newsletter
+anatomy:
+  root:
+    type: container
+  textContentTitle:
+    type: instance
+    instanceOf: textContentTitle
+    $extensions:
+      com.figma:
+        name: Text Content Title
+  formNewsletter:
+    type: instance
+    instanceOf: formNewsletter
+    $extensions:
+      com.figma:
+        name: Form Newsletter
+props:
+  platform:
+    type: string
+    default: Desktop
+    enum:
+      - Desktop
+      - Mobile
+    nullable: false
+    $extensions:
+      com.figma:
+        name: Platform
+metadata:
+  source:
+    pageId: 348:13000
+    nodeId: 348:15919
+    nodeType: COMPONENT_SET
+  lastUpdated: 2026-12-08T16:15:31.000Z
+  concern: api

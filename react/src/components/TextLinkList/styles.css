@@ -1,0 +1,59 @@
+/* Generated. Do not edit — regenerate with `specs react`. */
+
+@layer specs {
+
+.text-link-list, .text-link-list * {
+  box-sizing: border-box;
+}
+
+.text-link-list {
+  display: flex;
+  flex-direction: column;
+  gap: var(--size-space-300);
+  width: fit-content;
+  height: fit-content;
+}
+
+.text-link-list__title {
+  display: flex;
+  flex-direction: column;
+  flex-shrink: 0;
+  padding-block: 0 var(--size-space-400);
+  padding-inline: 0;
+}
+
+.text-link-list__text-strong.text-link-list__text-strong {
+  width: fit-content;
+  height: fit-content;
+  flex-shrink: 0;
+}
+
+.text-link-list__slot {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  width: fit-content;
+  flex-shrink: 0;
+}
+
+.text-link-list__slot:empty,
+.text-link-list__slot[data-empty] {
+  display: none;
+}
+
+/* Variant: density=Tight */
+.text-link-list[data-density="tight"] {
+  gap: var(--size-space-200);
+}
+
+/* Variant: density=Tight — title */
+.text-link-list[data-density="tight"] .text-link-list__title {
+  padding-block-end: var(--size-space-100);
+}
+
+/* Variant: density=Tight — slot */
+.text-link-list[data-density="tight"] .text-link-list__slot {
+  gap: 8px;
+}
+
+}

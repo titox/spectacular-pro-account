@@ -1,0 +1,121 @@
+metadata:
+  source:
+    pageId: 128:10528
+    nodeId: 7753:4779
+    nodeType: COMPONENT
+  lastUpdated: 2026-12-08T16:15:31.000Z
+  concern: examples
+slotContentExamples:
+  accordion__items__default:
+    anatomy:
+      accordionItem:
+        type: instance
+        instanceOf: accordionItem
+        $extensions:
+          com.figma:
+            name: Accordion Item
+      accordionItem2:
+        type: instance
+        instanceOf: accordionItem
+        $extensions:
+          com.figma:
+            name: Accordion Item__2
+      accordionItem3:
+        type: instance
+        instanceOf: accordionItem
+        $extensions:
+          com.figma:
+            name: Accordion Item__3
+      accordionItem4:
+        type: instance
+        instanceOf: accordionItem
+        $extensions:
+          com.figma:
+            name: Accordion Item__4
+      accordionItem5:
+        type: instance
+        instanceOf: accordionItem
+        $extensions:
+          com.figma:
+            name: Accordion Item__5
+      accordionItem6:
+        type: instance
+        instanceOf: accordionItem
+        $extensions:
+          com.figma:
+            name: Accordion Item__6
+      accordionItem7:
+        type: instance
+        instanceOf: accordionItem
+        $extensions:
+          com.figma:
+            name: Accordion Item__7
+    elements:
+      accordionItem:
+        styles:
+          layoutSizingHorizontal: FILL
+          layoutSizingVertical: HUG
+        propConfigurations:
+          content: Answer the frequently asked question in a simple sentence, a longish paragraph, or even in a list.
+          title: Title
+          state: Closed
+        instanceOf: accordionItem
+      accordionItem2:
+        styles:
+          layoutSizingHorizontal: FILL
+          layoutSizingVertical: HUG
+        propConfigurations:
+          content: Answer the frequently asked question in a simple sentence, a longish paragraph, or even in a list.
+          title: Title
+          state: Closed
+        instanceOf: accordionItem
+      accordionItem3:
+        styles:
+          layoutSizingHorizontal: FILL
+          layoutSizingVertical: HUG
+        propConfigurations:
+          content: Answer the frequently asked question in a simple sentence, a longish paragraph, or even in a list.
+          title: Title
+          state: Closed
+        instanceOf: accordionItem
+      accordionItem4:
+        styles:
+          layoutSizingHorizontal: FILL
+          layoutSizingVertical: HUG
+        propConfigurations:
+          content: Answer the frequently asked question in a simple sentence, a longish paragraph, or even in a list.
+          title: Title
+          state: Closed
+        instanceOf: accordionItem
+      accordionItem5:
+        styles:
+          visible: false
+        propConfigurations:
+          content: Answer the frequently asked question in a simple sentence, a longish paragraph, or even in a list.
+          title: Title
+          state: Closed
+        instanceOf: accordionItem
+      accordionItem6:
+        styles:
+          visible: false
+        propConfigurations:
+          content: Answer the frequently asked question in a simple sentence, a longish paragraph, or even in a list.
+          title: Title
+          state: Closed
+        instanceOf: accordionItem
+      accordionItem7:
+        styles:
+          visible: false
+        propConfigurations:
+          content: Answer the frequently asked question in a simple sentence, a longish paragraph, or even in a list.
+          title: Title
+          state: Closed
+        instanceOf: accordionItem
+    layout:
+      - accordionItem
+      - accordionItem2
+      - accordionItem3
+      - accordionItem4
+      - accordionItem5
+      - accordionItem6
+      - accordionItem7

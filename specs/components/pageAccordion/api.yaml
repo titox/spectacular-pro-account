@@ -1,0 +1,34 @@
+title: Page Accordion
+anatomy:
+  root:
+    type: container
+  textContentHeading:
+    type: instance
+    instanceOf: textContentHeading
+    $extensions:
+      com.figma:
+        name: Text Content Heading
+  accordion:
+    type: instance
+    instanceOf: accordion
+    $extensions:
+      com.figma:
+        name: Accordion
+props:
+  platform:
+    type: string
+    default: Desktop
+    enum:
+      - Desktop
+      - Mobile
+    nullable: false
+    $extensions:
+      com.figma:
+        name: Platform
+metadata:
+  source:
+    pageId: 348:13000
+    nodeId: 348:13173
+    nodeType: COMPONENT_SET
+  lastUpdated: 2026-12-08T16:15:31.000Z
+  concern: api

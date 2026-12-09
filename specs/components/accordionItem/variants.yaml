@@ -1,0 +1,122 @@
+default:
+  layout:
+    - root:
+        - accordionTitle:
+            - title
+            - chevronDown
+  elements:
+    root:
+      styles:
+        cornerRadius:
+          $token: Size/Radius/200
+          $type: dimension
+        width: 640
+        primaryAxisSizingMode: FIXED
+        crossAxisAlignment: CENTER
+        layoutMode: HORIZONTAL
+        layoutSizingVertical: HUG
+        strokes:
+          $token: Color/Border/Default/Default
+          $type: color
+        strokeWeight:
+          $token: Size/Stroke/Border
+          $type: dimension
+        padding:
+          $token: "[collection-name-unresolved]/Unavailable variable"
+          $type: dimension
+          $extensions:
+            com.figma:
+              id: VariableID:9:11271
+              rawValue: 16
+              name: Unavailable variable
+        backgroundColor:
+          $token: Color/Background/Default/Secondary
+          $type: color
+    accordionTitle:
+      styles:
+        primaryAxisSizingMode: FIXED
+        crossAxisAlignment: CENTER
+        layoutMode: HORIZONTAL
+        layoutSizingHorizontal: FILL
+        layoutSizingVertical: HUG
+        itemSpacing:
+          $token: Size/Space/200
+          $type: dimension
+    title:
+      styles:
+        layoutSizingHorizontal: FILL
+        layoutSizingVertical: HUG
+        textColor:
+          $token: Color/Text/Default/Default
+          $type: color
+        typography:
+          $token: Body Strong
+          $type: typography
+      content:
+        $binding: "#/props/title"
+    chevronDown:
+      styles:
+        width: 20
+        height: 20
+        fillColor:
+          $token: Color/Icon/Default/Default
+          $type: color
+      content: chevronDown
+    chevronUp:
+      styles:
+        width: 20
+        height: 20
+        fillColor:
+          $token: Color/Icon/Default/Default
+          $type: color
+      content: chevronUp
+    accordionContent:
+      styles:
+        mainAxisAlignment: CENTER
+        primaryAxisSizingMode: FIXED
+        crossAxisAlignment: CENTER
+        layoutMode: HORIZONTAL
+        layoutSizingHorizontal: FILL
+        layoutSizingVertical: HUG
+    body:
+      styles:
+        layoutSizingHorizontal: FILL
+        layoutSizingVertical: HUG
+        textColor:
+          $token: Color/Text/Default/Default
+          $type: color
+        typography:
+          $token: Body Base
+          $type: typography
+        textAlignVertical: CENTER
+      content:
+        $binding: "#/props/content"
+variants:
+  - configuration:
+      state: Open
+    layout:
+      - root:
+          - accordionTitle:
+              - title
+              - chevronUp
+          - accordionContent:
+              - body
+    elements:
+      root:
+        styles:
+          primaryAxisSizingMode: AUTO
+          crossAxisAlignment: START
+          layoutMode: VERTICAL
+          itemSpacing:
+            $token: Size/Space/200
+            $type: dimension
+          backgroundColor:
+            $token: Color/Background/Default/Default
+            $type: color
+metadata:
+  source:
+    pageId: 128:10528
+    nodeId: 7753:4634
+    nodeType: COMPONENT_SET
+  lastUpdated: 2026-12-08T16:15:31.000Z
+  concern: variants

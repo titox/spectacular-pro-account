@@ -1,0 +1,48 @@
+title: Text Content Heading
+anatomy:
+  root:
+    type: container
+  heading:
+    type: text
+    $extensions:
+      com.figma:
+        name: Heading
+  subheading:
+    type: text
+    $extensions:
+      com.figma:
+        name: Subheading
+props:
+  align:
+    type: string
+    default: Start
+    enum:
+      - Start
+      - Center
+    nullable: false
+    $extensions:
+      com.figma:
+        name: Align
+  heading:
+    type: string
+    examples:
+      - Heading
+    $extensions:
+      com.figma:
+        name: Heading
+  subheading:
+    type: string
+    examples:
+      - Subheading
+    nullable: true
+    $extensions:
+      com.figma:
+        visibilityProp: Has Subheading
+        name: Subheading
+metadata:
+  source:
+    pageId: 368:11410
+    nodeId: 2153:7834
+    nodeType: COMPONENT_SET
+  lastUpdated: 2026-12-08T16:15:31.000Z
+  concern: api

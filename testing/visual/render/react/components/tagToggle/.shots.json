@@ -1,15 +1,7 @@
 {
-  "shotAt": "2026-12-08T21:32:31.748Z",
+  "shotAt": "2026-12-09T07:42:01.701Z",
   "target": "react",
   "shots": [
-    {
-      "nodeId": "157:10319",
-      "status": "shot",
-      "storyId": "components-tag-toggle--state-off",
-      "join": "exact",
-      "overlay": {},
-      "url": "http://localhost:6007/iframe.html?id=components-tag-toggle--state-off&viewMode=story&args=icon:check;label:Label"
-    },
     {
       "nodeId": "157:10317",
       "status": "shot",
@@ -17,6 +9,14 @@
       "join": "exact",
       "overlay": {},
       "url": "http://localhost:6007/iframe.html?id=components-tag-toggle--default&viewMode=story&args=icon:check;label:Label"
+    },
+    {
+      "nodeId": "157:10319",
+      "status": "shot",
+      "storyId": "components-tag-toggle--state-off",
+      "join": "exact",
+      "overlay": {},
+      "url": "http://localhost:6007/iframe.html?id=components-tag-toggle--state-off&viewMode=story&args=icon:check;label:Label"
     }
   ]
 }

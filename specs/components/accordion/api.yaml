@@ -1,0 +1,28 @@
+title: Accordion
+anatomy:
+  root:
+    type: container
+  accordionItem:
+    type: instance
+    instanceOf: accordionItem
+    $extensions:
+      com.figma:
+        name: Accordion Item
+  items:
+    type: slot
+    $extensions:
+      com.figma:
+        name: Items
+props:
+  items:
+    type: slot
+    $extensions:
+      com.figma:
+        name: Items
+metadata:
+  source:
+    pageId: 128:10528
+    nodeId: 7753:4779
+    nodeType: COMPONENT
+  lastUpdated: 2026-12-08T16:15:31.000Z
+  concern: api

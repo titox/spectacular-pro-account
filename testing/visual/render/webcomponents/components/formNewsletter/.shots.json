@@ -1,0 +1,14 @@
+{
+  "shotAt": "2026-12-09T07:38:06.560Z",
+  "target": "webcomponents",
+  "shots": [
+    {
+      "nodeId": "197:19743",
+      "status": "shot",
+      "storyId": "web-components-form-newsletter--default",
+      "join": "exact",
+      "overlay": {},
+      "url": "http://localhost:6007/iframe.html?id=web-components-form-newsletter--default&viewMode=story"
+    }
+  ]
+}

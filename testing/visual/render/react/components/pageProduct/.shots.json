@@ -1,0 +1,22 @@
+{
+  "shotAt": "2026-12-09T07:40:05.142Z",
+  "target": "react",
+  "shots": [
+    {
+      "nodeId": "348:15148",
+      "status": "shot",
+      "storyId": "components-page-product--platform-mobile",
+      "join": "exact",
+      "overlay": {},
+      "url": "http://localhost:6007/iframe.html?id=components-page-product--platform-mobile&viewMode=story"
+    },
+    {
+      "nodeId": "2236:15978",
+      "status": "shot",
+      "storyId": "components-page-product--default",
+      "join": "exact",
+      "overlay": {},
+      "url": "http://localhost:6007/iframe.html?id=components-page-product--default&viewMode=story"
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+default:
+  layout:
+    - root:
+        - slot
+  elements:
+    root:
+      styles:
+        width:
+          $token: Responsive/Device Width
+          $type: dimension
+        crossAxisAlignment: CENTER
+        layoutMode: VERTICAL
+        layoutSizingVertical: HUG
+        padding:
+          top:
+            $token: Size/Space/4000
+            $type: dimension
+          bottom:
+            $token: Size/Space/4000
+            $type: dimension
+          start:
+            $token: Size/Space/1600
+            $type: dimension
+          end:
+            $token: Size/Space/1600
+            $type: dimension
+        backgroundColor:
+          $token: Color/Background/Default/Secondary
+          $type: color
+    slot:
+      children:
+        $binding: "#/props/slot"
+      styles:
+        layoutMode: VERTICAL
+        layoutSizingHorizontal: HUG
+        layoutSizingVertical: HUG
+        itemSpacing: 10
+variants:
+  - configuration:
+      platform: Mobile
+    elements:
+      root:
+        styles:
+          padding:
+            end:
+              $token: Size/Space/600
+              $type: dimension
+            start:
+              $token: Size/Space/600
+              $type: dimension
+metadata:
+  source:
+    pageId: 348:13000
+    nodeId: 6062:12592
+    nodeType: COMPONENT_SET
+  lastUpdated: 2026-12-08T16:15:31.000Z
+  concern: variants

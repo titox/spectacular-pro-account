@@ -1,0 +1,38 @@
+/* Generated. Do not edit — regenerate with `specs react`. */
+
+@layer specs {
+
+.panel-image-double, .panel-image-double * {
+  box-sizing: border-box;
+}
+
+.panel-image-double {
+  display: flex;
+  flex-direction: row;
+  gap: var(--size-space-1200);
+  background: var(--color-background-default-default);
+  opacity: 0.8;
+  width: var(--responsive-device-width);
+  height: 400px;
+  padding: var(--size-space-1600);
+}
+
+.panel-image-double__image {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  flex: 1 0 0;
+  background: var(--image-placeholder);
+  overflow: hidden;
+}
+
+/* Variant: platform=Mobile */
+.panel-image-double[data-platform="mobile"] {
+  display: flex;
+  flex-direction: column;
+  gap: var(--size-space-600);
+  padding: var(--size-space-600);
+}
+
+}

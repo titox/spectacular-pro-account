@@ -1,0 +1,71 @@
+default:
+  layout:
+    - root:
+        - textContentTitle
+        - buttonGroup
+  elements:
+    root:
+      styles:
+        width:
+          $token: Responsive/Device Width
+          $type: dimension
+        crossAxisAlignment: CENTER
+        layoutMode: VERTICAL
+        layoutSizingVertical: HUG
+        itemSpacing:
+          $token: Size/Space/800
+          $type: dimension
+        padding:
+          top:
+            $token: Size/Space/4000
+            $type: dimension
+          bottom:
+            $token: Size/Space/4000
+            $type: dimension
+          start:
+            $token: Size/Space/600
+            $type: dimension
+          end:
+            $token: Size/Space/600
+            $type: dimension
+        backgroundColor:
+          $token: Color/Background/Default/Secondary
+          $type: color
+    textContentTitle:
+      styles:
+        layoutSizingHorizontal: HUG
+        layoutSizingVertical: HUG
+      propConfigurations:
+        subtitle: Subtitle
+        title: Title
+        align: Center
+      instanceOf: textContentTitle
+    buttonGroup:
+      styles:
+        layoutSizingVertical: HUG
+        width: 240
+      propConfigurations:
+        buttonEnd: true
+        buttonStart: true
+        align: Justify
+      instanceOf: buttonGroup
+variants:
+  - configuration:
+      platform: Mobile
+    elements:
+      root:
+        styles:
+          padding:
+            end:
+              $token: Size/Space/400
+              $type: dimension
+            start:
+              $token: Size/Space/400
+              $type: dimension
+metadata:
+  source:
+    pageId: 348:13000
+    nodeId: 348:15901
+    nodeType: COMPONENT_SET
+  lastUpdated: 2026-12-08T16:15:31.000Z
+  concern: variants

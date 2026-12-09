@@ -1,0 +1,86 @@
+default:
+  layout:
+    - root:
+        - sidebar
+        - block:
+            - conversation
+            - aiChatBox
+  elements:
+    root:
+      styles:
+        width:
+          $token: Responsive/Device Width
+          $type: dimension
+        height: 1039
+        primaryAxisSizingMode: FIXED
+        layoutMode: HORIZONTAL
+        itemSpacing:
+          $token: Size/Space/800
+          $type: dimension
+        backgroundColor:
+          $token: Color/Background/Default/Secondary
+          $type: color
+    sidebar:
+      styles:
+        layoutSizingVertical: FILL
+        width: 320
+      instanceOf: aiSidebar
+    block:
+      styles:
+        layoutMode: VERTICAL
+        layoutSizingHorizontal: FILL
+        layoutSizingVertical: HUG
+        itemSpacing:
+          $token: Size/Space/600
+          $type: dimension
+        padding:
+          top:
+            $token: Size/Space/600
+            $type: dimension
+          bottom:
+            $token: Size/Space/600
+            $type: dimension
+          start: 0
+          end:
+            $token: Size/Space/600
+            $type: dimension
+    conversation:
+      styles:
+        layoutSizingHorizontal: FILL
+        layoutSizingVertical: HUG
+      instanceOf: aiConversation
+    aiChatBox:
+      styles:
+        layoutSizingHorizontal: FILL
+        layoutSizingVertical: HUG
+      propConfigurations:
+        state: Default
+      instanceOf: aiChatBox
+variants:
+  - configuration:
+      device: Mobile
+    elements:
+      root:
+        styles:
+          height: null
+          primaryAxisSizingMode: AUTO
+          layoutMode: VERTICAL
+          layoutSizingVertical: HUG
+          itemSpacing: 0
+      sidebar:
+        styles:
+          width: null
+          layoutSizingHorizontal: FILL
+          layoutSizingVertical: HUG
+      block:
+        styles:
+          padding:
+            $token: Size/Space/600
+            $type: dimension
+metadata:
+  source:
+    pageId: 348:13000
+    nodeId: 4331:7191
+    nodeType: COMPONENT_SET
+  lastUpdated: 2026-12-08T16:15:31.000Z
+  concern: variants

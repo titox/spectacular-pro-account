@@ -1,0 +1,22 @@
+{
+  "shotAt": "2026-12-09T07:38:56.889Z",
+  "target": "webcomponents",
+  "shots": [
+    {
+      "nodeId": "6062:12595",
+      "status": "shot",
+      "storyId": "web-components-hero-slot--platform-mobile",
+      "join": "exact",
+      "overlay": {},
+      "url": "http://localhost:6007/iframe.html?id=web-components-hero-slot--platform-mobile&viewMode=story"
+    },
+    {
+      "nodeId": "6062:12593",
+      "status": "shot",
+      "storyId": "web-components-hero-slot--default",
+      "join": "exact",
+      "overlay": {},
+      "url": "http://localhost:6007/iframe.html?id=web-components-hero-slot--default&viewMode=story"
+    }
+  ]
+}

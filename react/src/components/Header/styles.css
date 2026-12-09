@@ -1,0 +1,116 @@
+/* Generated. Do not edit — regenerate with `specs react`. */
+
+@layer specs {
+
+.header, .header * {
+  box-sizing: border-box;
+}
+
+.header {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0 var(--size-space-600);
+  height: fit-content;
+  background: var(--color-background-default-default);
+  border-color: var(--color-border-default-default);
+  border-style: solid;
+  border-block-width: 0 var(--size-stroke-border);
+  border-inline-width: 0;
+  width: var(--responsive-device-width);
+  padding: var(--size-space-800);
+  overflow: hidden;
+}
+
+.header__block {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 24px;
+  height: fit-content;
+  flex-shrink: 0;
+}
+
+.header__icon-button.header__icon-button {
+  height: fit-content;
+  flex-shrink: 0;
+  width: 44px;
+  display: none;
+}
+
+.header__figma {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  height: fit-content;
+  flex-shrink: 0;
+  width: 40px;
+}
+
+.header__icon {
+  flex-shrink: 0;
+  background-color: var(--color-icon-default-default);
+  outline-color: var(--color-icon-default-default);
+  outline-style: solid;
+  outline-width: 3.5px;
+  width: 23.33px;
+  height: 35px;
+  mask: var(--glyph, none) no-repeat center / contain;
+  -webkit-mask: var(--glyph, none) no-repeat center / contain;
+  display: block;
+}
+
+.header__navigation-pill-list.header__navigation-pill-list {
+  flex: 1 0 0;
+  height: fit-content;
+}
+
+.header__header-auth.header__header-auth {
+  height: fit-content;
+  flex-shrink: 0;
+  width: 178px;
+}
+
+.header__menu {
+  flex-shrink: 0;
+  background-color: var(--color-icon-brand-default);
+  width: 40px;
+  height: 40px;
+  mask: var(--glyph, none) no-repeat center / contain;
+  -webkit-mask: var(--glyph, none) no-repeat center / contain;
+  display: block;
+  display: none;
+}
+
+/* Variant: platform=Mobile */
+.header[data-platform="mobile"] {
+  justify-content: space-between;
+  column-gap: 24px;
+  padding: var(--size-space-600);
+}
+
+/* Variant: platform=Mobile — iconButton */
+.header[data-platform="mobile"] .header__icon-button.header__icon-button {
+  display: revert-layer;
+  width: fit-content;
+  flex-shrink: 0;
+}
+
+/* Variant: platform=Mobile — navigationPillList */
+.header[data-platform="mobile"] .header__navigation-pill-list.header__navigation-pill-list {
+  display: none;
+}
+
+/* Variant: platform=Mobile — menu */
+.header[data-platform="mobile"] .header__menu {
+  display: block;
+}
+
+/* Variant: platform=Mobile — headerAuth */
+.header[data-platform="mobile"] .header__header-auth.header__header-auth {
+  display: none;
+}
+
+}

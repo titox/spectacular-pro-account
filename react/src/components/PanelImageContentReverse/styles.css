@@ -1,0 +1,68 @@
+/* Generated. Do not edit — regenerate with `specs react`. */
+
+@layer specs {
+
+.panel-image-content-reverse, .panel-image-content-reverse * {
+  box-sizing: border-box;
+}
+
+.panel-image-content-reverse {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: var(--size-space-1200);
+  height: fit-content;
+  background: var(--color-background-default-default);
+  opacity: 0.8;
+  width: var(--responsive-device-width);
+  padding: var(--size-space-1600);
+}
+
+.panel-image-content-reverse__text-content-flow {
+  display: flex;
+  flex-direction: column;
+  gap: var(--size-space-600);
+  flex-shrink: 0;
+  width: 484px;
+  height: 351px;
+  min-width: 300px;
+}
+
+.panel-image-content-reverse__text-content-flow:empty,
+.panel-image-content-reverse__text-content-flow[data-empty] {
+  display: none;
+}
+
+.panel-image-content-reverse__image {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  flex-shrink: 0;
+  background: var(--image-placeholder);
+  width: 484px;
+  height: 350px;
+  overflow: hidden;
+}
+
+/* Variant: platform=Mobile */
+.panel-image-content-reverse[data-platform="mobile"] {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: var(--size-space-600);
+  padding: var(--size-space-600);
+}
+
+/* Variant: platform=Mobile — textContentFlow */
+.panel-image-content-reverse[data-platform="mobile"] .panel-image-content-reverse__text-content-flow {
+  flex: 1 0 0;
+  height: fit-content;
+}
+
+/* Variant: platform=Mobile — image */
+.panel-image-content-reverse[data-platform="mobile"] .panel-image-content-reverse__image {
+  flex: 1 0 0;
+}
+
+}

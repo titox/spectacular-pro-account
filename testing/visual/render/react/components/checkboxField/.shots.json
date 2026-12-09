@@ -1,5 +1,5 @@
 {
-  "shotAt": "2026-12-08T18:24:46.974Z",
+  "shotAt": "2026-12-09T07:37:16.733Z",
   "target": "react",
   "shots": [
     {
@@ -63,6 +63,14 @@
       "url": "http://localhost:6007/iframe.html?id=components-checkbox-field--value-type-indeterminate&viewMode=story&args=hasDescription:!true;description:Description;label:Label;hasError:!false;error:Error;required:!true"
     },
     {
+      "nodeId": "3168:13222",
+      "status": "shot",
+      "storyId": "components-checkbox-field--state-error",
+      "join": "exact",
+      "overlay": {},
+      "url": "http://localhost:6007/iframe.html?id=components-checkbox-field--state-error&viewMode=story&args=hasDescription:!true;description:Description;label:Label;hasError:!false;error:Error;required:!true"
+    },
+    {
       "nodeId": "565:15661",
       "status": "shot",
       "storyId": "components-checkbox-field--state-disabled",
@@ -71,22 +79,14 @@
       "url": "http://localhost:6007/iframe.html?id=components-checkbox-field--state-disabled&viewMode=story&args=hasDescription:!true;description:Description;label:Label;hasError:!false;error:Error;required:!true"
     },
     {
-      "nodeId": "3168:13244",
+      "nodeId": "3168:13233",
       "status": "shot",
-      "storyId": "components-checkbox-field--value-type-indeterminate",
+      "storyId": "components-checkbox-field--value-type-unchecked",
       "join": "overlay",
       "overlay": {
         "state": "error"
       },
-      "url": "http://localhost:6007/iframe.html?id=components-checkbox-field--value-type-indeterminate&viewMode=story&args=hasDescription:!true;description:Description;label:Label;hasError:!false;error:Error;required:!true;state:error"
-    },
-    {
-      "nodeId": "587:16995",
-      "status": "shot",
-      "storyId": "components-checkbox-field--state-disabled-value-type-indeterminate",
-      "join": "exact",
-      "overlay": {},
-      "url": "http://localhost:6007/iframe.html?id=components-checkbox-field--state-disabled-value-type-indeterminate&viewMode=story&args=hasDescription:!true;description:Description;label:Label;hasError:!false;error:Error;required:!true"
+      "url": "http://localhost:6007/iframe.html?id=components-checkbox-field--value-type-unchecked&viewMode=story&args=hasDescription:!true;description:Description;label:Label;hasError:!false;error:Error;required:!true;state:error"
     },
     {
       "nodeId": "9762:1448",
@@ -99,22 +99,22 @@
       "url": "http://localhost:6007/iframe.html?id=components-checkbox-field--value-type-unchecked&viewMode=story&args=hasDescription:!true;description:Description;label:Label;hasError:!false;error:Error;required:!true;state:disabled"
     },
     {
-      "nodeId": "3168:13222",
+      "nodeId": "587:16995",
       "status": "shot",
-      "storyId": "components-checkbox-field--state-error",
+      "storyId": "components-checkbox-field--state-disabled-value-type-indeterminate",
       "join": "exact",
       "overlay": {},
-      "url": "http://localhost:6007/iframe.html?id=components-checkbox-field--state-error&viewMode=story&args=hasDescription:!true;description:Description;label:Label;hasError:!false;error:Error;required:!true"
+      "url": "http://localhost:6007/iframe.html?id=components-checkbox-field--state-disabled-value-type-indeterminate&viewMode=story&args=hasDescription:!true;description:Description;label:Label;hasError:!false;error:Error;required:!true"
     },
     {
-      "nodeId": "3168:13233",
+      "nodeId": "3168:13244",
       "status": "shot",
-      "storyId": "components-checkbox-field--value-type-unchecked",
+      "storyId": "components-checkbox-field--value-type-indeterminate",
       "join": "overlay",
       "overlay": {
         "state": "error"
       },
-      "url": "http://localhost:6007/iframe.html?id=components-checkbox-field--value-type-unchecked&viewMode=story&args=hasDescription:!true;description:Description;label:Label;hasError:!false;error:Error;required:!true;state:error"
+      "url": "http://localhost:6007/iframe.html?id=components-checkbox-field--value-type-indeterminate&viewMode=story&args=hasDescription:!true;description:Description;label:Label;hasError:!false;error:Error;required:!true;state:error"
     }
   ]
 }

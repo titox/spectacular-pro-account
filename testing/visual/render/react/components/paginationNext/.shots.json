@@ -1,18 +1,10 @@
 {
-  "shotAt": "2026-12-08T21:32:16.961Z",
+  "shotAt": "2026-12-09T07:40:27.852Z",
   "target": "react",
   "shots": [
     {
       "nodeId": "9762:874",
       "status": "deferred-interaction"
-    },
-    {
-      "nodeId": "9762:871",
-      "status": "shot",
-      "storyId": "components-pagination-next--default",
-      "join": "exact",
-      "overlay": {},
-      "url": "http://localhost:6007/iframe.html?id=components-pagination-next--default&viewMode=story"
     },
     {
       "nodeId": "9762:877",
@@ -21,6 +13,14 @@
       "join": "exact",
       "overlay": {},
       "url": "http://localhost:6007/iframe.html?id=components-pagination-next--state-disabled&viewMode=story"
+    },
+    {
+      "nodeId": "9762:871",
+      "status": "shot",
+      "storyId": "components-pagination-next--default",
+      "join": "exact",
+      "overlay": {},
+      "url": "http://localhost:6007/iframe.html?id=components-pagination-next--default&viewMode=story"
     }
   ]
 }

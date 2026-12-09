@@ -1,0 +1,14 @@
+{
+  "shotAt": "2026-12-09T07:38:04.352Z",
+  "target": "react",
+  "shots": [
+    {
+      "nodeId": "197:19743",
+      "status": "shot",
+      "storyId": "components-form-newsletter--default",
+      "join": "exact",
+      "overlay": {},
+      "url": "http://localhost:6007/iframe.html?id=components-form-newsletter--default&viewMode=story"
+    }
+  ]
+}

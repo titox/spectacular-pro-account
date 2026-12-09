@@ -1,0 +1,51 @@
+/* Generated. Do not edit — regenerate with `specs react`. */
+
+@layer specs {
+
+.card-grid-pricing, .card-grid-pricing * {
+  box-sizing: border-box;
+}
+
+.card-grid-pricing {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--size-space-1200);
+  height: fit-content;
+  background: var(--color-background-default-default);
+  width: var(--responsive-device-width);
+  padding: var(--size-space-1600);
+}
+
+.card-grid-pricing__navigation-pill-list.card-grid-pricing__navigation-pill-list {
+  width: fit-content;
+  height: fit-content;
+  flex-shrink: 0;
+}
+
+.card-grid-pricing__card-grid {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  gap: var(--size-space-1600) var(--size-space-1600);
+  width: 100%;
+  flex-shrink: 0;
+}
+
+.card-grid-pricing__card-grid:empty,
+.card-grid-pricing__card-grid[data-empty] {
+  display: none;
+}
+
+/* Variant: platform=Mobile */
+.card-grid-pricing[data-platform="mobile"] {
+  gap: var(--size-space-600);
+  padding: var(--size-space-600);
+}
+
+/* Variant: platform=Mobile — cardGrid */
+.card-grid-pricing[data-platform="mobile"] .card-grid-pricing__card-grid {
+  gap: var(--size-space-600) var(--size-space-600);
+}
+
+}

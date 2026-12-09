@@ -1,0 +1,45 @@
+title: AI Chatbot
+anatomy:
+  root:
+    type: container
+  sidebar:
+    type: instance
+    instanceOf: aiSidebar
+    $extensions:
+      com.figma:
+        name: Sidebar
+  block:
+    type: container
+    $extensions:
+      com.figma:
+        name: Block
+  conversation:
+    type: instance
+    instanceOf: aiConversation
+    $extensions:
+      com.figma:
+        name: Conversation
+  aiChatBox:
+    type: instance
+    instanceOf: aiChatBox
+    $extensions:
+      com.figma:
+        name: AI Chat Box
+props:
+  device:
+    type: string
+    default: Desktop
+    enum:
+      - Desktop
+      - Mobile
+    nullable: false
+    $extensions:
+      com.figma:
+        name: Device
+metadata:
+  source:
+    pageId: 348:13000
+    nodeId: 4331:7191
+    nodeType: COMPONENT_SET
+  lastUpdated: 2026-12-08T16:15:31.000Z
+  concern: api

@@ -1,0 +1,23 @@
+default:
+  elements:
+    root:
+      styles:
+        layoutSizingHorizontal: HUG
+        layoutSizingVertical: HUG
+        textColor:
+          $token: Color/Text/Default/Default
+          $type: color
+        typography:
+          $token: Body Base
+          $type: typography
+        textAlignVertical: CENTER
+      content:
+        $binding: "#/props/text"
+variants: []
+metadata:
+  source:
+    pageId: 368:11410
+    nodeId: 2153:7973
+    nodeType: COMPONENT
+  lastUpdated: 2026-12-08T16:15:31.000Z
+  concern: variants

@@ -1,0 +1,24 @@
+title: Form Newsletter
+anatomy:
+  root:
+    type: container
+  inputField:
+    type: instance
+    instanceOf: inputField
+    $extensions:
+      com.figma:
+        name: Input Field
+  button:
+    type: instance
+    instanceOf: button
+    $extensions:
+      com.figma:
+        name: Button
+props: {}
+metadata:
+  source:
+    pageId: 370:5433
+    nodeId: 197:19743
+    nodeType: COMPONENT
+  lastUpdated: 2026-12-08T16:15:31.000Z
+  concern: api

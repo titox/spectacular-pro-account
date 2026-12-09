@@ -1,0 +1,84 @@
+default:
+  layout:
+    - root:
+        - textContentFlow
+        - image
+  elements:
+    root:
+      styles:
+        opacity: 0.8
+        width:
+          $token: Responsive/Device Width
+          $type: dimension
+        primaryAxisSizingMode: FIXED
+        crossAxisAlignment: CENTER
+        layoutMode: HORIZONTAL
+        layoutSizingVertical: HUG
+        itemSpacing:
+          $token: Size/Space/1200
+          $type: dimension
+        padding:
+          $token: Size/Space/1600
+          $type: dimension
+        backgroundColor:
+          $token: Color/Background/Default/Default
+          $type: color
+    textContentFlow:
+      children:
+        $binding: "#/props/textContentFlow"
+        examples:
+          - $slotContent: "#/components/panelImageContentReverse/slotContentExamples/panelImageContentReverse__textContentFlow__default"
+      styles:
+        width: 484
+        height: 351
+        minWidth: 300
+        primaryAxisSizingMode: FIXED
+        layoutMode: VERTICAL
+        itemSpacing:
+          $token: Size/Space/600
+          $type: dimension
+    image:
+      styles:
+        clipsContent: true
+        width: 484
+        height: 350
+        mainAxisAlignment: CENTER
+        primaryAxisSizingMode: FIXED
+        crossAxisAlignment: CENTER
+        layoutMode: VERTICAL
+        backgroundColor:
+          $token: Image Placeholder
+          $type: colorStack
+variants:
+  - configuration:
+      platform: Mobile
+    elements:
+      root:
+        styles:
+          primaryAxisSizingMode: AUTO
+          crossAxisAlignment: START
+          layoutMode: VERTICAL
+          itemSpacing:
+            $token: Size/Space/600
+            $type: dimension
+          padding:
+            $token: Size/Space/600
+            $type: dimension
+      textContentFlow:
+        styles:
+          width: null
+          height: null
+          primaryAxisSizingMode: AUTO
+          layoutSizingHorizontal: FILL
+          layoutSizingVertical: HUG
+      image:
+        styles:
+          width: null
+          layoutSizingHorizontal: FILL
+metadata:
+  source:
+    pageId: 348:13000
+    nodeId: 348:15101
+    nodeType: COMPONENT_SET
+  lastUpdated: 2026-12-08T16:15:31.000Z
+  concern: variants

@@ -1,0 +1,14 @@
+{
+  "shotAt": "2026-12-09T07:42:21.227Z",
+  "target": "webcomponents",
+  "shots": [
+    {
+      "nodeId": "2104:22325",
+      "status": "shot",
+      "storyId": "web-components-text-code--default",
+      "join": "exact",
+      "overlay": {},
+      "url": "http://localhost:6007/iframe.html?id=web-components-text-code--default&viewMode=story&args=text:Text%20Code"
+    }
+  ]
+}

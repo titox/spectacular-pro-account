@@ -1,0 +1,43 @@
+/* Generated. Do not edit — regenerate with `specs react`. */
+
+@layer specs {
+
+.form-register, .form-register * {
+  box-sizing: border-box;
+}
+
+.form-register {
+  display: flex;
+  flex-direction: column;
+  gap: var(--size-space-600);
+  height: fit-content;
+  background: var(--color-background-default-default);
+  outline-color: var(--color-border-default-default);
+  outline-style: solid;
+  outline-width: var(--size-stroke-border);
+  outline-offset: calc(-1 * var(--size-stroke-border));
+  border-radius: var(--size-radius-200);
+  width: 320px;
+  min-width: 320px;
+  padding: var(--size-space-600);
+}
+
+.form-register__input-field.form-register__input-field {
+  width: 100%;
+  height: fit-content;
+  flex-shrink: 0;
+}
+
+.form-register__checkbox-field.form-register__checkbox-field {
+  width: 100%;
+  height: fit-content;
+  flex-shrink: 0;
+}
+
+.form-register__button-group.form-register__button-group {
+  width: 100%;
+  height: fit-content;
+  flex-shrink: 0;
+}
+
+}

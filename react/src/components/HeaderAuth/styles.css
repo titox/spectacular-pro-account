@@ -1,0 +1,41 @@
+/* Generated. Do not edit — regenerate with `specs react`. */
+
+@layer specs {
+
+.header-auth, .header-auth * {
+  box-sizing: border-box;
+}
+
+.header-auth {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: var(--size-space-300);
+  height: fit-content;
+  width: 178px;
+}
+
+.header-auth__button.header-auth__button {
+  flex: 1 0 0;
+  height: fit-content;
+}
+
+.header-auth__chevron-down {
+  flex-shrink: 0;
+  background-color: var(--color-icon-default-default);
+  width: 16px;
+  height: 16px;
+  mask: var(--glyph, none) no-repeat center / contain;
+  -webkit-mask: var(--glyph, none) no-repeat center / contain;
+  display: block;
+  display: none;
+}
+
+.header-auth__avatar.header-auth__avatar {
+  flex-shrink: 0;
+  width: var(--size-icon-large);
+  height: var(--size-icon-large);
+  display: none;
+}
+
+}

@@ -1,0 +1,142 @@
+default:
+  layout:
+    - root:
+        - beak
+        - beakStroke
+        - slot
+  elements:
+    root:
+      styles:
+        cornerRadius:
+          $token: Size/Radius/200
+          $type: dimension
+        crossAxisAlignment: CENTER
+        layoutMode: VERTICAL
+        layoutSizingHorizontal: HUG
+        layoutSizingVertical: HUG
+        strokes:
+          $token: Color/Border/Default/Default
+          $type: color
+        strokeWeight:
+          $token: Size/Stroke/Border
+          $type: dimension
+        itemSpacing:
+          $token: Size/Space/0
+          $type: dimension
+        padding:
+          top:
+            $token: Size/Space/200
+            $type: dimension
+          bottom:
+            $token: Size/Space/200
+            $type: dimension
+          start:
+            $token: Size/Space/300
+            $type: dimension
+          end:
+            $token: Size/Space/300
+            $type: dimension
+        effects:
+          $token: Drop Shadow/200
+          $type: effects
+        backgroundColor:
+          $token: Color/Background/Default/Default
+          $type: color
+    beak:
+      styles:
+        rotation: -45
+        width: 8
+        height: 8
+        position: ABSOLUTE
+        bottom: -2.05
+        centerHorizontalOffset: 4
+    beakStroke:
+      styles:
+        rotation: -45
+        width: 8
+        height: 8
+        position: ABSOLUTE
+        bottom: -2.05
+        centerHorizontalOffset: 4
+    slot:
+      children:
+        $binding: "#/props/slot"
+        examples:
+          - $slotContent: "#/components/tooltip/slotContentExamples/tooltip__slot__default"
+      styles:
+        crossAxisAlignment: CENTER
+        layoutMode: VERTICAL
+        layoutSizingHorizontal: HUG
+        layoutSizingVertical: HUG
+      contentStyles:
+        $text:
+          textColor: "#000000FF"
+          typography:
+            $token: Body Strong
+            $type: typography
+          textAlignHorizontal: CENTER
+variants:
+  - configuration:
+      placement: Left
+    elements:
+      root:
+        styles:
+          crossAxisAlignment: START
+      beak:
+        styles:
+          bottom: null
+          end: -2.05
+          centerHorizontalOffset: null
+          centerVerticalOffset: 4
+      beakStroke:
+        styles:
+          bottom: null
+          end: -2.05
+          centerHorizontalOffset: null
+          centerVerticalOffset: 4
+      slot:
+        styles:
+          crossAxisAlignment: START
+  - configuration:
+      placement: Right
+    elements:
+      root:
+        styles:
+          crossAxisAlignment: START
+      beak:
+        styles:
+          rotation: -135
+          bottom: null
+          start: 5.95
+          centerHorizontalOffset: null
+          centerVerticalOffset: 4
+      beakStroke:
+        styles:
+          rotation: -135
+          bottom: null
+          start: 5.95
+          centerHorizontalOffset: null
+          centerVerticalOffset: 4
+      slot:
+        styles:
+          crossAxisAlignment: START
+  - configuration:
+      placement: Bottom
+    elements:
+      beak:
+        styles:
+          rotation: 45
+          top: 5.95
+          bottom: null
+      beakStroke:
+        styles:
+          rotation: 45
+          top: 5.95
+          bottom: null
+metadata:
+  source:
+    pageId: 280:23459
+    nodeId: 315:32700
+    nodeType: COMPONENT_SET
+  lastUpdated: 2026-12-08T16:15:31.000Z
+  concern: variants

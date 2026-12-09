@@ -1,0 +1,561 @@
+metadata:
+  source:
+    pageId: 348:13000
+    nodeId: 321:11357
+    nodeType: COMPONENT_SET
+  lastUpdated: 2026-12-08T16:15:31.000Z
+  concern: examples
+slotContentExamples:
+  footer__title__default:
+    anatomy:
+      figma:
+        type: container
+        $extensions:
+          com.figma:
+            name: Figma
+      icon:
+        type: vector
+        $extensions:
+          com.figma:
+            name: Icon
+      buttonList:
+        type: container
+        $extensions:
+          com.figma:
+            name: Button List
+      xLogo:
+        type: container
+        $extensions:
+          com.figma:
+            name: X Logo
+      icon2:
+        type: vector
+        $extensions:
+          com.figma:
+            name: Icon__2
+      logoInstagram:
+        type: container
+        $extensions:
+          com.figma:
+            name: Logo Instagram
+      icon3:
+        type: vector
+        $extensions:
+          com.figma:
+            name: Icon__3
+      logoYoutube:
+        type: container
+        $extensions:
+          com.figma:
+            name: Logo YouTube
+      icon4:
+        type: vector
+        $extensions:
+          com.figma:
+            name: Icon__4
+      linkedIn:
+        type: container
+        $extensions:
+          com.figma:
+            name: LinkedIn
+      icon5:
+        type: vector
+        $extensions:
+          com.figma:
+            name: Icon__5
+    elements:
+      figma:
+        styles:
+          mainAxisAlignment: CENTER
+          crossAxisAlignment: CENTER
+          layoutMode: HORIZONTAL
+          layoutSizingHorizontal: HUG
+          layoutSizingVertical: HUG
+      icon:
+        styles:
+          width: 23.33
+          height: 35
+          strokes:
+            $token: Color/Icon/Default/Default
+            $type: color
+          strokeAlign: CENTER
+          strokeWeight: 3.5
+          fillColor:
+            $token: Color/Icon/Default/Default
+            $type: color
+      buttonList:
+        styles:
+          crossAxisAlignment: CENTER
+          layoutMode: HORIZONTAL
+          layoutSizingHorizontal: HUG
+          layoutSizingVertical: HUG
+          itemSpacing:
+            $token: Size/Space/400
+            $type: dimension
+      xLogo:
+        styles:
+          width: 23.98
+          height: 24
+      icon2:
+        styles:
+          position: ABSOLUTE
+          top: 0%
+          bottom: 0%
+          start: 0%
+          end: 0%
+      logoInstagram:
+        styles:
+          clipsContent: true
+          width: 24
+          height: 24
+      icon3:
+        styles:
+          position: ABSOLUTE
+          top: 0%
+          bottom: 0%
+          start: 0%
+          end: 0%
+      logoYoutube:
+        styles:
+          clipsContent: true
+          width: 24
+          height: 24
+      icon4:
+        styles:
+          position: ABSOLUTE
+          top: 12.5%
+          bottom: 12.5%
+          start: 0%
+          end: 0%
+      linkedIn:
+        styles:
+          clipsContent: true
+          width: 24
+          height: 24
+      icon5:
+        styles:
+          position: ABSOLUTE
+          top: 0%
+          bottom: 0%
+          start: 0%
+          end: 0%
+    layout:
+      - figma:
+          - icon
+      - buttonList:
+          - xLogo:
+              - icon2
+          - logoInstagram:
+              - icon3
+          - logoYoutube:
+              - icon4
+          - linkedIn:
+              - icon5
+  footer__slot__default:
+    anatomy:
+      textLinkList:
+        type: instance
+        instanceOf: textLinkList
+        $extensions:
+          com.figma:
+            name: Text Link List
+      textLinkList2:
+        type: instance
+        instanceOf: textLinkList
+        $extensions:
+          com.figma:
+            name: Text Link List__2
+      textLinkList3:
+        type: instance
+        instanceOf: textLinkList
+        $extensions:
+          com.figma:
+            name: Text Link List__3
+    elements:
+      textLinkList:
+        styles:
+          width: 262
+          layoutSizingVertical: HUG
+        propConfigurations:
+          hasTitle: true
+          density: Default
+          slot:
+            $slotContent: "#/components/footer/slotContentExamples/textLinkList__slot__default__3"
+        instanceOf: textLinkList
+      textLinkList2:
+        styles:
+          width: 262
+          layoutSizingVertical: HUG
+        propConfigurations:
+          hasTitle: true
+          density: Default
+        instanceOf: textLinkList
+      textLinkList3:
+        styles:
+          width: 262
+          layoutSizingVertical: HUG
+        propConfigurations:
+          hasTitle: true
+          density: Default
+        instanceOf: textLinkList
+    layout:
+      - textLinkList
+      - textLinkList2
+      - textLinkList3
+  textLinkList__slot__default:
+    anatomy:
+      textLinkListItem:
+        type: instance
+        instanceOf: textLinkListItem
+        $extensions:
+          com.figma:
+            name: Text Link List Item
+      textLinkListItem2:
+        type: instance
+        instanceOf: textLinkListItem
+        $extensions:
+          com.figma:
+            name: Text Link List Item__2
+      textLinkListItem3:
+        type: instance
+        instanceOf: textLinkListItem
+        $extensions:
+          com.figma:
+            name: Text Link List Item__3
+      textLinkListItem4:
+        type: instance
+        instanceOf: textLinkListItem
+        $extensions:
+          com.figma:
+            name: Text Link List Item__4
+      textLinkListItem5:
+        type: instance
+        instanceOf: textLinkListItem
+        $extensions:
+          com.figma:
+            name: Text Link List Item__5
+      textLinkListItem6:
+        type: instance
+        instanceOf: textLinkListItem
+        $extensions:
+          com.figma:
+            name: Text Link List Item__6
+      textLinkListItem7:
+        type: instance
+        instanceOf: textLinkListItem
+        $extensions:
+          com.figma:
+            name: Text Link List Item__7
+    elements:
+      textLinkListItem:
+        styles:
+          layoutSizingHorizontal: HUG
+          layoutSizingVertical: HUG
+        propConfigurations:
+          text: UI design
+        instanceOf: textLinkListItem
+      textLinkListItem2:
+        styles:
+          layoutSizingHorizontal: HUG
+          layoutSizingVertical: HUG
+        propConfigurations:
+          text: UX design
+        instanceOf: textLinkListItem
+      textLinkListItem3:
+        styles:
+          layoutSizingHorizontal: HUG
+          layoutSizingVertical: HUG
+        propConfigurations:
+          text: Wireframing
+        instanceOf: textLinkListItem
+      textLinkListItem4:
+        styles:
+          layoutSizingHorizontal: HUG
+          layoutSizingVertical: HUG
+        propConfigurations:
+          text: Diagramming
+        instanceOf: textLinkListItem
+      textLinkListItem5:
+        styles:
+          layoutSizingHorizontal: HUG
+          layoutSizingVertical: HUG
+        propConfigurations:
+          text: Brainstorming
+        instanceOf: textLinkListItem
+      textLinkListItem6:
+        styles:
+          layoutSizingHorizontal: HUG
+          layoutSizingVertical: HUG
+        propConfigurations:
+          text: Online whiteboard
+        instanceOf: textLinkListItem
+      textLinkListItem7:
+        styles:
+          layoutSizingHorizontal: HUG
+          layoutSizingVertical: HUG
+        propConfigurations:
+          text: Team collaboration
+        instanceOf: textLinkListItem
+    layout:
+      - textLinkListItem
+      - textLinkListItem2
+      - textLinkListItem3
+      - textLinkListItem4
+      - textLinkListItem5
+      - textLinkListItem6
+      - textLinkListItem7
+  textLinkList__slot__default__2:
+    anatomy:
+      textLinkListItem:
+        type: instance
+        instanceOf: textLinkListItem
+        $extensions:
+          com.figma:
+            name: Text Link List Item
+      textLinkListItem2:
+        type: instance
+        instanceOf: textLinkListItem
+        $extensions:
+          com.figma:
+            name: Text Link List Item__2
+      textLinkListItem3:
+        type: instance
+        instanceOf: textLinkListItem
+        $extensions:
+          com.figma:
+            name: Text Link List Item__3
+      textLinkListItem4:
+        type: instance
+        instanceOf: textLinkListItem
+        $extensions:
+          com.figma:
+            name: Text Link List Item__4
+      textLinkListItem5:
+        type: instance
+        instanceOf: textLinkListItem
+        $extensions:
+          com.figma:
+            name: Text Link List Item__5
+      textLinkListItem6:
+        type: instance
+        instanceOf: textLinkListItem
+        $extensions:
+          com.figma:
+            name: Text Link List Item__6
+      textLinkListItem7:
+        type: instance
+        instanceOf: textLinkListItem
+        $extensions:
+          com.figma:
+            name: Text Link List Item__7
+    elements:
+      textLinkListItem:
+        styles:
+          layoutSizingHorizontal: HUG
+          layoutSizingVertical: HUG
+        propConfigurations:
+          text: Design
+        instanceOf: textLinkListItem
+      textLinkListItem2:
+        styles:
+          layoutSizingHorizontal: HUG
+          layoutSizingVertical: HUG
+        propConfigurations:
+          text: Prototyping
+        instanceOf: textLinkListItem
+      textLinkListItem3:
+        styles:
+          layoutSizingHorizontal: HUG
+          layoutSizingVertical: HUG
+        propConfigurations:
+          text: Development features
+        instanceOf: textLinkListItem
+      textLinkListItem4:
+        styles:
+          layoutSizingHorizontal: HUG
+          layoutSizingVertical: HUG
+        propConfigurations:
+          text: Design systems
+        instanceOf: textLinkListItem
+      textLinkListItem5:
+        styles:
+          layoutSizingHorizontal: HUG
+          layoutSizingVertical: HUG
+        propConfigurations:
+          text: Collaboration features
+        instanceOf: textLinkListItem
+      textLinkListItem6:
+        styles:
+          layoutSizingHorizontal: HUG
+          layoutSizingVertical: HUG
+        propConfigurations:
+          text: Design process
+        instanceOf: textLinkListItem
+      textLinkListItem7:
+        styles:
+          layoutSizingHorizontal: HUG
+          layoutSizingVertical: HUG
+        propConfigurations:
+          text: FigJam
+        instanceOf: textLinkListItem
+    layout:
+      - textLinkListItem
+      - textLinkListItem2
+      - textLinkListItem3
+      - textLinkListItem4
+      - textLinkListItem5
+      - textLinkListItem6
+      - textLinkListItem7
+  textLinkList__slot__default__3:
+    anatomy:
+      textLinkListItem:
+        type: instance
+        instanceOf: textLinkListItem
+        $extensions:
+          com.figma:
+            name: Text Link List Item
+      textLinkListItem2:
+        type: instance
+        instanceOf: textLinkListItem
+        $extensions:
+          com.figma:
+            name: Text Link List Item__2
+      textLinkListItem3:
+        type: instance
+        instanceOf: textLinkListItem
+        $extensions:
+          com.figma:
+            name: Text Link List Item__3
+      textLinkListItem4:
+        type: instance
+        instanceOf: textLinkListItem
+        $extensions:
+          com.figma:
+            name: Text Link List Item__4
+      textLinkListItem5:
+        type: instance
+        instanceOf: textLinkListItem
+        $extensions:
+          com.figma:
+            name: Text Link List Item__5
+      textLinkListItem6:
+        type: instance
+        instanceOf: textLinkListItem
+        $extensions:
+          com.figma:
+            name: Text Link List Item__6
+      textLinkListItem7:
+        type: instance
+        instanceOf: textLinkListItem
+        $extensions:
+          com.figma:
+            name: Text Link List Item__7
+    elements:
+      textLinkListItem:
+        styles:
+          layoutSizingHorizontal: HUG
+          layoutSizingVertical: HUG
+        propConfigurations:
+          text: Blog
+        instanceOf: textLinkListItem
+      textLinkListItem2:
+        styles:
+          layoutSizingHorizontal: HUG
+          layoutSizingVertical: HUG
+        propConfigurations:
+          text: Best practices
+        instanceOf: textLinkListItem
+      textLinkListItem3:
+        styles:
+          layoutSizingHorizontal: HUG
+          layoutSizingVertical: HUG
+        propConfigurations:
+          text: Colors
+        instanceOf: textLinkListItem
+      textLinkListItem4:
+        styles:
+          layoutSizingHorizontal: HUG
+          layoutSizingVertical: HUG
+        propConfigurations:
+          text: Color wheel
+        instanceOf: textLinkListItem
+      textLinkListItem5:
+        styles:
+          layoutSizingHorizontal: HUG
+          layoutSizingVertical: HUG
+        propConfigurations:
+          text: Support
+        instanceOf: textLinkListItem
+      textLinkListItem6:
+        styles:
+          layoutSizingHorizontal: HUG
+          layoutSizingVertical: HUG
+        propConfigurations:
+          text: Developers
+        instanceOf: textLinkListItem
+      textLinkListItem7:
+        styles:
+          layoutSizingHorizontal: HUG
+          layoutSizingVertical: HUG
+        propConfigurations:
+          text: Resource library
+        instanceOf: textLinkListItem
+    layout:
+      - textLinkListItem
+      - textLinkListItem2
+      - textLinkListItem3
+      - textLinkListItem4
+      - textLinkListItem5
+      - textLinkListItem6
+      - textLinkListItem7
+  footer__slot__mobile:
+    anatomy:
+      textLinkList:
+        type: instance
+        instanceOf: textLinkList
+        $extensions:
+          com.figma:
+            name: Text Link List
+      textLinkList2:
+        type: instance
+        instanceOf: textLinkList
+        $extensions:
+          com.figma:
+            name: Text Link List__2
+      textLinkList3:
+        type: instance
+        instanceOf: textLinkList
+        $extensions:
+          com.figma:
+            name: Text Link List__3
+    elements:
+      textLinkList:
+        styles:
+          layoutSizingHorizontal: FILL
+          layoutSizingVertical: HUG
+        propConfigurations:
+          hasTitle: true
+          density: Tight
+          slot:
+            $slotContent: "#/components/footer/slotContentExamples/textLinkList__slot__default__3"
+        instanceOf: textLinkList
+      textLinkList2:
+        styles:
+          layoutSizingHorizontal: FILL
+          layoutSizingVertical: HUG
+        propConfigurations:
+          hasTitle: true
+          density: Tight
+        instanceOf: textLinkList
+      textLinkList3:
+        styles:
+          layoutSizingHorizontal: FILL
+          layoutSizingVertical: HUG
+        propConfigurations:
+          hasTitle: true
+          density: Tight
+        instanceOf: textLinkList
+    layout:
+      - textLinkList
+      - textLinkList2
+      - textLinkList3

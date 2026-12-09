@@ -1,0 +1,137 @@
+title: Select Field
+anatomy:
+  root:
+    type: container
+  label:
+    type: text
+    $extensions:
+      com.figma:
+        name: Label
+  description:
+    type: text
+    $extensions:
+      com.figma:
+        name: Description
+  select:
+    type: container
+    $extensions:
+      com.figma:
+        name: Select
+  value:
+    type: text
+    $extensions:
+      com.figma:
+        name: Value
+  chevronDown:
+    type: glyph
+    $extensions:
+      com.figma:
+        name: Chevron down
+  options:
+    type: container
+    $extensions:
+      com.figma:
+        name: Options
+  helloWorld:
+    type: text
+    $extensions:
+      com.figma:
+        name: Hello World
+  textOption2:
+    type: text
+    $extensions:
+      com.figma:
+        name: text-option-2
+  textOption3:
+    type: text
+    $extensions:
+      com.figma:
+        name: text-option-3
+  textOption4:
+    type: text
+    $extensions:
+      com.figma:
+        name: text-option-4
+  textOption5:
+    type: text
+    $extensions:
+      com.figma:
+        name: text-option-5
+  error:
+    type: text
+    detectedIn: State=Error, Value Type=Default
+    $extensions:
+      com.figma:
+        name: Error
+props:
+  state:
+    type: string
+    default: Default
+    enum:
+      - Default
+      - Error
+      - Disabled
+      - Hover
+      - Focus
+    nullable: false
+    $extensions:
+      com.figma:
+        name: State
+  valueType:
+    type: string
+    default: Default
+    enum:
+      - Default
+      - Placeholder
+    nullable: false
+    $extensions:
+      com.figma:
+        name: Value Type
+  label:
+    type: string
+    examples:
+      - Label
+    nullable: true
+    $extensions:
+      com.figma:
+        visibilityProp: Has Label
+        name: Label
+  error:
+    type: string
+    examples:
+      - Error
+    nullable: true
+    $extensions:
+      com.figma:
+        visibilityProp: Has Error
+        name: Error
+  open:
+    type: boolean
+    default: false
+    $extensions:
+      com.figma:
+        name: Open
+  description:
+    type: string
+    examples:
+      - Description
+    nullable: true
+    default: null
+    $extensions:
+      com.figma:
+        visibilityProp: Has Description
+        name: Description
+  value:
+    type: string
+    examples:
+      - Value
+    $extensions:
+      com.figma:
+        name: Value
+metadata:
+  source:
+    pageId: 128:10423
+    nodeId: 2136:2336
+    nodeType: COMPONENT_SET
+  lastUpdated: 2026-12-08T16:15:31.000Z
+  concern: api

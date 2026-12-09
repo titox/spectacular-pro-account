@@ -1,0 +1,32 @@
+title: Radio Group
+anatomy:
+  root:
+    type: container
+  radioField:
+    type: instance
+    instanceOf: radioField
+    $extensions:
+      com.figma:
+        name: Radio Field
+props:
+  orientation:
+    type: string
+    default: horizontal
+    enum:
+      - horizontal
+      - vertical
+    nullable: false
+  groupLabel:
+    type: string
+    examples:
+      - Delivery speed
+    $extensions:
+      com.figma:
+        name: Group Label
+metadata:
+  source:
+    pageId: 128:10423
+    nodeId: 3119:10470
+    nodeType: COMPONENT_SET
+  lastUpdated: 2026-12-08T16:15:31.000Z
+  concern: api

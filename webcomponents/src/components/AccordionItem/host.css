@@ -1,0 +1,83 @@
+/* Generated. Do not edit — regenerate with `specs webcomponents`. */
+
+@layer specs {
+
+:host, :host * {
+  box-sizing: border-box;
+}
+
+:host {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  height: fit-content;
+  background: var(--color-background-default-secondary);
+  outline-color: var(--color-border-default-default);
+  outline-style: solid;
+  outline-width: var(--size-stroke-border);
+  outline-offset: calc(-1 * var(--size-stroke-border));
+  border-radius: var(--size-radius-200);
+  width: 640px;
+  padding: 16px;
+}
+
+.accordion-item__accordion-title {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: var(--size-space-200);
+  flex: 1 0 0;
+  height: fit-content;
+}
+
+.accordion-item__title {
+  flex: 1 0 0;
+  height: fit-content;
+  color: var(--color-text-default-default);
+  font: var(--body-strong);
+  letter-spacing: var(--body-strong-letter-spacing, normal);
+  display: inline-block;
+}
+
+.accordion-item__chevron-down {
+  flex-shrink: 0;
+  background-color: var(--color-icon-default-default);
+  width: 20px;
+  height: 20px;
+  mask: var(--glyph, none) no-repeat center / contain;
+  -webkit-mask: var(--glyph, none) no-repeat center / contain;
+  display: block;
+}
+
+.accordion-item__chevron-up {
+  flex-shrink: 0;
+  background-color: var(--color-icon-default-default);
+  width: 20px;
+  height: 20px;
+  mask: var(--glyph, none) no-repeat center / contain;
+  -webkit-mask: var(--glyph, none) no-repeat center / contain;
+  display: block;
+  display: none;
+}
+
+.accordion-item__accordion-content {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  flex: 1 0 0;
+  height: fit-content;
+  display: none;
+}
+
+.accordion-item__body {
+  flex: 1 0 0;
+  height: fit-content;
+  color: var(--color-text-default-default);
+  font: var(--body-base);
+  letter-spacing: var(--body-base-letter-spacing, normal);
+  display: inline-block;
+  display: none;
+}
+
+}

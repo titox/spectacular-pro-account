@@ -1,0 +1,74 @@
+title: Header
+anatomy:
+  root:
+    type: container
+  block:
+    type: container
+    $extensions:
+      com.figma:
+        name: Block
+  iconButton:
+    type: instance
+    instanceOf: iconButton
+    $extensions:
+      com.figma:
+        name: Icon Button
+  figma:
+    type: container
+    $extensions:
+      com.figma:
+        name: Figma
+  icon:
+    type: vector
+    $extensions:
+      com.figma:
+        name: Icon
+  navigationPillList:
+    type: instance
+    instanceOf: navigationPillList
+    $extensions:
+      com.figma:
+        name: Navigation Pill List
+  headerAuth:
+    type: instance
+    instanceOf: headerAuth
+    $extensions:
+      com.figma:
+        name: Header Auth
+  menu:
+    type: glyph
+    detectedIn: Platform=Mobile, State=Default
+    $extensions:
+      com.figma:
+        name: Menu
+props:
+  platform:
+    type: string
+    default: Desktop
+    enum:
+      - Desktop
+      - Mobile
+    nullable: false
+    $extensions:
+      com.figma:
+        name: Platform
+  state:
+    type: string
+    default: Default
+    enum:
+      - Open
+      - Default
+    nullable: false
+    $extensions:
+      com.figma:
+        name: State
+metadata:
+  source:
+    pageId: 348:13000
+    nodeId: 2287:22651
+    nodeType: COMPONENT_SET
+  lastUpdated: 2026-12-08T16:15:31.000Z
+  concern: api
+invalidPropCombinations:
+  - platform: Desktop
+    state: Open

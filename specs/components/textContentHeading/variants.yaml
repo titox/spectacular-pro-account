@@ -1,0 +1,68 @@
+default:
+  layout:
+    - root:
+        - heading
+        - subheading
+  elements:
+    root:
+      styles:
+        layoutMode: VERTICAL
+        layoutSizingHorizontal: HUG
+        layoutSizingVertical: HUG
+        itemSpacing:
+          $token: Size/Space/200
+          $type: dimension
+    heading:
+      styles:
+        layoutSizingHorizontal: FILL
+        layoutSizingVertical: HUG
+        textColor:
+          $token: Color/Text/Default/Default
+          $type: color
+        typography:
+          $token: Heading
+          $type: typography
+      content:
+        $binding: "#/props/heading"
+    subheading:
+      styles:
+        visible:
+          if:
+            condition:
+              operation: isNull
+              args:
+                value:
+                  $binding: "#/props/subheading"
+            then: false
+            else: true
+        layoutSizingHorizontal: FILL
+        layoutSizingVertical: HUG
+        textColor:
+          $token: Color/Text/Default/Secondary
+          $type: color
+        typography:
+          $token: Subheading
+          $type: typography
+        textAlignVertical: CENTER
+      content:
+        $binding: "#/props/subheading"
+variants:
+  - configuration:
+      align: Center
+    elements:
+      root:
+        styles:
+          crossAxisAlignment: CENTER
+      heading:
+        styles:
+          textAlignHorizontal: CENTER
+      subheading:
+        styles:
+          textAlignHorizontal: CENTER
+metadata:
+  source:
+    pageId: 368:11410
+    nodeId: 2153:7834
+    nodeType: COMPONENT_SET
+  lastUpdated: 2026-12-08T16:15:31.000Z
+  concern: variants

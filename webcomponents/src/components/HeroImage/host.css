@@ -1,0 +1,34 @@
+/* Generated. Do not edit — regenerate with `specs webcomponents`. */
+
+@layer specs {
+
+:host, :host * {
+  box-sizing: border-box;
+}
+
+:host {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: var(--size-space-800);
+  height: fit-content;
+  background: #FFFFFFCC;
+  width: var(--responsive-device-width);
+  padding-block: var(--size-space-4000);
+  padding-inline: var(--size-space-600);
+}
+
+.hero-image__text-content-title.hero-image__text-content-title {
+  width: fit-content;
+  height: fit-content;
+  flex-shrink: 0;
+}
+
+.hero-image__button-group.hero-image__button-group {
+  width: fit-content;
+  height: fit-content;
+  flex-shrink: 0;
+}
+
+}

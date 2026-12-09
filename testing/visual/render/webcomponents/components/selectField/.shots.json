@@ -1,0 +1,74 @@
+{
+  "shotAt": "2026-12-09T07:41:30.286Z",
+  "target": "webcomponents",
+  "shots": [
+    {
+      "nodeId": "3118:7832",
+      "status": "deferred-interaction"
+    },
+    {
+      "nodeId": "3118:7845",
+      "status": "deferred-interaction"
+    },
+    {
+      "nodeId": "3118:7858",
+      "status": "deferred-interaction"
+    },
+    {
+      "nodeId": "3118:7870",
+      "status": "deferred-interaction"
+    },
+    {
+      "nodeId": "622:21367",
+      "status": "shot",
+      "storyId": "web-components-select-field--value-type-placeholder",
+      "join": "exact",
+      "overlay": {},
+      "url": "http://localhost:6007/iframe.html?id=web-components-select-field--value-type-placeholder&viewMode=story&args=label:Label;error:Error;open:!false;description:!null;value:Value"
+    },
+    {
+      "nodeId": "2136:2347",
+      "status": "shot",
+      "storyId": "web-components-select-field--default",
+      "join": "exact",
+      "overlay": {},
+      "url": "http://localhost:6007/iframe.html?id=web-components-select-field--default&viewMode=story&args=label:Label;error:Error;open:!false;description:!null;value:Value"
+    },
+    {
+      "nodeId": "622:21385",
+      "status": "shot",
+      "storyId": "web-components-select-field--value-type-placeholder",
+      "join": "overlay",
+      "overlay": {
+        "state": "error"
+      },
+      "url": "http://localhost:6007/iframe.html?id=web-components-select-field--value-type-placeholder&viewMode=story&args=label:Label;error:Error;open:!false;description:!null;value:Value;state:error"
+    },
+    {
+      "nodeId": "2136:2352",
+      "status": "shot",
+      "storyId": "web-components-select-field--state-disabled",
+      "join": "exact",
+      "overlay": {},
+      "url": "http://localhost:6007/iframe.html?id=web-components-select-field--state-disabled&viewMode=story&args=label:Label;error:Error;open:!false;description:!null;value:Value"
+    },
+    {
+      "nodeId": "622:21404",
+      "status": "shot",
+      "storyId": "web-components-select-field--value-type-placeholder",
+      "join": "overlay",
+      "overlay": {
+        "state": "disabled"
+      },
+      "url": "http://localhost:6007/iframe.html?id=web-components-select-field--value-type-placeholder&viewMode=story&args=label:Label;error:Error;open:!false;description:!null;value:Value;state:disabled"
+    },
+    {
+      "nodeId": "589:17424",
+      "status": "shot",
+      "storyId": "web-components-select-field--state-error",
+      "join": "exact",
+      "overlay": {},
+      "url": "http://localhost:6007/iframe.html?id=web-components-select-field--state-error&viewMode=story&args=label:Label;error:Error;open:!false;description:!null;value:Value"
+    }
+  ]
+}

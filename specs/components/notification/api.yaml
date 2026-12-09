@@ -1,0 +1,71 @@
+title: Notification
+anatomy:
+  root:
+    type: container
+  title2:
+    type: slot
+    $extensions:
+      com.figma:
+        name: Title2
+props:
+  variant:
+    type: string
+    default: Message
+    enum:
+      - Message
+      - Alert
+    nullable: false
+    $extensions:
+      com.figma:
+        name: Variant
+  dismissible:
+    type: boolean
+    default: true
+    $extensions:
+      com.figma:
+        name: Dismissible
+  icon:
+    type: string
+    examples:
+      - info
+    $extensions:
+      com.figma:
+        name: Icon
+  hasIcon:
+    type: boolean
+    default: true
+    $extensions:
+      com.figma:
+        name: Has Icon
+  hasButton:
+    type: boolean
+    default: true
+    $extensions:
+      com.figma:
+        name: Has Button
+  title:
+    type: string
+    examples:
+      - Title
+    $extensions:
+      com.figma:
+        name: Title
+  body:
+    type: string
+    examples:
+      - Body text.
+    $extensions:
+      com.figma:
+        name: Body
+  title2:
+    type: slot
+    $extensions:
+      com.figma:
+        name: Title2
+metadata:
+  source:
+    pageId: 128:10527
+    nodeId: 124:8256
+    nodeType: COMPONENT_SET
+  lastUpdated: 2026-12-08T16:15:31.000Z
+  concern: api

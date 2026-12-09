@@ -1,0 +1,75 @@
+default:
+  layout:
+    - root:
+        - inputField
+        - inputField
+        - checkboxField
+        - buttonGroup
+  elements:
+    root:
+      styles:
+        cornerRadius:
+          $token: Size/Radius/200
+          $type: dimension
+        width: 320
+        minWidth: 320
+        layoutMode: VERTICAL
+        layoutSizingVertical: HUG
+        strokes:
+          $token: Color/Border/Default/Default
+          $type: color
+        strokeWeight:
+          $token: Size/Stroke/Border
+          $type: dimension
+        itemSpacing:
+          $token: Size/Space/600
+          $type: dimension
+        padding:
+          $token: Size/Space/600
+          $type: dimension
+        backgroundColor:
+          $token: Color/Background/Default/Default
+          $type: color
+    inputField:
+      styles:
+        layoutSizingHorizontal: FILL
+        layoutSizingVertical: HUG
+      propConfigurations:
+        value: Value
+        description: null
+        error: null
+        label: Password
+        state: Default
+        valueType: Placeholder
+      instanceOf: inputField
+    checkboxField:
+      styles:
+        layoutSizingHorizontal: FILL
+        layoutSizingVertical: HUG
+      propConfigurations:
+        required: true
+        error: Error
+        hasError: false
+        label: Label
+        description: Description
+        hasDescription: true
+        state: Default
+        valueType: Checked
+      instanceOf: checkboxField
+    buttonGroup:
+      styles:
+        layoutSizingHorizontal: FILL
+        layoutSizingVertical: HUG
+      propConfigurations:
+        buttonEnd: true
+        buttonStart: false
+        align: Justify
+      instanceOf: buttonGroup
+variants: []
+metadata:
+  source:
+    pageId: 370:5433
+    nodeId: 197:19742
+    nodeType: COMPONENT
+  lastUpdated: 2026-12-08T16:15:31.000Z
+  concern: variants

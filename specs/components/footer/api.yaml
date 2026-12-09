@@ -1,0 +1,48 @@
+title: Footer
+anatomy:
+  root:
+    type: container
+  title:
+    type: slot
+    $extensions:
+      com.figma:
+        name: Title
+  slot:
+    type: slot
+    $extensions:
+      com.figma:
+        name: Slot
+  links:
+    type: container
+    detectedIn: Platform=Mobile
+    $extensions:
+      com.figma:
+        name: Links
+props:
+  platform:
+    type: string
+    default: Desktop
+    enum:
+      - Desktop
+      - Mobile
+    nullable: false
+    $extensions:
+      com.figma:
+        name: Platform
+  slot:
+    type: slot
+    $extensions:
+      com.figma:
+        name: Slot
+  title:
+    type: slot
+    $extensions:
+      com.figma:
+        name: Title
+metadata:
+  source:
+    pageId: 348:13000
+    nodeId: 321:11357
+    nodeType: COMPONENT_SET
+  lastUpdated: 2026-12-08T16:15:31.000Z
+  concern: api

@@ -1,0 +1,36 @@
+/* Generated. Do not edit — regenerate with `specs webcomponents`. */
+
+@layer specs {
+
+:host, :host * {
+  box-sizing: border-box;
+}
+
+:host {
+  display: flex;
+  flex-direction: column;
+  gap: var(--size-space-1200);
+  height: fit-content;
+  background: var(--color-background-default-default);
+  opacity: 0.8;
+  width: var(--responsive-device-width);
+  padding: var(--size-space-1600);
+}
+
+.panel-image__image {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  flex-shrink: 0;
+  background: var(--image-placeholder);
+  height: 349px;
+  overflow: hidden;
+}
+
+/* Variant: platform=Mobile */
+:host([platform="mobile"]) {
+  padding: var(--size-space-600);
+}
+
+}

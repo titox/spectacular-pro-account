@@ -1,0 +1,56 @@
+default:
+  layout:
+    - root:
+        - textContentTitle
+        - formNewsletter
+  elements:
+    root:
+      styles:
+        width:
+          $token: Responsive/Device Width
+          $type: dimension
+        mainAxisAlignment: CENTER
+        crossAxisAlignment: CENTER
+        layoutMode: VERTICAL
+        layoutSizingVertical: HUG
+        itemSpacing:
+          $token: Size/Space/800
+          $type: dimension
+        padding:
+          top:
+            $token: Size/Space/4000
+            $type: dimension
+          bottom:
+            $token: Size/Space/4000
+            $type: dimension
+          start:
+            $token: Size/Space/600
+            $type: dimension
+          end:
+            $token: Size/Space/600
+            $type: dimension
+        backgroundColor:
+          $token: Color/Background/Default/Secondary
+          $type: color
+    textContentTitle:
+      styles:
+        layoutSizingHorizontal: HUG
+        layoutSizingVertical: HUG
+      propConfigurations:
+        subtitle: Subtitle
+        title: Title
+        align: Center
+      instanceOf: textContentTitle
+    formNewsletter:
+      styles:
+        layoutSizingVertical: HUG
+        width: 338
+      instanceOf: formNewsletter
+variants: []
+metadata:
+  source:
+    pageId: 348:13000
+    nodeId: 348:15919
+    nodeType: COMPONENT_SET
+  lastUpdated: 2026-12-08T16:15:31.000Z
+  concern: variants

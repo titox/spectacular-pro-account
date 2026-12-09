@@ -1,0 +1,41 @@
+default:
+  layout:
+    - root:
+        - accordionItem
+        - items
+  elements:
+    root:
+      styles:
+        width: 640
+        layoutMode: VERTICAL
+        layoutSizingVertical: HUG
+        itemSpacing:
+          $token: Size/Space/400
+          $type: dimension
+    accordionItem:
+      styles:
+        layoutSizingHorizontal: FILL
+        layoutSizingVertical: HUG
+      propConfigurations:
+        content: Answer the frequently asked question in a simple sentence, a longish paragraph, or even in a list.
+        title: Title
+        state: Open
+      instanceOf: accordionItem
+    items:
+      children:
+        $binding: "#/props/items"
+        examples:
+          - $slotContent: "#/components/accordion/slotContentExamples/accordion__items__default"
+      styles:
+        layoutMode: VERTICAL
+        layoutSizingHorizontal: FILL
+        layoutSizingVertical: HUG
+        itemSpacing: 16
+variants: []
+metadata:
+  source:
+    pageId: 128:10528
+    nodeId: 7753:4779
+    nodeType: COMPONENT
+  lastUpdated: 2026-12-08T16:15:31.000Z
+  concern: variants

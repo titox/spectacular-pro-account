@@ -1,0 +1,125 @@
+default:
+  layout:
+    - root:
+        - title
+        - slot
+  elements:
+    root:
+      styles:
+        clipsContent: true
+        width:
+          $token: Responsive/Device Width
+          $type: dimension
+        primaryAxisSizingMode: FIXED
+        layoutMode: HORIZONTAL
+        wrap: true
+        layoutSizingVertical: HUG
+        strokes:
+          $token: Color/Border/Default/Default
+          $type: color
+        strokeWeight:
+          top:
+            $token: Size/Stroke/Border
+            $type: dimension
+          bottom: 0
+          start: 0
+          end: 0
+        itemSpacing:
+          horizontal:
+            $token: Size/Space/400
+            $type: dimension
+          vertical: 16
+        padding:
+          top:
+            $token: Size/Space/800
+            $type: dimension
+          bottom:
+            $token: Size/Space/4000
+            $type: dimension
+          start:
+            $token: Size/Space/800
+            $type: dimension
+          end:
+            $token: Size/Space/800
+            $type: dimension
+        backgroundColor:
+          $token: Color/Background/Default/Default
+          $type: color
+    title:
+      children:
+        $binding: "#/props/title"
+        examples:
+          - $slotContent: "#/components/footer/slotContentExamples/footer__title__default"
+      styles:
+        width: 262
+        minWidth: 240
+        layoutMode: VERTICAL
+        layoutSizingVertical: HUG
+        itemSpacing:
+          $token: Size/Space/600
+          $type: dimension
+    slot:
+      children:
+        $binding: "#/props/slot"
+        examples:
+          - $slotContent: "#/components/footer/slotContentExamples/footer__slot__default"
+      styles:
+        crossAxisAlignment: CENTER
+        layoutMode: HORIZONTAL
+        layoutSizingHorizontal: HUG
+        layoutSizingVertical: HUG
+        itemSpacing: 16
+    links:
+      styles:
+        layoutMode: VERTICAL
+        layoutSizingHorizontal: FILL
+        layoutSizingVertical: HUG
+        itemSpacing:
+          $token: Size/Space/600
+          $type: dimension
+variants:
+  - configuration:
+      platform: Mobile
+    layout:
+      - root:
+          - title
+          - links:
+              - slot
+    elements:
+      root:
+        styles:
+          primaryAxisSizingMode: AUTO
+          layoutMode: VERTICAL
+          wrap: false
+          itemSpacing:
+            $token: Size/Space/1600
+            $type: dimension
+          padding:
+            $token: Size/Space/800
+            $type: dimension
+      title:
+        styles:
+          width: null
+          mainAxisAlignment: SPACE_BETWEEN
+          primaryAxisSizingMode: FIXED
+          crossAxisAlignment: CENTER
+          layoutMode: HORIZONTAL
+          layoutSizingHorizontal: FILL
+          itemSpacing: 16
+      slot:
+        children:
+          $binding: "#/props/slot"
+          examples:
+            - $slotContent: "#/components/footer/slotContentExamples/footer__slot__mobile"
+        styles:
+          crossAxisAlignment: START
+          layoutMode: VERTICAL
+          layoutSizingHorizontal: FILL
+          itemSpacing: 24
+metadata:
+  source:
+    pageId: 348:13000
+    nodeId: 321:11357
+    nodeType: COMPONENT_SET
+  lastUpdated: 2026-12-08T16:15:31.000Z
+  concern: variants

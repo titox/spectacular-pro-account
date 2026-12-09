@@ -1,5 +1,5 @@
 {
-  "shotAt": "2026-12-09T06:37:30.559Z",
+  "shotAt": "2026-12-09T07:40:34.751Z",
   "target": "webcomponents",
   "shots": [
     {
@@ -15,20 +15,20 @@
       "url": "http://localhost:6007/iframe.html?id=web-components-pagination-page--default&viewMode=story&args=number:1"
     },
     {
-      "nodeId": "9762:897",
-      "status": "shot",
-      "storyId": "web-components-pagination-page--state-current-hover",
-      "join": "exact",
-      "overlay": {},
-      "url": "http://localhost:6007/iframe.html?id=web-components-pagination-page--state-current-hover&viewMode=story&args=number:1"
-    },
-    {
       "nodeId": "9762:895",
       "status": "shot",
       "storyId": "web-components-pagination-page--state-current",
       "join": "exact",
       "overlay": {},
       "url": "http://localhost:6007/iframe.html?id=web-components-pagination-page--state-current&viewMode=story&args=number:1"
+    },
+    {
+      "nodeId": "9762:897",
+      "status": "shot",
+      "storyId": "web-components-pagination-page--state-current-hover",
+      "join": "exact",
+      "overlay": {},
+      "url": "http://localhost:6007/iframe.html?id=web-components-pagination-page--state-current-hover&viewMode=story&args=number:1"
     }
   ]
 }

@@ -1,0 +1,28 @@
+title: Hero Basic
+anatomy:
+  root:
+    type: container
+  textContentTitle:
+    type: instance
+    instanceOf: textContentTitle
+    $extensions:
+      com.figma:
+        name: Text Content Title
+props:
+  platform:
+    type: string
+    default: Desktop
+    enum:
+      - Desktop
+      - Mobile
+    nullable: false
+    $extensions:
+      com.figma:
+        name: Platform
+metadata:
+  source:
+    pageId: 348:13000
+    nodeId: 348:15896
+    nodeType: COMPONENT_SET
+  lastUpdated: 2026-12-08T16:15:31.000Z
+  concern: api

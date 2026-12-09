@@ -1,0 +1,149 @@
+/* Generated. Do not edit — regenerate with `specs webcomponents`. */
+
+@layer specs {
+
+:host, :host * {
+  box-sizing: border-box;
+}
+
+:host {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--size-space-0);
+  width: fit-content;
+  height: fit-content;
+  background: var(--color-background-default-default);
+  outline-color: var(--color-border-default-default);
+  outline-style: solid;
+  outline-width: var(--size-stroke-border);
+  outline-offset: calc(-1 * var(--size-stroke-border));
+  border-radius: var(--size-radius-200);
+  box-shadow: var(--drop-shadow-200-shadows, none) /* effects */;
+  filter: var(--drop-shadow-200-layer-blur, none) /* effects */;
+  backdrop-filter: var(--drop-shadow-200-background-blur, none) /* effects */;
+  padding-block: var(--size-space-200);
+  padding-inline: var(--size-space-300);
+  position: relative;
+}
+
+.tooltip__beak {
+  flex-shrink: 0;
+  width: 8px;
+  height: 8px;
+  transform: rotate(-45deg);
+  position: absolute;
+  inset-block-end: -2.05px;
+  inset-inline-start: calc(50% + 4px);
+  translate: -50% 0;
+  mask: var(--glyph, none) no-repeat center / contain;
+  -webkit-mask: var(--glyph, none) no-repeat center / contain;
+  display: block;
+  background-color: currentColor;
+}
+
+.tooltip__beak-stroke {
+  flex-shrink: 0;
+  width: 8px;
+  height: 8px;
+  transform: rotate(-45deg);
+  position: absolute;
+  inset-block-end: -2.05px;
+  inset-inline-start: calc(50% + 4px);
+  translate: -50% 0;
+  mask: var(--glyph, none) no-repeat center / contain;
+  -webkit-mask: var(--glyph, none) no-repeat center / contain;
+  display: block;
+  background-color: currentColor;
+}
+
+.tooltip__slot {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: fit-content;
+  flex-shrink: 0;
+  position: relative;
+}
+
+.tooltip__slot:empty,
+.tooltip__slot[data-empty] {
+  display: none;
+}
+
+.tooltip__slot {
+  color: #000000FF;
+  font: var(--body-strong);
+  letter-spacing: var(--body-strong-letter-spacing, normal);
+  text-align: center;
+}
+
+/* Variant: placement=Left */
+:host([placement="left"]) {
+  align-items: flex-start;
+}
+
+/* Variant: placement=Left — beak */
+:host([placement="left"]) .tooltip__beak {
+  position: absolute;
+  inset-inline-end: -2.05px;
+  inset-block-start: calc(50% + 4px);
+  translate: 0 -50%;
+}
+
+/* Variant: placement=Left — beakStroke */
+:host([placement="left"]) .tooltip__beak-stroke {
+  position: absolute;
+  inset-inline-end: -2.05px;
+  inset-block-start: calc(50% + 4px);
+  translate: 0 -50%;
+}
+
+/* Variant: placement=Left — slot */
+:host([placement="left"]) .tooltip__slot {
+  align-items: flex-start;
+}
+
+/* Variant: placement=Right */
+:host([placement="right"]) {
+  align-items: flex-start;
+}
+
+/* Variant: placement=Right — beak */
+:host([placement="right"]) .tooltip__beak {
+  transform: rotate(-135deg);
+  position: absolute;
+  inset-inline-start: 5.95px;
+  inset-block-start: calc(50% + 4px);
+  translate: 0 -50%;
+}
+
+/* Variant: placement=Right — beakStroke */
+:host([placement="right"]) .tooltip__beak-stroke {
+  transform: rotate(-135deg);
+  position: absolute;
+  inset-inline-start: 5.95px;
+  inset-block-start: calc(50% + 4px);
+  translate: 0 -50%;
+}
+
+/* Variant: placement=Right — slot */
+:host([placement="right"]) .tooltip__slot {
+  align-items: flex-start;
+}
+
+/* Variant: placement=Bottom — beak */
+:host([placement="bottom"]) .tooltip__beak {
+  transform: rotate(45deg);
+  position: absolute;
+  inset-block-start: 5.95px;
+}
+
+/* Variant: placement=Bottom — beakStroke */
+:host([placement="bottom"]) .tooltip__beak-stroke {
+  transform: rotate(45deg);
+  position: absolute;
+  inset-block-start: 5.95px;
+}
+
+}

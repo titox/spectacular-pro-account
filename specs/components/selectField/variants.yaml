@@ -1,0 +1,337 @@
+default:
+  layout:
+    - root:
+        - label
+        - description
+        - select:
+            - value
+            - chevronDown
+            - options:
+                - helloWorld
+                - textOption2
+                - textOption3
+                - textOption4
+                - textOption5
+  elements:
+    root:
+      styles:
+        layoutMode: VERTICAL
+        layoutSizingHorizontal: HUG
+        layoutSizingVertical: HUG
+        itemSpacing:
+          $token: Size/Space/200
+          $type: dimension
+    label:
+      styles:
+        visible:
+          if:
+            condition:
+              operation: isNull
+              args:
+                value:
+                  $binding: "#/props/label"
+            then: false
+            else: true
+        layoutSizingHorizontal: FILL
+        layoutSizingVertical: HUG
+        textColor:
+          $token: Color/Text/Default/Default
+          $type: color
+        typography:
+          $token: Body Base
+          $type: typography
+      content:
+        $binding: "#/props/label"
+    description:
+      styles:
+        visible:
+          if:
+            condition:
+              operation: isNull
+              args:
+                value:
+                  $binding: "#/props/description"
+            then: false
+            else: true
+        width: 240
+        height: 22
+        textColor:
+          $token: Color/Text/Default/Secondary
+          $type: color
+        typography:
+          $token: Body Base
+          $type: typography
+      content:
+        $binding: "#/props/description"
+    select:
+      styles:
+        cornerRadius:
+          $token: Size/Radius/200
+          $type: dimension
+        height: 40
+        minWidth: 120
+        primaryAxisSizingMode: FIXED
+        crossAxisAlignment: CENTER
+        layoutMode: HORIZONTAL
+        layoutSizingHorizontal: FILL
+        strokes:
+          $token: Color/Border/Default/Default
+          $type: color
+        strokeAlign: CENTER
+        strokeWeight:
+          $token: Size/Stroke/Border
+          $type: dimension
+        itemSpacing:
+          $token: Size/Space/200
+          $type: dimension
+        padding:
+          top:
+            $token: Size/Space/300
+            $type: dimension
+          bottom:
+            $token: Size/Space/300
+            $type: dimension
+          start:
+            $token: Size/Space/400
+            $type: dimension
+          end:
+            $token: Size/Space/300
+            $type: dimension
+        backgroundColor:
+          $token: Color/Background/Default/Default
+          $type: color
+    value:
+      styles:
+        layoutSizingHorizontal: FILL
+        layoutSizingVertical: HUG
+        textColor:
+          $token: Color/Text/Default/Default
+          $type: color
+        typography:
+          $token: Single Line/Body Base
+          $type: typography
+      content:
+        $binding: "#/props/value"
+    chevronDown:
+      styles:
+        width: 16
+        height: 16
+        fillColor:
+          $token: Color/Icon/Default/Default
+          $type: color
+      content: chevronDown
+    options:
+      styles:
+        visible:
+          $binding: "#/props/open"
+        cornerRadius:
+          $token: Size/Radius/200
+          $type: dimension
+        layoutMode: VERTICAL
+        position: ABSOLUTE
+        top: 8
+        start: 8
+        strokes:
+          $token: Color/Border/Default/Default
+          $type: color
+        strokeWeight:
+          $token: Size/Stroke/Border
+          $type: dimension
+        itemSpacing:
+          $token: Size/Space/200
+          $type: dimension
+        padding:
+          $token: Size/Space/200
+          $type: dimension
+        effects:
+          $token: Drop Shadow/200
+          $type: effects
+        backgroundColor:
+          $token: Color/Background/Default/Default
+          $type: color
+    helloWorld:
+      styles:
+        layoutSizingHorizontal: HUG
+        layoutSizingVertical: HUG
+        textColor:
+          $token: Color/Text/Default/Default
+          $type: color
+        typography:
+          $token: Body Strong
+          $type: typography
+      content: Hello World
+    textOption2:
+      styles:
+        layoutSizingHorizontal: HUG
+        layoutSizingVertical: HUG
+        textColor:
+          $token: Color/Text/Default/Default
+          $type: color
+        typography:
+          $token: Body Base
+          $type: typography
+      content: Option 2
+    textOption3:
+      styles:
+        layoutSizingHorizontal: HUG
+        layoutSizingVertical: HUG
+        textColor:
+          $token: Color/Text/Default/Default
+          $type: color
+        typography:
+          $token: Body Base
+          $type: typography
+      content: Option 3
+    textOption4:
+      styles:
+        layoutSizingHorizontal: HUG
+        layoutSizingVertical: HUG
+        textColor:
+          $token: Color/Text/Default/Default
+          $type: color
+        typography:
+          $token: Body Base
+          $type: typography
+      content: Option 4
+    textOption5:
+      styles:
+        layoutSizingHorizontal: HUG
+        layoutSizingVertical: HUG
+        textColor:
+          $token: Color/Text/Default/Default
+          $type: color
+        typography:
+          $token: Body Base
+          $type: typography
+      content: Option 5
+    error:
+      styles:
+        visible:
+          $binding: "#/props/hasError"
+        layoutSizingHorizontal: FILL
+        layoutSizingVertical: HUG
+        textColor:
+          $token: Color/Text/Danger/Default
+          $type: color
+        typography:
+          $token: Body Base
+          $type: typography
+      content:
+        $binding: "#/props/error"
+variants:
+  - configuration:
+      valueType: Placeholder
+    elements:
+      value:
+        styles:
+          textColor:
+            $token: Color/Text/Default/Tertiary
+            $type: color
+  - configuration:
+      state: Error
+    layout:
+      - root:
+          - label
+          - description
+          - select:
+              - value
+              - chevronDown
+              - options:
+                  - helloWorld
+                  - textOption2
+                  - textOption3
+                  - textOption4
+                  - textOption5
+          - error
+    elements:
+      select:
+        styles:
+          strokes:
+            $token: Color/Border/Danger/Default
+            $type: color
+  - configuration:
+      state: Disabled
+    layout:
+      - root:
+          - label
+          - description
+          - select:
+              - value
+              - chevronDown
+    elements:
+      label:
+        styles:
+          textColor:
+            $token: Color/Text/Disabled/Default
+            $type: color
+      description:
+        styles:
+          textColor:
+            $token: Color/Text/Disabled/Default
+            $type: color
+      select:
+        styles:
+          strokes:
+            $token: Color/Border/Disabled/default
+            $type: color
+          backgroundColor:
+            $token: Color/Background/Disabled/Default
+            $type: color
+      value:
+        styles:
+          textColor:
+            $token: Color/Text/Disabled/Default
+            $type: color
+      chevronDown:
+        styles:
+          fillColor:
+            $token: Color/Icon/Disabled/On Disabled
+            $type: color
+  - configuration:
+      state: Hover
+    elements:
+      label:
+        styles:
+          visible: true
+        content: Label
+      description:
+        styles:
+          visible: false
+        content: Description
+      value:
+        content: Value
+      options:
+        styles:
+          visible: false
+  - configuration:
+      state: Focus
+    elements:
+      label:
+        styles:
+          visible: true
+        content: Label
+      description:
+        styles:
+          visible: false
+        content: Description
+      select:
+        styles:
+          strokes:
+            $token: Color/Border/Focus/Default
+            $type: color
+          strokeAlign: OUTSIDE
+          strokeWeight:
+            $token: Size/Stroke/Focus Ring
+            $type: dimension
+      value:
+        content: Value
+      options:
+        styles:
+          visible: false
+metadata:
+  source:
+    pageId: 128:10423
+    nodeId: 2136:2336
+    nodeType: COMPONENT_SET
+  lastUpdated: 2026-12-08T16:15:31.000Z
+  concern: variants

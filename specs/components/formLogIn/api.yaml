@@ -1,0 +1,30 @@
+title: Form Log In
+anatomy:
+  root:
+    type: container
+  inputField:
+    type: instance
+    instanceOf: inputField
+    $extensions:
+      com.figma:
+        name: Input Field
+  buttonGroup:
+    type: instance
+    instanceOf: buttonGroup
+    $extensions:
+      com.figma:
+        name: Button Group
+  textLink:
+    type: instance
+    instanceOf: textLink
+    $extensions:
+      com.figma:
+        name: Text Link
+props: {}
+metadata:
+  source:
+    pageId: 370:5433
+    nodeId: 197:19740
+    nodeType: COMPONENT
+  lastUpdated: 2026-12-08T16:15:31.000Z
+  concern: api

@@ -1,0 +1,14 @@
+{
+  "shotAt": "2026-12-09T07:43:15.742Z",
+  "target": "react",
+  "shots": [
+    {
+      "nodeId": "2103:22303",
+      "status": "shot",
+      "storyId": "components-text-subheading--default",
+      "join": "exact",
+      "overlay": {},
+      "url": "http://localhost:6007/iframe.html?id=components-text-subheading--default&viewMode=story&args=text:Text%20Subheading"
+    }
+  ]
+}

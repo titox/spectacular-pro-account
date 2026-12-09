@@ -1,0 +1,44 @@
+default:
+  layout:
+    - root:
+        - radioField
+        - radioField
+        - radioField
+        - radioField
+        - radioField
+  elements:
+    root:
+      styles:
+        layoutMode: HORIZONTAL
+        layoutSizingHorizontal: HUG
+        layoutSizingVertical: HUG
+        itemSpacing:
+          $token: Size/Space/300
+          $type: dimension
+    radioField:
+      styles:
+        layoutSizingHorizontal: HUG
+        layoutSizingVertical: HUG
+      propConfigurations:
+        error: Error
+        hasError: false
+        label: Label
+        description: Description
+        hasDescription: true
+        state: Default
+        valueType: Unchecked
+      instanceOf: radioField
+variants:
+  - configuration:
+      orientation: vertical
+    elements:
+      root:
+        styles:
+          layoutMode: VERTICAL
+metadata:
+  source:
+    pageId: 128:10423
+    nodeId: 3119:10470
+    nodeType: COMPONENT_SET
+  lastUpdated: 2026-12-08T16:15:31.000Z
+  concern: variants

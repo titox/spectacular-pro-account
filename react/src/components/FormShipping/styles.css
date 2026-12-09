@@ -1,0 +1,75 @@
+/* Generated. Do not edit — regenerate with `specs react`. */
+
+@layer specs {
+
+.form-shipping, .form-shipping * {
+  box-sizing: border-box;
+}
+
+.form-shipping {
+  display: flex;
+  flex-direction: column;
+  gap: var(--size-space-600);
+  width: fit-content;
+  height: fit-content;
+  background: var(--color-background-default-default);
+  outline-color: var(--color-border-default-default);
+  outline-style: solid;
+  outline-width: var(--size-stroke-border);
+  outline-offset: calc(-1 * var(--size-stroke-border));
+  border-radius: var(--size-radius-200);
+  min-width: 320px;
+  padding: var(--size-space-600);
+}
+
+.form-shipping__legend {
+  display: flex;
+  flex-direction: column;
+  gap: var(--size-space-100);
+  flex-shrink: 0;
+}
+
+.form-shipping__shipping-information {
+  flex-shrink: 0;
+  color: var(--color-text-default-default);
+  font: var(--heading);
+  letter-spacing: var(--heading-letter-spacing, normal);
+}
+
+.form-shipping__text.form-shipping__text {
+  width: fit-content;
+  height: fit-content;
+  flex-shrink: 0;
+}
+
+.form-shipping__input-field.form-shipping__input-field {
+  width: 100%;
+  height: fit-content;
+  flex-shrink: 0;
+}
+
+.form-shipping__select-field.form-shipping__select-field {
+  width: 100%;
+  height: fit-content;
+  flex-shrink: 0;
+}
+
+.form-shipping__textarea-field.form-shipping__textarea-field {
+  width: 100%;
+  height: fit-content;
+  flex-shrink: 0;
+}
+
+.form-shipping__checkbox-field.form-shipping__checkbox-field {
+  width: 100%;
+  height: fit-content;
+  flex-shrink: 0;
+}
+
+.form-shipping__button-group.form-shipping__button-group {
+  width: 100%;
+  height: fit-content;
+  flex-shrink: 0;
+}
+
+}

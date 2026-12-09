@@ -1,0 +1,250 @@
+metadata:
+  source:
+    pageId: 128:10527
+    nodeId: 124:8256
+    nodeType: COMPONENT_SET
+  lastUpdated: 2026-12-08T16:15:31.000Z
+  concern: examples
+slotContentExamples:
+  notification__title2__default:
+    anatomy:
+      info:
+        type: glyph
+        $extensions:
+          com.figma:
+            name: Info
+      stack:
+        type: container
+        $extensions:
+          com.figma:
+            name: Stack
+      content:
+        type: container
+        $extensions:
+          com.figma:
+            name: Content
+      title:
+        type: text
+        $extensions:
+          com.figma:
+            name: Title
+      bodyText:
+        type: text
+        $extensions:
+          com.figma:
+            name: Body text.
+      button:
+        type: instance
+        instanceOf: button
+        $extensions:
+          com.figma:
+            name: Button
+      iconButton:
+        type: instance
+        instanceOf: iconButton
+        $extensions:
+          com.figma:
+            name: Icon Button
+    elements:
+      info:
+        styles:
+          width: 20
+          height: 20
+          fillColor:
+            $token: Color/Icon/Default/Default
+            $type: color
+        content: info
+      stack:
+        styles:
+          layoutMode: VERTICAL
+          layoutSizingHorizontal: FILL
+          layoutSizingVertical: HUG
+          itemSpacing:
+            $token: Size/Space/400
+            $type: dimension
+      content:
+        styles:
+          layoutMode: VERTICAL
+          layoutSizingHorizontal: FILL
+          layoutSizingVertical: HUG
+          itemSpacing:
+            $token: Size/Space/100
+            $type: dimension
+      title:
+        styles:
+          layoutSizingHorizontal: FILL
+          layoutSizingVertical: HUG
+          textColor:
+            $token: Color/Text/Default/Default
+            $type: color
+          typography:
+            $token: Body Strong
+            $type: typography
+        content: Title
+      bodyText:
+        styles:
+          layoutSizingHorizontal: FILL
+          layoutSizingVertical: HUG
+          textColor:
+            $token: Color/Text/Default/Default
+            $type: color
+          typography:
+            $token: Body Base
+            $type: typography
+        content: Body text.
+      button:
+        styles:
+          layoutSizingHorizontal: HUG
+          layoutSizingVertical: HUG
+        propConfigurations:
+          iconEnd: x
+          hasIconStart: false
+          hasIconEnd: false
+          iconStart: star
+          label: Button
+          variant: Primary
+          state: Default
+          size: Small
+        instanceOf: button
+      iconButton:
+        styles:
+          position: ABSOLUTE
+          top: -8
+          end: -8
+        propConfigurations:
+          icon: x
+          variant: Subtle
+          state: Default
+          size: Small
+        instanceOf: iconButton
+    layout:
+      - info
+      - stack:
+          - content:
+              - title
+              - bodyText
+          - button
+      - iconButton
+  notification__title2__alert:
+    anatomy:
+      info:
+        type: glyph
+        $extensions:
+          com.figma:
+            name: Info
+      stack:
+        type: container
+        $extensions:
+          com.figma:
+            name: Stack
+      content:
+        type: container
+        $extensions:
+          com.figma:
+            name: Content
+      title:
+        type: text
+        $extensions:
+          com.figma:
+            name: Title
+      bodyText:
+        type: text
+        $extensions:
+          com.figma:
+            name: Body text.
+      button:
+        type: instance
+        instanceOf: buttonDanger
+        $extensions:
+          com.figma:
+            name: Button
+      iconButtonDanger:
+        type: instance
+        instanceOf: iconButtonDanger
+        $extensions:
+          com.figma:
+            name: Icon Button Danger
+    elements:
+      info:
+        styles:
+          width: 20
+          height: 20
+          fillColor:
+            $token: Color/Icon/Danger/On Danger Tertiary
+            $type: color
+        content: info
+      stack:
+        styles:
+          layoutMode: VERTICAL
+          layoutSizingHorizontal: FILL
+          layoutSizingVertical: HUG
+          itemSpacing:
+            $token: Size/Space/400
+            $type: dimension
+      content:
+        styles:
+          layoutMode: VERTICAL
+          layoutSizingHorizontal: FILL
+          layoutSizingVertical: HUG
+          itemSpacing:
+            $token: Size/Space/100
+            $type: dimension
+      title:
+        styles:
+          layoutSizingHorizontal: FILL
+          layoutSizingVertical: HUG
+          textColor:
+            $token: Color/Text/Danger/On Danger Tertiary
+            $type: color
+          typography:
+            $token: Body Strong
+            $type: typography
+        content: Title
+      bodyText:
+        styles:
+          layoutSizingHorizontal: FILL
+          layoutSizingVertical: HUG
+          textColor:
+            $token: Color/Text/Danger/On Danger Tertiary
+            $type: color
+          typography:
+            $token: Body Base
+            $type: typography
+        content: Body text.
+      button:
+        styles:
+          layoutSizingHorizontal: HUG
+          layoutSizingVertical: HUG
+        propConfigurations:
+          iconEnd: null
+          iconStart: null
+          label: Button
+          variant: Primary
+          state: Default
+          size: Small
+        instanceOf: buttonDanger
+      iconButtonDanger:
+        styles:
+          width:
+            $token: Typography Primitives/Scale 07
+            $type: dimension
+          height:
+            $token: Typography Primitives/Scale 07
+            $type: dimension
+          position: ABSOLUTE
+          top: -8
+          end: -8
+        propConfigurations:
+          icon: x
+          variant: Subtle
+          state: Default
+          size: Medium
+        instanceOf: iconButtonDanger
+    layout:
+      - info
+      - stack:
+          - content:
+              - title
+              - bodyText
+          - button
+      - iconButtonDanger

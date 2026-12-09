@@ -1,0 +1,125 @@
+default:
+  layout:
+    - root:
+        - button
+        - button
+  elements:
+    root:
+      styles:
+        width: 178
+        primaryAxisSizingMode: FIXED
+        crossAxisAlignment: CENTER
+        layoutMode: HORIZONTAL
+        layoutSizingVertical: HUG
+        itemSpacing:
+          $token: Size/Space/300
+          $type: dimension
+    button:
+      styles:
+        layoutSizingHorizontal: FILL
+        layoutSizingVertical: HUG
+      propConfigurations:
+        iconEnd: x
+        hasIconStart: false
+        hasIconEnd: false
+        iconStart: star
+        label: Register
+        variant: Primary
+        state: Default
+        size: Small
+      instanceOf: button
+    chevronDown:
+      styles:
+        width: 16
+        height: 16
+        fillColor:
+          $token: Color/Icon/Default/Default
+          $type: color
+      content: chevronDown
+    avatar:
+      styles:
+        width:
+          $token: Size/Icon/Large
+          $type: dimension
+        height:
+          $token: Size/Icon/Large
+          $type: dimension
+      propConfigurations:
+        initials: F
+        type: Image
+        size: Large
+        shape: Circle
+      instanceOf: avatar
+variants:
+  - configuration:
+      state: Logged In
+    layout:
+      - root:
+          - avatar
+          - chevronDown
+    elements:
+      root:
+        styles:
+          cornerRadius:
+            $token: Size/Radius/200
+            $type: dimension
+          width: null
+          primaryAxisSizingMode: AUTO
+          layoutSizingHorizontal: HUG
+          itemSpacing:
+            $token: Size/Space/200
+            $type: dimension
+          padding:
+            top:
+              $token: Size/Space/200
+              $type: dimension
+            end:
+              $token: Size/Space/300
+              $type: dimension
+            bottom:
+              $token: Size/Space/200
+              $type: dimension
+            start:
+              $token: Size/Space/300
+              $type: dimension
+  - configuration:
+      state: Logged In - Hover
+    layout:
+      - root:
+          - avatar
+          - chevronDown
+    elements:
+      root:
+        styles:
+          cornerRadius:
+            $token: Size/Radius/200
+            $type: dimension
+          width: null
+          primaryAxisSizingMode: AUTO
+          layoutSizingHorizontal: HUG
+          itemSpacing:
+            $token: Size/Space/200
+            $type: dimension
+          padding:
+            top:
+              $token: Size/Space/200
+              $type: dimension
+            end:
+              $token: Size/Space/300
+              $type: dimension
+            bottom:
+              $token: Size/Space/200
+              $type: dimension
+            start:
+              $token: Size/Space/300
+              $type: dimension
+          backgroundColor:
+            $token: Color/Background/Default/Default Hover
+            $type: color
+metadata:
+  source:
+    pageId: 348:13000
+    nodeId: 18:9389
+    nodeType: COMPONENT_SET
+  lastUpdated: 2026-12-08T16:15:31.000Z
+  concern: variants

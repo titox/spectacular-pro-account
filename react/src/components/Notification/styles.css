@@ -1,0 +1,56 @@
+/* Generated. Do not edit — regenerate with `specs react`. */
+
+@layer specs {
+
+.notification, .notification * {
+  box-sizing: border-box;
+}
+
+.notification {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: var(--size-space-300);
+  height: fit-content;
+  background: var(--color-background-default-default);
+  outline-color: var(--color-border-default-secondary);
+  outline-style: solid;
+  outline-width: var(--size-stroke-border);
+  outline-offset: calc(-1 * var(--size-stroke-border));
+  border-radius: var(--size-radius-200);
+  width: 300px;
+  padding: var(--size-space-400);
+}
+
+.notification__title2 {
+  display: flex;
+  flex-direction: row;
+  gap: var(--size-space-300);
+  flex: 1 0 0;
+  height: fit-content;
+}
+
+.notification__title2:empty,
+.notification__title2[data-empty] {
+  display: none;
+}
+
+.notification__title2 > [data-content="glyph"] {
+  background-color: var(--color-icon-default-default);
+  width: 20px;
+  height: 20px;
+}
+
+/* Variant: variant=Alert */
+.notification[data-variant="alert"] {
+  background: var(--color-background-danger-tertiary);
+  outline-color: var(--color-border-danger-tertiary);
+  outline-style: solid;
+}
+
+/* Variant: variant=Alert — title2 slot content */
+.notification[data-variant="alert"] .notification__title2 > [data-content="glyph"] {
+  background-color: var(--color-icon-danger-on-danger-tertiary);
+}
+
+}

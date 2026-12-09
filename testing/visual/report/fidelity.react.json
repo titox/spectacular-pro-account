@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T06:39:48.504Z",
+  "generatedAt": "2026-12-09T07:50:49.605Z",
   "workspace": "spectacular-pro-account",
   "mode": "figma",
   "target": "react",
@@ -14,6 +14,45 @@
     "cycles": []
   },
   "ranking": [
+    {
+      "key": "accordion",
+      "depth": 0,
+      "pass": 0,
+      "fail": 1,
+      "diffed": 1,
+      "unsupported": 0,
+      "ignored": 0,
+      "slotHug": 0,
+      "passPct": 1,
+      "meanDiffPct": 1.98,
+      "maxDiffPct": 1.98
+    },
+    {
+      "key": "accordionItem",
+      "depth": 0,
+      "pass": 0,
+      "fail": 0,
+      "diffed": 0,
+      "unsupported": 0,
+      "ignored": 0,
+      "slotHug": 0,
+      "passPct": 1,
+      "meanDiffPct": null,
+      "maxDiffPct": null
+    },
+    {
+      "key": "aiChatbot",
+      "depth": 0,
+      "pass": 0,
+      "fail": 2,
+      "diffed": 2,
+      "unsupported": 0,
+      "ignored": 0,
+      "slotHug": 0,
+      "passPct": 1,
+      "meanDiffPct": 3.07,
+      "maxDiffPct": 4.36
+    },
     {
       "key": "avatar",
       "depth": 0,
@@ -54,6 +93,19 @@
       "maxDiffPct": 0.65
     },
     {
+      "key": "buttonDanger",
+      "depth": 0,
+      "pass": 8,
+      "fail": 0,
+      "diffed": 8,
+      "unsupported": 0,
+      "ignored": 0,
+      "slotHug": 0,
+      "passPct": 1,
+      "meanDiffPct": 0.52,
+      "maxDiffPct": 0.72
+    },
+    {
       "key": "buttonGroup",
       "depth": 1,
       "pass": 3,
@@ -80,6 +132,32 @@
       "maxDiffPct": null
     },
     {
+      "key": "cardGridIcon",
+      "depth": 0,
+      "pass": 0,
+      "fail": 2,
+      "diffed": 2,
+      "unsupported": 0,
+      "ignored": 0,
+      "slotHug": 0,
+      "passPct": 1,
+      "meanDiffPct": 2.36,
+      "maxDiffPct": 3.08
+    },
+    {
+      "key": "cardGridPricing",
+      "depth": 0,
+      "pass": 0,
+      "fail": 2,
+      "diffed": 2,
+      "unsupported": 0,
+      "ignored": 0,
+      "slotHug": 0,
+      "passPct": 1,
+      "meanDiffPct": 13.69,
+      "maxDiffPct": 16.43
+    },
+    {
       "key": "cardSlot",
       "depth": 0,
       "pass": 1,
@@ -102,8 +180,8 @@
       "ignored": 0,
       "slotHug": 0,
       "passPct": 2.5,
-      "meanDiffPct": 0.55,
-      "maxDiffPct": 1.98
+      "meanDiffPct": 0.14,
+      "maxDiffPct": 0.9
     },
     {
       "key": "checkboxGroup",
@@ -128,8 +206,8 @@
       "ignored": 0,
       "slotHug": 0,
       "passPct": 4.5,
-      "meanDiffPct": 3.12,
-      "maxDiffPct": 3.77
+      "meanDiffPct": 3.07,
+      "maxDiffPct": 3.62
     },
     {
       "key": "datePickerField",
@@ -141,7 +219,7 @@
       "ignored": 0,
       "slotHug": 0,
       "passPct": 5,
-      "meanDiffPct": 3.58,
+      "meanDiffPct": 3.47,
       "maxDiffPct": 4.15
     },
     {
@@ -171,6 +249,19 @@
       "maxDiffPct": 1.23
     },
     {
+      "key": "footer",
+      "depth": 0,
+      "pass": 0,
+      "fail": 2,
+      "diffed": 2,
+      "unsupported": 0,
+      "ignored": 0,
+      "slotHug": 0,
+      "passPct": 1,
+      "meanDiffPct": 1.94,
+      "maxDiffPct": 2.21
+    },
+    {
       "key": "formContact",
       "depth": 2,
       "pass": 0,
@@ -184,6 +275,136 @@
       "maxDiffPct": 1.47
     },
     {
+      "key": "formForgotPassword",
+      "depth": 0,
+      "pass": 0,
+      "fail": 1,
+      "diffed": 1,
+      "unsupported": 0,
+      "ignored": 0,
+      "slotHug": 0,
+      "passPct": 1,
+      "meanDiffPct": 6.12,
+      "maxDiffPct": 6.12
+    },
+    {
+      "key": "formLogIn",
+      "depth": 0,
+      "pass": 0,
+      "fail": 1,
+      "diffed": 1,
+      "unsupported": 0,
+      "ignored": 0,
+      "slotHug": 0,
+      "passPct": 1,
+      "meanDiffPct": 1.46,
+      "maxDiffPct": 1.46
+    },
+    {
+      "key": "formNewsletter",
+      "depth": 0,
+      "pass": 0,
+      "fail": 1,
+      "diffed": 1,
+      "unsupported": 0,
+      "ignored": 0,
+      "slotHug": 0,
+      "passPct": 1,
+      "meanDiffPct": 3.15,
+      "maxDiffPct": 3.15
+    },
+    {
+      "key": "formRegister",
+      "depth": 0,
+      "pass": 0,
+      "fail": 1,
+      "diffed": 1,
+      "unsupported": 0,
+      "ignored": 0,
+      "slotHug": 0,
+      "passPct": 1,
+      "meanDiffPct": 1.34,
+      "maxDiffPct": 1.34
+    },
+    {
+      "key": "formShipping",
+      "depth": 0,
+      "pass": 0,
+      "fail": 1,
+      "diffed": 1,
+      "unsupported": 0,
+      "ignored": 0,
+      "slotHug": 0,
+      "passPct": 1,
+      "meanDiffPct": 2.02,
+      "maxDiffPct": 2.02
+    },
+    {
+      "key": "formSlot",
+      "depth": 0,
+      "pass": 0,
+      "fail": 1,
+      "diffed": 1,
+      "unsupported": 0,
+      "ignored": 0,
+      "slotHug": 0,
+      "passPct": 1,
+      "meanDiffPct": 1.2,
+      "maxDiffPct": 1.2
+    },
+    {
+      "key": "header",
+      "depth": 0,
+      "pass": 0,
+      "fail": 3,
+      "diffed": 3,
+      "unsupported": 0,
+      "ignored": 0,
+      "slotHug": 0,
+      "passPct": 1,
+      "meanDiffPct": 4.08,
+      "maxDiffPct": 5.09
+    },
+    {
+      "key": "headerAuth",
+      "depth": 0,
+      "pass": 1,
+      "fail": 2,
+      "diffed": 3,
+      "unsupported": 0,
+      "ignored": 0,
+      "slotHug": 0,
+      "passPct": 1,
+      "meanDiffPct": 18.01,
+      "maxDiffPct": 27.14
+    },
+    {
+      "key": "heroActions",
+      "depth": 0,
+      "pass": 1,
+      "fail": 1,
+      "diffed": 2,
+      "unsupported": 0,
+      "ignored": 0,
+      "slotHug": 0,
+      "passPct": 1,
+      "meanDiffPct": 2.98,
+      "maxDiffPct": 5.83
+    },
+    {
+      "key": "heroBasic",
+      "depth": 0,
+      "pass": 1,
+      "fail": 1,
+      "diffed": 2,
+      "unsupported": 0,
+      "ignored": 0,
+      "slotHug": 0,
+      "passPct": 1,
+      "meanDiffPct": 1.57,
+      "maxDiffPct": 3.06
+    },
+    {
       "key": "heroForm",
       "depth": 3,
       "pass": 2,
@@ -193,21 +414,60 @@
       "ignored": 0,
       "slotHug": 0,
       "passPct": 1,
-      "meanDiffPct": 0.59,
+      "meanDiffPct": 0.48,
       "maxDiffPct": 0.73
+    },
+    {
+      "key": "heroImage",
+      "depth": 0,
+      "pass": 1,
+      "fail": 1,
+      "diffed": 2,
+      "unsupported": 0,
+      "ignored": 0,
+      "slotHug": 0,
+      "passPct": 1,
+      "meanDiffPct": 2.46,
+      "maxDiffPct": 4.72
+    },
+    {
+      "key": "heroNewsletter",
+      "depth": 0,
+      "pass": 1,
+      "fail": 1,
+      "diffed": 2,
+      "unsupported": 0,
+      "ignored": 0,
+      "slotHug": 0,
+      "passPct": 1,
+      "meanDiffPct": 2.63,
+      "maxDiffPct": 5.14
+    },
+    {
+      "key": "heroSlot",
+      "depth": 0,
+      "pass": 0,
+      "fail": 0,
+      "diffed": 0,
+      "unsupported": 0,
+      "ignored": 0,
+      "slotHug": 2,
+      "passPct": 1,
+      "meanDiffPct": null,
+      "maxDiffPct": null
     },
     {
       "key": "iconButton",
       "depth": 0,
-      "pass": 11,
-      "fail": 1,
+      "pass": 12,
+      "fail": 0,
       "diffed": 12,
       "unsupported": 0,
       "ignored": 0,
       "slotHug": 0,
       "passPct": 1,
-      "meanDiffPct": 0.11,
-      "maxDiffPct": 1.14
+      "meanDiffPct": 0.02,
+      "maxDiffPct": 0.14
     },
     {
       "key": "inputField",
@@ -219,7 +479,7 @@
       "ignored": 0,
       "slotHug": 0,
       "passPct": 3.5,
-      "meanDiffPct": 2.43,
+      "meanDiffPct": 2.64,
       "maxDiffPct": 2.72
     },
     {
@@ -353,6 +613,45 @@
       "maxDiffPct": 0.6
     },
     {
+      "key": "notification",
+      "depth": 0,
+      "pass": 2,
+      "fail": 0,
+      "diffed": 2,
+      "unsupported": 0,
+      "ignored": 0,
+      "slotHug": 0,
+      "passPct": 1,
+      "meanDiffPct": 0.28,
+      "maxDiffPct": 0.28
+    },
+    {
+      "key": "pageAccordion",
+      "depth": 0,
+      "pass": 0,
+      "fail": 2,
+      "diffed": 2,
+      "unsupported": 0,
+      "ignored": 0,
+      "slotHug": 0,
+      "passPct": 1,
+      "meanDiffPct": 2.08,
+      "maxDiffPct": 2.93
+    },
+    {
+      "key": "pageProduct",
+      "depth": 0,
+      "pass": 0,
+      "fail": 2,
+      "diffed": 2,
+      "unsupported": 0,
+      "ignored": 0,
+      "slotHug": 0,
+      "passPct": 1,
+      "meanDiffPct": 7.67,
+      "maxDiffPct": 10.91
+    },
+    {
       "key": "pageProductResults",
       "depth": 1,
       "pass": 0,
@@ -362,8 +661,8 @@
       "ignored": 0,
       "slotHug": 0,
       "passPct": 1,
-      "meanDiffPct": 3.17,
-      "maxDiffPct": 4.67
+      "meanDiffPct": 3.1,
+      "maxDiffPct": 4.52
     },
     {
       "key": "pagination",
@@ -444,6 +743,58 @@
       "maxDiffPct": 0.03
     },
     {
+      "key": "panelImage",
+      "depth": 0,
+      "pass": 2,
+      "fail": 0,
+      "diffed": 2,
+      "unsupported": 0,
+      "ignored": 0,
+      "slotHug": 0,
+      "passPct": 1,
+      "meanDiffPct": 0,
+      "maxDiffPct": 0
+    },
+    {
+      "key": "panelImageContent",
+      "depth": 0,
+      "pass": 1,
+      "fail": 1,
+      "diffed": 2,
+      "unsupported": 0,
+      "ignored": 0,
+      "slotHug": 0,
+      "passPct": 1,
+      "meanDiffPct": 3.56,
+      "maxDiffPct": 6.84
+    },
+    {
+      "key": "panelImageContentReverse",
+      "depth": 0,
+      "pass": 1,
+      "fail": 1,
+      "diffed": 2,
+      "unsupported": 0,
+      "ignored": 0,
+      "slotHug": 0,
+      "passPct": 1,
+      "meanDiffPct": 2.05,
+      "maxDiffPct": 3.82
+    },
+    {
+      "key": "panelImageDouble",
+      "depth": 0,
+      "pass": 2,
+      "fail": 0,
+      "diffed": 2,
+      "unsupported": 0,
+      "ignored": 0,
+      "slotHug": 0,
+      "passPct": 1,
+      "meanDiffPct": 0,
+      "maxDiffPct": 0
+    },
+    {
       "key": "pricingCard",
       "depth": 0,
       "pass": 4,
@@ -453,7 +804,7 @@
       "ignored": 0,
       "slotHug": 0,
       "passPct": 2.5,
-      "meanDiffPct": 0.84,
+      "meanDiffPct": 0.99,
       "maxDiffPct": 1.2
     },
     {
@@ -466,8 +817,8 @@
       "ignored": 0,
       "slotHug": 0,
       "passPct": 1,
-      "meanDiffPct": 0.3,
-      "maxDiffPct": 0.3
+      "meanDiffPct": 0.29,
+      "maxDiffPct": 0.29
     },
     {
       "key": "radioField",
@@ -479,8 +830,21 @@
       "ignored": 0,
       "slotHug": 0,
       "passPct": 2.5,
-      "meanDiffPct": 1.42,
-      "maxDiffPct": 2.17
+      "meanDiffPct": 0.78,
+      "maxDiffPct": 1.41
+    },
+    {
+      "key": "radioGroup",
+      "depth": 0,
+      "pass": 2,
+      "fail": 0,
+      "diffed": 2,
+      "unsupported": 0,
+      "ignored": 0,
+      "slotHug": 0,
+      "passPct": 1,
+      "meanDiffPct": 0.55,
+      "maxDiffPct": 0.56
     },
     {
       "key": "reviewCard",
@@ -492,8 +856,8 @@
       "ignored": 0,
       "slotHug": 0,
       "passPct": 1,
-      "meanDiffPct": 0.01,
-      "maxDiffPct": 0.01
+      "meanDiffPct": 0.88,
+      "maxDiffPct": 0.88
     },
     {
       "key": "search",
@@ -507,6 +871,19 @@
       "passPct": 5.5,
       "meanDiffPct": 2.99,
       "maxDiffPct": 3.07
+    },
+    {
+      "key": "selectField",
+      "depth": 0,
+      "pass": 0,
+      "fail": 6,
+      "diffed": 6,
+      "unsupported": 0,
+      "ignored": 0,
+      "slotHug": 0,
+      "passPct": 1,
+      "meanDiffPct": 2.54,
+      "maxDiffPct": 2.62
     },
     {
       "key": "sliderField",
@@ -531,8 +908,8 @@
       "ignored": 0,
       "slotHug": 0,
       "passPct": 1,
-      "meanDiffPct": 0.86,
-      "maxDiffPct": 0.86
+      "meanDiffPct": 0.62,
+      "maxDiffPct": 0.62
     },
     {
       "key": "switchField",
@@ -544,8 +921,8 @@
       "ignored": 0,
       "slotHug": 0,
       "passPct": 1,
-      "meanDiffPct": 0.12,
-      "maxDiffPct": 0.34
+      "meanDiffPct": 0.04,
+      "maxDiffPct": 0.08
     },
     {
       "key": "tab",
@@ -648,8 +1025,34 @@
       "ignored": 0,
       "slotHug": 0,
       "passPct": 3,
-      "meanDiffPct": 1.87,
+      "meanDiffPct": 2.02,
       "maxDiffPct": 2.07
+    },
+    {
+      "key": "textCode",
+      "depth": 0,
+      "pass": 1,
+      "fail": 0,
+      "diffed": 1,
+      "unsupported": 0,
+      "ignored": 0,
+      "slotHug": 0,
+      "passPct": 1,
+      "meanDiffPct": 0.7,
+      "maxDiffPct": 0.7
+    },
+    {
+      "key": "textContentHeading",
+      "depth": 0,
+      "pass": 2,
+      "fail": 0,
+      "diffed": 2,
+      "unsupported": 0,
+      "ignored": 0,
+      "slotHug": 0,
+      "passPct": 1,
+      "meanDiffPct": 0.48,
+      "maxDiffPct": 0.54
     },
     {
       "key": "textContentTitle",
@@ -665,6 +1068,19 @@
       "maxDiffPct": 0.24
     },
     {
+      "key": "textEmphasis",
+      "depth": 0,
+      "pass": 1,
+      "fail": 0,
+      "diffed": 1,
+      "unsupported": 0,
+      "ignored": 0,
+      "slotHug": 0,
+      "passPct": 1,
+      "meanDiffPct": 0,
+      "maxDiffPct": 0
+    },
+    {
       "key": "textHeading",
       "depth": 0,
       "pass": 0,
@@ -678,10 +1094,49 @@
       "maxDiffPct": null
     },
     {
+      "key": "textLink",
+      "depth": 0,
+      "pass": 1,
+      "fail": 0,
+      "diffed": 1,
+      "unsupported": 0,
+      "ignored": 0,
+      "slotHug": 0,
+      "passPct": 1,
+      "meanDiffPct": 0,
+      "maxDiffPct": 0
+    },
+    {
+      "key": "textLinkList",
+      "depth": 0,
+      "pass": 2,
+      "fail": 0,
+      "diffed": 2,
+      "unsupported": 0,
+      "ignored": 0,
+      "slotHug": 0,
+      "passPct": 1,
+      "meanDiffPct": 0.04,
+      "maxDiffPct": 0.04
+    },
+    {
+      "key": "textLinkListItem",
+      "depth": 0,
+      "pass": 1,
+      "fail": 0,
+      "diffed": 1,
+      "unsupported": 0,
+      "ignored": 0,
+      "slotHug": 0,
+      "passPct": 1,
+      "meanDiffPct": 0.07,
+      "maxDiffPct": 0.07
+    },
+    {
       "key": "textList",
       "depth": 0,
-      "pass": 0,
-      "fail": 2,
+      "pass": 2,
+      "fail": 0,
       "diffed": 2,
       "unsupported": 0,
       "ignored": 0,
@@ -719,15 +1174,15 @@
     {
       "key": "textSmall",
       "depth": 0,
-      "pass": 0,
+      "pass": 1,
       "fail": 0,
-      "diffed": 0,
+      "diffed": 1,
       "unsupported": 0,
       "ignored": 0,
-      "slotHug": 1,
+      "slotHug": 0,
       "passPct": 1,
-      "meanDiffPct": null,
-      "maxDiffPct": null
+      "meanDiffPct": 0.2,
+      "maxDiffPct": 0.2
     },
     {
       "key": "textStrong",
@@ -741,6 +1196,71 @@
       "passPct": 1,
       "meanDiffPct": 0.04,
       "maxDiffPct": 0.04
+    },
+    {
+      "key": "textSubheading",
+      "depth": 0,
+      "pass": 1,
+      "fail": 0,
+      "diffed": 1,
+      "unsupported": 0,
+      "ignored": 0,
+      "slotHug": 0,
+      "passPct": 1,
+      "meanDiffPct": 0.04,
+      "maxDiffPct": 0.04
+    },
+    {
+      "key": "textSubtitle",
+      "depth": 0,
+      "pass": 1,
+      "fail": 0,
+      "diffed": 1,
+      "unsupported": 0,
+      "ignored": 0,
+      "slotHug": 0,
+      "passPct": 1,
+      "meanDiffPct": 0,
+      "maxDiffPct": 0
+    },
+    {
+      "key": "textTitleHero",
+      "depth": 0,
+      "pass": 1,
+      "fail": 0,
+      "diffed": 1,
+      "unsupported": 0,
+      "ignored": 0,
+      "slotHug": 0,
+      "passPct": 1,
+      "meanDiffPct": 0,
+      "maxDiffPct": 0
+    },
+    {
+      "key": "textTitlePage",
+      "depth": 0,
+      "pass": 1,
+      "fail": 0,
+      "diffed": 1,
+      "unsupported": 0,
+      "ignored": 0,
+      "slotHug": 0,
+      "passPct": 1,
+      "meanDiffPct": 0,
+      "maxDiffPct": 0
+    },
+    {
+      "key": "tooltip",
+      "depth": 0,
+      "pass": 0,
+      "fail": 4,
+      "diffed": 4,
+      "unsupported": 0,
+      "ignored": 0,
+      "slotHug": 0,
+      "passPct": 1,
+      "meanDiffPct": 8.08,
+      "maxDiffPct": 9.52
     }
   ],
   "compositionRanking": [
@@ -855,8 +1375,8 @@
         "unsupported": 0,
         "ignored": 0,
         "slotHug": 0,
-        "meanDiffPct": 0.55,
-        "maxDiffPct": 1.98,
+        "meanDiffPct": 0.14,
+        "maxDiffPct": 0.9,
         "worstPair": "3168:13233"
       },
       "previous": {
@@ -871,10 +1391,10 @@
         "unsupported": 0,
         "ignored": 0,
         "slotHug": 0,
-        "meanDiffPct": 0.55,
-        "maxDiffPct": 1.98,
+        "meanDiffPct": 0.14,
+        "maxDiffPct": 0.9,
         "worstPair": "3168:13233",
-        "generatedAt": "2026-12-09T06:39:32.194Z"
+        "generatedAt": "2026-12-09T07:49:27.795Z"
       },
       "pairs": [
         {
@@ -899,8 +1419,8 @@
             "dw": 0,
             "dh": 0
           },
-          "diffPixels": 44,
-          "diffPct": 0.21,
+          "diffPixels": 13,
+          "diffPct": 0.06,
           "passPct": 2.5,
           "diffPng": "diff/react/components/checkboxField/9762-1442.png",
           "triptychPng": "diff/react/components/checkboxField/9762-1442.triptych.png"
@@ -927,8 +1447,8 @@
             "dw": 0,
             "dh": 0
           },
-          "diffPixels": 91,
-          "diffPct": 0.43,
+          "diffPixels": 13,
+          "diffPct": 0.06,
           "passPct": 2.5,
           "diffPng": "diff/react/components/checkboxField/565-15610.png",
           "triptychPng": "diff/react/components/checkboxField/565-15610.triptych.png"
@@ -955,8 +1475,8 @@
             "dw": 0,
             "dh": 0
           },
-          "diffPixels": 41,
-          "diffPct": 0.19,
+          "diffPixels": 13,
+          "diffPct": 0.06,
           "passPct": 2.5,
           "diffPng": "diff/react/components/checkboxField/565-15635.png",
           "triptychPng": "diff/react/components/checkboxField/565-15635.triptych.png"
@@ -983,8 +1503,8 @@
             "dw": 0,
             "dh": 0
           },
-          "diffPixels": 70,
-          "diffPct": 0.33,
+          "diffPixels": 3,
+          "diffPct": 0.01,
           "passPct": 2.5,
           "diffPng": "diff/react/components/checkboxField/565-15661.png",
           "triptychPng": "diff/react/components/checkboxField/565-15661.triptych.png"
@@ -1011,8 +1531,8 @@
             "dw": 0,
             "dh": 0
           },
-          "diffPixels": 70,
-          "diffPct": 0.33,
+          "diffPixels": 3,
+          "diffPct": 0.01,
           "passPct": 2.5,
           "diffPng": "diff/react/components/checkboxField/9762-1448.png",
           "triptychPng": "diff/react/components/checkboxField/9762-1448.triptych.png"
@@ -1039,8 +1559,8 @@
             "dw": 0,
             "dh": 0
           },
-          "diffPixels": 70,
-          "diffPct": 0.33,
+          "diffPixels": 3,
+          "diffPct": 0.01,
           "passPct": 2.5,
           "diffPng": "diff/react/components/checkboxField/587-16995.png",
           "triptychPng": "diff/react/components/checkboxField/587-16995.triptych.png"
@@ -1137,8 +1657,8 @@
             1,
             0
           ],
-          "diffPixels": 121,
-          "diffPct": 0.57,
+          "diffPixels": 19,
+          "diffPct": 0.09,
           "passPct": 2.5,
           "diffPng": "diff/react/components/checkboxField/3168-13222.png",
           "triptychPng": "diff/react/components/checkboxField/3168-13222.triptych.png"
@@ -1169,8 +1689,8 @@
             1,
             0
           ],
-          "diffPixels": 419,
-          "diffPct": 1.98,
+          "diffPixels": 191,
+          "diffPct": 0.9,
           "passPct": 2.5,
           "diffPng": "diff/react/components/checkboxField/3168-13233.png",
           "triptychPng": "diff/react/components/checkboxField/3168-13233.triptych.png"
@@ -1201,8 +1721,8 @@
             1,
             0
           ],
-          "diffPixels": 118,
-          "diffPct": 0.56,
+          "diffPixels": 19,
+          "diffPct": 0.09,
           "passPct": 2.5,
           "diffPng": "diff/react/components/checkboxField/3168-13244.png",
           "triptychPng": "diff/react/components/checkboxField/3168-13244.triptych.png"
@@ -1260,7 +1780,7 @@
         "unsupported": 0,
         "ignored": 0,
         "slotHug": 0,
-        "meanDiffPct": 2.43,
+        "meanDiffPct": 2.64,
         "maxDiffPct": 2.72,
         "worstPair": "587:17088"
       },
@@ -1276,10 +1796,10 @@
         "unsupported": 0,
         "ignored": 0,
         "slotHug": 0,
-        "meanDiffPct": 2.43,
+        "meanDiffPct": 2.64,
         "maxDiffPct": 2.72,
         "worstPair": "587:17088",
-        "generatedAt": "2026-12-09T06:39:32.194Z"
+        "generatedAt": "2026-12-09T07:49:27.795Z"
       },
       "pairs": [
         {
@@ -1372,8 +1892,8 @@
             1,
             1
           ],
-          "diffPixels": 483,
-          "diffPct": 1.44,
+          "diffPixels": 905,
+          "diffPct": 2.69,
           "passPct": 3.5,
           "diffPng": "diff/react/components/inputField/587-17070.png",
           "triptychPng": "diff/react/components/inputField/587-17070.triptych.png"
@@ -1538,9 +2058,9 @@
         "unsupported": 0,
         "ignored": 0,
         "slotHug": 0,
-        "meanDiffPct": 0.12,
-        "maxDiffPct": 0.34,
-        "worstPair": "9762:1912"
+        "meanDiffPct": 0.04,
+        "maxDiffPct": 0.08,
+        "worstPair": "9762:1903"
       },
       "previous": {
         "passPct": 1,
@@ -1554,10 +2074,10 @@
         "unsupported": 0,
         "ignored": 0,
         "slotHug": 0,
-        "meanDiffPct": 0.12,
-        "maxDiffPct": 0.34,
-        "worstPair": "9762:1912",
-        "generatedAt": "2026-12-09T06:39:32.194Z"
+        "meanDiffPct": 0.04,
+        "maxDiffPct": 0.08,
+        "worstPair": "9762:1903",
+        "generatedAt": "2026-12-09T07:49:27.795Z"
       },
       "pairs": [
         {
@@ -1638,8 +2158,8 @@
             "dw": 0,
             "dh": 0
           },
-          "diffPixels": 74,
-          "diffPct": 0.34,
+          "diffPixels": 3,
+          "diffPct": 0.01,
           "passPct": 1,
           "diffPng": "diff/react/components/switchField/9762-1912.png",
           "triptychPng": "diff/react/components/switchField/9762-1912.triptych.png"
@@ -1736,8 +2256,8 @@
         "unsupported": 0,
         "ignored": 0,
         "slotHug": 0,
-        "meanDiffPct": 3.12,
-        "maxDiffPct": 3.77,
+        "meanDiffPct": 3.07,
+        "maxDiffPct": 3.62,
         "worstPair": "4302:7525"
       },
       "previous": {
@@ -1752,10 +2272,10 @@
         "unsupported": 0,
         "ignored": 0,
         "slotHug": 0,
-        "meanDiffPct": 3.12,
-        "maxDiffPct": 3.77,
+        "meanDiffPct": 3.07,
+        "maxDiffPct": 3.62,
         "worstPair": "4302:7525",
-        "generatedAt": "2026-12-09T06:39:32.194Z"
+        "generatedAt": "2026-12-09T07:49:27.795Z"
       },
       "pairs": [
         {
@@ -1848,8 +2368,8 @@
             1,
             0
           ],
-          "diffPixels": 3371,
-          "diffPct": 3.51,
+          "diffPixels": 3209,
+          "diffPct": 3.34,
           "passPct": 4.5,
           "diffPng": "diff/react/components/dateInputField/4302-7518.png",
           "triptychPng": "diff/react/components/dateInputField/4302-7518.triptych.png"
@@ -1880,8 +2400,8 @@
             1,
             0
           ],
-          "diffPixels": 3624,
-          "diffPct": 3.77,
+          "diffPixels": 3478,
+          "diffPct": 3.62,
           "passPct": 4.5,
           "diffPng": "diff/react/components/dateInputField/4302-7525.png",
           "triptychPng": "diff/react/components/dateInputField/4302-7525.triptych.png"
@@ -2014,7 +2534,7 @@
         "unsupported": 0,
         "ignored": 0,
         "slotHug": 0,
-        "meanDiffPct": 3.58,
+        "meanDiffPct": 3.47,
         "maxDiffPct": 4.15,
         "worstPair": "4300:6967"
       },
@@ -2030,10 +2550,10 @@
         "unsupported": 0,
         "ignored": 0,
         "slotHug": 0,
-        "meanDiffPct": 3.58,
+        "meanDiffPct": 3.47,
         "maxDiffPct": 4.15,
         "worstPair": "4300:6967",
-        "generatedAt": "2026-12-09T06:39:32.194Z"
+        "generatedAt": "2026-12-09T07:49:27.795Z"
       },
       "pairs": [
         {
@@ -2126,8 +2646,8 @@
             1,
             0
           ],
-          "diffPixels": 1565,
-          "diffPct": 3.26,
+          "diffPixels": 1410,
+          "diffPct": 2.94,
           "passPct": 5,
           "diffPng": "diff/react/components/datePickerField/4300-6929.png",
           "triptychPng": "diff/react/components/datePickerField/4300-6929.triptych.png"
@@ -2158,8 +2678,8 @@
             1,
             0
           ],
-          "diffPixels": 1545,
-          "diffPct": 3.22,
+          "diffPixels": 1401,
+          "diffPct": 2.92,
           "passPct": 5,
           "diffPng": "diff/react/components/datePickerField/4300-6948.png",
           "triptychPng": "diff/react/components/datePickerField/4300-6948.triptych.png"
@@ -2292,8 +2812,8 @@
         "unsupported": 0,
         "ignored": 0,
         "slotHug": 0,
-        "meanDiffPct": 1.42,
-        "maxDiffPct": 2.17,
+        "meanDiffPct": 0.78,
+        "maxDiffPct": 1.41,
         "worstPair": "9762:1413"
       },
       "previous": {
@@ -2308,10 +2828,10 @@
         "unsupported": 0,
         "ignored": 0,
         "slotHug": 0,
-        "meanDiffPct": 1.42,
-        "maxDiffPct": 2.17,
+        "meanDiffPct": 0.78,
+        "maxDiffPct": 1.41,
         "worstPair": "9762:1413",
-        "generatedAt": "2026-12-09T06:39:32.194Z"
+        "generatedAt": "2026-12-09T07:49:27.795Z"
       },
       "pairs": [
         {
@@ -2336,8 +2856,8 @@
             "dw": 0,
             "dh": 0
           },
-          "diffPixels": 458,
-          "diffPct": 2.17,
+          "diffPixels": 297,
+          "diffPct": 1.41,
           "passPct": 2.5,
           "diffPng": "diff/react/components/radioField/9762-1413.png",
           "triptychPng": "diff/react/components/radioField/9762-1413.triptych.png"
@@ -2364,8 +2884,8 @@
             "dw": 0,
             "dh": 0
           },
-          "diffPixels": 223,
-          "diffPct": 1.06,
+          "diffPixels": 96,
+          "diffPct": 0.45,
           "passPct": 2.5,
           "diffPng": "diff/react/components/radioField/587-16950.png",
           "triptychPng": "diff/react/components/radioField/587-16950.triptych.png"
@@ -2392,8 +2912,8 @@
             "dw": 0,
             "dh": 0
           },
-          "diffPixels": 100,
-          "diffPct": 0.47,
+          "diffPixels": 3,
+          "diffPct": 0.01,
           "passPct": 2.5,
           "diffPng": "diff/react/components/radioField/587-16968.png",
           "triptychPng": "diff/react/components/radioField/587-16968.triptych.png"
@@ -2420,8 +2940,8 @@
             "dw": 0,
             "dh": 0
           },
-          "diffPixels": 384,
-          "diffPct": 1.82,
+          "diffPixels": 287,
+          "diffPct": 1.36,
           "passPct": 2.5,
           "diffPng": "diff/react/components/radioField/9762-1419.png",
           "triptychPng": "diff/react/components/radioField/9762-1419.triptych.png"
@@ -2481,8 +3001,8 @@
             "dw": 0,
             "dh": 0
           },
-          "diffPixels": 458,
-          "diffPct": 2.17,
+          "diffPixels": 297,
+          "diffPct": 1.41,
           "passPct": 2.5,
           "diffPng": "diff/react/components/radioField/3174-12708.png",
           "triptychPng": "diff/react/components/radioField/3174-12708.triptych.png"
@@ -2520,8 +3040,8 @@
             "dw": 0,
             "dh": 0
           },
-          "diffPixels": 174,
-          "diffPct": 0.82,
+          "diffPixels": 13,
+          "diffPct": 0.06,
           "passPct": 2.5,
           "diffPng": "diff/react/components/radioField/3174-12716.png",
           "triptychPng": "diff/react/components/radioField/3174-12716.triptych.png"
@@ -2565,7 +3085,7 @@
         "meanDiffPct": 2.99,
         "maxDiffPct": 3.07,
         "worstPair": "2236:15000",
-        "generatedAt": "2026-12-09T06:39:32.194Z"
+        "generatedAt": "2026-12-09T07:49:27.795Z"
       },
       "pairs": [
         {
@@ -2760,7 +3280,7 @@
         "unsupported": 0,
         "ignored": 0,
         "slotHug": 0,
-        "meanDiffPct": 1.87,
+        "meanDiffPct": 2.02,
         "maxDiffPct": 2.07,
         "worstPair": "589:17890"
       },
@@ -2776,10 +3296,10 @@
         "unsupported": 0,
         "ignored": 0,
         "slotHug": 0,
-        "meanDiffPct": 1.87,
+        "meanDiffPct": 2.02,
         "maxDiffPct": 2.07,
         "worstPair": "589:17890",
-        "generatedAt": "2026-12-09T06:39:32.194Z"
+        "generatedAt": "2026-12-09T07:49:27.795Z"
       },
       "pairs": [
         {
@@ -2936,8 +3456,8 @@
             1,
             1
           ],
-          "diffPixels": 599,
-          "diffPct": 1.13,
+          "diffPixels": 1062,
+          "diffPct": 2.01,
           "passPct": 3,
           "diffPng": "diff/react/components/textareaField/9762-3114.png",
           "triptychPng": "diff/react/components/textareaField/9762-3114.triptych.png"
@@ -2968,7 +3488,7 @@
             1,
             1
           ],
-          "diffPixels": 1059,
+          "diffPixels": 1062,
           "diffPct": 2.01,
           "passPct": 3,
           "diffPng": "diff/react/components/textareaField/622-21308.png",
@@ -3057,7 +3577,7 @@
         "meanDiffPct": 0.47,
         "maxDiffPct": 0.65,
         "worstPair": "4185:3815",
-        "generatedAt": "2026-12-09T06:39:32.194Z"
+        "generatedAt": "2026-12-09T07:49:27.795Z"
       },
       "pairs": [
         {
@@ -3765,7 +4285,7 @@
         "meanDiffPct": 1.02,
         "maxDiffPct": 2.89,
         "worstPair": "2072:9433",
-        "generatedAt": "2026-12-09T06:39:32.194Z"
+        "generatedAt": "2026-12-09T07:49:27.795Z"
       },
       "pairs": [
         {
@@ -3942,7 +4462,7 @@
         "meanDiffPct": 0.88,
         "maxDiffPct": 0.88,
         "worstPair": "192:31534",
-        "generatedAt": "2026-12-09T06:39:32.194Z"
+        "generatedAt": "2026-12-09T07:49:27.795Z"
       },
       "pairs": [
         {
@@ -4009,7 +4529,7 @@
         "meanDiffPct": 1.16,
         "maxDiffPct": 1.23,
         "worstPair": "9762:697",
-        "generatedAt": "2026-12-09T06:39:32.194Z"
+        "generatedAt": "2026-12-09T07:49:27.795Z"
       },
       "pairs": [
         {
@@ -4113,7 +4633,7 @@
         "meanDiffPct": 1.47,
         "maxDiffPct": 1.47,
         "worstPair": "197:19741",
-        "generatedAt": "2026-12-09T06:39:32.194Z"
+        "generatedAt": "2026-12-09T07:49:27.795Z"
       },
       "pairs": [
         {
@@ -4161,7 +4681,7 @@
         "unsupported": 0,
         "ignored": 0,
         "slotHug": 0,
-        "meanDiffPct": 0.59,
+        "meanDiffPct": 0.48,
         "maxDiffPct": 0.73,
         "worstPair": "348:15934"
       },
@@ -4177,10 +4697,10 @@
         "unsupported": 0,
         "ignored": 0,
         "slotHug": 0,
-        "meanDiffPct": 0.59,
+        "meanDiffPct": 0.48,
         "maxDiffPct": 0.73,
         "worstPair": "348:15934",
-        "generatedAt": "2026-12-09T06:39:32.194Z"
+        "generatedAt": "2026-12-09T07:49:27.795Z"
       },
       "pairs": [
         {
@@ -4204,8 +4724,8 @@
             "dw": 0,
             "dh": 0
           },
-          "diffPixels": 21645,
-          "diffPct": 0.46,
+          "diffPixels": 11485,
+          "diffPct": 0.24,
           "passPct": 1,
           "diffPng": "diff/react/components/heroForm/2143-13799.png",
           "triptychPng": "diff/react/components/heroForm/2143-13799.triptych.png"
@@ -4249,34 +4769,34 @@
         "passPct": 1,
         "variants": 24,
         "diffed": 12,
-        "pass": 11,
-        "fail": 1,
+        "pass": 12,
+        "fail": 0,
         "noStory": 0,
         "noBaseline": 0,
         "deferred": 12,
         "unsupported": 0,
         "ignored": 0,
         "slotHug": 0,
-        "meanDiffPct": 0.11,
-        "maxDiffPct": 1.14,
-        "worstPair": "11:11541"
+        "meanDiffPct": 0.02,
+        "maxDiffPct": 0.14,
+        "worstPair": "34:12247"
       },
       "previous": {
         "passPct": 1,
         "variants": 24,
         "diffed": 12,
-        "pass": 11,
-        "fail": 1,
+        "pass": 12,
+        "fail": 0,
         "noStory": 0,
         "noBaseline": 0,
         "deferred": 12,
         "unsupported": 0,
         "ignored": 0,
         "slotHug": 0,
-        "meanDiffPct": 0.11,
-        "maxDiffPct": 1.14,
-        "worstPair": "11:11541",
-        "generatedAt": "2026-12-09T06:39:32.194Z"
+        "meanDiffPct": 0.02,
+        "maxDiffPct": 0.14,
+        "worstPair": "34:12247",
+        "generatedAt": "2026-12-09T07:49:27.795Z"
       },
       "pairs": [
         {
@@ -4535,7 +5055,7 @@
           "storyId": "components-icon-button--state-disabled",
           "url": "http://localhost:6007/iframe.html?id=components-icon-button--state-disabled&viewMode=story&args=icon:star",
           "status": "diffed",
-          "pass": false,
+          "pass": true,
           "dims": {
             "baseline": [
               88,
@@ -4548,8 +5068,8 @@
             "dw": 0,
             "dh": 0
           },
-          "diffPixels": 88,
-          "diffPct": 1.14,
+          "diffPixels": 0,
+          "diffPct": 0,
           "passPct": 1,
           "diffPng": "diff/react/components/iconButton/11-11541.png",
           "triptychPng": "diff/react/components/iconButton/11-11541.triptych.png"
@@ -4791,8 +5311,8 @@
         "unsupported": 0,
         "ignored": 0,
         "slotHug": 0,
-        "meanDiffPct": 3.17,
-        "maxDiffPct": 4.67,
+        "meanDiffPct": 3.1,
+        "maxDiffPct": 4.52,
         "worstPair": "348:13518"
       },
       "previous": {
@@ -4807,10 +5327,10 @@
         "unsupported": 0,
         "ignored": 0,
         "slotHug": 0,
-        "meanDiffPct": 3.17,
-        "maxDiffPct": 4.67,
+        "meanDiffPct": 3.1,
+        "maxDiffPct": 4.52,
         "worstPair": "348:13518",
-        "generatedAt": "2026-12-09T06:39:32.194Z"
+        "generatedAt": "2026-12-09T07:49:27.795Z"
       },
       "pairs": [
         {
@@ -4829,13 +5349,13 @@
             ],
             "render": [
               2400,
-              1604
+              1632
             ],
             "dw": 0,
-            "dh": -136
+            "dh": -108
           },
-          "diffPixels": 69536,
-          "diffPct": 1.67,
+          "diffPixels": 70357,
+          "diffPct": 1.68,
           "passPct": 1,
           "diffPng": "diff/react/components/pageProductResults/2261-25363.png",
           "triptychPng": "diff/react/components/pageProductResults/2261-25363.triptych.png"
@@ -4861,8 +5381,8 @@
             "dw": 0,
             "dh": -680
           },
-          "diffPixels": 166426,
-          "diffPct": 4.67,
+          "diffPixels": 160941,
+          "diffPct": 4.52,
           "passPct": 1,
           "diffPng": "diff/react/components/pageProductResults/348-13518.png",
           "triptychPng": "diff/react/components/pageProductResults/348-13518.triptych.png"
@@ -4906,7 +5426,7 @@
         "meanDiffPct": 4.77,
         "maxDiffPct": 4.77,
         "worstPair": "157:10352",
-        "generatedAt": "2026-12-09T06:39:32.194Z"
+        "generatedAt": "2026-12-09T07:49:27.795Z"
       },
       "pairs": [
         {
@@ -4973,7 +5493,7 @@
         "meanDiffPct": 0.16,
         "maxDiffPct": 0.24,
         "worstPair": "2153:7839",
-        "generatedAt": "2026-12-09T06:39:32.194Z"
+        "generatedAt": "2026-12-09T07:49:27.795Z"
       },
       "pairs": [
         {
@@ -5069,7 +5589,7 @@
         "meanDiffPct": 0.07,
         "maxDiffPct": 0.1,
         "worstPair": "56:8833",
-        "generatedAt": "2026-12-09T06:39:32.194Z"
+        "generatedAt": "2026-12-09T07:49:27.795Z"
       },
       "pairs": [
         {
@@ -5521,7 +6041,7 @@
         "meanDiffPct": 0.23,
         "maxDiffPct": 0.26,
         "worstPair": "157:10319",
-        "generatedAt": "2026-12-09T06:39:32.194Z"
+        "generatedAt": "2026-12-09T07:49:27.795Z"
       },
       "pairs": [
         {
@@ -5617,7 +6137,7 @@
         "meanDiffPct": 0.1,
         "maxDiffPct": 0.1,
         "worstPair": "2087:8487",
-        "generatedAt": "2026-12-09T06:39:32.194Z"
+        "generatedAt": "2026-12-09T07:49:27.795Z"
       },
       "pairs": [
         {
@@ -5684,7 +6204,7 @@
         "meanDiffPct": 0.04,
         "maxDiffPct": 0.04,
         "worstPair": "2087:8486",
-        "generatedAt": "2026-12-09T06:39:32.194Z"
+        "generatedAt": "2026-12-09T07:49:27.795Z"
       },
       "pairs": [
         {
@@ -5751,7 +6271,7 @@
         "meanDiffPct": 0,
         "maxDiffPct": 0,
         "worstPair": "6062:16211",
-        "generatedAt": "2026-12-09T06:39:32.194Z"
+        "generatedAt": "2026-12-09T07:49:27.795Z"
       },
       "pairs": [
         {
@@ -5799,8 +6319,8 @@
         "unsupported": 0,
         "ignored": 0,
         "slotHug": 0,
-        "meanDiffPct": 0.01,
-        "maxDiffPct": 0.01,
+        "meanDiffPct": 0.88,
+        "maxDiffPct": 0.88,
         "worstPair": "2236:16106"
       },
       "previous": {
@@ -5815,10 +6335,10 @@
         "unsupported": 0,
         "ignored": 0,
         "slotHug": 0,
-        "meanDiffPct": 0.01,
-        "maxDiffPct": 0.01,
+        "meanDiffPct": 0.88,
+        "maxDiffPct": 0.88,
         "worstPair": "2236:16106",
-        "generatedAt": "2026-12-09T06:39:32.194Z"
+        "generatedAt": "2026-12-09T07:49:27.795Z"
       },
       "pairs": [
         {
@@ -5840,8 +6360,8 @@
             "dw": 0,
             "dh": 0
           },
-          "diffPixels": 29,
-          "diffPct": 0.01,
+          "diffPixels": 1843,
+          "diffPct": 0.88,
           "passPct": 1,
           "diffPng": "diff/react/components/reviewCard/2236-16106.png",
           "triptychPng": "diff/react/components/reviewCard/2236-16106.triptych.png"
@@ -5866,8 +6386,8 @@
         "unsupported": 0,
         "ignored": 0,
         "slotHug": 0,
-        "meanDiffPct": 0.86,
-        "maxDiffPct": 0.86,
+        "meanDiffPct": 0.62,
+        "maxDiffPct": 0.62,
         "worstPair": "2236:15082"
       },
       "previous": {
@@ -5882,10 +6402,10 @@
         "unsupported": 0,
         "ignored": 0,
         "slotHug": 0,
-        "meanDiffPct": 0.86,
-        "maxDiffPct": 0.86,
+        "meanDiffPct": 0.62,
+        "maxDiffPct": 0.62,
         "worstPair": "2236:15082",
-        "generatedAt": "2026-12-09T06:39:32.194Z"
+        "generatedAt": "2026-12-09T07:49:27.795Z"
       },
       "pairs": [
         {
@@ -5907,8 +6427,8 @@
             "dw": 0,
             "dh": 0
           },
-          "diffPixels": 1375,
-          "diffPct": 0.86,
+          "diffPixels": 997,
+          "diffPct": 0.62,
           "passPct": 1,
           "diffPng": "diff/react/components/statsCard/2236-15082.png",
           "triptychPng": "diff/react/components/statsCard/2236-15082.triptych.png"
@@ -5952,7 +6472,7 @@
         "meanDiffPct": 1.17,
         "maxDiffPct": 1.17,
         "worstPair": "7717:3946",
-        "generatedAt": "2026-12-09T06:39:32.194Z"
+        "generatedAt": "2026-12-09T07:49:27.795Z"
       },
       "pairs": [
         {
@@ -6019,7 +6539,7 @@
         "meanDiffPct": null,
         "maxDiffPct": null,
         "worstPair": null,
-        "generatedAt": "2026-12-09T06:39:32.194Z"
+        "generatedAt": "2026-12-09T07:49:27.795Z"
       },
       "pairs": [
         {
@@ -6146,7 +6666,7 @@
         "unsupported": 0,
         "ignored": 0,
         "slotHug": 0,
-        "meanDiffPct": 0.84,
+        "meanDiffPct": 0.99,
         "maxDiffPct": 1.2,
         "worstPair": "7722:3736"
       },
@@ -6162,10 +6682,10 @@
         "unsupported": 0,
         "ignored": 0,
         "slotHug": 0,
-        "meanDiffPct": 0.84,
+        "meanDiffPct": 0.99,
         "maxDiffPct": 1.2,
         "worstPair": "7722:3736",
-        "generatedAt": "2026-12-09T06:39:32.194Z"
+        "generatedAt": "2026-12-09T07:49:27.795Z"
       },
       "pairs": [
         {
@@ -6246,8 +6766,8 @@
             "dw": 0,
             "dh": 0
           },
-          "diffPixels": 841,
-          "diffPct": 0.23,
+          "diffPixels": 2957,
+          "diffPct": 0.82,
           "passPct": 2.5,
           "diffPng": "diff/react/components/pricingCard/1444-11847.png",
           "triptychPng": "diff/react/components/pricingCard/1444-11847.triptych.png"
@@ -6274,7 +6794,7 @@
             "dw": 0,
             "dh": 0
           },
-          "diffPixels": 2801,
+          "diffPixels": 2800,
           "diffPct": 0.78,
           "passPct": 2.5,
           "diffPng": "diff/react/components/pricingCard/1444-13104.png",
@@ -6300,8 +6820,8 @@
         "unsupported": 0,
         "ignored": 0,
         "slotHug": 0,
-        "meanDiffPct": 0.3,
-        "maxDiffPct": 0.3,
+        "meanDiffPct": 0.29,
+        "maxDiffPct": 0.29,
         "worstPair": "7753:4465"
       },
       "previous": {
@@ -6316,10 +6836,10 @@
         "unsupported": 0,
         "ignored": 0,
         "slotHug": 0,
-        "meanDiffPct": 0.3,
-        "maxDiffPct": 0.3,
+        "meanDiffPct": 0.29,
+        "maxDiffPct": 0.29,
         "worstPair": "7753:4465",
-        "generatedAt": "2026-12-09T06:39:32.194Z"
+        "generatedAt": "2026-12-09T07:49:27.795Z"
       },
       "pairs": [
         {
@@ -6341,8 +6861,8 @@
             "dw": 0,
             "dh": 0
           },
-          "diffPixels": 1072,
-          "diffPct": 0.3,
+          "diffPixels": 1056,
+          "diffPct": 0.29,
           "passPct": 1,
           "diffPng": "diff/react/components/productInfoCard/7753-4465.png",
           "triptychPng": "diff/react/components/productInfoCard/7753-4465.triptych.png"
@@ -6386,7 +6906,7 @@
         "meanDiffPct": 0.12,
         "maxDiffPct": 0.39,
         "worstPair": "9762:1125",
-        "generatedAt": "2026-12-09T06:39:32.194Z"
+        "generatedAt": "2026-12-09T07:49:27.795Z"
       },
       "pairs": [
         {
@@ -6776,7 +7296,7 @@
         "meanDiffPct": 0.01,
         "maxDiffPct": 0.01,
         "worstPair": "2010:15581",
-        "generatedAt": "2026-12-09T06:39:32.194Z"
+        "generatedAt": "2026-12-09T07:49:27.795Z"
       },
       "pairs": [
         {
@@ -6843,7 +7363,7 @@
         "meanDiffPct": null,
         "maxDiffPct": null,
         "worstPair": null,
-        "generatedAt": "2026-12-09T06:39:32.194Z"
+        "generatedAt": "2026-12-09T07:49:27.795Z"
       },
       "pairs": [
         {
@@ -6883,8 +7403,8 @@
         "passPct": 1,
         "variants": 2,
         "diffed": 2,
-        "pass": 0,
-        "fail": 2,
+        "pass": 2,
+        "fail": 0,
         "noStory": 0,
         "noBaseline": 0,
         "deferred": 0,
@@ -6899,8 +7419,8 @@
         "passPct": 1,
         "variants": 2,
         "diffed": 2,
-        "pass": 0,
-        "fail": 2,
+        "pass": 2,
+        "fail": 0,
         "noStory": 0,
         "noBaseline": 0,
         "deferred": 0,
@@ -6910,7 +7430,7 @@
         "meanDiffPct": 0,
         "maxDiffPct": 0,
         "worstPair": "2010:10204",
-        "generatedAt": "2026-12-09T06:39:32.194Z"
+        "generatedAt": "2026-12-09T07:49:27.795Z"
       },
       "pairs": [
         {
@@ -6921,7 +7441,7 @@
           "storyId": "components-text-list--default",
           "url": "http://localhost:6007/iframe.html?id=components-text-list--default&viewMode=story&args=hasTitle:!false",
           "status": "diffed",
-          "pass": false,
+          "pass": true,
           "dims": {
             "baseline": [
               178,
@@ -6929,10 +7449,10 @@
             ],
             "render": [
               178,
-              456
+              452
             ],
             "dw": 0,
-            "dh": 4
+            "dh": 0
           },
           "diffPixels": 0,
           "diffPct": 0,
@@ -6948,7 +7468,7 @@
           "storyId": "components-text-list--density-tight",
           "url": "http://localhost:6007/iframe.html?id=components-text-list--density-tight&viewMode=story&args=hasTitle:!false",
           "status": "diffed",
-          "pass": false,
+          "pass": true,
           "dims": {
             "baseline": [
               178,
@@ -6956,10 +7476,10 @@
             ],
             "render": [
               178,
-              408
+              404
             ],
             "dw": 0,
-            "dh": 4
+            "dh": 0
           },
           "diffPixels": 0,
           "diffPct": 0,
@@ -7006,7 +7526,7 @@
         "meanDiffPct": 0,
         "maxDiffPct": 0,
         "worstPair": "2077:11663",
-        "generatedAt": "2026-12-09T06:39:32.194Z"
+        "generatedAt": "2026-12-09T07:49:27.795Z"
       },
       "pairs": [
         {
@@ -7073,7 +7593,7 @@
         "meanDiffPct": 0,
         "maxDiffPct": 0,
         "worstPair": "2142:11622",
-        "generatedAt": "2026-12-09T06:39:32.194Z"
+        "generatedAt": "2026-12-09T07:49:27.795Z"
       },
       "pairs": [
         {
@@ -7141,35 +7661,35 @@
       "summary": {
         "passPct": 1,
         "variants": 1,
-        "diffed": 0,
-        "pass": 0,
+        "diffed": 1,
+        "pass": 1,
         "fail": 0,
         "noStory": 0,
         "noBaseline": 0,
         "deferred": 0,
         "unsupported": 0,
         "ignored": 0,
-        "slotHug": 1,
-        "meanDiffPct": null,
-        "maxDiffPct": null,
-        "worstPair": null
+        "slotHug": 0,
+        "meanDiffPct": 0.2,
+        "maxDiffPct": 0.2,
+        "worstPair": "2087:8484"
       },
       "previous": {
         "passPct": 1,
         "variants": 1,
-        "diffed": 0,
-        "pass": 0,
+        "diffed": 1,
+        "pass": 1,
         "fail": 0,
         "noStory": 0,
         "noBaseline": 0,
         "deferred": 0,
         "unsupported": 0,
         "ignored": 0,
-        "slotHug": 1,
-        "meanDiffPct": null,
-        "maxDiffPct": null,
-        "worstPair": null,
-        "generatedAt": "2026-12-09T06:39:32.194Z"
+        "slotHug": 0,
+        "meanDiffPct": 0.2,
+        "maxDiffPct": 0.2,
+        "worstPair": "2087:8484",
+        "generatedAt": "2026-12-09T07:49:27.795Z"
       },
       "pairs": [
         {
@@ -7177,8 +7697,8 @@
           "config": {},
           "storyId": "components-text-small--default",
           "url": "http://localhost:6007/iframe.html?id=components-text-small--default&viewMode=story&args=text:Text%20Small",
-          "status": "slot-hug",
-          "pass": null,
+          "status": "diffed",
+          "pass": true,
           "dims": {
             "baseline": [
               138,
@@ -7186,10 +7706,10 @@
             ],
             "render": [
               138,
-              38
+              40
             ],
             "dw": 0,
-            "dh": -2
+            "dh": 0
           },
           "diffPixels": 11,
           "diffPct": 0.2,
@@ -7236,7 +7756,7 @@
         "meanDiffPct": 0.06,
         "maxDiffPct": 0.06,
         "worstPair": "9762:1426",
-        "generatedAt": "2026-12-09T06:39:32.194Z"
+        "generatedAt": "2026-12-09T07:49:27.795Z"
       },
       "pairs": [
         {
@@ -7332,7 +7852,7 @@
         "meanDiffPct": 0.17,
         "maxDiffPct": 0.17,
         "worstPair": "9762:720",
-        "generatedAt": "2026-12-09T06:39:32.194Z"
+        "generatedAt": "2026-12-09T07:49:27.795Z"
       },
       "pairs": [
         {
@@ -7403,7 +7923,7 @@
         "meanDiffPct": 0.84,
         "maxDiffPct": 0.84,
         "worstPair": "9762:728",
-        "generatedAt": "2026-12-09T06:39:32.194Z"
+        "generatedAt": "2026-12-09T07:49:27.795Z"
       },
       "pairs": [
         {
@@ -7470,7 +7990,7 @@
         "meanDiffPct": 0.01,
         "maxDiffPct": 0.01,
         "worstPair": "9762:760",
-        "generatedAt": "2026-12-09T06:39:32.194Z"
+        "generatedAt": "2026-12-09T07:49:27.795Z"
       },
       "pairs": [
         {
@@ -7537,7 +8057,7 @@
         "meanDiffPct": 0.04,
         "maxDiffPct": 0.07,
         "worstPair": "6:11063",
-        "generatedAt": "2026-12-09T06:39:32.194Z"
+        "generatedAt": "2026-12-09T07:49:27.795Z"
       },
       "pairs": [
         {
@@ -7643,7 +8163,7 @@
         "meanDiffPct": 0,
         "maxDiffPct": 0,
         "worstPair": "9762:731",
-        "generatedAt": "2026-12-09T06:39:32.194Z"
+        "generatedAt": "2026-12-09T07:49:27.795Z"
       },
       "pairs": [
         {
@@ -7710,7 +8230,7 @@
         "meanDiffPct": 0,
         "maxDiffPct": 0,
         "worstPair": "9762:739",
-        "generatedAt": "2026-12-09T06:39:32.194Z"
+        "generatedAt": "2026-12-09T07:49:27.795Z"
       },
       "pairs": [
         {
@@ -7777,7 +8297,7 @@
         "meanDiffPct": 0.05,
         "maxDiffPct": 0.08,
         "worstPair": "514:10844",
-        "generatedAt": "2026-12-09T06:39:32.194Z"
+        "generatedAt": "2026-12-09T07:49:27.795Z"
       },
       "pairs": [
         {
@@ -8099,7 +8619,7 @@
         "meanDiffPct": 0.02,
         "maxDiffPct": 0.03,
         "worstPair": "524:511",
-        "generatedAt": "2026-12-09T06:39:32.194Z"
+        "generatedAt": "2026-12-09T07:49:27.795Z"
       },
       "pairs": [
         {
@@ -8195,7 +8715,7 @@
         "meanDiffPct": 0.03,
         "maxDiffPct": 0.05,
         "worstPair": "7768:19969",
-        "generatedAt": "2026-12-09T06:39:32.194Z"
+        "generatedAt": "2026-12-09T07:49:27.795Z"
       },
       "pairs": [
         {
@@ -8338,7 +8858,7 @@
         "meanDiffPct": 0.3,
         "maxDiffPct": 0.6,
         "worstPair": "7753:4609",
-        "generatedAt": "2026-12-09T06:39:32.194Z"
+        "generatedAt": "2026-12-09T07:49:27.795Z"
       },
       "pairs": [
         {
@@ -8434,7 +8954,7 @@
         "meanDiffPct": 2.02,
         "maxDiffPct": 2.02,
         "worstPair": "9762:899",
-        "generatedAt": "2026-12-09T06:39:32.194Z"
+        "generatedAt": "2026-12-09T07:49:27.795Z"
       },
       "pairs": [
         {
@@ -8501,7 +9021,7 @@
         "meanDiffPct": 0,
         "maxDiffPct": 0,
         "worstPair": "9762:868",
-        "generatedAt": "2026-12-09T06:39:32.194Z"
+        "generatedAt": "2026-12-09T07:49:27.795Z"
       },
       "pairs": [
         {
@@ -8568,7 +9088,7 @@
         "meanDiffPct": 2,
         "maxDiffPct": 2,
         "worstPair": "9762:903",
-        "generatedAt": "2026-12-09T06:39:32.194Z"
+        "generatedAt": "2026-12-09T07:49:27.795Z"
       },
       "pairs": [
         {
@@ -8635,7 +9155,7 @@
         "meanDiffPct": 0.06,
         "maxDiffPct": 0.1,
         "worstPair": "9762:871",
-        "generatedAt": "2026-12-09T06:39:32.194Z"
+        "generatedAt": "2026-12-09T07:49:27.795Z"
       },
       "pairs": [
         {
@@ -8741,7 +9261,7 @@
         "meanDiffPct": 0.05,
         "maxDiffPct": 0.05,
         "worstPair": "9762:891",
-        "generatedAt": "2026-12-09T06:39:32.194Z"
+        "generatedAt": "2026-12-09T07:49:27.795Z"
       },
       "pairs": [
         {
@@ -8874,7 +9394,7 @@
         "meanDiffPct": 0.02,
         "maxDiffPct": 0.03,
         "worstPair": "9762:881",
-        "generatedAt": "2026-12-09T06:39:32.194Z"
+        "generatedAt": "2026-12-09T07:49:27.795Z"
       },
       "pairs": [
         {
@@ -8980,7 +9500,7 @@
         "meanDiffPct": 0.02,
         "maxDiffPct": 0.03,
         "worstPair": "589:17677",
-        "generatedAt": "2026-12-09T06:39:32.194Z"
+        "generatedAt": "2026-12-09T07:49:27.795Z"
       },
       "pairs": [
         {
@@ -9096,7 +9616,7 @@
         "meanDiffPct": 0.24,
         "maxDiffPct": 0.24,
         "worstPair": "3729:12962",
-        "generatedAt": "2026-12-09T06:39:32.194Z"
+        "generatedAt": "2026-12-09T07:49:27.795Z"
       },
       "pairs": [
         {
@@ -9216,7 +9736,7 @@
         "meanDiffPct": 0.06,
         "maxDiffPct": 0.06,
         "worstPair": "3729:13362",
-        "generatedAt": "2026-12-09T06:39:32.194Z"
+        "generatedAt": "2026-12-09T07:49:27.795Z"
       },
       "pairs": [
         {
@@ -9243,6 +9763,3966 @@
           "passPct": 1,
           "diffPng": "diff/react/components/tabs/3729-13362.png",
           "triptychPng": "diff/react/components/tabs/3729-13362.triptych.png"
+        }
+      ]
+    },
+    "accordion": {
+      "title": "Accordion",
+      "priority": {
+        "depth": 0,
+        "leaf": false
+      },
+      "summary": {
+        "passPct": 1,
+        "variants": 1,
+        "diffed": 1,
+        "pass": 0,
+        "fail": 1,
+        "noStory": 0,
+        "noBaseline": 0,
+        "deferred": 0,
+        "unsupported": 0,
+        "ignored": 0,
+        "slotHug": 0,
+        "meanDiffPct": 1.98,
+        "maxDiffPct": 1.98,
+        "worstPair": "7753:4779"
+      },
+      "previous": {
+        "passPct": 1,
+        "variants": 1,
+        "diffed": 1,
+        "pass": 0,
+        "fail": 1,
+        "noStory": 0,
+        "noBaseline": 0,
+        "deferred": 0,
+        "unsupported": 0,
+        "ignored": 0,
+        "slotHug": 0,
+        "meanDiffPct": 1.98,
+        "maxDiffPct": 1.98,
+        "worstPair": "7753:4779",
+        "generatedAt": "2026-12-09T07:49:27.795Z"
+      },
+      "pairs": [
+        {
+          "nodeId": "7753:4779",
+          "config": {},
+          "storyId": "components-accordion--default",
+          "url": "http://localhost:6007/iframe.html?id=components-accordion--default&viewMode=story",
+          "status": "diffed",
+          "pass": false,
+          "dims": {
+            "baseline": [
+              1280,
+              772
+            ],
+            "render": [
+              1280,
+              668
+            ],
+            "dw": 0,
+            "dh": -104
+          },
+          "diffPixels": 19569,
+          "diffPct": 1.98,
+          "passPct": 1,
+          "diffPng": "diff/react/components/accordion/7753-4779.png",
+          "triptychPng": "diff/react/components/accordion/7753-4779.triptych.png"
+        }
+      ]
+    },
+    "accordionItem": {
+      "title": "Accordion Item",
+      "priority": {
+        "depth": 0,
+        "leaf": false
+      },
+      "summary": {
+        "passPct": 1,
+        "variants": 2,
+        "diffed": 0,
+        "pass": 0,
+        "fail": 0,
+        "noStory": 0,
+        "noBaseline": 0,
+        "deferred": 2,
+        "unsupported": 0,
+        "ignored": 0,
+        "slotHug": 0,
+        "meanDiffPct": null,
+        "maxDiffPct": null,
+        "worstPair": null
+      },
+      "previous": {
+        "passPct": 1,
+        "variants": 2,
+        "diffed": 0,
+        "pass": 0,
+        "fail": 0,
+        "noStory": 0,
+        "noBaseline": 0,
+        "deferred": 2,
+        "unsupported": 0,
+        "ignored": 0,
+        "slotHug": 0,
+        "meanDiffPct": null,
+        "maxDiffPct": null,
+        "worstPair": null,
+        "generatedAt": "2026-12-09T07:49:27.795Z"
+      },
+      "pairs": [
+        {
+          "nodeId": "7723:4487",
+          "config": {
+            "State": "Open"
+          },
+          "storyId": null,
+          "url": null,
+          "status": "deferred-unrepresentable",
+          "pass": null,
+          "note": "no story pins content; the value cannot travel in a Storybook args URL"
+        },
+        {
+          "nodeId": "7723:4485",
+          "config": {
+            "State": "Closed"
+          },
+          "storyId": null,
+          "url": null,
+          "status": "deferred-unrepresentable",
+          "pass": null,
+          "note": "no story pins content; the value cannot travel in a Storybook args URL"
+        }
+      ]
+    },
+    "aiChatbot": {
+      "title": "AI Chatbot",
+      "priority": {
+        "depth": 0,
+        "leaf": false
+      },
+      "summary": {
+        "passPct": 1,
+        "variants": 2,
+        "diffed": 2,
+        "pass": 0,
+        "fail": 2,
+        "noStory": 0,
+        "noBaseline": 0,
+        "deferred": 0,
+        "unsupported": 0,
+        "ignored": 0,
+        "slotHug": 0,
+        "meanDiffPct": 3.07,
+        "maxDiffPct": 4.36,
+        "worstPair": "4331:7192"
+      },
+      "previous": {
+        "passPct": 1,
+        "variants": 2,
+        "diffed": 2,
+        "pass": 0,
+        "fail": 2,
+        "noStory": 0,
+        "noBaseline": 0,
+        "deferred": 0,
+        "unsupported": 0,
+        "ignored": 0,
+        "slotHug": 0,
+        "meanDiffPct": 3.07,
+        "maxDiffPct": 4.36,
+        "worstPair": "4331:7192",
+        "generatedAt": "2026-12-09T07:49:27.795Z"
+      },
+      "pairs": [
+        {
+          "nodeId": "4309:7517",
+          "config": {
+            "Device": "Desktop"
+          },
+          "storyId": "components-ai-chatbot--default",
+          "url": "http://localhost:6007/iframe.html?id=components-ai-chatbot--default&viewMode=story",
+          "status": "diffed",
+          "pass": false,
+          "dims": {
+            "baseline": [
+              2400,
+              2078
+            ],
+            "render": [
+              2400,
+              2078
+            ],
+            "dw": 0,
+            "dh": 0
+          },
+          "diffPixels": 88519,
+          "diffPct": 1.77,
+          "passPct": 1,
+          "diffPng": "diff/react/components/aiChatbot/4309-7517.png",
+          "triptychPng": "diff/react/components/aiChatbot/4309-7517.triptych.png"
+        },
+        {
+          "nodeId": "4331:7192",
+          "config": {
+            "Device": "Mobile"
+          },
+          "storyId": "components-ai-chatbot--device-mobile",
+          "url": "http://localhost:6007/iframe.html?id=components-ai-chatbot--device-mobile&viewMode=story",
+          "status": "diffed",
+          "pass": false,
+          "dims": {
+            "baseline": [
+              750,
+              3162
+            ],
+            "render": [
+              750,
+              144
+            ],
+            "dw": 0,
+            "dh": -3018
+          },
+          "diffPixels": 103394,
+          "diffPct": 4.36,
+          "passPct": 1,
+          "diffPng": "diff/react/components/aiChatbot/4331-7192.png",
+          "triptychPng": "diff/react/components/aiChatbot/4331-7192.triptych.png"
+        }
+      ]
+    },
+    "cardGridIcon": {
+      "title": "Card Grid Icon",
+      "priority": {
+        "depth": 0,
+        "leaf": false
+      },
+      "summary": {
+        "passPct": 1,
+        "variants": 2,
+        "diffed": 2,
+        "pass": 0,
+        "fail": 2,
+        "noStory": 0,
+        "noBaseline": 0,
+        "deferred": 0,
+        "unsupported": 0,
+        "ignored": 0,
+        "slotHug": 0,
+        "meanDiffPct": 2.36,
+        "maxDiffPct": 3.08,
+        "worstPair": "348:13222"
+      },
+      "previous": {
+        "passPct": 1,
+        "variants": 2,
+        "diffed": 2,
+        "pass": 0,
+        "fail": 2,
+        "noStory": 0,
+        "noBaseline": 0,
+        "deferred": 0,
+        "unsupported": 0,
+        "ignored": 0,
+        "slotHug": 0,
+        "meanDiffPct": 2.36,
+        "maxDiffPct": 3.08,
+        "worstPair": "348:13222",
+        "generatedAt": "2026-12-09T07:49:27.795Z"
+      },
+      "pairs": [
+        {
+          "nodeId": "2143:14417",
+          "config": {
+            "Platform": "Desktop"
+          },
+          "storyId": "components-card-grid-icon--default",
+          "url": "http://localhost:6007/iframe.html?id=components-card-grid-icon--default&viewMode=story",
+          "status": "diffed",
+          "pass": false,
+          "dims": {
+            "baseline": [
+              2400,
+              1102
+            ],
+            "render": [
+              2400,
+              916
+            ],
+            "dw": 0,
+            "dh": -186
+          },
+          "diffPixels": 43351,
+          "diffPct": 1.64,
+          "passPct": 1,
+          "diffPng": "diff/react/components/cardGridIcon/2143-14417.png",
+          "triptychPng": "diff/react/components/cardGridIcon/2143-14417.triptych.png"
+        },
+        {
+          "nodeId": "348:13222",
+          "config": {
+            "Platform": "Mobile"
+          },
+          "storyId": "components-card-grid-icon--platform-mobile",
+          "url": "http://localhost:6007/iframe.html?id=components-card-grid-icon--platform-mobile&viewMode=story",
+          "status": "diffed",
+          "pass": false,
+          "dims": {
+            "baseline": [
+              750,
+              2054
+            ],
+            "render": [
+              750,
+              1124
+            ],
+            "dw": 0,
+            "dh": -930
+          },
+          "diffPixels": 47392,
+          "diffPct": 3.08,
+          "passPct": 1,
+          "diffPng": "diff/react/components/cardGridIcon/348-13222.png",
+          "triptychPng": "diff/react/components/cardGridIcon/348-13222.triptych.png"
+        }
+      ]
+    },
+    "cardGridPricing": {
+      "title": "Card Grid Pricing",
+      "priority": {
+        "depth": 0,
+        "leaf": false
+      },
+      "summary": {
+        "passPct": 1,
+        "variants": 2,
+        "diffed": 2,
+        "pass": 0,
+        "fail": 2,
+        "noStory": 0,
+        "noBaseline": 0,
+        "deferred": 0,
+        "unsupported": 0,
+        "ignored": 0,
+        "slotHug": 0,
+        "meanDiffPct": 13.69,
+        "maxDiffPct": 16.43,
+        "worstPair": "348:14984"
+      },
+      "previous": {
+        "passPct": 1,
+        "variants": 2,
+        "diffed": 2,
+        "pass": 0,
+        "fail": 2,
+        "noStory": 0,
+        "noBaseline": 0,
+        "deferred": 0,
+        "unsupported": 0,
+        "ignored": 0,
+        "slotHug": 0,
+        "meanDiffPct": 13.69,
+        "maxDiffPct": 16.43,
+        "worstPair": "348:14984",
+        "generatedAt": "2026-12-09T07:49:27.795Z"
+      },
+      "pairs": [
+        {
+          "nodeId": "2142:10786",
+          "config": {
+            "Platform": "Desktop"
+          },
+          "storyId": "components-card-grid-pricing--default",
+          "url": "http://localhost:6007/iframe.html?id=components-card-grid-pricing--default&viewMode=story",
+          "status": "diffed",
+          "pass": false,
+          "dims": {
+            "baseline": [
+              2400,
+              1206
+            ],
+            "render": [
+              2400,
+              1142
+            ],
+            "dw": 0,
+            "dh": -64
+          },
+          "diffPixels": 316884,
+          "diffPct": 10.95,
+          "passPct": 1,
+          "diffPng": "diff/react/components/cardGridPricing/2142-10786.png",
+          "triptychPng": "diff/react/components/cardGridPricing/2142-10786.triptych.png"
+        },
+        {
+          "nodeId": "348:14984",
+          "config": {
+            "Platform": "Mobile"
+          },
+          "storyId": "components-card-grid-pricing--platform-mobile",
+          "url": "http://localhost:6007/iframe.html?id=components-card-grid-pricing--platform-mobile&viewMode=story",
+          "status": "diffed",
+          "pass": false,
+          "dims": {
+            "baseline": [
+              750,
+              2098
+            ],
+            "render": [
+              750,
+              2034
+            ],
+            "dw": 0,
+            "dh": -64
+          },
+          "diffPixels": 258553,
+          "diffPct": 16.43,
+          "passPct": 1,
+          "diffPng": "diff/react/components/cardGridPricing/348-14984.png",
+          "triptychPng": "diff/react/components/cardGridPricing/348-14984.triptych.png"
+        }
+      ]
+    },
+    "footer": {
+      "title": "Footer",
+      "priority": {
+        "depth": 0,
+        "leaf": false
+      },
+      "summary": {
+        "passPct": 1,
+        "variants": 2,
+        "diffed": 2,
+        "pass": 0,
+        "fail": 2,
+        "noStory": 0,
+        "noBaseline": 0,
+        "deferred": 0,
+        "unsupported": 0,
+        "ignored": 0,
+        "slotHug": 0,
+        "meanDiffPct": 1.94,
+        "maxDiffPct": 2.21,
+        "worstPair": "321:11146"
+      },
+      "previous": {
+        "passPct": 1,
+        "variants": 2,
+        "diffed": 2,
+        "pass": 0,
+        "fail": 2,
+        "noStory": 0,
+        "noBaseline": 0,
+        "deferred": 0,
+        "unsupported": 0,
+        "ignored": 0,
+        "slotHug": 0,
+        "meanDiffPct": 1.94,
+        "maxDiffPct": 2.21,
+        "worstPair": "321:11146",
+        "generatedAt": "2026-12-09T07:49:27.795Z"
+      },
+      "pairs": [
+        {
+          "nodeId": "7717:4142",
+          "config": {
+            "Platform": "Desktop"
+          },
+          "storyId": "components-footer--default",
+          "url": "http://localhost:6007/iframe.html?id=components-footer--default&viewMode=story",
+          "status": "diffed",
+          "pass": false,
+          "dims": {
+            "baseline": [
+              2400,
+              936
+            ],
+            "render": [
+              2400,
+              938
+            ],
+            "dw": 0,
+            "dh": 2
+          },
+          "diffPixels": 37928,
+          "diffPct": 1.68,
+          "passPct": 1,
+          "diffPng": "diff/react/components/footer/7717-4142.png",
+          "triptychPng": "diff/react/components/footer/7717-4142.triptych.png"
+        },
+        {
+          "nodeId": "321:11146",
+          "config": {
+            "Platform": "Mobile"
+          },
+          "storyId": "components-footer--platform-mobile",
+          "url": "http://localhost:6007/iframe.html?id=components-footer--platform-mobile&viewMode=story",
+          "status": "diffed",
+          "pass": false,
+          "dims": {
+            "baseline": [
+              750,
+              1838
+            ],
+            "render": [
+              750,
+              1000
+            ],
+            "dw": 0,
+            "dh": -838
+          },
+          "diffPixels": 30528,
+          "diffPct": 2.21,
+          "passPct": 1,
+          "diffPng": "diff/react/components/footer/321-11146.png",
+          "triptychPng": "diff/react/components/footer/321-11146.triptych.png"
+        }
+      ]
+    },
+    "formForgotPassword": {
+      "title": "Form Forgot Password",
+      "priority": {
+        "depth": 0,
+        "leaf": false
+      },
+      "summary": {
+        "passPct": 1,
+        "variants": 1,
+        "diffed": 1,
+        "pass": 0,
+        "fail": 1,
+        "noStory": 0,
+        "noBaseline": 0,
+        "deferred": 0,
+        "unsupported": 0,
+        "ignored": 0,
+        "slotHug": 0,
+        "meanDiffPct": 6.12,
+        "maxDiffPct": 6.12,
+        "worstPair": "197:19744"
+      },
+      "previous": {
+        "passPct": 1,
+        "variants": 1,
+        "diffed": 1,
+        "pass": 0,
+        "fail": 1,
+        "noStory": 0,
+        "noBaseline": 0,
+        "deferred": 0,
+        "unsupported": 0,
+        "ignored": 0,
+        "slotHug": 0,
+        "meanDiffPct": 6.12,
+        "maxDiffPct": 6.12,
+        "worstPair": "197:19744",
+        "generatedAt": "2026-12-09T07:49:27.795Z"
+      },
+      "pairs": [
+        {
+          "nodeId": "197:19744",
+          "config": {},
+          "storyId": "components-form-forgot-password--default",
+          "url": "http://localhost:6007/iframe.html?id=components-form-forgot-password--default&viewMode=story",
+          "status": "diffed",
+          "pass": false,
+          "dims": {
+            "baseline": [
+              640,
+              364
+            ],
+            "render": [
+              640,
+              364
+            ],
+            "dw": 0,
+            "dh": 0
+          },
+          "diffPixels": 14259,
+          "diffPct": 6.12,
+          "passPct": 1,
+          "diffPng": "diff/react/components/formForgotPassword/197-19744.png",
+          "triptychPng": "diff/react/components/formForgotPassword/197-19744.triptych.png"
+        }
+      ]
+    },
+    "formLogIn": {
+      "title": "Form Log In",
+      "priority": {
+        "depth": 0,
+        "leaf": false
+      },
+      "summary": {
+        "passPct": 1,
+        "variants": 1,
+        "diffed": 1,
+        "pass": 0,
+        "fail": 1,
+        "noStory": 0,
+        "noBaseline": 0,
+        "deferred": 0,
+        "unsupported": 0,
+        "ignored": 0,
+        "slotHug": 0,
+        "meanDiffPct": 1.46,
+        "maxDiffPct": 1.46,
+        "worstPair": "197:19740"
+      },
+      "previous": {
+        "passPct": 1,
+        "variants": 1,
+        "diffed": 1,
+        "pass": 0,
+        "fail": 1,
+        "noStory": 0,
+        "noBaseline": 0,
+        "deferred": 0,
+        "unsupported": 0,
+        "ignored": 0,
+        "slotHug": 0,
+        "meanDiffPct": 1.46,
+        "maxDiffPct": 1.46,
+        "worstPair": "197:19740",
+        "generatedAt": "2026-12-09T07:49:27.795Z"
+      },
+      "pairs": [
+        {
+          "nodeId": "197:19740",
+          "config": {},
+          "storyId": "components-form-log-in--default",
+          "url": "http://localhost:6007/iframe.html?id=components-form-log-in--default&viewMode=story",
+          "status": "diffed",
+          "pass": false,
+          "dims": {
+            "baseline": [
+              640,
+              644
+            ],
+            "render": [
+              640,
+              644
+            ],
+            "dw": 0,
+            "dh": 0
+          },
+          "diffPixels": 6038,
+          "diffPct": 1.46,
+          "passPct": 1,
+          "diffPng": "diff/react/components/formLogIn/197-19740.png",
+          "triptychPng": "diff/react/components/formLogIn/197-19740.triptych.png"
+        }
+      ]
+    },
+    "formNewsletter": {
+      "title": "Form Newsletter",
+      "priority": {
+        "depth": 0,
+        "leaf": false
+      },
+      "summary": {
+        "passPct": 1,
+        "variants": 1,
+        "diffed": 1,
+        "pass": 0,
+        "fail": 1,
+        "noStory": 0,
+        "noBaseline": 0,
+        "deferred": 0,
+        "unsupported": 0,
+        "ignored": 0,
+        "slotHug": 0,
+        "meanDiffPct": 3.15,
+        "maxDiffPct": 3.15,
+        "worstPair": "197:19743"
+      },
+      "previous": {
+        "passPct": 1,
+        "variants": 1,
+        "diffed": 1,
+        "pass": 0,
+        "fail": 1,
+        "noStory": 0,
+        "noBaseline": 0,
+        "deferred": 0,
+        "unsupported": 0,
+        "ignored": 0,
+        "slotHug": 0,
+        "meanDiffPct": 3.15,
+        "maxDiffPct": 3.15,
+        "worstPair": "197:19743",
+        "generatedAt": "2026-12-09T07:49:27.795Z"
+      },
+      "pairs": [
+        {
+          "nodeId": "197:19743",
+          "config": {},
+          "storyId": "components-form-newsletter--default",
+          "url": "http://localhost:6007/iframe.html?id=components-form-newsletter--default&viewMode=story",
+          "status": "diffed",
+          "pass": false,
+          "dims": {
+            "baseline": [
+              675,
+              80
+            ],
+            "render": [
+              676,
+              80
+            ],
+            "dw": 1,
+            "dh": 0
+          },
+          "nodeOverflow": [
+            1,
+            1
+          ],
+          "diffPixels": 1704,
+          "diffPct": 3.15,
+          "passPct": 1,
+          "diffPng": "diff/react/components/formNewsletter/197-19743.png",
+          "triptychPng": "diff/react/components/formNewsletter/197-19743.triptych.png"
+        }
+      ]
+    },
+    "formRegister": {
+      "title": "Form Register",
+      "priority": {
+        "depth": 0,
+        "leaf": false
+      },
+      "summary": {
+        "passPct": 1,
+        "variants": 1,
+        "diffed": 1,
+        "pass": 0,
+        "fail": 1,
+        "noStory": 0,
+        "noBaseline": 0,
+        "deferred": 0,
+        "unsupported": 0,
+        "ignored": 0,
+        "slotHug": 0,
+        "meanDiffPct": 1.34,
+        "maxDiffPct": 1.34,
+        "worstPair": "197:19742"
+      },
+      "previous": {
+        "passPct": 1,
+        "variants": 1,
+        "diffed": 1,
+        "pass": 0,
+        "fail": 1,
+        "noStory": 0,
+        "noBaseline": 0,
+        "deferred": 0,
+        "unsupported": 0,
+        "ignored": 0,
+        "slotHug": 0,
+        "meanDiffPct": 1.34,
+        "maxDiffPct": 1.34,
+        "worstPair": "197:19742",
+        "generatedAt": "2026-12-09T07:49:27.795Z"
+      },
+      "pairs": [
+        {
+          "nodeId": "197:19742",
+          "config": {},
+          "storyId": "components-form-register--default",
+          "url": "http://localhost:6007/iframe.html?id=components-form-register--default&viewMode=story",
+          "status": "diffed",
+          "pass": false,
+          "dims": {
+            "baseline": [
+              640,
+              688
+            ],
+            "render": [
+              640,
+              688
+            ],
+            "dw": 0,
+            "dh": 0
+          },
+          "diffPixels": 5921,
+          "diffPct": 1.34,
+          "passPct": 1,
+          "diffPng": "diff/react/components/formRegister/197-19742.png",
+          "triptychPng": "diff/react/components/formRegister/197-19742.triptych.png"
+        }
+      ]
+    },
+    "formShipping": {
+      "title": "Form Shipping",
+      "priority": {
+        "depth": 0,
+        "leaf": false
+      },
+      "summary": {
+        "passPct": 1,
+        "variants": 1,
+        "diffed": 1,
+        "pass": 0,
+        "fail": 1,
+        "noStory": 0,
+        "noBaseline": 0,
+        "deferred": 0,
+        "unsupported": 0,
+        "ignored": 0,
+        "slotHug": 0,
+        "meanDiffPct": 2.02,
+        "maxDiffPct": 2.02,
+        "worstPair": "197:23153"
+      },
+      "previous": {
+        "passPct": 1,
+        "variants": 1,
+        "diffed": 1,
+        "pass": 0,
+        "fail": 1,
+        "noStory": 0,
+        "noBaseline": 0,
+        "deferred": 0,
+        "unsupported": 0,
+        "ignored": 0,
+        "slotHug": 0,
+        "meanDiffPct": 2.02,
+        "maxDiffPct": 2.02,
+        "worstPair": "197:23153",
+        "generatedAt": "2026-12-09T07:49:27.795Z"
+      },
+      "pairs": [
+        {
+          "nodeId": "197:23153",
+          "config": {},
+          "storyId": "components-form-shipping--default",
+          "url": "http://localhost:6007/iframe.html?id=components-form-shipping--default&viewMode=story",
+          "status": "diffed",
+          "pass": false,
+          "dims": {
+            "baseline": [
+              640,
+              1114
+            ],
+            "render": [
+              640,
+              1114
+            ],
+            "dw": 0,
+            "dh": 0
+          },
+          "diffPixels": 14395,
+          "diffPct": 2.02,
+          "passPct": 1,
+          "diffPng": "diff/react/components/formShipping/197-23153.png",
+          "triptychPng": "diff/react/components/formShipping/197-23153.triptych.png"
+        }
+      ]
+    },
+    "formSlot": {
+      "title": "Form (Slot)",
+      "priority": {
+        "depth": 0,
+        "leaf": false
+      },
+      "summary": {
+        "passPct": 1,
+        "variants": 1,
+        "diffed": 1,
+        "pass": 0,
+        "fail": 1,
+        "noStory": 0,
+        "noBaseline": 0,
+        "deferred": 0,
+        "unsupported": 0,
+        "ignored": 0,
+        "slotHug": 0,
+        "meanDiffPct": 1.2,
+        "maxDiffPct": 1.2,
+        "worstPair": "6031:11534"
+      },
+      "previous": {
+        "passPct": 1,
+        "variants": 1,
+        "diffed": 1,
+        "pass": 0,
+        "fail": 1,
+        "noStory": 0,
+        "noBaseline": 0,
+        "deferred": 0,
+        "unsupported": 0,
+        "ignored": 0,
+        "slotHug": 0,
+        "meanDiffPct": 1.2,
+        "maxDiffPct": 1.2,
+        "worstPair": "6031:11534",
+        "generatedAt": "2026-12-09T07:49:27.795Z"
+      },
+      "pairs": [
+        {
+          "nodeId": "6031:11534",
+          "config": {},
+          "storyId": "components-form-slot--default",
+          "url": "http://localhost:6007/iframe.html?id=components-form-slot--default&viewMode=story",
+          "status": "diffed",
+          "pass": false,
+          "dims": {
+            "baseline": [
+              640,
+              576
+            ],
+            "render": [
+              640,
+              96
+            ],
+            "dw": 0,
+            "dh": -480
+          },
+          "diffPixels": 4413,
+          "diffPct": 1.2,
+          "passPct": 1,
+          "diffPng": "diff/react/components/formSlot/6031-11534.png",
+          "triptychPng": "diff/react/components/formSlot/6031-11534.triptych.png"
+        }
+      ]
+    },
+    "header": {
+      "title": "Header",
+      "priority": {
+        "depth": 0,
+        "leaf": false
+      },
+      "summary": {
+        "passPct": 1,
+        "variants": 3,
+        "diffed": 3,
+        "pass": 0,
+        "fail": 3,
+        "noStory": 0,
+        "noBaseline": 0,
+        "deferred": 0,
+        "unsupported": 0,
+        "ignored": 0,
+        "slotHug": 0,
+        "meanDiffPct": 4.08,
+        "maxDiffPct": 5.09,
+        "worstPair": "7717:3642"
+      },
+      "previous": {
+        "passPct": 1,
+        "variants": 3,
+        "diffed": 3,
+        "pass": 0,
+        "fail": 3,
+        "noStory": 0,
+        "noBaseline": 0,
+        "deferred": 0,
+        "unsupported": 0,
+        "ignored": 0,
+        "slotHug": 0,
+        "meanDiffPct": 4.08,
+        "maxDiffPct": 5.09,
+        "worstPair": "7717:3642",
+        "generatedAt": "2026-12-09T07:49:27.795Z"
+      },
+      "pairs": [
+        {
+          "nodeId": "7717:3642",
+          "config": {
+            "Platform": "Desktop",
+            "State": "Default"
+          },
+          "storyId": "components-header--default",
+          "url": "http://localhost:6007/iframe.html?id=components-header--default&viewMode=story",
+          "status": "diffed",
+          "pass": false,
+          "dims": {
+            "baseline": [
+              2400,
+              198
+            ],
+            "render": [
+              2400,
+              200
+            ],
+            "dw": 0,
+            "dh": 2
+          },
+          "diffPixels": 24429,
+          "diffPct": 5.09,
+          "passPct": 1,
+          "diffPng": "diff/react/components/header/7717-3642.png",
+          "triptychPng": "diff/react/components/header/7717-3642.triptych.png"
+        },
+        {
+          "nodeId": "2299:23639",
+          "config": {
+            "Platform": "Mobile",
+            "State": "Default"
+          },
+          "storyId": "components-header--platform-mobile",
+          "url": "http://localhost:6007/iframe.html?id=components-header--platform-mobile&viewMode=story",
+          "status": "diffed",
+          "pass": false,
+          "dims": {
+            "baseline": [
+              750,
+              168
+            ],
+            "render": [
+              750,
+              178
+            ],
+            "dw": 0,
+            "dh": 10
+          },
+          "diffPixels": 6447,
+          "diffPct": 4.83,
+          "passPct": 1,
+          "diffPng": "diff/react/components/header/2299-23639.png",
+          "triptychPng": "diff/react/components/header/2299-23639.triptych.png"
+        },
+        {
+          "nodeId": "2287:22235",
+          "config": {
+            "Platform": "Mobile",
+            "State": "Open"
+          },
+          "storyId": "components-header--platform-mobile-state-open",
+          "url": "http://localhost:6007/iframe.html?id=components-header--platform-mobile-state-open&viewMode=story",
+          "status": "diffed",
+          "pass": false,
+          "dims": {
+            "baseline": [
+              750,
+              1624
+            ],
+            "render": [
+              750,
+              178
+            ],
+            "dw": 0,
+            "dh": -1446
+          },
+          "diffPixels": 28274,
+          "diffPct": 2.32,
+          "passPct": 1,
+          "diffPng": "diff/react/components/header/2287-22235.png",
+          "triptychPng": "diff/react/components/header/2287-22235.triptych.png"
+        }
+      ]
+    },
+    "headerAuth": {
+      "title": "Header Auth",
+      "priority": {
+        "depth": 0,
+        "leaf": false
+      },
+      "summary": {
+        "passPct": 1,
+        "variants": 3,
+        "diffed": 3,
+        "pass": 1,
+        "fail": 2,
+        "noStory": 0,
+        "noBaseline": 0,
+        "deferred": 0,
+        "unsupported": 0,
+        "ignored": 0,
+        "slotHug": 0,
+        "meanDiffPct": 18.01,
+        "maxDiffPct": 27.14,
+        "worstPair": "18:9387"
+      },
+      "previous": {
+        "passPct": 1,
+        "variants": 3,
+        "diffed": 3,
+        "pass": 1,
+        "fail": 2,
+        "noStory": 0,
+        "noBaseline": 0,
+        "deferred": 0,
+        "unsupported": 0,
+        "ignored": 0,
+        "slotHug": 0,
+        "meanDiffPct": 18.01,
+        "maxDiffPct": 27.14,
+        "worstPair": "18:9387",
+        "generatedAt": "2026-12-09T07:49:27.795Z"
+      },
+      "pairs": [
+        {
+          "nodeId": "18:9388",
+          "config": {
+            "State": "Logged Out"
+          },
+          "storyId": "components-header-auth--default",
+          "url": "http://localhost:6007/iframe.html?id=components-header-auth--default&viewMode=story",
+          "status": "diffed",
+          "pass": true,
+          "dims": {
+            "baseline": [
+              356,
+              64
+            ],
+            "render": [
+              356,
+              64
+            ],
+            "dw": 0,
+            "dh": 0
+          },
+          "diffPixels": 45,
+          "diffPct": 0.2,
+          "passPct": 1,
+          "diffPng": "diff/react/components/headerAuth/18-9388.png",
+          "triptychPng": "diff/react/components/headerAuth/18-9388.triptych.png"
+        },
+        {
+          "nodeId": "18:9387",
+          "config": {
+            "State": "Logged In"
+          },
+          "storyId": "components-header-auth--state-logged-in",
+          "url": "http://localhost:6007/iframe.html?id=components-header-auth--state-logged-in&viewMode=story",
+          "status": "diffed",
+          "pass": false,
+          "dims": {
+            "baseline": [
+              176,
+              112
+            ],
+            "render": [
+              176,
+              112
+            ],
+            "dw": 0,
+            "dh": 0
+          },
+          "diffPixels": 5350,
+          "diffPct": 27.14,
+          "passPct": 1,
+          "diffPng": "diff/react/components/headerAuth/18-9387.png",
+          "triptychPng": "diff/react/components/headerAuth/18-9387.triptych.png"
+        },
+        {
+          "nodeId": "87:18877",
+          "config": {
+            "State": "Logged In - Hover"
+          },
+          "storyId": "components-header-auth--state-logged-in-hover",
+          "url": "http://localhost:6007/iframe.html?id=components-header-auth--state-logged-in-hover&viewMode=story",
+          "status": "diffed",
+          "pass": false,
+          "dims": {
+            "baseline": [
+              176,
+              112
+            ],
+            "render": [
+              176,
+              112
+            ],
+            "dw": 0,
+            "dh": 0
+          },
+          "diffPixels": 5263,
+          "diffPct": 26.7,
+          "passPct": 1,
+          "diffPng": "diff/react/components/headerAuth/87-18877.png",
+          "triptychPng": "diff/react/components/headerAuth/87-18877.triptych.png"
+        }
+      ]
+    },
+    "heroActions": {
+      "title": "Hero Actions",
+      "priority": {
+        "depth": 0,
+        "leaf": false
+      },
+      "summary": {
+        "passPct": 1,
+        "variants": 2,
+        "diffed": 2,
+        "pass": 1,
+        "fail": 1,
+        "noStory": 0,
+        "noBaseline": 0,
+        "deferred": 0,
+        "unsupported": 0,
+        "ignored": 0,
+        "slotHug": 0,
+        "meanDiffPct": 2.98,
+        "maxDiffPct": 5.83,
+        "worstPair": "348:15902"
+      },
+      "previous": {
+        "passPct": 1,
+        "variants": 2,
+        "diffed": 2,
+        "pass": 1,
+        "fail": 1,
+        "noStory": 0,
+        "noBaseline": 0,
+        "deferred": 0,
+        "unsupported": 0,
+        "ignored": 0,
+        "slotHug": 0,
+        "meanDiffPct": 2.98,
+        "maxDiffPct": 5.83,
+        "worstPair": "348:15902",
+        "generatedAt": "2026-12-09T07:49:27.795Z"
+      },
+      "pairs": [
+        {
+          "nodeId": "2143:15053",
+          "config": {
+            "Platform": "Desktop"
+          },
+          "storyId": "components-hero-actions--default",
+          "url": "http://localhost:6007/iframe.html?id=components-hero-actions--default&viewMode=story",
+          "status": "diffed",
+          "pass": true,
+          "dims": {
+            "baseline": [
+              2400,
+              1048
+            ],
+            "render": [
+              2400,
+              1048
+            ],
+            "dw": 0,
+            "dh": 0
+          },
+          "diffPixels": 3177,
+          "diffPct": 0.13,
+          "passPct": 1,
+          "diffPng": "diff/react/components/heroActions/2143-15053.png",
+          "triptychPng": "diff/react/components/heroActions/2143-15053.triptych.png"
+        },
+        {
+          "nodeId": "348:15902",
+          "config": {
+            "Platform": "Mobile"
+          },
+          "storyId": "components-hero-actions--platform-mobile",
+          "url": "http://localhost:6007/iframe.html?id=components-hero-actions--platform-mobile&viewMode=story",
+          "status": "diffed",
+          "pass": false,
+          "dims": {
+            "baseline": [
+              750,
+              992
+            ],
+            "render": [
+              750,
+              1048
+            ],
+            "dw": 0,
+            "dh": 56
+          },
+          "diffPixels": 45835,
+          "diffPct": 5.83,
+          "passPct": 1,
+          "diffPng": "diff/react/components/heroActions/348-15902.png",
+          "triptychPng": "diff/react/components/heroActions/348-15902.triptych.png"
+        }
+      ]
+    },
+    "heroBasic": {
+      "title": "Hero Basic",
+      "priority": {
+        "depth": 0,
+        "leaf": false
+      },
+      "summary": {
+        "passPct": 1,
+        "variants": 2,
+        "diffed": 2,
+        "pass": 1,
+        "fail": 1,
+        "noStory": 0,
+        "noBaseline": 0,
+        "deferred": 0,
+        "unsupported": 0,
+        "ignored": 0,
+        "slotHug": 0,
+        "meanDiffPct": 1.57,
+        "maxDiffPct": 3.06,
+        "worstPair": "348:15897"
+      },
+      "previous": {
+        "passPct": 1,
+        "variants": 2,
+        "diffed": 2,
+        "pass": 1,
+        "fail": 1,
+        "noStory": 0,
+        "noBaseline": 0,
+        "deferred": 0,
+        "unsupported": 0,
+        "ignored": 0,
+        "slotHug": 0,
+        "meanDiffPct": 1.57,
+        "maxDiffPct": 3.06,
+        "worstPair": "348:15897",
+        "generatedAt": "2026-12-09T07:49:27.795Z"
+      },
+      "pairs": [
+        {
+          "nodeId": "2142:10483",
+          "config": {
+            "Platform": "Desktop"
+          },
+          "storyId": "components-hero-basic--default",
+          "url": "http://localhost:6007/iframe.html?id=components-hero-basic--default&viewMode=story",
+          "status": "diffed",
+          "pass": true,
+          "dims": {
+            "baseline": [
+              2400,
+              904
+            ],
+            "render": [
+              2400,
+              904
+            ],
+            "dw": 0,
+            "dh": 0
+          },
+          "diffPixels": 2011,
+          "diffPct": 0.09,
+          "passPct": 1,
+          "diffPng": "diff/react/components/heroBasic/2142-10483.png",
+          "triptychPng": "diff/react/components/heroBasic/2142-10483.triptych.png"
+        },
+        {
+          "nodeId": "348:15897",
+          "config": {
+            "Platform": "Mobile"
+          },
+          "storyId": "components-hero-basic--platform-mobile",
+          "url": "http://localhost:6007/iframe.html?id=components-hero-basic--platform-mobile&viewMode=story",
+          "status": "diffed",
+          "pass": false,
+          "dims": {
+            "baseline": [
+              750,
+              848
+            ],
+            "render": [
+              750,
+              904
+            ],
+            "dw": 0,
+            "dh": 56
+          },
+          "diffPixels": 20750,
+          "diffPct": 3.06,
+          "passPct": 1,
+          "diffPng": "diff/react/components/heroBasic/348-15897.png",
+          "triptychPng": "diff/react/components/heroBasic/348-15897.triptych.png"
+        }
+      ]
+    },
+    "heroImage": {
+      "title": "Hero Image",
+      "priority": {
+        "depth": 0,
+        "leaf": false
+      },
+      "summary": {
+        "passPct": 1,
+        "variants": 2,
+        "diffed": 2,
+        "pass": 1,
+        "fail": 1,
+        "noStory": 0,
+        "noBaseline": 0,
+        "deferred": 0,
+        "unsupported": 0,
+        "ignored": 0,
+        "slotHug": 0,
+        "meanDiffPct": 2.46,
+        "maxDiffPct": 4.72,
+        "worstPair": "348:15971"
+      },
+      "previous": {
+        "passPct": 1,
+        "variants": 2,
+        "diffed": 2,
+        "pass": 1,
+        "fail": 1,
+        "noStory": 0,
+        "noBaseline": 0,
+        "deferred": 0,
+        "unsupported": 0,
+        "ignored": 0,
+        "slotHug": 0,
+        "meanDiffPct": 2.46,
+        "maxDiffPct": 4.72,
+        "worstPair": "348:15971",
+        "generatedAt": "2026-12-09T07:49:27.795Z"
+      },
+      "pairs": [
+        {
+          "nodeId": "348:13141",
+          "config": {
+            "Platform": "Desktop"
+          },
+          "storyId": "components-hero-image--default",
+          "url": "http://localhost:6007/iframe.html?id=components-hero-image--default&viewMode=story",
+          "status": "diffed",
+          "pass": true,
+          "dims": {
+            "baseline": [
+              2400,
+              1048
+            ],
+            "render": [
+              2400,
+              1048
+            ],
+            "dw": 0,
+            "dh": 0
+          },
+          "diffPixels": 5309,
+          "diffPct": 0.21,
+          "passPct": 1,
+          "diffPng": "diff/react/components/heroImage/348-13141.png",
+          "triptychPng": "diff/react/components/heroImage/348-13141.triptych.png"
+        },
+        {
+          "nodeId": "348:15971",
+          "config": {
+            "Platform": "Mobile"
+          },
+          "storyId": "components-hero-image--default",
+          "url": "http://localhost:6007/iframe.html?id=components-hero-image--default&viewMode=story&args=platform:mobile",
+          "status": "diffed",
+          "pass": false,
+          "dims": {
+            "baseline": [
+              750,
+              992
+            ],
+            "render": [
+              750,
+              1048
+            ],
+            "dw": 0,
+            "dh": 56
+          },
+          "diffPixels": 37082,
+          "diffPct": 4.72,
+          "passPct": 1,
+          "diffPng": "diff/react/components/heroImage/348-15971.png",
+          "triptychPng": "diff/react/components/heroImage/348-15971.triptych.png"
+        }
+      ]
+    },
+    "heroNewsletter": {
+      "title": "Hero Newsletter",
+      "priority": {
+        "depth": 0,
+        "leaf": false
+      },
+      "summary": {
+        "passPct": 1,
+        "variants": 2,
+        "diffed": 2,
+        "pass": 1,
+        "fail": 1,
+        "noStory": 0,
+        "noBaseline": 0,
+        "deferred": 0,
+        "unsupported": 0,
+        "ignored": 0,
+        "slotHug": 0,
+        "meanDiffPct": 2.63,
+        "maxDiffPct": 5.14,
+        "worstPair": "348:15920"
+      },
+      "previous": {
+        "passPct": 1,
+        "variants": 2,
+        "diffed": 2,
+        "pass": 1,
+        "fail": 1,
+        "noStory": 0,
+        "noBaseline": 0,
+        "deferred": 0,
+        "unsupported": 0,
+        "ignored": 0,
+        "slotHug": 0,
+        "meanDiffPct": 2.63,
+        "maxDiffPct": 5.14,
+        "worstPair": "348:15920",
+        "generatedAt": "2026-12-09T07:49:27.795Z"
+      },
+      "pairs": [
+        {
+          "nodeId": "2142:11090",
+          "config": {
+            "Platform": "Desktop"
+          },
+          "storyId": "components-hero-newsletter--default",
+          "url": "http://localhost:6007/iframe.html?id=components-hero-newsletter--default&viewMode=story",
+          "status": "diffed",
+          "pass": true,
+          "dims": {
+            "baseline": [
+              2400,
+              1048
+            ],
+            "render": [
+              2400,
+              1048
+            ],
+            "dw": 0,
+            "dh": 0
+          },
+          "diffPixels": 3114,
+          "diffPct": 0.12,
+          "passPct": 1,
+          "diffPng": "diff/react/components/heroNewsletter/2142-11090.png",
+          "triptychPng": "diff/react/components/heroNewsletter/2142-11090.triptych.png"
+        },
+        {
+          "nodeId": "348:15920",
+          "config": {
+            "Platform": "Mobile"
+          },
+          "storyId": "components-hero-newsletter--default",
+          "url": "http://localhost:6007/iframe.html?id=components-hero-newsletter--default&viewMode=story&args=platform:mobile",
+          "status": "diffed",
+          "pass": false,
+          "dims": {
+            "baseline": [
+              750,
+              992
+            ],
+            "render": [
+              750,
+              1048
+            ],
+            "dw": 0,
+            "dh": 56
+          },
+          "diffPixels": 40388,
+          "diffPct": 5.14,
+          "passPct": 1,
+          "diffPng": "diff/react/components/heroNewsletter/348-15920.png",
+          "triptychPng": "diff/react/components/heroNewsletter/348-15920.triptych.png"
+        }
+      ]
+    },
+    "heroSlot": {
+      "title": "Hero (Slot)",
+      "priority": {
+        "depth": 0,
+        "leaf": false
+      },
+      "summary": {
+        "passPct": 1,
+        "variants": 2,
+        "diffed": 0,
+        "pass": 0,
+        "fail": 0,
+        "noStory": 0,
+        "noBaseline": 0,
+        "deferred": 0,
+        "unsupported": 0,
+        "ignored": 0,
+        "slotHug": 2,
+        "meanDiffPct": null,
+        "maxDiffPct": null,
+        "worstPair": null
+      },
+      "previous": {
+        "passPct": 1,
+        "variants": 2,
+        "diffed": 0,
+        "pass": 0,
+        "fail": 0,
+        "noStory": 0,
+        "noBaseline": 0,
+        "deferred": 0,
+        "unsupported": 0,
+        "ignored": 0,
+        "slotHug": 2,
+        "meanDiffPct": null,
+        "maxDiffPct": null,
+        "worstPair": null,
+        "generatedAt": "2026-12-09T07:49:27.795Z"
+      },
+      "pairs": [
+        {
+          "nodeId": "6062:12593",
+          "config": {
+            "Platform": "Desktop"
+          },
+          "storyId": "components-hero-slot--default",
+          "url": "http://localhost:6007/iframe.html?id=components-hero-slot--default&viewMode=story",
+          "status": "slot-hug",
+          "pass": null,
+          "dims": {
+            "baseline": [
+              2400,
+              904
+            ],
+            "render": [
+              2400,
+              640
+            ],
+            "dw": 0,
+            "dh": -264
+          },
+          "diffPixels": 0,
+          "diffPct": 0,
+          "passPct": 1,
+          "diffPng": "diff/react/components/heroSlot/6062-12593.png",
+          "triptychPng": "diff/react/components/heroSlot/6062-12593.triptych.png"
+        },
+        {
+          "nodeId": "6062:12595",
+          "config": {
+            "Platform": "Mobile"
+          },
+          "storyId": "components-hero-slot--platform-mobile",
+          "url": "http://localhost:6007/iframe.html?id=components-hero-slot--platform-mobile&viewMode=story",
+          "status": "slot-hug",
+          "pass": null,
+          "dims": {
+            "baseline": [
+              750,
+              848
+            ],
+            "render": [
+              750,
+              640
+            ],
+            "dw": 0,
+            "dh": -208
+          },
+          "diffPixels": 0,
+          "diffPct": 0,
+          "passPct": 1,
+          "diffPng": "diff/react/components/heroSlot/6062-12595.png",
+          "triptychPng": "diff/react/components/heroSlot/6062-12595.triptych.png"
+        }
+      ]
+    },
+    "notification": {
+      "title": "Notification",
+      "priority": {
+        "depth": 0,
+        "leaf": false
+      },
+      "summary": {
+        "passPct": 1,
+        "variants": 2,
+        "diffed": 2,
+        "pass": 2,
+        "fail": 0,
+        "noStory": 0,
+        "noBaseline": 0,
+        "deferred": 0,
+        "unsupported": 0,
+        "ignored": 0,
+        "slotHug": 0,
+        "meanDiffPct": 0.28,
+        "maxDiffPct": 0.28,
+        "worstPair": "56:11759"
+      },
+      "previous": {
+        "passPct": 1,
+        "variants": 2,
+        "diffed": 2,
+        "pass": 2,
+        "fail": 0,
+        "noStory": 0,
+        "noBaseline": 0,
+        "deferred": 0,
+        "unsupported": 0,
+        "ignored": 0,
+        "slotHug": 0,
+        "meanDiffPct": 0.28,
+        "maxDiffPct": 0.28,
+        "worstPair": "56:11759",
+        "generatedAt": "2026-12-09T07:49:27.795Z"
+      },
+      "pairs": [
+        {
+          "nodeId": "56:11759",
+          "config": {
+            "Variant": "Message"
+          },
+          "storyId": "components-notification--default",
+          "url": "http://localhost:6007/iframe.html?id=components-notification--default&viewMode=story&args=dismissible:!true;icon:info;hasIcon:!true;hasButton:!true;title:Title;body:Body%20text.",
+          "status": "diffed",
+          "pass": true,
+          "dims": {
+            "baseline": [
+              600,
+              256
+            ],
+            "render": [
+              600,
+              256
+            ],
+            "dw": 0,
+            "dh": 0
+          },
+          "diffPixels": 431,
+          "diffPct": 0.28,
+          "passPct": 1,
+          "diffPng": "diff/react/components/notification/56-11759.png",
+          "triptychPng": "diff/react/components/notification/56-11759.triptych.png"
+        },
+        {
+          "nodeId": "124:8257",
+          "config": {
+            "Variant": "Alert"
+          },
+          "storyId": "components-notification--variant-alert",
+          "url": "http://localhost:6007/iframe.html?id=components-notification--variant-alert&viewMode=story&args=dismissible:!true;icon:info;hasIcon:!true;hasButton:!true;title:Title;body:Body%20text.",
+          "status": "diffed",
+          "pass": true,
+          "dims": {
+            "baseline": [
+              600,
+              256
+            ],
+            "render": [
+              600,
+              256
+            ],
+            "dw": 0,
+            "dh": 0
+          },
+          "diffPixels": 422,
+          "diffPct": 0.27,
+          "passPct": 1,
+          "diffPng": "diff/react/components/notification/124-8257.png",
+          "triptychPng": "diff/react/components/notification/124-8257.triptych.png"
+        }
+      ]
+    },
+    "pageAccordion": {
+      "title": "Page Accordion",
+      "priority": {
+        "depth": 0,
+        "leaf": false
+      },
+      "summary": {
+        "passPct": 1,
+        "variants": 2,
+        "diffed": 2,
+        "pass": 0,
+        "fail": 2,
+        "noStory": 0,
+        "noBaseline": 0,
+        "deferred": 0,
+        "unsupported": 0,
+        "ignored": 0,
+        "slotHug": 0,
+        "meanDiffPct": 2.08,
+        "maxDiffPct": 2.93,
+        "worstPair": "348:13174"
+      },
+      "previous": {
+        "passPct": 1,
+        "variants": 2,
+        "diffed": 2,
+        "pass": 0,
+        "fail": 2,
+        "noStory": 0,
+        "noBaseline": 0,
+        "deferred": 0,
+        "unsupported": 0,
+        "ignored": 0,
+        "slotHug": 0,
+        "meanDiffPct": 2.08,
+        "maxDiffPct": 2.93,
+        "worstPair": "348:13174",
+        "generatedAt": "2026-12-09T07:49:27.795Z"
+      },
+      "pairs": [
+        {
+          "nodeId": "2142:11009",
+          "config": {
+            "Platform": "Desktop"
+          },
+          "storyId": "components-page-accordion--default",
+          "url": "http://localhost:6007/iframe.html?id=components-page-accordion--default&viewMode=story",
+          "status": "diffed",
+          "pass": false,
+          "dims": {
+            "baseline": [
+              2400,
+              1246
+            ],
+            "render": [
+              2400,
+              582
+            ],
+            "dw": 0,
+            "dh": -664
+          },
+          "diffPixels": 37135,
+          "diffPct": 1.24,
+          "passPct": 1,
+          "diffPng": "diff/react/components/pageAccordion/2142-11009.png",
+          "triptychPng": "diff/react/components/pageAccordion/2142-11009.triptych.png"
+        },
+        {
+          "nodeId": "348:13174",
+          "config": {
+            "Platform": "Mobile"
+          },
+          "storyId": "components-page-accordion--platform-mobile",
+          "url": "http://localhost:6007/iframe.html?id=components-page-accordion--platform-mobile&viewMode=story",
+          "status": "diffed",
+          "pass": false,
+          "dims": {
+            "baseline": [
+              750,
+              1082
+            ],
+            "render": [
+              750,
+              374
+            ],
+            "dw": 0,
+            "dh": -708
+          },
+          "diffPixels": 23753,
+          "diffPct": 2.93,
+          "passPct": 1,
+          "diffPng": "diff/react/components/pageAccordion/348-13174.png",
+          "triptychPng": "diff/react/components/pageAccordion/348-13174.triptych.png"
+        }
+      ]
+    },
+    "pageProduct": {
+      "title": "Page Product",
+      "priority": {
+        "depth": 0,
+        "leaf": false
+      },
+      "summary": {
+        "passPct": 1,
+        "variants": 2,
+        "diffed": 2,
+        "pass": 0,
+        "fail": 2,
+        "noStory": 0,
+        "noBaseline": 0,
+        "deferred": 0,
+        "unsupported": 0,
+        "ignored": 0,
+        "slotHug": 0,
+        "meanDiffPct": 7.67,
+        "maxDiffPct": 10.91,
+        "worstPair": "348:15148"
+      },
+      "previous": {
+        "passPct": 1,
+        "variants": 2,
+        "diffed": 2,
+        "pass": 0,
+        "fail": 2,
+        "noStory": 0,
+        "noBaseline": 0,
+        "deferred": 0,
+        "unsupported": 0,
+        "ignored": 0,
+        "slotHug": 0,
+        "meanDiffPct": 7.67,
+        "maxDiffPct": 10.91,
+        "worstPair": "348:15148",
+        "generatedAt": "2026-12-09T07:49:27.795Z"
+      },
+      "pairs": [
+        {
+          "nodeId": "2236:15978",
+          "config": {
+            "Platform": "Desktop"
+          },
+          "storyId": "components-page-product--default",
+          "url": "http://localhost:6007/iframe.html?id=components-page-product--default&viewMode=story",
+          "status": "diffed",
+          "pass": false,
+          "dims": {
+            "baseline": [
+              2400,
+              1726
+            ],
+            "render": [
+              2400,
+              1062
+            ],
+            "dw": 0,
+            "dh": -664
+          },
+          "diffPixels": 182953,
+          "diffPct": 4.42,
+          "passPct": 1,
+          "diffPng": "diff/react/components/pageProduct/2236-15978.png",
+          "triptychPng": "diff/react/components/pageProduct/2236-15978.triptych.png"
+        },
+        {
+          "nodeId": "348:15148",
+          "config": {
+            "Platform": "Mobile"
+          },
+          "storyId": "components-page-product--platform-mobile",
+          "url": "http://localhost:6007/iframe.html?id=components-page-product--platform-mobile&viewMode=story",
+          "status": "diffed",
+          "pass": false,
+          "dims": {
+            "baseline": [
+              750,
+              2564
+            ],
+            "render": [
+              750,
+              1202
+            ],
+            "dw": 0,
+            "dh": -1362
+          },
+          "diffPixels": 209790,
+          "diffPct": 10.91,
+          "passPct": 1,
+          "diffPng": "diff/react/components/pageProduct/348-15148.png",
+          "triptychPng": "diff/react/components/pageProduct/348-15148.triptych.png"
+        }
+      ]
+    },
+    "panelImage": {
+      "title": "Panel Image",
+      "priority": {
+        "depth": 0,
+        "leaf": false
+      },
+      "summary": {
+        "passPct": 1,
+        "variants": 2,
+        "diffed": 2,
+        "pass": 2,
+        "fail": 0,
+        "noStory": 0,
+        "noBaseline": 0,
+        "deferred": 0,
+        "unsupported": 0,
+        "ignored": 0,
+        "slotHug": 0,
+        "meanDiffPct": 0,
+        "maxDiffPct": 0,
+        "worstPair": "2171:21434"
+      },
+      "previous": {
+        "passPct": 1,
+        "variants": 2,
+        "diffed": 2,
+        "pass": 2,
+        "fail": 0,
+        "noStory": 0,
+        "noBaseline": 0,
+        "deferred": 0,
+        "unsupported": 0,
+        "ignored": 0,
+        "slotHug": 0,
+        "meanDiffPct": 0,
+        "maxDiffPct": 0,
+        "worstPair": "2171:21434",
+        "generatedAt": "2026-12-09T07:49:27.795Z"
+      },
+      "pairs": [
+        {
+          "nodeId": "2171:21434",
+          "config": {
+            "Platform": "Desktop"
+          },
+          "storyId": "components-panel-image--default",
+          "url": "http://localhost:6007/iframe.html?id=components-panel-image--default&viewMode=story",
+          "status": "diffed",
+          "pass": true,
+          "dims": {
+            "baseline": [
+              2400,
+              954
+            ],
+            "render": [
+              2400,
+              954
+            ],
+            "dw": 0,
+            "dh": 0
+          },
+          "diffPixels": 0,
+          "diffPct": 0,
+          "passPct": 1,
+          "diffPng": "diff/react/components/panelImage/2171-21434.png",
+          "triptychPng": "diff/react/components/panelImage/2171-21434.triptych.png"
+        },
+        {
+          "nodeId": "348:15099",
+          "config": {
+            "Platform": "Mobile"
+          },
+          "storyId": "components-panel-image--platform-mobile",
+          "url": "http://localhost:6007/iframe.html?id=components-panel-image--platform-mobile&viewMode=story",
+          "status": "diffed",
+          "pass": true,
+          "dims": {
+            "baseline": [
+              750,
+              794
+            ],
+            "render": [
+              750,
+              794
+            ],
+            "dw": 0,
+            "dh": 0
+          },
+          "diffPixels": 0,
+          "diffPct": 0,
+          "passPct": 1,
+          "diffPng": "diff/react/components/panelImage/348-15099.png",
+          "triptychPng": "diff/react/components/panelImage/348-15099.triptych.png"
+        }
+      ]
+    },
+    "panelImageContent": {
+      "title": "Panel Image Content",
+      "priority": {
+        "depth": 0,
+        "leaf": false
+      },
+      "summary": {
+        "passPct": 1,
+        "variants": 2,
+        "diffed": 2,
+        "pass": 1,
+        "fail": 1,
+        "noStory": 0,
+        "noBaseline": 0,
+        "deferred": 0,
+        "unsupported": 0,
+        "ignored": 0,
+        "slotHug": 0,
+        "meanDiffPct": 3.56,
+        "maxDiffPct": 6.84,
+        "worstPair": "348:13475"
+      },
+      "previous": {
+        "passPct": 1,
+        "variants": 2,
+        "diffed": 2,
+        "pass": 1,
+        "fail": 1,
+        "noStory": 0,
+        "noBaseline": 0,
+        "deferred": 0,
+        "unsupported": 0,
+        "ignored": 0,
+        "slotHug": 0,
+        "meanDiffPct": 3.56,
+        "maxDiffPct": 6.84,
+        "worstPair": "348:13475",
+        "generatedAt": "2026-12-09T07:49:27.795Z"
+      },
+      "pairs": [
+        {
+          "nodeId": "2171:21360",
+          "config": {
+            "Platform": "Desktop"
+          },
+          "storyId": "components-panel-image-content--default",
+          "url": "http://localhost:6007/iframe.html?id=components-panel-image-content--default&viewMode=story",
+          "status": "diffed",
+          "pass": true,
+          "dims": {
+            "baseline": [
+              2400,
+              958
+            ],
+            "render": [
+              2400,
+              958
+            ],
+            "dw": 0,
+            "dh": 0
+          },
+          "diffPixels": 6631,
+          "diffPct": 0.29,
+          "passPct": 1,
+          "diffPng": "diff/react/components/panelImageContent/2171-21360.png",
+          "triptychPng": "diff/react/components/panelImageContent/2171-21360.triptych.png"
+        },
+        {
+          "nodeId": "348:13475",
+          "config": {
+            "Platform": "Mobile"
+          },
+          "storyId": "components-panel-image-content--platform-mobile",
+          "url": "http://localhost:6007/iframe.html?id=components-panel-image-content--platform-mobile&viewMode=story",
+          "status": "diffed",
+          "pass": false,
+          "dims": {
+            "baseline": [
+              750,
+              1546
+            ],
+            "render": [
+              750,
+              846
+            ],
+            "dw": 0,
+            "dh": -700
+          },
+          "diffPixels": 79301,
+          "diffPct": 6.84,
+          "passPct": 1,
+          "diffPng": "diff/react/components/panelImageContent/348-13475.png",
+          "triptychPng": "diff/react/components/panelImageContent/348-13475.triptych.png"
+        }
+      ]
+    },
+    "panelImageContentReverse": {
+      "title": "Panel Image Content Reverse",
+      "priority": {
+        "depth": 0,
+        "leaf": false
+      },
+      "summary": {
+        "passPct": 1,
+        "variants": 2,
+        "diffed": 2,
+        "pass": 1,
+        "fail": 1,
+        "noStory": 0,
+        "noBaseline": 0,
+        "deferred": 0,
+        "unsupported": 0,
+        "ignored": 0,
+        "slotHug": 0,
+        "meanDiffPct": 2.05,
+        "maxDiffPct": 3.82,
+        "worstPair": "348:15102"
+      },
+      "previous": {
+        "passPct": 1,
+        "variants": 2,
+        "diffed": 2,
+        "pass": 1,
+        "fail": 1,
+        "noStory": 0,
+        "noBaseline": 0,
+        "deferred": 0,
+        "unsupported": 0,
+        "ignored": 0,
+        "slotHug": 0,
+        "meanDiffPct": 2.05,
+        "maxDiffPct": 3.82,
+        "worstPair": "348:15102",
+        "generatedAt": "2026-12-09T07:49:27.795Z"
+      },
+      "pairs": [
+        {
+          "nodeId": "2171:21397",
+          "config": {
+            "Platform": "Desktop"
+          },
+          "storyId": "components-panel-image-content-reverse--default",
+          "url": "http://localhost:6007/iframe.html?id=components-panel-image-content-reverse--default&viewMode=story",
+          "status": "diffed",
+          "pass": true,
+          "dims": {
+            "baseline": [
+              2400,
+              958
+            ],
+            "render": [
+              2400,
+              958
+            ],
+            "dw": 0,
+            "dh": 0
+          },
+          "diffPixels": 6631,
+          "diffPct": 0.29,
+          "passPct": 1,
+          "diffPng": "diff/react/components/panelImageContentReverse/2171-21397.png",
+          "triptychPng": "diff/react/components/panelImageContentReverse/2171-21397.triptych.png"
+        },
+        {
+          "nodeId": "348:15102",
+          "config": {
+            "Platform": "Mobile"
+          },
+          "storyId": "components-panel-image-content-reverse--platform-mobile",
+          "url": "http://localhost:6007/iframe.html?id=components-panel-image-content-reverse--platform-mobile&viewMode=story",
+          "status": "diffed",
+          "pass": false,
+          "dims": {
+            "baseline": [
+              750,
+              1766
+            ],
+            "render": [
+              750,
+              846
+            ],
+            "dw": 0,
+            "dh": -920
+          },
+          "diffPixels": 50541,
+          "diffPct": 3.82,
+          "passPct": 1,
+          "diffPng": "diff/react/components/panelImageContentReverse/348-15102.png",
+          "triptychPng": "diff/react/components/panelImageContentReverse/348-15102.triptych.png"
+        }
+      ]
+    },
+    "panelImageDouble": {
+      "title": "Panel Image Double",
+      "priority": {
+        "depth": 0,
+        "leaf": false
+      },
+      "summary": {
+        "passPct": 1,
+        "variants": 2,
+        "diffed": 2,
+        "pass": 2,
+        "fail": 0,
+        "noStory": 0,
+        "noBaseline": 0,
+        "deferred": 0,
+        "unsupported": 0,
+        "ignored": 0,
+        "slotHug": 0,
+        "meanDiffPct": 0,
+        "maxDiffPct": 0,
+        "worstPair": "2143:14658"
+      },
+      "previous": {
+        "passPct": 1,
+        "variants": 2,
+        "diffed": 2,
+        "pass": 2,
+        "fail": 0,
+        "noStory": 0,
+        "noBaseline": 0,
+        "deferred": 0,
+        "unsupported": 0,
+        "ignored": 0,
+        "slotHug": 0,
+        "meanDiffPct": 0,
+        "maxDiffPct": 0,
+        "worstPair": "2143:14658",
+        "generatedAt": "2026-12-09T07:49:27.795Z"
+      },
+      "pairs": [
+        {
+          "nodeId": "2143:14658",
+          "config": {
+            "Platform": "Desktop"
+          },
+          "storyId": "components-panel-image-double--default",
+          "url": "http://localhost:6007/iframe.html?id=components-panel-image-double--default&viewMode=story",
+          "status": "diffed",
+          "pass": true,
+          "dims": {
+            "baseline": [
+              2400,
+              800
+            ],
+            "render": [
+              2400,
+              800
+            ],
+            "dw": 0,
+            "dh": 0
+          },
+          "diffPixels": 0,
+          "diffPct": 0,
+          "passPct": 1,
+          "diffPng": "diff/react/components/panelImageDouble/2143-14658.png",
+          "triptychPng": "diff/react/components/panelImageDouble/2143-14658.triptych.png"
+        },
+        {
+          "nodeId": "348:13471",
+          "config": {
+            "Platform": "Mobile"
+          },
+          "storyId": "components-panel-image-double--platform-mobile",
+          "url": "http://localhost:6007/iframe.html?id=components-panel-image-double--platform-mobile&viewMode=story",
+          "status": "diffed",
+          "pass": true,
+          "dims": {
+            "baseline": [
+              750,
+              800
+            ],
+            "render": [
+              750,
+              800
+            ],
+            "dw": 0,
+            "dh": 0
+          },
+          "diffPixels": 0,
+          "diffPct": 0,
+          "passPct": 1,
+          "diffPng": "diff/react/components/panelImageDouble/348-13471.png",
+          "triptychPng": "diff/react/components/panelImageDouble/348-13471.triptych.png"
+        }
+      ]
+    },
+    "radioGroup": {
+      "title": "Radio Group",
+      "priority": {
+        "depth": 0,
+        "leaf": false
+      },
+      "summary": {
+        "passPct": 1,
+        "variants": 2,
+        "diffed": 2,
+        "pass": 2,
+        "fail": 0,
+        "noStory": 0,
+        "noBaseline": 0,
+        "deferred": 0,
+        "unsupported": 0,
+        "ignored": 0,
+        "slotHug": 0,
+        "meanDiffPct": 0.55,
+        "maxDiffPct": 0.56,
+        "worstPair": "624:23642"
+      },
+      "previous": {
+        "passPct": 1,
+        "variants": 2,
+        "diffed": 2,
+        "pass": 2,
+        "fail": 0,
+        "noStory": 0,
+        "noBaseline": 0,
+        "deferred": 0,
+        "unsupported": 0,
+        "ignored": 0,
+        "slotHug": 0,
+        "meanDiffPct": 0.55,
+        "maxDiffPct": 0.56,
+        "worstPair": "624:23642",
+        "generatedAt": "2026-12-09T07:49:27.795Z"
+      },
+      "pairs": [
+        {
+          "nodeId": "624:23642",
+          "config": {
+            "orientation": "horizontal"
+          },
+          "storyId": "components-radio-group--default",
+          "url": "http://localhost:6007/iframe.html?id=components-radio-group--default&viewMode=story&args=groupLabel:Delivery%20speed",
+          "status": "diffed",
+          "pass": true,
+          "dims": {
+            "baseline": [
+              1296,
+              88
+            ],
+            "render": [
+              1296,
+              88
+            ],
+            "dw": 0,
+            "dh": 0
+          },
+          "diffPixels": 637,
+          "diffPct": 0.56,
+          "passPct": 1,
+          "diffPng": "diff/react/components/radioGroup/624-23642.png",
+          "triptychPng": "diff/react/components/radioGroup/624-23642.triptych.png"
+        },
+        {
+          "nodeId": "3119:10471",
+          "config": {
+            "orientation": "vertical"
+          },
+          "storyId": "components-radio-group--orientation-vertical",
+          "url": "http://localhost:6007/iframe.html?id=components-radio-group--orientation-vertical&viewMode=story&args=groupLabel:Delivery%20speed",
+          "status": "diffed",
+          "pass": true,
+          "dims": {
+            "baseline": [
+              240,
+              536
+            ],
+            "render": [
+              240,
+              536
+            ],
+            "dw": 0,
+            "dh": 0
+          },
+          "diffPixels": 681,
+          "diffPct": 0.53,
+          "passPct": 1,
+          "diffPng": "diff/react/components/radioGroup/3119-10471.png",
+          "triptychPng": "diff/react/components/radioGroup/3119-10471.triptych.png"
+        }
+      ]
+    },
+    "selectField": {
+      "title": "Select Field",
+      "priority": {
+        "depth": 0,
+        "leaf": false
+      },
+      "summary": {
+        "passPct": 1,
+        "variants": 10,
+        "diffed": 6,
+        "pass": 0,
+        "fail": 6,
+        "noStory": 0,
+        "noBaseline": 0,
+        "deferred": 4,
+        "unsupported": 0,
+        "ignored": 0,
+        "slotHug": 0,
+        "meanDiffPct": 2.54,
+        "maxDiffPct": 2.62,
+        "worstPair": "2136:2352"
+      },
+      "previous": {
+        "passPct": 1,
+        "variants": 10,
+        "diffed": 6,
+        "pass": 0,
+        "fail": 6,
+        "noStory": 0,
+        "noBaseline": 0,
+        "deferred": 4,
+        "unsupported": 0,
+        "ignored": 0,
+        "slotHug": 0,
+        "meanDiffPct": 2.54,
+        "maxDiffPct": 2.62,
+        "worstPair": "2136:2352",
+        "generatedAt": "2026-12-09T07:49:27.795Z"
+      },
+      "pairs": [
+        {
+          "nodeId": "2136:2347",
+          "config": {
+            "State": "Default",
+            "Value Type": "Default"
+          },
+          "storyId": "components-select-field--default",
+          "url": "http://localhost:6007/iframe.html?id=components-select-field--default&viewMode=story&args=label:Label;error:Error;open:!false;description:!null;value:Value",
+          "status": "diffed",
+          "pass": false,
+          "dims": {
+            "baseline": [
+              240,
+              140
+            ],
+            "render": [
+              240,
+              140
+            ],
+            "dw": 0,
+            "dh": 0
+          },
+          "nodeOverflow": [
+            1,
+            1
+          ],
+          "diffPixels": 874,
+          "diffPct": 2.6,
+          "passPct": 1,
+          "diffPng": "diff/react/components/selectField/2136-2347.png",
+          "triptychPng": "diff/react/components/selectField/2136-2347.triptych.png"
+        },
+        {
+          "nodeId": "622:21367",
+          "config": {
+            "State": "Default",
+            "Value Type": "Placeholder"
+          },
+          "storyId": "components-select-field--value-type-placeholder",
+          "url": "http://localhost:6007/iframe.html?id=components-select-field--value-type-placeholder&viewMode=story&args=label:Label;error:Error;open:!false;description:!null;value:Value",
+          "status": "diffed",
+          "pass": false,
+          "dims": {
+            "baseline": [
+              240,
+              140
+            ],
+            "render": [
+              240,
+              140
+            ],
+            "dw": 0,
+            "dh": 0
+          },
+          "nodeOverflow": [
+            1,
+            1
+          ],
+          "diffPixels": 865,
+          "diffPct": 2.57,
+          "passPct": 1,
+          "diffPng": "diff/react/components/selectField/622-21367.png",
+          "triptychPng": "diff/react/components/selectField/622-21367.triptych.png"
+        },
+        {
+          "nodeId": "589:17424",
+          "config": {
+            "State": "Error",
+            "Value Type": "Default"
+          },
+          "storyId": "components-select-field--state-error",
+          "url": "http://localhost:6007/iframe.html?id=components-select-field--state-error&viewMode=story&args=label:Label;error:Error;open:!false;description:!null;value:Value",
+          "status": "diffed",
+          "pass": false,
+          "dims": {
+            "baseline": [
+              240,
+              200
+            ],
+            "render": [
+              240,
+              200
+            ],
+            "dw": 0,
+            "dh": 0
+          },
+          "nodeOverflow": [
+            1,
+            0
+          ],
+          "diffPixels": 1158,
+          "diffPct": 2.41,
+          "passPct": 1,
+          "diffPng": "diff/react/components/selectField/589-17424.png",
+          "triptychPng": "diff/react/components/selectField/589-17424.triptych.png"
+        },
+        {
+          "nodeId": "622:21385",
+          "config": {
+            "State": "Error",
+            "Value Type": "Placeholder"
+          },
+          "storyId": "components-select-field--value-type-placeholder",
+          "url": "http://localhost:6007/iframe.html?id=components-select-field--value-type-placeholder&viewMode=story&args=label:Label;error:Error;open:!false;description:!null;value:Value;state:error",
+          "status": "diffed",
+          "pass": false,
+          "dims": {
+            "baseline": [
+              240,
+              200
+            ],
+            "render": [
+              240,
+              200
+            ],
+            "dw": 0,
+            "dh": 0
+          },
+          "nodeOverflow": [
+            1,
+            0
+          ],
+          "diffPixels": 1149,
+          "diffPct": 2.39,
+          "passPct": 1,
+          "diffPng": "diff/react/components/selectField/622-21385.png",
+          "triptychPng": "diff/react/components/selectField/622-21385.triptych.png"
+        },
+        {
+          "nodeId": "2136:2352",
+          "config": {
+            "State": "Disabled",
+            "Value Type": "Default"
+          },
+          "storyId": "components-select-field--state-disabled",
+          "url": "http://localhost:6007/iframe.html?id=components-select-field--state-disabled&viewMode=story&args=label:Label;error:Error;open:!false;description:!null;value:Value",
+          "status": "diffed",
+          "pass": false,
+          "dims": {
+            "baseline": [
+              240,
+              140
+            ],
+            "render": [
+              240,
+              140
+            ],
+            "dw": 0,
+            "dh": 0
+          },
+          "nodeOverflow": [
+            1,
+            1
+          ],
+          "diffPixels": 881,
+          "diffPct": 2.62,
+          "passPct": 1,
+          "diffPng": "diff/react/components/selectField/2136-2352.png",
+          "triptychPng": "diff/react/components/selectField/2136-2352.triptych.png"
+        },
+        {
+          "nodeId": "622:21404",
+          "config": {
+            "State": "Disabled",
+            "Value Type": "Placeholder"
+          },
+          "storyId": "components-select-field--value-type-placeholder",
+          "url": "http://localhost:6007/iframe.html?id=components-select-field--value-type-placeholder&viewMode=story&args=label:Label;error:Error;open:!false;description:!null;value:Value;state:disabled",
+          "status": "diffed",
+          "pass": false,
+          "dims": {
+            "baseline": [
+              240,
+              140
+            ],
+            "render": [
+              240,
+              140
+            ],
+            "dw": 0,
+            "dh": 0
+          },
+          "nodeOverflow": [
+            1,
+            1
+          ],
+          "diffPixels": 881,
+          "diffPct": 2.62,
+          "passPct": 1,
+          "diffPng": "diff/react/components/selectField/622-21404.png",
+          "triptychPng": "diff/react/components/selectField/622-21404.triptych.png"
+        },
+        {
+          "nodeId": "3118:7832",
+          "config": {
+            "State": "Hover",
+            "Value Type": "Default"
+          },
+          "storyId": null,
+          "url": null,
+          "status": "deferred-interaction",
+          "pass": null
+        },
+        {
+          "nodeId": "3118:7845",
+          "config": {
+            "State": "Hover",
+            "Value Type": "Placeholder"
+          },
+          "storyId": null,
+          "url": null,
+          "status": "deferred-interaction",
+          "pass": null
+        },
+        {
+          "nodeId": "3118:7858",
+          "config": {
+            "State": "Focus",
+            "Value Type": "Default"
+          },
+          "storyId": null,
+          "url": null,
+          "status": "deferred-interaction",
+          "pass": null
+        },
+        {
+          "nodeId": "3118:7870",
+          "config": {
+            "State": "Focus",
+            "Value Type": "Placeholder"
+          },
+          "storyId": null,
+          "url": null,
+          "status": "deferred-interaction",
+          "pass": null
+        }
+      ]
+    },
+    "textCode": {
+      "title": "Text Code",
+      "priority": {
+        "depth": 0,
+        "leaf": false
+      },
+      "summary": {
+        "passPct": 1,
+        "variants": 1,
+        "diffed": 1,
+        "pass": 1,
+        "fail": 0,
+        "noStory": 0,
+        "noBaseline": 0,
+        "deferred": 0,
+        "unsupported": 0,
+        "ignored": 0,
+        "slotHug": 0,
+        "meanDiffPct": 0.7,
+        "maxDiffPct": 0.7,
+        "worstPair": "2104:22325"
+      },
+      "previous": {
+        "passPct": 1,
+        "variants": 1,
+        "diffed": 1,
+        "pass": 1,
+        "fail": 0,
+        "noStory": 0,
+        "noBaseline": 0,
+        "deferred": 0,
+        "unsupported": 0,
+        "ignored": 0,
+        "slotHug": 0,
+        "meanDiffPct": 0.7,
+        "maxDiffPct": 0.7,
+        "worstPair": "2104:22325",
+        "generatedAt": "2026-12-09T07:49:27.795Z"
+      },
+      "pairs": [
+        {
+          "nodeId": "2104:22325",
+          "config": {},
+          "storyId": "components-text-code--default",
+          "url": "http://localhost:6007/iframe.html?id=components-text-code--default&viewMode=story&args=text:Text%20Code",
+          "status": "diffed",
+          "pass": true,
+          "dims": {
+            "baseline": [
+              174,
+              42
+            ],
+            "render": [
+              174,
+              42
+            ],
+            "dw": 0,
+            "dh": 0
+          },
+          "diffPixels": 51,
+          "diffPct": 0.7,
+          "passPct": 1,
+          "diffPng": "diff/react/components/textCode/2104-22325.png",
+          "triptychPng": "diff/react/components/textCode/2104-22325.triptych.png"
+        }
+      ]
+    },
+    "textContentHeading": {
+      "title": "Text Content Heading",
+      "priority": {
+        "depth": 0,
+        "leaf": false
+      },
+      "summary": {
+        "passPct": 1,
+        "variants": 2,
+        "diffed": 2,
+        "pass": 2,
+        "fail": 0,
+        "noStory": 0,
+        "noBaseline": 0,
+        "deferred": 0,
+        "unsupported": 0,
+        "ignored": 0,
+        "slotHug": 0,
+        "meanDiffPct": 0.48,
+        "maxDiffPct": 0.54,
+        "worstPair": "2153:7835"
+      },
+      "previous": {
+        "passPct": 1,
+        "variants": 2,
+        "diffed": 2,
+        "pass": 2,
+        "fail": 0,
+        "noStory": 0,
+        "noBaseline": 0,
+        "deferred": 0,
+        "unsupported": 0,
+        "ignored": 0,
+        "slotHug": 0,
+        "meanDiffPct": 0.48,
+        "maxDiffPct": 0.54,
+        "worstPair": "2153:7835",
+        "generatedAt": "2026-12-09T07:49:27.795Z"
+      },
+      "pairs": [
+        {
+          "nodeId": "2144:3863",
+          "config": {
+            "Align": "Start"
+          },
+          "storyId": "components-text-content-heading--default",
+          "url": "http://localhost:6007/iframe.html?id=components-text-content-heading--default&viewMode=story&args=heading:Heading;subheading:Subheading",
+          "status": "diffed",
+          "pass": true,
+          "dims": {
+            "baseline": [
+              226,
+              122
+            ],
+            "render": [
+              226,
+              122
+            ],
+            "dw": 0,
+            "dh": 0
+          },
+          "diffPixels": 115,
+          "diffPct": 0.42,
+          "passPct": 1,
+          "diffPng": "diff/react/components/textContentHeading/2144-3863.png",
+          "triptychPng": "diff/react/components/textContentHeading/2144-3863.triptych.png"
+        },
+        {
+          "nodeId": "2153:7835",
+          "config": {
+            "Align": "Center"
+          },
+          "storyId": "components-text-content-heading--align-center",
+          "url": "http://localhost:6007/iframe.html?id=components-text-content-heading--align-center&viewMode=story&args=heading:Heading;subheading:Subheading",
+          "status": "diffed",
+          "pass": true,
+          "dims": {
+            "baseline": [
+              226,
+              122
+            ],
+            "render": [
+              226,
+              122
+            ],
+            "dw": 0,
+            "dh": 0
+          },
+          "diffPixels": 149,
+          "diffPct": 0.54,
+          "passPct": 1,
+          "diffPng": "diff/react/components/textContentHeading/2153-7835.png",
+          "triptychPng": "diff/react/components/textContentHeading/2153-7835.triptych.png"
+        }
+      ]
+    },
+    "textEmphasis": {
+      "title": "Text Emphasis",
+      "priority": {
+        "depth": 0,
+        "leaf": false
+      },
+      "summary": {
+        "passPct": 1,
+        "variants": 1,
+        "diffed": 1,
+        "pass": 1,
+        "fail": 0,
+        "noStory": 0,
+        "noBaseline": 0,
+        "deferred": 0,
+        "unsupported": 0,
+        "ignored": 0,
+        "slotHug": 0,
+        "meanDiffPct": 0,
+        "maxDiffPct": 0,
+        "worstPair": "2087:8485"
+      },
+      "previous": {
+        "passPct": 1,
+        "variants": 1,
+        "diffed": 1,
+        "pass": 1,
+        "fail": 0,
+        "noStory": 0,
+        "noBaseline": 0,
+        "deferred": 0,
+        "unsupported": 0,
+        "ignored": 0,
+        "slotHug": 0,
+        "meanDiffPct": 0,
+        "maxDiffPct": 0,
+        "worstPair": "2087:8485",
+        "generatedAt": "2026-12-09T07:49:27.795Z"
+      },
+      "pairs": [
+        {
+          "nodeId": "2087:8485",
+          "config": {},
+          "storyId": "components-text-emphasis--default",
+          "url": "http://localhost:6007/iframe.html?id=components-text-emphasis--default&viewMode=story&args=text:Text%20Emphasis",
+          "status": "diffed",
+          "pass": true,
+          "dims": {
+            "baseline": [
+              220,
+              44
+            ],
+            "render": [
+              220,
+              44
+            ],
+            "dw": 0,
+            "dh": 0
+          },
+          "diffPixels": 0,
+          "diffPct": 0,
+          "passPct": 1,
+          "diffPng": "diff/react/components/textEmphasis/2087-8485.png",
+          "triptychPng": "diff/react/components/textEmphasis/2087-8485.triptych.png"
+        }
+      ]
+    },
+    "textLink": {
+      "title": "Text Link",
+      "priority": {
+        "depth": 0,
+        "leaf": false
+      },
+      "summary": {
+        "passPct": 1,
+        "variants": 1,
+        "diffed": 1,
+        "pass": 1,
+        "fail": 0,
+        "noStory": 0,
+        "noBaseline": 0,
+        "deferred": 0,
+        "unsupported": 0,
+        "ignored": 0,
+        "slotHug": 0,
+        "meanDiffPct": 0,
+        "maxDiffPct": 0,
+        "worstPair": "2087:8483"
+      },
+      "previous": {
+        "passPct": 1,
+        "variants": 1,
+        "diffed": 1,
+        "pass": 1,
+        "fail": 0,
+        "noStory": 0,
+        "noBaseline": 0,
+        "deferred": 0,
+        "unsupported": 0,
+        "ignored": 0,
+        "slotHug": 0,
+        "meanDiffPct": 0,
+        "maxDiffPct": 0,
+        "worstPair": "2087:8483",
+        "generatedAt": "2026-12-09T07:49:27.795Z"
+      },
+      "pairs": [
+        {
+          "nodeId": "2087:8483",
+          "config": {},
+          "storyId": "components-text-link--default",
+          "url": "http://localhost:6007/iframe.html?id=components-text-link--default&viewMode=story&args=text:Text%20Link",
+          "status": "diffed",
+          "pass": true,
+          "dims": {
+            "baseline": [
+              136,
+              44
+            ],
+            "render": [
+              136,
+              44
+            ],
+            "dw": 0,
+            "dh": 0
+          },
+          "diffPixels": 0,
+          "diffPct": 0,
+          "passPct": 1,
+          "diffPng": "diff/react/components/textLink/2087-8483.png",
+          "triptychPng": "diff/react/components/textLink/2087-8483.triptych.png"
+        }
+      ]
+    },
+    "textLinkList": {
+      "title": "Text Link List",
+      "priority": {
+        "depth": 0,
+        "leaf": false
+      },
+      "summary": {
+        "passPct": 1,
+        "variants": 2,
+        "diffed": 2,
+        "pass": 2,
+        "fail": 0,
+        "noStory": 0,
+        "noBaseline": 0,
+        "deferred": 0,
+        "unsupported": 0,
+        "ignored": 0,
+        "slotHug": 0,
+        "meanDiffPct": 0.04,
+        "maxDiffPct": 0.04,
+        "worstPair": "322:9322"
+      },
+      "previous": {
+        "passPct": 1,
+        "variants": 2,
+        "diffed": 2,
+        "pass": 2,
+        "fail": 0,
+        "noStory": 0,
+        "noBaseline": 0,
+        "deferred": 0,
+        "unsupported": 0,
+        "ignored": 0,
+        "slotHug": 0,
+        "meanDiffPct": 0.04,
+        "maxDiffPct": 0.04,
+        "worstPair": "322:9322",
+        "generatedAt": "2026-12-09T07:49:27.795Z"
+      },
+      "pairs": [
+        {
+          "nodeId": "2153:7990",
+          "config": {
+            "Density": "Default"
+          },
+          "storyId": "components-text-link-list--default",
+          "url": "http://localhost:6007/iframe.html?id=components-text-link-list--default&viewMode=story&args=hasTitle:!true",
+          "status": "diffed",
+          "pass": true,
+          "dims": {
+            "baseline": [
+              180,
+              552
+            ],
+            "render": [
+              180,
+              552
+            ],
+            "dw": 0,
+            "dh": 0
+          },
+          "diffPixels": 31,
+          "diffPct": 0.03,
+          "passPct": 1,
+          "diffPng": "diff/react/components/textLinkList/2153-7990.png",
+          "triptychPng": "diff/react/components/textLinkList/2153-7990.triptych.png"
+        },
+        {
+          "nodeId": "322:9322",
+          "config": {
+            "Density": "Tight"
+          },
+          "storyId": "components-text-link-list--density-tight",
+          "url": "http://localhost:6007/iframe.html?id=components-text-link-list--density-tight&viewMode=story&args=hasTitle:!true",
+          "status": "diffed",
+          "pass": true,
+          "dims": {
+            "baseline": [
+              180,
+              472
+            ],
+            "render": [
+              180,
+              472
+            ],
+            "dw": 0,
+            "dh": 0
+          },
+          "diffPixels": 31,
+          "diffPct": 0.04,
+          "passPct": 1,
+          "diffPng": "diff/react/components/textLinkList/322-9322.png",
+          "triptychPng": "diff/react/components/textLinkList/322-9322.triptych.png"
+        }
+      ]
+    },
+    "textLinkListItem": {
+      "title": "Text Link List Item",
+      "priority": {
+        "depth": 0,
+        "leaf": false
+      },
+      "summary": {
+        "passPct": 1,
+        "variants": 1,
+        "diffed": 1,
+        "pass": 1,
+        "fail": 0,
+        "noStory": 0,
+        "noBaseline": 0,
+        "deferred": 0,
+        "unsupported": 0,
+        "ignored": 0,
+        "slotHug": 0,
+        "meanDiffPct": 0.07,
+        "maxDiffPct": 0.07,
+        "worstPair": "2153:7973"
+      },
+      "previous": {
+        "passPct": 1,
+        "variants": 1,
+        "diffed": 1,
+        "pass": 1,
+        "fail": 0,
+        "noStory": 0,
+        "noBaseline": 0,
+        "deferred": 0,
+        "unsupported": 0,
+        "ignored": 0,
+        "slotHug": 0,
+        "meanDiffPct": 0.07,
+        "maxDiffPct": 0.07,
+        "worstPair": "2153:7973",
+        "generatedAt": "2026-12-09T07:49:27.795Z"
+      },
+      "pairs": [
+        {
+          "nodeId": "2153:7973",
+          "config": {},
+          "storyId": "components-text-link-list-item--default",
+          "url": "http://localhost:6007/iframe.html?id=components-text-link-list-item--default&viewMode=story&args=text:List%20item",
+          "status": "diffed",
+          "pass": true,
+          "dims": {
+            "baseline": [
+              130,
+              44
+            ],
+            "render": [
+              130,
+              44
+            ],
+            "dw": 0,
+            "dh": 0
+          },
+          "diffPixels": 4,
+          "diffPct": 0.07,
+          "passPct": 1,
+          "diffPng": "diff/react/components/textLinkListItem/2153-7973.png",
+          "triptychPng": "diff/react/components/textLinkListItem/2153-7973.triptych.png"
+        }
+      ]
+    },
+    "textSubheading": {
+      "title": "Text Subheading",
+      "priority": {
+        "depth": 0,
+        "leaf": false
+      },
+      "summary": {
+        "passPct": 1,
+        "variants": 1,
+        "diffed": 1,
+        "pass": 1,
+        "fail": 0,
+        "noStory": 0,
+        "noBaseline": 0,
+        "deferred": 0,
+        "unsupported": 0,
+        "ignored": 0,
+        "slotHug": 0,
+        "meanDiffPct": 0.04,
+        "maxDiffPct": 0.04,
+        "worstPair": "2103:22303"
+      },
+      "previous": {
+        "passPct": 1,
+        "variants": 1,
+        "diffed": 1,
+        "pass": 1,
+        "fail": 0,
+        "noStory": 0,
+        "noBaseline": 0,
+        "deferred": 0,
+        "unsupported": 0,
+        "ignored": 0,
+        "slotHug": 0,
+        "meanDiffPct": 0.04,
+        "maxDiffPct": 0.04,
+        "worstPair": "2103:22303",
+        "generatedAt": "2026-12-09T07:49:27.795Z"
+      },
+      "pairs": [
+        {
+          "nodeId": "2103:22303",
+          "config": {},
+          "storyId": "components-text-subheading--default",
+          "url": "http://localhost:6007/iframe.html?id=components-text-subheading--default&viewMode=story&args=text:Text%20Subheading",
+          "status": "diffed",
+          "pass": true,
+          "dims": {
+            "baseline": [
+              318,
+              48
+            ],
+            "render": [
+              318,
+              48
+            ],
+            "dw": 0,
+            "dh": 0
+          },
+          "diffPixels": 6,
+          "diffPct": 0.04,
+          "passPct": 1,
+          "diffPng": "diff/react/components/textSubheading/2103-22303.png",
+          "triptychPng": "diff/react/components/textSubheading/2103-22303.triptych.png"
+        }
+      ]
+    },
+    "textSubtitle": {
+      "title": "Text Subtitle",
+      "priority": {
+        "depth": 0,
+        "leaf": false
+      },
+      "summary": {
+        "passPct": 1,
+        "variants": 1,
+        "diffed": 1,
+        "pass": 1,
+        "fail": 0,
+        "noStory": 0,
+        "noBaseline": 0,
+        "deferred": 0,
+        "unsupported": 0,
+        "ignored": 0,
+        "slotHug": 0,
+        "meanDiffPct": 0,
+        "maxDiffPct": 0,
+        "worstPair": "2103:22298"
+      },
+      "previous": {
+        "passPct": 1,
+        "variants": 1,
+        "diffed": 1,
+        "pass": 1,
+        "fail": 0,
+        "noStory": 0,
+        "noBaseline": 0,
+        "deferred": 0,
+        "unsupported": 0,
+        "ignored": 0,
+        "slotHug": 0,
+        "meanDiffPct": 0,
+        "maxDiffPct": 0,
+        "worstPair": "2103:22298",
+        "generatedAt": "2026-12-09T07:49:27.795Z"
+      },
+      "pairs": [
+        {
+          "nodeId": "2103:22298",
+          "config": {},
+          "storyId": "components-text-subtitle--default",
+          "url": "http://localhost:6007/iframe.html?id=components-text-subtitle--default&viewMode=story&args=text:Text%20Subtitle",
+          "status": "diffed",
+          "pass": true,
+          "dims": {
+            "baseline": [
+              382,
+              76
+            ],
+            "render": [
+              382,
+              76
+            ],
+            "dw": 0,
+            "dh": 0
+          },
+          "diffPixels": 0,
+          "diffPct": 0,
+          "passPct": 1,
+          "diffPng": "diff/react/components/textSubtitle/2103-22298.png",
+          "triptychPng": "diff/react/components/textSubtitle/2103-22298.triptych.png"
+        }
+      ]
+    },
+    "textTitleHero": {
+      "title": "Text Title Hero",
+      "priority": {
+        "depth": 0,
+        "leaf": false
+      },
+      "summary": {
+        "passPct": 1,
+        "variants": 1,
+        "diffed": 1,
+        "pass": 1,
+        "fail": 0,
+        "noStory": 0,
+        "noBaseline": 0,
+        "deferred": 0,
+        "unsupported": 0,
+        "ignored": 0,
+        "slotHug": 0,
+        "meanDiffPct": 0,
+        "maxDiffPct": 0,
+        "worstPair": "2087:8491"
+      },
+      "previous": {
+        "passPct": 1,
+        "variants": 1,
+        "diffed": 1,
+        "pass": 1,
+        "fail": 0,
+        "noStory": 0,
+        "noBaseline": 0,
+        "deferred": 0,
+        "unsupported": 0,
+        "ignored": 0,
+        "slotHug": 0,
+        "meanDiffPct": 0,
+        "maxDiffPct": 0,
+        "worstPair": "2087:8491",
+        "generatedAt": "2026-12-09T07:49:27.795Z"
+      },
+      "pairs": [
+        {
+          "nodeId": "2087:8491",
+          "config": {},
+          "storyId": "components-text-title-hero--default",
+          "url": "http://localhost:6007/iframe.html?id=components-text-title-hero--default&viewMode=story&args=text:Text%20Title%20Hero",
+          "status": "diffed",
+          "pass": true,
+          "dims": {
+            "baseline": [
+              970,
+              172
+            ],
+            "render": [
+              970,
+              172
+            ],
+            "dw": 0,
+            "dh": 0
+          },
+          "diffPixels": 4,
+          "diffPct": 0,
+          "passPct": 1,
+          "diffPng": "diff/react/components/textTitleHero/2087-8491.png",
+          "triptychPng": "diff/react/components/textTitleHero/2087-8491.triptych.png"
+        }
+      ]
+    },
+    "textTitlePage": {
+      "title": "Text Title Page",
+      "priority": {
+        "depth": 0,
+        "leaf": false
+      },
+      "summary": {
+        "passPct": 1,
+        "variants": 1,
+        "diffed": 1,
+        "pass": 1,
+        "fail": 0,
+        "noStory": 0,
+        "noBaseline": 0,
+        "deferred": 0,
+        "unsupported": 0,
+        "ignored": 0,
+        "slotHug": 0,
+        "meanDiffPct": 0,
+        "maxDiffPct": 0,
+        "worstPair": "2087:8490"
+      },
+      "previous": {
+        "passPct": 1,
+        "variants": 1,
+        "diffed": 1,
+        "pass": 1,
+        "fail": 0,
+        "noStory": 0,
+        "noBaseline": 0,
+        "deferred": 0,
+        "unsupported": 0,
+        "ignored": 0,
+        "slotHug": 0,
+        "meanDiffPct": 0,
+        "maxDiffPct": 0,
+        "worstPair": "2087:8490",
+        "generatedAt": "2026-12-09T07:49:27.795Z"
+      },
+      "pairs": [
+        {
+          "nodeId": "2087:8490",
+          "config": {},
+          "storyId": "components-text-title-page--default",
+          "url": "http://localhost:6007/iframe.html?id=components-text-title-page--default&viewMode=story&args=text:Text%20Title%20Page",
+          "status": "diffed",
+          "pass": true,
+          "dims": {
+            "baseline": [
+              670,
+              116
+            ],
+            "render": [
+              670,
+              116
+            ],
+            "dw": 0,
+            "dh": 0
+          },
+          "diffPixels": 1,
+          "diffPct": 0,
+          "passPct": 1,
+          "diffPng": "diff/react/components/textTitlePage/2087-8490.png",
+          "triptychPng": "diff/react/components/textTitlePage/2087-8490.triptych.png"
+        }
+      ]
+    },
+    "tooltip": {
+      "title": "Tooltip",
+      "priority": {
+        "depth": 0,
+        "leaf": false
+      },
+      "summary": {
+        "passPct": 1,
+        "variants": 4,
+        "diffed": 4,
+        "pass": 0,
+        "fail": 4,
+        "noStory": 0,
+        "noBaseline": 0,
+        "deferred": 0,
+        "unsupported": 0,
+        "ignored": 0,
+        "slotHug": 0,
+        "meanDiffPct": 8.08,
+        "maxDiffPct": 9.52,
+        "worstPair": "315:32713"
+      },
+      "previous": {
+        "passPct": 1,
+        "variants": 4,
+        "diffed": 4,
+        "pass": 0,
+        "fail": 4,
+        "noStory": 0,
+        "noBaseline": 0,
+        "deferred": 0,
+        "unsupported": 0,
+        "ignored": 0,
+        "slotHug": 0,
+        "meanDiffPct": 8.08,
+        "maxDiffPct": 9.52,
+        "worstPair": "315:32713",
+        "generatedAt": "2026-12-09T07:49:27.795Z"
+      },
+      "pairs": [
+        {
+          "nodeId": "280:23461",
+          "config": {
+            "Placement": "Top"
+          },
+          "storyId": "components-tooltip--default",
+          "url": "http://localhost:6007/iframe.html?id=components-tooltip--default&viewMode=story&args=title:Title;body:Body%20text;hasBody:!true",
+          "status": "diffed",
+          "pass": false,
+          "dims": {
+            "baseline": [
+              176,
+              116
+            ],
+            "render": [
+              176,
+              164
+            ],
+            "dw": 0,
+            "dh": 48
+          },
+          "nodeOverflow": [
+            8,
+            13
+          ],
+          "diffPixels": 1966,
+          "diffPct": 6.81,
+          "passPct": 1,
+          "diffPng": "diff/react/components/tooltip/280-23461.png",
+          "triptychPng": "diff/react/components/tooltip/280-23461.triptych.png"
+        },
+        {
+          "nodeId": "315:32701",
+          "config": {
+            "Placement": "Bottom"
+          },
+          "storyId": "components-tooltip--placement-bottom",
+          "url": "http://localhost:6007/iframe.html?id=components-tooltip--placement-bottom&viewMode=story&args=title:Title;body:Body%20text;hasBody:!true",
+          "status": "diffed",
+          "pass": false,
+          "dims": {
+            "baseline": [
+              176,
+              116
+            ],
+            "render": [
+              176,
+              164
+            ],
+            "dw": 0,
+            "dh": 48
+          },
+          "nodeOverflow": [
+            8,
+            13
+          ],
+          "diffPixels": 1882,
+          "diffPct": 6.52,
+          "passPct": 1,
+          "diffPng": "diff/react/components/tooltip/315-32701.png",
+          "triptychPng": "diff/react/components/tooltip/315-32701.triptych.png"
+        },
+        {
+          "nodeId": "315:32713",
+          "config": {
+            "Placement": "Left"
+          },
+          "storyId": "components-tooltip--placement-left",
+          "url": "http://localhost:6007/iframe.html?id=components-tooltip--placement-left&viewMode=story&args=title:Title;body:Body%20text;hasBody:!true",
+          "status": "diffed",
+          "pass": false,
+          "dims": {
+            "baseline": [
+              176,
+              116
+            ],
+            "render": [
+              176,
+              164
+            ],
+            "dw": 0,
+            "dh": 48
+          },
+          "nodeOverflow": [
+            13,
+            8
+          ],
+          "diffPixels": 2748,
+          "diffPct": 9.52,
+          "passPct": 1,
+          "diffPng": "diff/react/components/tooltip/315-32713.png",
+          "triptychPng": "diff/react/components/tooltip/315-32713.triptych.png"
+        },
+        {
+          "nodeId": "315:32710",
+          "config": {
+            "Placement": "Right"
+          },
+          "storyId": "components-tooltip--placement-right",
+          "url": "http://localhost:6007/iframe.html?id=components-tooltip--placement-right&viewMode=story&args=title:Title;body:Body%20text;hasBody:!true",
+          "status": "diffed",
+          "pass": false,
+          "dims": {
+            "baseline": [
+              176,
+              116
+            ],
+            "render": [
+              176,
+              164
+            ],
+            "dw": 0,
+            "dh": 48
+          },
+          "nodeOverflow": [
+            13,
+            8
+          ],
+          "diffPixels": 2730,
+          "diffPct": 9.46,
+          "passPct": 1,
+          "diffPng": "diff/react/components/tooltip/315-32710.png",
+          "triptychPng": "diff/react/components/tooltip/315-32710.triptych.png"
+        }
+      ]
+    },
+    "buttonDanger": {
+      "title": "Button Danger",
+      "priority": {
+        "depth": 0,
+        "leaf": false
+      },
+      "summary": {
+        "passPct": 1,
+        "variants": 16,
+        "diffed": 8,
+        "pass": 8,
+        "fail": 0,
+        "noStory": 0,
+        "noBaseline": 0,
+        "deferred": 8,
+        "unsupported": 0,
+        "ignored": 0,
+        "slotHug": 0,
+        "meanDiffPct": 0.52,
+        "maxDiffPct": 0.72,
+        "worstPair": "185:977"
+      },
+      "previous": {
+        "passPct": 1,
+        "variants": 16,
+        "diffed": 8,
+        "pass": 8,
+        "fail": 0,
+        "noStory": 0,
+        "noBaseline": 0,
+        "deferred": 8,
+        "unsupported": 0,
+        "ignored": 0,
+        "slotHug": 0,
+        "meanDiffPct": 0.52,
+        "maxDiffPct": 0.72,
+        "worstPair": "185:977",
+        "generatedAt": "2026-12-09T07:49:27.795Z"
+      },
+      "pairs": [
+        {
+          "nodeId": "185:865",
+          "config": {
+            "Variant": "Primary",
+            "State": "Default",
+            "Size": "Medium"
+          },
+          "storyId": "components-button-danger--default",
+          "url": "http://localhost:6007/iframe.html?id=components-button-danger--default&viewMode=story&args=label:Button;iconEnd:!null;iconStart:!null",
+          "status": "diffed",
+          "pass": true,
+          "dims": {
+            "baseline": [
+              150,
+              80
+            ],
+            "render": [
+              150,
+              80
+            ],
+            "dw": 0,
+            "dh": 0
+          },
+          "diffPixels": 65,
+          "diffPct": 0.54,
+          "passPct": 1,
+          "diffPng": "diff/react/components/buttonDanger/185-865.png",
+          "triptychPng": "diff/react/components/buttonDanger/185-865.triptych.png"
+        },
+        {
+          "nodeId": "185:873",
+          "config": {
+            "Variant": "Primary",
+            "State": "Hover",
+            "Size": "Medium"
+          },
+          "storyId": null,
+          "url": null,
+          "status": "deferred-interaction",
+          "pass": null
+        },
+        {
+          "nodeId": "185:949",
+          "config": {
+            "Variant": "Subtle",
+            "State": "Default",
+            "Size": "Medium"
+          },
+          "storyId": "components-button-danger--variant-subtle",
+          "url": "http://localhost:6007/iframe.html?id=components-button-danger--variant-subtle&viewMode=story&args=label:Button;iconEnd:!null;iconStart:!null",
+          "status": "diffed",
+          "pass": true,
+          "dims": {
+            "baseline": [
+              150,
+              80
+            ],
+            "render": [
+              150,
+              80
+            ],
+            "dw": 0,
+            "dh": 0
+          },
+          "diffPixels": 52,
+          "diffPct": 0.43,
+          "passPct": 1,
+          "diffPng": "diff/react/components/buttonDanger/185-949.png",
+          "triptychPng": "diff/react/components/buttonDanger/185-949.triptych.png"
+        },
+        {
+          "nodeId": "185:957",
+          "config": {
+            "Variant": "Subtle",
+            "State": "Hover",
+            "Size": "Medium"
+          },
+          "storyId": null,
+          "url": null,
+          "status": "deferred-interaction",
+          "pass": null
+        },
+        {
+          "nodeId": "185:977",
+          "config": {
+            "Variant": "Primary",
+            "State": "Default",
+            "Size": "Small"
+          },
+          "storyId": "components-button-danger--size-small",
+          "url": "http://localhost:6007/iframe.html?id=components-button-danger--size-small&viewMode=story&args=label:Button;iconEnd:!null;iconStart:!null",
+          "status": "diffed",
+          "pass": true,
+          "dims": {
+            "baseline": [
+              134,
+              64
+            ],
+            "render": [
+              134,
+              64
+            ],
+            "dw": 0,
+            "dh": 0
+          },
+          "diffPixels": 62,
+          "diffPct": 0.72,
+          "passPct": 1,
+          "diffPng": "diff/react/components/buttonDanger/185-977.png",
+          "triptychPng": "diff/react/components/buttonDanger/185-977.triptych.png"
+        },
+        {
+          "nodeId": "185:985",
+          "config": {
+            "Variant": "Primary",
+            "State": "Hover",
+            "Size": "Small"
+          },
+          "storyId": null,
+          "url": null,
+          "status": "deferred-interaction",
+          "pass": null
+        },
+        {
+          "nodeId": "185:1061",
+          "config": {
+            "Variant": "Subtle",
+            "State": "Default",
+            "Size": "Small"
+          },
+          "storyId": "components-button-danger--size-small",
+          "url": "http://localhost:6007/iframe.html?id=components-button-danger--size-small&viewMode=story&args=label:Button;iconEnd:!null;iconStart:!null;variant:subtle",
+          "status": "diffed",
+          "pass": true,
+          "dims": {
+            "baseline": [
+              134,
+              64
+            ],
+            "render": [
+              134,
+              64
+            ],
+            "dw": 0,
+            "dh": 0
+          },
+          "diffPixels": 52,
+          "diffPct": 0.61,
+          "passPct": 1,
+          "diffPng": "diff/react/components/buttonDanger/185-1061.png",
+          "triptychPng": "diff/react/components/buttonDanger/185-1061.triptych.png"
+        },
+        {
+          "nodeId": "185:1069",
+          "config": {
+            "Variant": "Subtle",
+            "State": "Hover",
+            "Size": "Small"
+          },
+          "storyId": null,
+          "url": null,
+          "status": "deferred-interaction",
+          "pass": null
+        },
+        {
+          "nodeId": "196:10059",
+          "config": {
+            "Variant": "Primary",
+            "State": "Disabled",
+            "Size": "Medium"
+          },
+          "storyId": "components-button-danger--state-disabled",
+          "url": "http://localhost:6007/iframe.html?id=components-button-danger--state-disabled&viewMode=story&args=label:Button;iconEnd:!null;iconStart:!null",
+          "status": "diffed",
+          "pass": true,
+          "dims": {
+            "baseline": [
+              150,
+              80
+            ],
+            "render": [
+              150,
+              80
+            ],
+            "dw": 0,
+            "dh": 0
+          },
+          "diffPixels": 46,
+          "diffPct": 0.38,
+          "passPct": 1,
+          "diffPng": "diff/react/components/buttonDanger/196-10059.png",
+          "triptychPng": "diff/react/components/buttonDanger/196-10059.triptych.png"
+        },
+        {
+          "nodeId": "196:10071",
+          "config": {
+            "Variant": "Subtle",
+            "State": "Disabled",
+            "Size": "Medium"
+          },
+          "storyId": "components-button-danger--variant-subtle-state-disabled",
+          "url": "http://localhost:6007/iframe.html?id=components-button-danger--variant-subtle-state-disabled&viewMode=story&args=label:Button;iconEnd:!null;iconStart:!null",
+          "status": "diffed",
+          "pass": true,
+          "dims": {
+            "baseline": [
+              150,
+              80
+            ],
+            "render": [
+              150,
+              80
+            ],
+            "dw": 0,
+            "dh": 0
+          },
+          "diffPixels": 46,
+          "diffPct": 0.38,
+          "passPct": 1,
+          "diffPng": "diff/react/components/buttonDanger/196-10071.png",
+          "triptychPng": "diff/react/components/buttonDanger/196-10071.triptych.png"
+        },
+        {
+          "nodeId": "196:10075",
+          "config": {
+            "Variant": "Primary",
+            "State": "Disabled",
+            "Size": "Small"
+          },
+          "storyId": "components-button-danger--size-small",
+          "url": "http://localhost:6007/iframe.html?id=components-button-danger--size-small&viewMode=story&args=label:Button;iconEnd:!null;iconStart:!null;state:disabled",
+          "status": "diffed",
+          "pass": true,
+          "dims": {
+            "baseline": [
+              134,
+              64
+            ],
+            "render": [
+              134,
+              64
+            ],
+            "dw": 0,
+            "dh": 0
+          },
+          "diffPixels": 46,
+          "diffPct": 0.54,
+          "passPct": 1,
+          "diffPng": "diff/react/components/buttonDanger/196-10075.png",
+          "triptychPng": "diff/react/components/buttonDanger/196-10075.triptych.png"
+        },
+        {
+          "nodeId": "196:10087",
+          "config": {
+            "Variant": "Subtle",
+            "State": "Disabled",
+            "Size": "Small"
+          },
+          "storyId": "components-button-danger--size-small",
+          "url": "http://localhost:6007/iframe.html?id=components-button-danger--size-small&viewMode=story&args=label:Button;iconEnd:!null;iconStart:!null;variant:subtle;state:disabled",
+          "status": "diffed",
+          "pass": true,
+          "dims": {
+            "baseline": [
+              134,
+              64
+            ],
+            "render": [
+              134,
+              64
+            ],
+            "dw": 0,
+            "dh": 0
+          },
+          "diffPixels": 46,
+          "diffPct": 0.54,
+          "passPct": 1,
+          "diffPng": "diff/react/components/buttonDanger/196-10087.png",
+          "triptychPng": "diff/react/components/buttonDanger/196-10087.triptych.png"
+        },
+        {
+          "nodeId": "3050:6699",
+          "config": {
+            "Variant": "Primary",
+            "State": "Focus",
+            "Size": "Medium"
+          },
+          "storyId": null,
+          "url": null,
+          "status": "deferred-interaction",
+          "pass": null
+        },
+        {
+          "nodeId": "3050:6703",
+          "config": {
+            "Variant": "Subtle",
+            "State": "Focus",
+            "Size": "Medium"
+          },
+          "storyId": null,
+          "url": null,
+          "status": "deferred-interaction",
+          "pass": null
+        },
+        {
+          "nodeId": "3050:6707",
+          "config": {
+            "Variant": "Primary",
+            "State": "Focus",
+            "Size": "Small"
+          },
+          "storyId": null,
+          "url": null,
+          "status": "deferred-interaction",
+          "pass": null
+        },
+        {
+          "nodeId": "3050:6711",
+          "config": {
+            "Variant": "Subtle",
+            "State": "Focus",
+            "Size": "Small"
+          },
+          "storyId": null,
+          "url": null,
+          "status": "deferred-interaction",
+          "pass": null
         }
       ]
     }
@@ -9285,7 +13765,7 @@
         "meanDiffPct": 5.96,
         "maxDiffPct": 5.96,
         "worstPair": "321:9427",
-        "generatedAt": "2026-12-09T06:39:32.194Z"
+        "generatedAt": "2026-12-09T07:49:27.795Z"
       },
       "pairs": [
         {
@@ -9356,7 +13836,7 @@
         "meanDiffPct": 44.17,
         "maxDiffPct": 44.17,
         "worstPair": "321:9970",
-        "generatedAt": "2026-12-09T06:39:32.194Z"
+        "generatedAt": "2026-12-09T07:49:27.795Z"
       },
       "pairs": [
         {
@@ -9427,7 +13907,7 @@
         "meanDiffPct": 2.85,
         "maxDiffPct": 2.85,
         "worstPair": "321:9718",
-        "generatedAt": "2026-12-09T06:39:32.194Z"
+        "generatedAt": "2026-12-09T07:49:27.795Z"
       },
       "pairs": [
         {
@@ -9498,7 +13978,7 @@
         "meanDiffPct": 32.62,
         "maxDiffPct": 32.62,
         "worstPair": "321:9974",
-        "generatedAt": "2026-12-09T06:39:32.194Z"
+        "generatedAt": "2026-12-09T07:49:27.795Z"
       },
       "pairs": [
         {
@@ -9569,7 +14049,7 @@
         "meanDiffPct": 1.19,
         "maxDiffPct": 1.19,
         "worstPair": "227:18235",
-        "generatedAt": "2026-12-09T06:39:32.194Z"
+        "generatedAt": "2026-12-09T07:49:27.795Z"
       },
       "pairs": [
         {
@@ -9640,7 +14120,7 @@
         "meanDiffPct": 8.53,
         "maxDiffPct": 8.53,
         "worstPair": "315:30280",
-        "generatedAt": "2026-12-09T06:39:32.194Z"
+        "generatedAt": "2026-12-09T07:49:27.795Z"
       },
       "pairs": [
         {
@@ -9711,7 +14191,7 @@
         "meanDiffPct": 8.69,
         "maxDiffPct": 8.69,
         "worstPair": "321:9967",
-        "generatedAt": "2026-12-09T06:39:32.194Z"
+        "generatedAt": "2026-12-09T07:49:27.795Z"
       },
       "pairs": [
         {

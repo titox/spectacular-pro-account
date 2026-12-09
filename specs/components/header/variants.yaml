@@ -1,0 +1,226 @@
+default:
+  layout:
+    - root:
+        - block:
+            - iconButton
+            - iconButton
+            - figma:
+                - icon
+        - navigationPillList
+        - headerAuth
+  elements:
+    root:
+      styles:
+        clipsContent: true
+        width:
+          $token: Responsive/Device Width
+          $type: dimension
+        primaryAxisSizingMode: FIXED
+        crossAxisAlignment: CENTER
+        layoutMode: HORIZONTAL
+        wrap: true
+        layoutSizingVertical: HUG
+        strokes:
+          $token: Color/Border/Default/Default
+          $type: color
+        strokeWeight:
+          top: 0
+          bottom:
+            $token: Size/Stroke/Border
+            $type: dimension
+          start: 0
+          end: 0
+        itemSpacing:
+          horizontal:
+            $token: Size/Space/600
+            $type: dimension
+          vertical: 0
+        padding:
+          $token: Size/Space/800
+          $type: dimension
+        backgroundColor:
+          $token: Color/Background/Default/Default
+          $type: color
+    block:
+      styles:
+        crossAxisAlignment: CENTER
+        layoutMode: HORIZONTAL
+        layoutSizingHorizontal: HUG
+        layoutSizingVertical: HUG
+        itemSpacing: 24
+    iconButton:
+      styles:
+        visible: false
+        layoutSizingVertical: HUG
+        width: 44
+      propConfigurations:
+        icon: x16
+        variant: Neutral
+        state: Default
+        size: Medium
+      instanceOf: iconButton
+    figma:
+      styles:
+        width: 40
+        mainAxisAlignment: CENTER
+        primaryAxisSizingMode: FIXED
+        crossAxisAlignment: CENTER
+        layoutMode: HORIZONTAL
+        layoutSizingVertical: HUG
+    icon:
+      styles:
+        width: 23.33
+        height: 35
+        strokes:
+          $token: Color/Icon/Default/Default
+          $type: color
+        strokeAlign: CENTER
+        strokeWeight: 3.5
+        fillColor:
+          $token: Color/Icon/Default/Default
+          $type: color
+    navigationPillList:
+      styles:
+        layoutSizingHorizontal: FILL
+        layoutSizingVertical: HUG
+      propConfigurations:
+        link5: true
+        link3: true
+        link2: true
+        link6: true
+        link4: true
+        link1: true
+        link7: true
+        direction: Row
+      instanceOf: navigationPillList
+    headerAuth:
+      styles:
+        layoutSizingVertical: HUG
+        width: 178
+      propConfigurations:
+        state: Logged Out
+      instanceOf: headerAuth
+    menu:
+      styles:
+        visible:
+          $token: "[collection-name-unresolved]/Unavailable variable"
+          $type: string
+          $extensions:
+            com.figma:
+              id: VariableID:7806:40842
+              rawValue: false
+              name: Unavailable variable
+        width: 40
+        height: 40
+        fillColor:
+          $token: Color/Icon/Brand/Default
+          $type: color
+      content: menu
+variants:
+  - configuration:
+      platform: Mobile
+    layout:
+      - root:
+          - block:
+              - figma:
+                  - icon
+              - iconButton
+          - navigationPillList
+          - iconButton
+          - menu
+    elements:
+      root:
+        styles:
+          mainAxisAlignment: SPACE_BETWEEN
+          itemSpacing:
+            horizontal: 24
+          padding:
+            $token: Size/Space/600
+            $type: dimension
+      iconButton:
+        styles:
+          visible: true
+          layoutSizingHorizontal: HUG
+          width: null
+        propConfigurations:
+          icon: menu
+          variant: Subtle
+          size: Small
+      navigationPillList:
+        styles:
+          visible: false
+  - configuration:
+      platform: Mobile
+      state: Open
+    layout:
+      - root:
+          - block:
+              - figma:
+                  - icon
+              - iconButton
+              - iconButton
+          - navigationPillList
+          - menu
+          - headerAuth
+    elements:
+      root:
+        styles:
+          height: 812
+          mainAxisAlignment: START
+          layoutMode: VERTICAL
+          wrap: false
+          layoutSizingVertical: FIXED
+          strokes: null
+          strokeAlign: null
+          strokeWeight: null
+          itemSpacing:
+            $token: Size/Space/1600
+            $type: dimension
+          padding:
+            top:
+              $token: Size/Space/800
+              $type: dimension
+            bottom:
+              $token: Size/Space/800
+              $type: dimension
+            start:
+              $token: Size/Space/600
+              $type: dimension
+            end:
+              $token: Size/Space/600
+              $type: dimension
+      block:
+        styles:
+          mainAxisAlignment: SPACE_BETWEEN
+          primaryAxisSizingMode: FIXED
+          layoutSizingHorizontal: FILL
+      iconButton:
+        styles:
+          layoutSizingHorizontal: FIXED
+          layoutSizingVertical: FIXED
+          width:
+            $token: Typography Primitives/Scale 07
+            $type: dimension
+          height:
+            $token: Typography Primitives/Scale 07
+            $type: dimension
+        propConfigurations:
+          icon: x
+          size: Medium
+      navigationPillList:
+        styles:
+          visible: true
+          layoutSizingVertical: FILL
+        propConfigurations:
+          direction: Column
+      headerAuth:
+        styles:
+          width: null
+          layoutSizingHorizontal: FILL
+metadata:
+  source:
+    pageId: 348:13000
+    nodeId: 2287:22651
+    nodeType: COMPONENT_SET
+  lastUpdated: 2026-12-08T16:15:31.000Z
+  concern: variants

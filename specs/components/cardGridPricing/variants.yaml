@@ -1,0 +1,87 @@
+default:
+  layout:
+    - root:
+        - navigationPillList
+        - cardGrid
+  elements:
+    root:
+      styles:
+        width:
+          $token: Responsive/Device Width
+          $type: dimension
+        crossAxisAlignment: CENTER
+        layoutMode: VERTICAL
+        layoutSizingVertical: HUG
+        itemSpacing:
+          $token: Size/Space/1200
+          $type: dimension
+        padding:
+          $token: Size/Space/1600
+          $type: dimension
+        backgroundColor:
+          $token: Color/Background/Default/Default
+          $type: color
+    navigationPillList:
+      styles:
+        layoutSizingHorizontal: HUG
+        layoutSizingVertical: HUG
+      propConfigurations:
+        link2: true
+        link1: true
+        link7: true
+        link5: false
+        link3: false
+        link4: false
+        link6: false
+        direction: Row
+      instanceOf: navigationPillList
+    cardGrid:
+      children:
+        $binding: "#/props/cardGrid"
+        examples:
+          - $slotContent: "#/components/cardGridPricing/slotContentExamples/cardGridPricing__cardGrid__default"
+      styles:
+        primaryAxisSizingMode: FIXED
+        layoutMode: HORIZONTAL
+        wrap: true
+        layoutSizingHorizontal: FILL
+        layoutSizingVertical: HUG
+        itemSpacing:
+          horizontal:
+            $token: Size/Space/1600
+            $type: dimension
+          vertical:
+            $token: Size/Space/1600
+            $type: dimension
+variants:
+  - configuration:
+      platform: Mobile
+    elements:
+      root:
+        styles:
+          itemSpacing:
+            $token: Size/Space/600
+            $type: dimension
+          padding:
+            $token: Size/Space/600
+            $type: dimension
+      cardGrid:
+        children:
+          $binding: "#/props/cardGrid"
+          examples:
+            - $slotContent: "#/components/cardGridPricing/slotContentExamples/cardGridPricing__cardGrid__mobile"
+        styles:
+          itemSpacing:
+            horizontal:
+              $token: Size/Space/600
+              $type: dimension
+            vertical:
+              $token: Size/Space/600
+              $type: dimension
+metadata:
+  source:
+    pageId: 348:13000
+    nodeId: 348:14983
+    nodeType: COMPONENT_SET
+  lastUpdated: 2026-12-08T16:15:31.000Z
+  concern: variants

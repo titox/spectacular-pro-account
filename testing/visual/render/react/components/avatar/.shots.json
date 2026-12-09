@@ -1,33 +1,7 @@
 {
-  "shotAt": "2026-12-08T18:24:46.972Z",
+  "shotAt": "2026-12-09T07:36:31.161Z",
   "target": "react",
   "shots": [
-    {
-      "nodeId": "9762:1132",
-      "status": "shot",
-      "storyId": "components-avatar--size-small-shape-square",
-      "join": "exact",
-      "overlay": {},
-      "url": "http://localhost:6007/iframe.html?id=components-avatar--size-small-shape-square&viewMode=story&args=initials:F"
-    },
-    {
-      "nodeId": "9762:1128",
-      "status": "shot",
-      "storyId": "components-avatar--shape-square",
-      "join": "exact",
-      "overlay": {},
-      "url": "http://localhost:6007/iframe.html?id=components-avatar--shape-square&viewMode=story&args=initials:F"
-    },
-    {
-      "nodeId": "9762:1125",
-      "status": "shot",
-      "storyId": "components-avatar--size-small-shape-square",
-      "join": "overlay",
-      "overlay": {
-        "type": "initial"
-      },
-      "url": "http://localhost:6007/iframe.html?id=components-avatar--size-small-shape-square&viewMode=story&args=initials:F;type:initial"
-    },
     {
       "nodeId": "9762:1122",
       "status": "shot",
@@ -37,14 +11,6 @@
         "type": "initial"
       },
       "url": "http://localhost:6007/iframe.html?id=components-avatar--size-medium-shape-square&viewMode=story&args=initials:F;type:initial"
-    },
-    {
-      "nodeId": "9762:1104",
-      "status": "shot",
-      "storyId": "components-avatar--type-initial",
-      "join": "exact",
-      "overlay": {},
-      "url": "http://localhost:6007/iframe.html?id=components-avatar--type-initial&viewMode=story&args=initials:F"
     },
     {
       "nodeId": "9762:1119",
@@ -57,12 +23,22 @@
       "url": "http://localhost:6007/iframe.html?id=components-avatar--shape-square&viewMode=story&args=initials:F;type:initial"
     },
     {
-      "nodeId": "9762:1130",
+      "nodeId": "9762:1125",
       "status": "shot",
-      "storyId": "components-avatar--size-medium-shape-square",
+      "storyId": "components-avatar--size-small-shape-square",
+      "join": "overlay",
+      "overlay": {
+        "type": "initial"
+      },
+      "url": "http://localhost:6007/iframe.html?id=components-avatar--size-small-shape-square&viewMode=story&args=initials:F;type:initial"
+    },
+    {
+      "nodeId": "9762:1128",
+      "status": "shot",
+      "storyId": "components-avatar--shape-square",
       "join": "exact",
       "overlay": {},
-      "url": "http://localhost:6007/iframe.html?id=components-avatar--size-medium-shape-square&viewMode=story&args=initials:F"
+      "url": "http://localhost:6007/iframe.html?id=components-avatar--shape-square&viewMode=story&args=initials:F"
     },
     {
       "nodeId": "9762:1107",
@@ -71,6 +47,30 @@
       "join": "exact",
       "overlay": {},
       "url": "http://localhost:6007/iframe.html?id=components-avatar--type-initial-size-medium&viewMode=story&args=initials:F"
+    },
+    {
+      "nodeId": "9762:1104",
+      "status": "shot",
+      "storyId": "components-avatar--type-initial",
+      "join": "exact",
+      "overlay": {},
+      "url": "http://localhost:6007/iframe.html?id=components-avatar--type-initial&viewMode=story&args=initials:F"
+    },
+    {
+      "nodeId": "9762:1130",
+      "status": "shot",
+      "storyId": "components-avatar--size-medium-shape-square",
+      "join": "exact",
+      "overlay": {},
+      "url": "http://localhost:6007/iframe.html?id=components-avatar--size-medium-shape-square&viewMode=story&args=initials:F"
+    },
+    {
+      "nodeId": "9762:1132",
+      "status": "shot",
+      "storyId": "components-avatar--size-small-shape-square",
+      "join": "exact",
+      "overlay": {},
+      "url": "http://localhost:6007/iframe.html?id=components-avatar--size-small-shape-square&viewMode=story&args=initials:F"
     },
     {
       "nodeId": "9762:1113",

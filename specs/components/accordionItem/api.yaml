@@ -1,0 +1,69 @@
+title: Accordion Item
+anatomy:
+  root:
+    type: container
+  accordionTitle:
+    type: container
+    $extensions:
+      com.figma:
+        name: Accordion Title
+  title:
+    type: text
+    $extensions:
+      com.figma:
+        name: Title
+  chevronDown:
+    type: glyph
+    $extensions:
+      com.figma:
+        name: Chevron down
+  chevronUp:
+    type: glyph
+    detectedIn: State=Open
+    $extensions:
+      com.figma:
+        name: Chevron up
+  accordionContent:
+    type: container
+    detectedIn: State=Open
+    $extensions:
+      com.figma:
+        name: Accordion Content
+  body:
+    type: text
+    detectedIn: State=Open
+    $extensions:
+      com.figma:
+        name: Body
+props:
+  state:
+    type: string
+    default: Closed
+    enum:
+      - Closed
+      - Open
+    nullable: false
+    $extensions:
+      com.figma:
+        name: State
+  title:
+    type: string
+    examples:
+      - Title
+    $extensions:
+      com.figma:
+        name: Title
+  content:
+    type: string
+    examples:
+      - Answer the frequently asked question in a simple sentence, a longish paragraph, or even in a list.
+    $extensions:
+      com.figma:
+        name: Content
+metadata:
+  source:
+    pageId: 128:10528
+    nodeId: 7753:4634
+    nodeType: COMPONENT_SET
+  lastUpdated: 2026-12-08T16:15:31.000Z
+  concern: api

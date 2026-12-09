@@ -1,0 +1,56 @@
+default:
+  layout:
+    - root:
+        - image
+        - image
+  elements:
+    root:
+      styles:
+        opacity: 0.8
+        width:
+          $token: Responsive/Device Width
+          $type: dimension
+        height: 400
+        primaryAxisSizingMode: FIXED
+        layoutMode: HORIZONTAL
+        itemSpacing:
+          $token: Size/Space/1200
+          $type: dimension
+        padding:
+          $token: Size/Space/1600
+          $type: dimension
+        backgroundColor:
+          $token: Color/Background/Default/Default
+          $type: color
+    image:
+      styles:
+        clipsContent: true
+        mainAxisAlignment: CENTER
+        primaryAxisSizingMode: FIXED
+        crossAxisAlignment: CENTER
+        layoutMode: VERTICAL
+        layoutSizingHorizontal: FILL
+        layoutSizingVertical: FILL
+        backgroundColor:
+          $token: Image Placeholder
+          $type: colorStack
+variants:
+  - configuration:
+      platform: Mobile
+    elements:
+      root:
+        styles:
+          layoutMode: VERTICAL
+          itemSpacing:
+            $token: Size/Space/600
+            $type: dimension
+          padding:
+            $token: Size/Space/600
+            $type: dimension
+metadata:
+  source:
+    pageId: 348:13000
+    nodeId: 348:13470
+    nodeType: COMPONENT_SET
+  lastUpdated: 2026-12-08T16:15:31.000Z
+  concern: variants

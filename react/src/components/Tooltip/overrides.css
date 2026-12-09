@@ -1,0 +1,4 @@
+@layer specs {
+  /* The tooltip is as wide as its text; the emit lets it wrap at the slot width. */
+  .tooltip { width: max-content; }
+}

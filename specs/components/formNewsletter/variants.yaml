@@ -1,0 +1,49 @@
+default:
+  layout:
+    - root:
+        - inputField
+        - button
+  elements:
+    root:
+      styles:
+        width: 338
+        primaryAxisSizingMode: FIXED
+        layoutMode: HORIZONTAL
+        layoutSizingVertical: HUG
+        itemSpacing:
+          $token: Size/Space/300
+          $type: dimension
+    inputField:
+      styles:
+        layoutSizingHorizontal: FILL
+        layoutSizingVertical: HUG
+      propConfigurations:
+        value: you@example.com
+        description: null
+        error: null
+        label: null
+        state: Default
+        valueType: Default
+      instanceOf: inputField
+    button:
+      styles:
+        layoutSizingHorizontal: HUG
+        layoutSizingVertical: HUG
+      propConfigurations:
+        iconEnd: x
+        hasIconStart: false
+        hasIconEnd: false
+        iconStart: star
+        label: Submit
+        variant: Primary
+        state: Default
+        size: Medium
+      instanceOf: button
+variants: []
+metadata:
+  source:
+    pageId: 370:5433
+    nodeId: 197:19743
+    nodeType: COMPONENT
+  lastUpdated: 2026-12-08T16:15:31.000Z
+  concern: variants

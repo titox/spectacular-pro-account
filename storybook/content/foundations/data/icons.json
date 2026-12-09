@@ -1106,7 +1106,7 @@
     },
     {
       "name": "chevron-down",
-      "referenced": false
+      "referenced": true
     },
     {
       "name": "chevron-down-4039-11474",
@@ -1178,7 +1178,7 @@
     },
     {
       "name": "chevron-up",
-      "referenced": false
+      "referenced": true
     },
     {
       "name": "chevron-up-4039-11815",
@@ -3746,7 +3746,7 @@
     },
     {
       "name": "menu",
-      "referenced": false
+      "referenced": true
     },
     {
       "name": "menu-4039-11389",

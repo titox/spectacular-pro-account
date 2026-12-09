@@ -1,0 +1,14 @@
+{
+  "shotAt": "2026-12-09T07:37:55.635Z",
+  "target": "react",
+  "shots": [
+    {
+      "nodeId": "197:19744",
+      "status": "shot",
+      "storyId": "components-form-forgot-password--default",
+      "join": "exact",
+      "overlay": {},
+      "url": "http://localhost:6007/iframe.html?id=components-form-forgot-password--default&viewMode=story"
+    }
+  ]
+}

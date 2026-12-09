@@ -1,0 +1,77 @@
+/* Generated. Do not edit — regenerate with `specs react`. */
+
+@layer specs {
+
+.page-product, .page-product * {
+  box-sizing: border-box;
+}
+
+.page-product {
+  display: flex;
+  flex-direction: column;
+  gap: var(--size-space-600);
+  height: fit-content;
+  background: var(--color-background-default-default);
+  width: var(--responsive-device-width);
+  min-width: 240px;
+  padding: var(--size-space-1600);
+}
+
+.page-product__section {
+  display: flex;
+  flex-direction: row;
+  gap: var(--size-space-1600);
+  flex-shrink: 0;
+  position: relative;
+}
+
+.page-product__image {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  flex: 1 0 0;
+  background: var(--image-placeholder);
+  overflow: hidden;
+  position: relative;
+}
+
+.page-product__column {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: var(--size-space-600);
+  flex: 1 0 0;
+  height: fit-content;
+  position: relative;
+}
+
+.page-product__column:empty,
+.page-product__column[data-empty] {
+  display: none;
+}
+
+.page-product__icon-button.page-product__icon-button {
+  flex-shrink: 0;
+  position: absolute;
+  inset-block-start: 10px;
+  inset-inline-start: 10px;
+}
+
+/* Variant: platform=Mobile */
+.page-product[data-platform="mobile"] {
+  padding: var(--size-space-600);
+}
+
+/* Variant: platform=Mobile — section */
+.page-product[data-platform="mobile"] .page-product__section {
+  display: flex;
+  flex-direction: column;
+}
+
+/* Variant: platform=Mobile — image */
+.page-product[data-platform="mobile"] .page-product__image {
+  height: 327px;
+}
+
+}

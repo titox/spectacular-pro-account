@@ -1,0 +1,56 @@
+metadata:
+  source:
+    pageId: 348:13000
+    nodeId: 348:15101
+    nodeType: COMPONENT_SET
+  lastUpdated: 2026-12-08T16:15:31.000Z
+  concern: examples
+slotContentExamples:
+  panelImageContentReverse__textContentFlow__default:
+    anatomy:
+      textContentHeading:
+        type: instance
+        instanceOf: textContentHeading
+        $extensions:
+          com.figma:
+            name: Text Content Heading
+      text:
+        type: instance
+        instanceOf: text
+        $extensions:
+          com.figma:
+            name: Text
+      text2:
+        type: instance
+        instanceOf: text
+        $extensions:
+          com.figma:
+            name: Text__2
+    elements:
+      textContentHeading:
+        styles:
+          layoutSizingHorizontal: FILL
+          layoutSizingVertical: HUG
+        propConfigurations:
+          subheading: Subheading
+          heading: Heading
+          align: Start
+        instanceOf: textContentHeading
+      text:
+        styles:
+          layoutSizingHorizontal: FILL
+          layoutSizingVertical: HUG
+        propConfigurations:
+          text: "Body text for your whole article or post. We’ll put in some lorem ipsum to show how a filled-out page might look:"
+        instanceOf: text
+      text2:
+        styles:
+          layoutSizingHorizontal: FILL
+          layoutSizingVertical: HUG
+        propConfigurations:
+          text: Excepteur efficient emerging, minim veniam anim aute carefully curated Ginza conversation exquisite perfect nostrud nisi intricate Content. Qui  international first-class nulla ut. Punctual adipisicing, essential lovely queen tempor eiusmod irure. Exclusive izakaya charming Scandinavian impeccable aute quality of life soft power pariatur Melbourne occaecat discerning. Qui wardrobe aliquip, et Porter destination Toto remarkable officia Helsinki excepteur Basset hound. Zürich sleepy perfect consectetur.
+        instanceOf: text
+    layout:
+      - textContentHeading
+      - text
+      - text2

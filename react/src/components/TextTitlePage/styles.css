@@ -1,0 +1,18 @@
+/* Generated. Do not edit — regenerate with `specs react`. */
+
+@layer specs {
+
+.text-title-page, .text-title-page * {
+  box-sizing: border-box;
+}
+
+.text-title-page {
+  width: fit-content;
+  height: fit-content;
+  color: var(--color-text-default-default);
+  font: var(--title-page);
+  letter-spacing: var(--title-page-letter-spacing, normal);
+  display: inline-block;
+}
+
+}

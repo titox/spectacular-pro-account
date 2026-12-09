@@ -1,0 +1,44 @@
+metadata:
+  source:
+    pageId: 280:23459
+    nodeId: 315:32700
+    nodeType: COMPONENT_SET
+  lastUpdated: 2026-12-08T16:15:31.000Z
+  concern: examples
+slotContentExamples:
+  tooltip__slot__default:
+    anatomy:
+      title:
+        type: text
+        $extensions:
+          com.figma:
+            name: Title
+      bodyText:
+        type: text
+        $extensions:
+          com.figma:
+            name: Body text
+    elements:
+      title:
+        styles:
+          layoutSizingHorizontal: HUG
+          layoutSizingVertical: HUG
+          textColor: "#000000FF"
+          typography:
+            $token: Body Strong
+            $type: typography
+          textAlignHorizontal: CENTER
+        content: Title
+      bodyText:
+        styles:
+          layoutSizingHorizontal: HUG
+          layoutSizingVertical: HUG
+          textColor: "#000000FF"
+          typography:
+            $token: Body Small
+            $type: typography
+          textAlignHorizontal: CENTER
+        content: Body text
+    layout:
+      - title
+      - bodyText

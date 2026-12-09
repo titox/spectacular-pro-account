@@ -1,0 +1,32 @@
+/* Generated. Do not edit — regenerate with `specs react`. */
+
+@layer specs {
+
+.hero-basic, .hero-basic * {
+  box-sizing: border-box;
+}
+
+.hero-basic {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  height: fit-content;
+  background: var(--color-background-default-secondary);
+  width: var(--responsive-device-width);
+  padding-block: var(--size-space-4000);
+  padding-inline: var(--size-space-1600);
+}
+
+.hero-basic__text-content-title.hero-basic__text-content-title {
+  width: fit-content;
+  height: fit-content;
+  flex-shrink: 0;
+}
+
+/* Variant: platform=Mobile */
+.hero-basic[data-platform="mobile"] {
+  padding-inline-end: var(--size-space-600);
+  padding-inline-start: var(--size-space-600);
+}
+
+}

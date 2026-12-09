@@ -1,0 +1,71 @@
+default:
+  layout:
+    - root:
+        - title:
+            - textStrong
+        - slot
+  elements:
+    root:
+      styles:
+        layoutMode: VERTICAL
+        layoutSizingHorizontal: HUG
+        layoutSizingVertical: HUG
+        itemSpacing:
+          $token: Size/Space/300
+          $type: dimension
+    title:
+      styles:
+        visible:
+          $binding: "#/props/hasTitle"
+        layoutMode: VERTICAL
+        layoutSizingHorizontal: FILL
+        layoutSizingVertical: HUG
+        padding:
+          top: 0
+          bottom:
+            $token: Size/Space/400
+            $type: dimension
+          start: 0
+          end: 0
+    textStrong:
+      styles:
+        layoutSizingHorizontal: HUG
+        layoutSizingVertical: HUG
+      propConfigurations:
+        text: Text Strong
+      instanceOf: textStrong
+    slot:
+      children:
+        $binding: "#/props/slot"
+        examples:
+          - $slotContent: "#/components/textLinkList/slotContentExamples/textLinkList__slot__default"
+      styles:
+        layoutMode: VERTICAL
+        layoutSizingHorizontal: HUG
+        layoutSizingVertical: HUG
+        itemSpacing: 12
+variants:
+  - configuration:
+      density: Tight
+    elements:
+      root:
+        styles:
+          itemSpacing:
+            $token: Size/Space/200
+            $type: dimension
+      title:
+        styles:
+          padding:
+            bottom:
+              $token: Size/Space/100
+              $type: dimension
+      slot:
+        styles:
+          itemSpacing: 8
+metadata:
+  source:
+    pageId: 368:11410
+    nodeId: 322:9321
+    nodeType: COMPONENT_SET
+  lastUpdated: 2026-12-08T16:15:31.000Z
+  concern: variants

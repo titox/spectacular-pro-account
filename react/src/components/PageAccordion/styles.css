@@ -1,0 +1,39 @@
+/* Generated. Do not edit — regenerate with `specs react`. */
+
+@layer specs {
+
+.page-accordion, .page-accordion * {
+  box-sizing: border-box;
+}
+
+.page-accordion {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--size-space-1200);
+  height: fit-content;
+  background: var(--color-background-default-default);
+  width: var(--responsive-device-width);
+  padding: var(--size-space-1600);
+}
+
+.page-accordion__text-content-heading.page-accordion__text-content-heading {
+  width: fit-content;
+  height: fit-content;
+  flex-shrink: 0;
+}
+
+.page-accordion__accordion.page-accordion__accordion {
+  width: 100%;
+  height: fit-content;
+  flex-shrink: 0;
+  max-width: 640px;
+}
+
+/* Variant: platform=Mobile */
+.page-accordion[data-platform="mobile"] {
+  gap: var(--size-space-600);
+  padding: var(--size-space-600);
+}
+
+}

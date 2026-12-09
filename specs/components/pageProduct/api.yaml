@@ -1,0 +1,48 @@
+title: Page Product
+anatomy:
+  root:
+    type: container
+  section:
+    type: container
+    $extensions:
+      com.figma:
+        name: Section
+  image:
+    type: container
+    $extensions:
+      com.figma:
+        name: Image
+  column:
+    type: slot
+    $extensions:
+      com.figma:
+        name: Column
+  iconButton:
+    type: instance
+    instanceOf: iconButton
+    $extensions:
+      com.figma:
+        name: Icon Button
+props:
+  platform:
+    type: string
+    default: Desktop
+    enum:
+      - Desktop
+      - Mobile
+    nullable: false
+    $extensions:
+      com.figma:
+        name: Platform
+  column:
+    type: slot
+    $extensions:
+      com.figma:
+        name: Column
+metadata:
+  source:
+    pageId: 348:13000
+    nodeId: 348:15147
+    nodeType: COMPONENT_SET
+  lastUpdated: 2026-12-08T16:15:31.000Z
+  concern: api

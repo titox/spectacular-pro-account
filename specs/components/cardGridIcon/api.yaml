@@ -1,0 +1,38 @@
+title: Card Grid Icon
+anatomy:
+  root:
+    type: container
+  textContentHeading:
+    type: instance
+    instanceOf: textContentHeading
+    $extensions:
+      com.figma:
+        name: Text Content Heading
+  cards:
+    type: slot
+    $extensions:
+      com.figma:
+        name: Cards
+props:
+  platform:
+    type: string
+    default: Desktop
+    enum:
+      - Desktop
+      - Mobile
+    nullable: false
+    $extensions:
+      com.figma:
+        name: Platform
+  cards:
+    type: slot
+    $extensions:
+      com.figma:
+        name: Cards
+metadata:
+  source:
+    pageId: 348:13000
+    nodeId: 348:13221
+    nodeType: COMPONENT_SET
+  lastUpdated: 2026-12-08T16:15:31.000Z
+  concern: api

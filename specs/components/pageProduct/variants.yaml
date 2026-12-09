@@ -1,0 +1,99 @@
+default:
+  layout:
+    - root:
+        - section:
+            - image
+            - column
+            - iconButton
+  elements:
+    root:
+      styles:
+        width:
+          $token: Responsive/Device Width
+          $type: dimension
+        minWidth: 240
+        layoutMode: VERTICAL
+        layoutSizingVertical: HUG
+        itemSpacing:
+          $token: Size/Space/600
+          $type: dimension
+        padding:
+          $token: Size/Space/1600
+          $type: dimension
+        backgroundColor:
+          $token: Color/Background/Default/Default
+          $type: color
+    section:
+      styles:
+        primaryAxisSizingMode: FIXED
+        layoutMode: HORIZONTAL
+        layoutSizingHorizontal: FILL
+        layoutSizingVertical: HUG
+        itemSpacing:
+          $token: Size/Space/1600
+          $type: dimension
+    image:
+      styles:
+        clipsContent: true
+        mainAxisAlignment: CENTER
+        primaryAxisSizingMode: FIXED
+        crossAxisAlignment: CENTER
+        layoutMode: VERTICAL
+        layoutSizingHorizontal: FILL
+        layoutSizingVertical: FILL
+        backgroundColor:
+          $token: Image Placeholder
+          $type: colorStack
+    column:
+      children:
+        $binding: "#/props/column"
+        examples:
+          - $slotContent: "#/components/pageProduct/slotContentExamples/pageProduct__column__default"
+      styles:
+        mainAxisAlignment: CENTER
+        layoutMode: VERTICAL
+        layoutSizingHorizontal: FILL
+        layoutSizingVertical: HUG
+        itemSpacing:
+          $token: Size/Space/600
+          $type: dimension
+    iconButton:
+      styles:
+        position: ABSOLUTE
+        top: 10
+        start: 10
+      propConfigurations:
+        icon: heart
+        variant: Primary
+        state: Default
+        size: Small
+      instanceOf: iconButton
+variants:
+  - configuration:
+      platform: Mobile
+    elements:
+      root:
+        styles:
+          padding:
+            $token: Size/Space/600
+            $type: dimension
+      section:
+        styles:
+          primaryAxisSizingMode: AUTO
+          layoutMode: VERTICAL
+      image:
+        styles:
+          height: 327
+          layoutSizingVertical: FIXED
+      column:
+        children:
+          $binding: "#/props/column"
+          examples:
+            - $slotContent: "#/components/pageProduct/slotContentExamples/pageProduct__column__mobile"
+metadata:
+  source:
+    pageId: 348:13000
+    nodeId: 348:15147
+    nodeType: COMPONENT_SET
+  lastUpdated: 2026-12-08T16:15:31.000Z
+  concern: variants
