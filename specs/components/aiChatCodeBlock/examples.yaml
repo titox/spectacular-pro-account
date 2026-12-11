@@ -1,0 +1,59 @@
+metadata:
+  source:
+    pageId: 4309:529
+    nodeId: 4317:355
+    nodeType: COMPONENT
+  lastUpdated: 2026-12-11T18:39:26.000Z
+  concern: examples
+slotContentExamples:
+  aiChatCodeBlock__code__default:
+    anatomy:
+      importReactUsestateUseeffectFromReactImportDefinepropertiesFromFigmaReactExportDefaultFunctionAnalogclockUpdateinterval1000SecondhandcolorRedMinutehandcolorBlackHourhandcolorBlackConstTimeSettimeUsestateHours0Minutes0Seconds0UseeffectConstUpdateclockGetLondonSLocalTimeUsingEnGbFormatConstLondontimestringNewDateTolocaletimestringEnGbTimezoneEuropeLondonHour12FalseConstHoursstrMinutesstrSecondsstrLondontimestringSplitSettimeHoursParseintHoursstr10MinutesParseintMinutesstr10SecondsParseintSecondsstr10UpdateclockConstTimeridSetintervalUpdateclockUpdateintervalReturnClearintervalTimeridUpdateinterval:
+        type: text
+        $extensions:
+          com.figma:
+            name: "import React, { useState, useEffect } from \"react\"; import { defineProperties } from \"figma:react\"; export default function AnalogClock({ updateInterval = 1000, secondHandColor = \"red\", minuteHandColor = \"black\", hourHandColor = \"black\", }) { const [time, setTime] = useState({ hours: 0, minutes: 0, seconds: 0 }); useEffect(() => { const updateClock = () => { // Get London's local time using en-GB format const londonTimeString = new Date().toLocaleTimeString(\"en-GB\", { timeZone: \"Europe/London\", hour12: false }); const [hoursStr, minutesStr, secondsStr] = londonTimeString.split(\":\"); setTime({ hours: parseInt(hoursStr, 10), minutes: parseInt(minutesStr, 10), seconds: parseInt(secondsStr, 10) }); }; updateClock(); const timerId = setInterval(updateClock, updateInterval); return () => clearInterval(timerId); }, [updateInterval]);"
+    elements:
+      importReactUsestateUseeffectFromReactImportDefinepropertiesFromFigmaReactExportDefaultFunctionAnalogclockUpdateinterval1000SecondhandcolorRedMinutehandcolorBlackHourhandcolorBlackConstTimeSettimeUsestateHours0Minutes0Seconds0UseeffectConstUpdateclockGetLondonSLocalTimeUsingEnGbFormatConstLondontimestringNewDateTolocaletimestringEnGbTimezoneEuropeLondonHour12FalseConstHoursstrMinutesstrSecondsstrLondontimestringSplitSettimeHoursParseintHoursstr10MinutesParseintMinutesstr10SecondsParseintSecondsstr10UpdateclockConstTimeridSetintervalUpdateclockUpdateintervalReturnClearintervalTimeridUpdateinterval:
+        styles:
+          layoutSizingHorizontal: FILL
+          layoutSizingVertical: HUG
+          textColor:
+            $token: code-gray
+            $type: color
+          typography:
+            $token: Body Code
+            $type: typography
+        content: |-
+          import React, { useState, useEffect } from "react";
+          import { defineProperties } from "figma:react";
+
+          export default function AnalogClock({ 
+            updateInterval = 1000,
+            secondHandColor = "red", 
+            minuteHandColor = "black", 
+            hourHandColor = "black", 
+          }) {
+            const [time, setTime] = useState({ hours: 0, minutes: 0, seconds: 0 });
+
+            useEffect(() => {
+              const updateClock = () => {
+                // Get London's local time using en-GB format
+                const londonTimeString = new Date().toLocaleTimeString("en-GB", {
+                  timeZone: "Europe/London",
+                  hour12: false
+                });
+                const [hoursStr, minutesStr, secondsStr] = londonTimeString.split(":");
+                setTime({
+                  hours: parseInt(hoursStr, 10),
+                  minutes: parseInt(minutesStr, 10),
+                  seconds: parseInt(secondsStr, 10)
+                });
+              };
+
+              updateClock();
+              const timerId = setInterval(updateClock, updateInterval);
+              return () => clearInterval(timerId);
+            }, [updateInterval]);
+    layout:
+      - importReactUsestateUseeffectFromReactImportDefinepropertiesFromFigmaReactExportDefaultFunctionAnalogclockUpdateinterval1000SecondhandcolorRedMinutehandcolorBlackHourhandcolorBlackConstTimeSettimeUsestateHours0Minutes0Seconds0UseeffectConstUpdateclockGetLondonSLocalTimeUsingEnGbFormatConstLondontimestringNewDateTolocaletimestringEnGbTimezoneEuropeLondonHour12FalseConstHoursstrMinutesstrSecondsstrLondontimestringSplitSettimeHoursParseintHoursstr10MinutesParseintMinutesstr10SecondsParseintSecondsstr10UpdateclockConstTimeridSetintervalUpdateclockUpdateintervalReturnClearintervalTimeridUpdateinterval

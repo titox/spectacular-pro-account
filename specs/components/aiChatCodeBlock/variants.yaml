@@ -1,0 +1,152 @@
+default:
+  layout:
+    - root:
+        - lineNumber:
+            - "12345678910111213141516171819202122232425262728293031"
+        - code
+  elements:
+    root:
+      styles:
+        clipsContent: true
+        cornerRadius:
+          $token: Size/Radius/400
+          $type: dimension
+        width: 800
+        primaryAxisSizingMode: FIXED
+        layoutMode: HORIZONTAL
+        layoutSizingVertical: HUG
+        strokes:
+          $token: Color/Border/Default/Default
+          $type: color
+        strokeWeight:
+          $token: Size/Stroke/Border
+          $type: dimension
+    lineNumber:
+      styles:
+        clipsContent: true
+        width: 48
+        primaryAxisSizingMode: FIXED
+        crossAxisAlignment: END
+        layoutMode: VERTICAL
+        layoutSizingVertical: FILL
+        strokes:
+          $token: Color/Border/Default/Default
+          $type: color
+        strokeWeight:
+          top: 0
+          bottom: 0
+          start: 0
+          end:
+            $token: Size/Stroke/Border
+            $type: dimension
+        padding:
+          top:
+            $token: Size/Space/400
+            $type: dimension
+          bottom:
+            $token: Size/Space/400
+            $type: dimension
+          start:
+            $token: Size/Space/200
+            $type: dimension
+          end:
+            $token: Size/Space/200
+            $type: dimension
+        backgroundColor:
+          $token: Color/Background/Default/Default
+          $type: color
+    "12345678910111213141516171819202122232425262728293031":
+      styles:
+        layoutSizingHorizontal: HUG
+        layoutSizingVertical: HUG
+        textColor:
+          $token: Color/Text/Default/Tertiary
+          $type: color
+        typography:
+          $token: Body Code
+          $type: typography
+        textAlignHorizontal: END
+      content: |-
+        1
+        2
+        3
+        4
+        5
+        6
+        7
+        8
+        9
+        10
+        11
+        12
+        13
+        14
+        15
+        16
+        17
+        18
+        19
+        20
+        21
+        22
+        23
+        24
+        25
+        26
+        27
+        28
+        29
+        30
+        31
+    code:
+      children:
+        $binding: "#/props/code"
+        examples:
+          - $slotContent: "#/components/aiChatCodeBlock/slotContentExamples/aiChatCodeBlock__code__default"
+      styles:
+        clipsContent: true
+        layoutMode: VERTICAL
+        layoutSizingHorizontal: FILL
+        layoutSizingVertical: HUG
+        strokes:
+          $token: Color/Border/Default/Default
+          $type: color
+        strokeWeight:
+          top: 0
+          bottom: 0
+          start: 0
+          end:
+            $token: Size/Stroke/Border
+            $type: dimension
+        padding:
+          top:
+            $token: Size/Space/400
+            $type: dimension
+          bottom:
+            $token: Size/Space/400
+            $type: dimension
+          start:
+            $token: Size/Space/200
+            $type: dimension
+          end:
+            $token: Size/Space/200
+            $type: dimension
+        backgroundColor:
+          $token: Color/Background/Default/Secondary
+          $type: color
+      contentStyles:
+        $text:
+          textColor:
+            $token: code-gray
+            $type: color
+          typography:
+            $token: Body Code
+            $type: typography
+variants: []
+metadata:
+  source:
+    pageId: 4309:529
+    nodeId: 4317:355
+    nodeType: COMPONENT
+  lastUpdated: 2026-12-11T18:39:26.000Z
+  concern: variants

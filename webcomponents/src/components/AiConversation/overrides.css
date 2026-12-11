@@ -1,0 +1,3 @@
+/* Override: in Figma the Code Block fills the Conversation width (804px); the emit kept the
+   Code Block's own 800px, so its code wrapped one line more than Figma. */
+ai-conversation ai-chat-code-block { width: auto; }

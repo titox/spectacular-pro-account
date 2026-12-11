@@ -1,6 +1,6 @@
 # Web Components: fidelity to Figma
 
-Generated 2026-12-11T18:51:49.330Z · platform: Web Components · baseline: Figma exports · scale 2 · default threshold 0.12 · default passPct 1%
+Generated 2026-12-11T20:06:17.342Z · platform: Web Components · baseline: Figma exports · scale 2 · default threshold 0.12 · default passPct 1%
 
 ## Components
 
@@ -9,6 +9,12 @@ Generated 2026-12-11T18:51:49.330Z · platform: Web Components · baseline: Figm
 | accordion | 0 | 0 | 1 | 100% | 1 |  | 1.98 | 1.98 | 1% | 0.00 |
 | Item | 0 | 0 | 0 | 0% | 0 |  | — | — | 1% | — |
 | Chatbot | 0 | 0 | 2 | 100% | 2 |  | 3.07 | 4.36 | 1% | 0.00 |
+| ChatBox | 0 | 2 | 0 | 0% | 2 |  | 1.54 | 1.55 | 2% | 0.00 |
+| ChatChatResponse | 0 | 1 | 0 | 0% | 1 |  | 0.1 | 0.1 | 1% | 0.00 |
+| ChatCodeBlock | 0 | 1 | 0 | 0% | 1 |  | 0.38 | 0.38 | 1% | 0.00 |
+| ChatUserMessage | 0 | 1 | 0 | 0% | 1 |  | 0.11 | 0.11 | 1% | 0.00 |
+| Conversation | 0 | 1 | 0 | 0% | 1 |  | 0.16 | 0.16 | 1% | 0.00 |
+| Sidebar | 0 | 1 | 0 | 0% | 1 |  | 0.14 | 0.14 | 1% | 0.00 |
 | avatar | 0 | 12 | 0 | 0% | 12 |  | 0.12 | 0.39 | 1% | 0.00 |
 | Block | 0 | 1 | 0 | 0% | 1 |  | 0.01 | 0.01 | 1% | 0.00 |
 | button | 0 | 18 | 0 | 0% | 18 |  | 0.57 | 1.12 | 1.5% | 0.00 |
@@ -79,7 +85,7 @@ Generated 2026-12-11T18:51:49.330Z · platform: Web Components · baseline: Figm
 | search | 0 | 4 | 0 | 0% | 4 |  | 4.06 | 4.53 | 5.5% | 0.00 |
 | Field | 0 | 0 | 6 | 60% | 6 |  | 2.75 | 3.34 | 1% | 0.00 |
 | Field | 0 | 2 | 0 | 0% | 2 |  | 0.02 | 0.03 | 1% | 0.00 |
-| Card | 0 | 1 | 0 | 0% | 1 |  | 0.62 | 0.62 | 1% | — |
+| Card | 0 | 1 | 0 | 0% | 1 |  | 0.62 | 0.62 | 1% | 0.00 |
 | Field | 0 | 4 | 0 | 0% | 4 |  | 0.04 | 0.08 | 1% | 0.00 |
 | tab | 0 | 2 | 0 | 0% | 2 |  | 0.11 | 0.11 | 1% | 0.00 |
 | tabs | 0 | 1 | 0 | 0% | 1 |  | 0.06 | 0.06 | 1% | 0.00 |
@@ -126,6 +132,7 @@ These results don't fail a run. A page is built from components, so when a compo
 
 Exported larger than the component; the baseline is cropped to the node box before scoring.
 
+- ChatBox — 2 variants, up to 1×1px beyond the node
 - MonthField — 1 variant, up to 1×1px beyond the node
 - SelectGroup — 1 variant, up to 1×1px beyond the node
 - YearField — 1 variant, up to 1×1px beyond the node

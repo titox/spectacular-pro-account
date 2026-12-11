@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T18:51:48.828Z",
+  "generatedAt": "2026-12-11T20:05:47.803Z",
   "workspace": "spectacular-pro-account",
   "mode": "figma",
   "target": "react",
@@ -52,6 +52,84 @@
       "passPct": 1,
       "meanDiffPct": 3.07,
       "maxDiffPct": 4.36
+    },
+    {
+      "key": "aiChatBox",
+      "depth": 0,
+      "pass": 2,
+      "fail": 0,
+      "diffed": 2,
+      "unsupported": 0,
+      "ignored": 0,
+      "slotHug": 0,
+      "passPct": 2,
+      "meanDiffPct": 1.54,
+      "maxDiffPct": 1.55
+    },
+    {
+      "key": "aiChatChatResponse",
+      "depth": 0,
+      "pass": 1,
+      "fail": 0,
+      "diffed": 1,
+      "unsupported": 0,
+      "ignored": 0,
+      "slotHug": 0,
+      "passPct": 1,
+      "meanDiffPct": 0.1,
+      "maxDiffPct": 0.1
+    },
+    {
+      "key": "aiChatCodeBlock",
+      "depth": 0,
+      "pass": 1,
+      "fail": 0,
+      "diffed": 1,
+      "unsupported": 0,
+      "ignored": 0,
+      "slotHug": 0,
+      "passPct": 1,
+      "meanDiffPct": 0.38,
+      "maxDiffPct": 0.38
+    },
+    {
+      "key": "aiChatUserMessage",
+      "depth": 0,
+      "pass": 1,
+      "fail": 0,
+      "diffed": 1,
+      "unsupported": 0,
+      "ignored": 0,
+      "slotHug": 0,
+      "passPct": 1,
+      "meanDiffPct": 0.11,
+      "maxDiffPct": 0.11
+    },
+    {
+      "key": "aiConversation",
+      "depth": 0,
+      "pass": 1,
+      "fail": 0,
+      "diffed": 1,
+      "unsupported": 0,
+      "ignored": 0,
+      "slotHug": 0,
+      "passPct": 1,
+      "meanDiffPct": 0.16,
+      "maxDiffPct": 0.16
+    },
+    {
+      "key": "aiSidebar",
+      "depth": 0,
+      "pass": 1,
+      "fail": 0,
+      "diffed": 1,
+      "unsupported": 0,
+      "ignored": 0,
+      "slotHug": 0,
+      "passPct": 1,
+      "meanDiffPct": 0.14,
+      "maxDiffPct": 0.14
     },
     {
       "key": "avatar",
@@ -1459,7 +1537,7 @@
         "meanDiffPct": 0.14,
         "maxDiffPct": 0.9,
         "worstPair": "3168:13233",
-        "generatedAt": "2026-12-10T21:00:04.885Z"
+        "generatedAt": "2026-12-11T20:04:35.223Z"
       },
       "pairs": [
         {
@@ -1864,7 +1942,7 @@
         "meanDiffPct": 2.64,
         "maxDiffPct": 2.72,
         "worstPair": "587:17088",
-        "generatedAt": "2026-12-10T21:00:04.885Z"
+        "generatedAt": "2026-12-11T20:04:35.223Z"
       },
       "pairs": [
         {
@@ -2142,7 +2220,7 @@
         "meanDiffPct": 0.04,
         "maxDiffPct": 0.08,
         "worstPair": "9762:1903",
-        "generatedAt": "2026-12-10T21:00:04.885Z"
+        "generatedAt": "2026-12-11T20:04:35.223Z"
       },
       "pairs": [
         {
@@ -2340,7 +2418,7 @@
         "meanDiffPct": 3.07,
         "maxDiffPct": 3.62,
         "worstPair": "4302:7525",
-        "generatedAt": "2026-12-10T21:00:04.885Z"
+        "generatedAt": "2026-12-11T20:04:35.223Z"
       },
       "pairs": [
         {
@@ -2618,7 +2696,7 @@
         "meanDiffPct": 3.47,
         "maxDiffPct": 4.15,
         "worstPair": "4300:6967",
-        "generatedAt": "2026-12-10T21:00:04.885Z"
+        "generatedAt": "2026-12-11T20:04:35.223Z"
       },
       "pairs": [
         {
@@ -2896,7 +2974,7 @@
         "meanDiffPct": 0.78,
         "maxDiffPct": 1.41,
         "worstPair": "9762:1413",
-        "generatedAt": "2026-12-10T21:00:04.885Z"
+        "generatedAt": "2026-12-11T20:04:35.223Z"
       },
       "pairs": [
         {
@@ -3150,7 +3228,7 @@
         "meanDiffPct": 2.99,
         "maxDiffPct": 3.07,
         "worstPair": "2236:15000",
-        "generatedAt": "2026-12-10T21:00:04.885Z"
+        "generatedAt": "2026-12-11T20:04:35.223Z"
       },
       "pairs": [
         {
@@ -3364,7 +3442,7 @@
         "meanDiffPct": 2.02,
         "maxDiffPct": 2.07,
         "worstPair": "589:17890",
-        "generatedAt": "2026-12-10T21:00:04.885Z"
+        "generatedAt": "2026-12-11T20:04:35.223Z"
       },
       "pairs": [
         {
@@ -3642,7 +3720,7 @@
         "meanDiffPct": 0.47,
         "maxDiffPct": 0.65,
         "worstPair": "4185:3815",
-        "generatedAt": "2026-12-10T21:00:04.885Z"
+        "generatedAt": "2026-12-11T20:04:35.223Z"
       },
       "pairs": [
         {
@@ -4350,7 +4428,7 @@
         "meanDiffPct": 1.02,
         "maxDiffPct": 2.89,
         "worstPair": "2072:9433",
-        "generatedAt": "2026-12-10T21:00:04.885Z"
+        "generatedAt": "2026-12-11T20:04:35.223Z"
       },
       "pairs": [
         {
@@ -4527,7 +4605,7 @@
         "meanDiffPct": 0.88,
         "maxDiffPct": 0.88,
         "worstPair": "192:31534",
-        "generatedAt": "2026-12-10T21:00:04.885Z"
+        "generatedAt": "2026-12-11T20:04:35.223Z"
       },
       "pairs": [
         {
@@ -4594,7 +4672,7 @@
         "meanDiffPct": 1.16,
         "maxDiffPct": 1.23,
         "worstPair": "9762:697",
-        "generatedAt": "2026-12-10T21:00:04.885Z"
+        "generatedAt": "2026-12-11T20:04:35.223Z"
       },
       "pairs": [
         {
@@ -4698,7 +4776,7 @@
         "meanDiffPct": 1.47,
         "maxDiffPct": 1.47,
         "worstPair": "197:19741",
-        "generatedAt": "2026-12-10T21:00:04.885Z"
+        "generatedAt": "2026-12-11T20:04:35.223Z"
       },
       "pairs": [
         {
@@ -4765,7 +4843,7 @@
         "meanDiffPct": 0.48,
         "maxDiffPct": 0.73,
         "worstPair": "348:15934",
-        "generatedAt": "2026-12-10T21:00:04.885Z"
+        "generatedAt": "2026-12-11T20:04:35.223Z"
       },
       "pairs": [
         {
@@ -4861,7 +4939,7 @@
         "meanDiffPct": 0.02,
         "maxDiffPct": 0.14,
         "worstPair": "34:12247",
-        "generatedAt": "2026-12-10T21:00:04.885Z"
+        "generatedAt": "2026-12-11T20:04:35.223Z"
       },
       "pairs": [
         {
@@ -5395,7 +5473,7 @@
         "meanDiffPct": 3.1,
         "maxDiffPct": 4.52,
         "worstPair": "348:13518",
-        "generatedAt": "2026-12-10T21:00:04.885Z"
+        "generatedAt": "2026-12-11T20:04:35.223Z"
       },
       "pairs": [
         {
@@ -5491,7 +5569,7 @@
         "meanDiffPct": 4.77,
         "maxDiffPct": 4.77,
         "worstPair": "157:10352",
-        "generatedAt": "2026-12-10T21:00:04.885Z"
+        "generatedAt": "2026-12-11T20:04:35.223Z"
       },
       "pairs": [
         {
@@ -5558,7 +5636,7 @@
         "meanDiffPct": 0.16,
         "maxDiffPct": 0.24,
         "worstPair": "2153:7839",
-        "generatedAt": "2026-12-10T21:00:04.885Z"
+        "generatedAt": "2026-12-11T20:04:35.223Z"
       },
       "pairs": [
         {
@@ -5654,7 +5732,7 @@
         "meanDiffPct": 0.07,
         "maxDiffPct": 0.1,
         "worstPair": "56:8833",
-        "generatedAt": "2026-12-10T21:00:04.885Z"
+        "generatedAt": "2026-12-11T20:04:35.223Z"
       },
       "pairs": [
         {
@@ -6106,7 +6184,7 @@
         "meanDiffPct": 0.23,
         "maxDiffPct": 0.26,
         "worstPair": "157:10319",
-        "generatedAt": "2026-12-10T21:00:04.885Z"
+        "generatedAt": "2026-12-11T20:04:35.223Z"
       },
       "pairs": [
         {
@@ -6202,7 +6280,7 @@
         "meanDiffPct": 0.1,
         "maxDiffPct": 0.1,
         "worstPair": "2087:8487",
-        "generatedAt": "2026-12-10T21:00:04.885Z"
+        "generatedAt": "2026-12-11T20:04:35.223Z"
       },
       "pairs": [
         {
@@ -6269,7 +6347,7 @@
         "meanDiffPct": 0.04,
         "maxDiffPct": 0.04,
         "worstPair": "2087:8486",
-        "generatedAt": "2026-12-10T21:00:04.885Z"
+        "generatedAt": "2026-12-11T20:04:35.223Z"
       },
       "pairs": [
         {
@@ -6336,7 +6414,7 @@
         "meanDiffPct": 0,
         "maxDiffPct": 0,
         "worstPair": "6062:16211",
-        "generatedAt": "2026-12-10T21:00:04.885Z"
+        "generatedAt": "2026-12-11T20:04:35.223Z"
       },
       "pairs": [
         {
@@ -6403,7 +6481,7 @@
         "meanDiffPct": 0.88,
         "maxDiffPct": 0.88,
         "worstPair": "2236:16106",
-        "generatedAt": "2026-12-10T21:00:04.885Z"
+        "generatedAt": "2026-12-11T20:04:35.223Z"
       },
       "pairs": [
         {
@@ -6470,7 +6548,7 @@
         "meanDiffPct": 0.62,
         "maxDiffPct": 0.62,
         "worstPair": "2236:15082",
-        "generatedAt": "2026-12-10T21:00:04.885Z"
+        "generatedAt": "2026-12-11T20:04:35.223Z"
       },
       "pairs": [
         {
@@ -6537,7 +6615,7 @@
         "meanDiffPct": 1.17,
         "maxDiffPct": 1.17,
         "worstPair": "7717:3946",
-        "generatedAt": "2026-12-10T21:00:04.885Z"
+        "generatedAt": "2026-12-11T20:04:35.223Z"
       },
       "pairs": [
         {
@@ -6604,7 +6682,7 @@
         "meanDiffPct": null,
         "maxDiffPct": null,
         "worstPair": null,
-        "generatedAt": "2026-12-10T21:00:04.885Z"
+        "generatedAt": "2026-12-11T20:04:35.223Z"
       },
       "pairs": [
         {
@@ -6750,7 +6828,7 @@
         "meanDiffPct": 0.99,
         "maxDiffPct": 1.2,
         "worstPair": "7722:3736",
-        "generatedAt": "2026-12-10T21:00:04.885Z"
+        "generatedAt": "2026-12-11T20:04:35.223Z"
       },
       "pairs": [
         {
@@ -6904,7 +6982,7 @@
         "meanDiffPct": 0.29,
         "maxDiffPct": 0.29,
         "worstPair": "7753:4465",
-        "generatedAt": "2026-12-10T21:00:04.885Z"
+        "generatedAt": "2026-12-11T20:04:35.223Z"
       },
       "pairs": [
         {
@@ -6971,7 +7049,7 @@
         "meanDiffPct": 0.12,
         "maxDiffPct": 0.39,
         "worstPair": "9762:1125",
-        "generatedAt": "2026-12-10T21:00:04.885Z"
+        "generatedAt": "2026-12-11T20:04:35.223Z"
       },
       "pairs": [
         {
@@ -7361,7 +7439,7 @@
         "meanDiffPct": 0.01,
         "maxDiffPct": 0.01,
         "worstPair": "2010:15581",
-        "generatedAt": "2026-12-10T21:00:04.885Z"
+        "generatedAt": "2026-12-11T20:04:35.223Z"
       },
       "pairs": [
         {
@@ -7428,7 +7506,7 @@
         "meanDiffPct": 0.52,
         "maxDiffPct": 0.52,
         "worstPair": "2087:8488",
-        "generatedAt": "2026-12-10T21:00:04.885Z"
+        "generatedAt": "2026-12-11T20:04:35.223Z"
       },
       "pairs": [
         {
@@ -7495,7 +7573,7 @@
         "meanDiffPct": 0,
         "maxDiffPct": 0,
         "worstPair": "2010:10204",
-        "generatedAt": "2026-12-10T21:00:04.885Z"
+        "generatedAt": "2026-12-11T20:04:35.223Z"
       },
       "pairs": [
         {
@@ -7591,7 +7669,7 @@
         "meanDiffPct": 0,
         "maxDiffPct": 0,
         "worstPair": "2077:11663",
-        "generatedAt": "2026-12-10T21:00:04.885Z"
+        "generatedAt": "2026-12-11T20:04:35.223Z"
       },
       "pairs": [
         {
@@ -7658,7 +7736,7 @@
         "meanDiffPct": 0,
         "maxDiffPct": 0,
         "worstPair": "2142:11622",
-        "generatedAt": "2026-12-10T21:00:04.885Z"
+        "generatedAt": "2026-12-11T20:04:35.223Z"
       },
       "pairs": [
         {
@@ -7754,7 +7832,7 @@
         "meanDiffPct": 0.2,
         "maxDiffPct": 0.2,
         "worstPair": "2087:8484",
-        "generatedAt": "2026-12-10T21:00:04.885Z"
+        "generatedAt": "2026-12-11T20:04:35.223Z"
       },
       "pairs": [
         {
@@ -7821,7 +7899,7 @@
         "meanDiffPct": 0.06,
         "maxDiffPct": 0.06,
         "worstPair": "9762:1426",
-        "generatedAt": "2026-12-10T21:00:04.885Z"
+        "generatedAt": "2026-12-11T20:04:35.223Z"
       },
       "pairs": [
         {
@@ -7917,7 +7995,7 @@
         "meanDiffPct": 0.17,
         "maxDiffPct": 0.17,
         "worstPair": "9762:720",
-        "generatedAt": "2026-12-10T21:00:04.885Z"
+        "generatedAt": "2026-12-11T20:04:35.223Z"
       },
       "pairs": [
         {
@@ -7988,7 +8066,7 @@
         "meanDiffPct": 0.84,
         "maxDiffPct": 0.84,
         "worstPair": "9762:728",
-        "generatedAt": "2026-12-10T21:00:04.885Z"
+        "generatedAt": "2026-12-11T20:04:35.223Z"
       },
       "pairs": [
         {
@@ -8055,7 +8133,7 @@
         "meanDiffPct": 0.01,
         "maxDiffPct": 0.01,
         "worstPair": "9762:760",
-        "generatedAt": "2026-12-10T21:00:04.885Z"
+        "generatedAt": "2026-12-11T20:04:35.223Z"
       },
       "pairs": [
         {
@@ -8122,7 +8200,7 @@
         "meanDiffPct": 0.04,
         "maxDiffPct": 0.07,
         "worstPair": "6:11063",
-        "generatedAt": "2026-12-10T21:00:04.885Z"
+        "generatedAt": "2026-12-11T20:04:35.223Z"
       },
       "pairs": [
         {
@@ -8228,7 +8306,7 @@
         "meanDiffPct": 0,
         "maxDiffPct": 0,
         "worstPair": "9762:731",
-        "generatedAt": "2026-12-10T21:00:04.885Z"
+        "generatedAt": "2026-12-11T20:04:35.223Z"
       },
       "pairs": [
         {
@@ -8295,7 +8373,7 @@
         "meanDiffPct": 0,
         "maxDiffPct": 0,
         "worstPair": "9762:739",
-        "generatedAt": "2026-12-10T21:00:04.885Z"
+        "generatedAt": "2026-12-11T20:04:35.223Z"
       },
       "pairs": [
         {
@@ -8362,7 +8440,7 @@
         "meanDiffPct": 0.05,
         "maxDiffPct": 0.08,
         "worstPair": "514:10844",
-        "generatedAt": "2026-12-10T21:00:04.885Z"
+        "generatedAt": "2026-12-11T20:04:35.223Z"
       },
       "pairs": [
         {
@@ -8684,7 +8762,7 @@
         "meanDiffPct": 0.02,
         "maxDiffPct": 0.03,
         "worstPair": "524:511",
-        "generatedAt": "2026-12-10T21:00:04.885Z"
+        "generatedAt": "2026-12-11T20:04:35.223Z"
       },
       "pairs": [
         {
@@ -8780,7 +8858,7 @@
         "meanDiffPct": 0.03,
         "maxDiffPct": 0.05,
         "worstPair": "7768:19969",
-        "generatedAt": "2026-12-10T21:00:04.885Z"
+        "generatedAt": "2026-12-11T20:04:35.223Z"
       },
       "pairs": [
         {
@@ -8923,7 +9001,7 @@
         "meanDiffPct": 0.3,
         "maxDiffPct": 0.6,
         "worstPair": "7753:4609",
-        "generatedAt": "2026-12-10T21:00:04.885Z"
+        "generatedAt": "2026-12-11T20:04:35.223Z"
       },
       "pairs": [
         {
@@ -9019,7 +9097,7 @@
         "meanDiffPct": 2.02,
         "maxDiffPct": 2.02,
         "worstPair": "9762:899",
-        "generatedAt": "2026-12-10T21:00:04.885Z"
+        "generatedAt": "2026-12-11T20:04:35.223Z"
       },
       "pairs": [
         {
@@ -9086,7 +9164,7 @@
         "meanDiffPct": 0,
         "maxDiffPct": 0,
         "worstPair": "9762:868",
-        "generatedAt": "2026-12-10T21:00:04.885Z"
+        "generatedAt": "2026-12-11T20:04:35.223Z"
       },
       "pairs": [
         {
@@ -9153,7 +9231,7 @@
         "meanDiffPct": 2,
         "maxDiffPct": 2,
         "worstPair": "9762:903",
-        "generatedAt": "2026-12-10T21:00:04.885Z"
+        "generatedAt": "2026-12-11T20:04:35.223Z"
       },
       "pairs": [
         {
@@ -9220,7 +9298,7 @@
         "meanDiffPct": 0.06,
         "maxDiffPct": 0.1,
         "worstPair": "9762:871",
-        "generatedAt": "2026-12-10T21:00:04.885Z"
+        "generatedAt": "2026-12-11T20:04:35.223Z"
       },
       "pairs": [
         {
@@ -9326,7 +9404,7 @@
         "meanDiffPct": 0.05,
         "maxDiffPct": 0.05,
         "worstPair": "9762:891",
-        "generatedAt": "2026-12-10T21:00:04.885Z"
+        "generatedAt": "2026-12-11T20:04:35.223Z"
       },
       "pairs": [
         {
@@ -9459,7 +9537,7 @@
         "meanDiffPct": 0.02,
         "maxDiffPct": 0.03,
         "worstPair": "9762:881",
-        "generatedAt": "2026-12-10T21:00:04.885Z"
+        "generatedAt": "2026-12-11T20:04:35.223Z"
       },
       "pairs": [
         {
@@ -9565,7 +9643,7 @@
         "meanDiffPct": 0.02,
         "maxDiffPct": 0.03,
         "worstPair": "589:17677",
-        "generatedAt": "2026-12-10T21:00:04.885Z"
+        "generatedAt": "2026-12-11T20:04:35.223Z"
       },
       "pairs": [
         {
@@ -9681,7 +9759,7 @@
         "meanDiffPct": 0.24,
         "maxDiffPct": 0.24,
         "worstPair": "3729:12962",
-        "generatedAt": "2026-12-10T21:00:04.885Z"
+        "generatedAt": "2026-12-11T20:04:35.223Z"
       },
       "pairs": [
         {
@@ -9801,7 +9879,7 @@
         "meanDiffPct": 0.06,
         "maxDiffPct": 0.06,
         "worstPair": "3729:13362",
-        "generatedAt": "2026-12-10T21:00:04.885Z"
+        "generatedAt": "2026-12-11T20:04:35.223Z"
       },
       "pairs": [
         {
@@ -9868,7 +9946,7 @@
         "meanDiffPct": 1.98,
         "maxDiffPct": 1.98,
         "worstPair": "7753:4779",
-        "generatedAt": "2026-12-10T21:00:04.885Z"
+        "generatedAt": "2026-12-11T20:04:35.223Z"
       },
       "pairs": [
         {
@@ -9935,7 +10013,7 @@
         "meanDiffPct": null,
         "maxDiffPct": null,
         "worstPair": null,
-        "generatedAt": "2026-12-10T21:00:04.885Z"
+        "generatedAt": "2026-12-11T20:04:35.223Z"
       },
       "pairs": [
         {
@@ -9999,7 +10077,7 @@
         "meanDiffPct": 3.07,
         "maxDiffPct": 4.36,
         "worstPair": "4331:7192",
-        "generatedAt": "2026-12-10T21:00:04.885Z"
+        "generatedAt": "2026-12-11T20:04:35.223Z"
       },
       "pairs": [
         {
@@ -10095,7 +10173,7 @@
         "meanDiffPct": 2.36,
         "maxDiffPct": 3.08,
         "worstPair": "348:13222",
-        "generatedAt": "2026-12-10T21:00:04.885Z"
+        "generatedAt": "2026-12-11T20:04:35.223Z"
       },
       "pairs": [
         {
@@ -10191,7 +10269,7 @@
         "meanDiffPct": 13.69,
         "maxDiffPct": 16.43,
         "worstPair": "348:14984",
-        "generatedAt": "2026-12-10T21:00:04.885Z"
+        "generatedAt": "2026-12-11T20:04:35.223Z"
       },
       "pairs": [
         {
@@ -10287,7 +10365,7 @@
         "meanDiffPct": 1.94,
         "maxDiffPct": 2.21,
         "worstPair": "321:11146",
-        "generatedAt": "2026-12-10T21:00:04.885Z"
+        "generatedAt": "2026-12-11T20:04:35.223Z"
       },
       "pairs": [
         {
@@ -10383,7 +10461,7 @@
         "meanDiffPct": 6.12,
         "maxDiffPct": 6.12,
         "worstPair": "197:19744",
-        "generatedAt": "2026-12-10T21:00:04.885Z"
+        "generatedAt": "2026-12-11T20:04:35.223Z"
       },
       "pairs": [
         {
@@ -10450,7 +10528,7 @@
         "meanDiffPct": 1.46,
         "maxDiffPct": 1.46,
         "worstPair": "197:19740",
-        "generatedAt": "2026-12-10T21:00:04.885Z"
+        "generatedAt": "2026-12-11T20:04:35.223Z"
       },
       "pairs": [
         {
@@ -10517,7 +10595,7 @@
         "meanDiffPct": 3.15,
         "maxDiffPct": 3.15,
         "worstPair": "197:19743",
-        "generatedAt": "2026-12-10T21:00:04.885Z"
+        "generatedAt": "2026-12-11T20:04:35.223Z"
       },
       "pairs": [
         {
@@ -10588,7 +10666,7 @@
         "meanDiffPct": 1.34,
         "maxDiffPct": 1.34,
         "worstPair": "197:19742",
-        "generatedAt": "2026-12-10T21:00:04.885Z"
+        "generatedAt": "2026-12-11T20:04:35.223Z"
       },
       "pairs": [
         {
@@ -10655,7 +10733,7 @@
         "meanDiffPct": 2.02,
         "maxDiffPct": 2.02,
         "worstPair": "197:23153",
-        "generatedAt": "2026-12-10T21:00:04.885Z"
+        "generatedAt": "2026-12-11T20:04:35.223Z"
       },
       "pairs": [
         {
@@ -10722,7 +10800,7 @@
         "meanDiffPct": 1.2,
         "maxDiffPct": 1.2,
         "worstPair": "6031:11534",
-        "generatedAt": "2026-12-10T21:00:04.885Z"
+        "generatedAt": "2026-12-11T20:04:35.223Z"
       },
       "pairs": [
         {
@@ -10789,7 +10867,7 @@
         "meanDiffPct": 4.08,
         "maxDiffPct": 5.09,
         "worstPair": "7717:3642",
-        "generatedAt": "2026-12-10T21:00:04.885Z"
+        "generatedAt": "2026-12-11T20:04:35.223Z"
       },
       "pairs": [
         {
@@ -10915,7 +10993,7 @@
         "meanDiffPct": 18.01,
         "maxDiffPct": 27.14,
         "worstPair": "18:9387",
-        "generatedAt": "2026-12-10T21:00:04.885Z"
+        "generatedAt": "2026-12-11T20:04:35.223Z"
       },
       "pairs": [
         {
@@ -11038,7 +11116,7 @@
         "meanDiffPct": 2.98,
         "maxDiffPct": 5.83,
         "worstPair": "348:15902",
-        "generatedAt": "2026-12-10T21:00:04.885Z"
+        "generatedAt": "2026-12-11T20:04:35.223Z"
       },
       "pairs": [
         {
@@ -11134,7 +11212,7 @@
         "meanDiffPct": 1.57,
         "maxDiffPct": 3.06,
         "worstPair": "348:15897",
-        "generatedAt": "2026-12-10T21:00:04.885Z"
+        "generatedAt": "2026-12-11T20:04:35.223Z"
       },
       "pairs": [
         {
@@ -11230,7 +11308,7 @@
         "meanDiffPct": 2.46,
         "maxDiffPct": 4.72,
         "worstPair": "348:15971",
-        "generatedAt": "2026-12-10T21:00:04.885Z"
+        "generatedAt": "2026-12-11T20:04:35.223Z"
       },
       "pairs": [
         {
@@ -11326,7 +11404,7 @@
         "meanDiffPct": 2.63,
         "maxDiffPct": 5.14,
         "worstPair": "348:15920",
-        "generatedAt": "2026-12-10T21:00:04.885Z"
+        "generatedAt": "2026-12-11T20:04:35.223Z"
       },
       "pairs": [
         {
@@ -11422,7 +11500,7 @@
         "meanDiffPct": null,
         "maxDiffPct": null,
         "worstPair": null,
-        "generatedAt": "2026-12-10T21:00:04.885Z"
+        "generatedAt": "2026-12-11T20:04:35.223Z"
       },
       "pairs": [
         {
@@ -11518,7 +11596,7 @@
         "meanDiffPct": 0.28,
         "maxDiffPct": 0.28,
         "worstPair": "56:11759",
-        "generatedAt": "2026-12-10T21:00:04.885Z"
+        "generatedAt": "2026-12-11T20:04:35.223Z"
       },
       "pairs": [
         {
@@ -11614,7 +11692,7 @@
         "meanDiffPct": 2.08,
         "maxDiffPct": 2.93,
         "worstPair": "348:13174",
-        "generatedAt": "2026-12-10T21:00:04.885Z"
+        "generatedAt": "2026-12-11T20:04:35.223Z"
       },
       "pairs": [
         {
@@ -11710,7 +11788,7 @@
         "meanDiffPct": 7.67,
         "maxDiffPct": 10.91,
         "worstPair": "348:15148",
-        "generatedAt": "2026-12-10T21:00:04.885Z"
+        "generatedAt": "2026-12-11T20:04:35.223Z"
       },
       "pairs": [
         {
@@ -11806,7 +11884,7 @@
         "meanDiffPct": 0,
         "maxDiffPct": 0,
         "worstPair": "2171:21434",
-        "generatedAt": "2026-12-10T21:00:04.885Z"
+        "generatedAt": "2026-12-11T20:04:35.223Z"
       },
       "pairs": [
         {
@@ -11902,7 +11980,7 @@
         "meanDiffPct": 3.56,
         "maxDiffPct": 6.84,
         "worstPair": "348:13475",
-        "generatedAt": "2026-12-10T21:00:04.885Z"
+        "generatedAt": "2026-12-11T20:04:35.223Z"
       },
       "pairs": [
         {
@@ -11998,7 +12076,7 @@
         "meanDiffPct": 2.05,
         "maxDiffPct": 3.82,
         "worstPair": "348:15102",
-        "generatedAt": "2026-12-10T21:00:04.885Z"
+        "generatedAt": "2026-12-11T20:04:35.223Z"
       },
       "pairs": [
         {
@@ -12094,7 +12172,7 @@
         "meanDiffPct": 0,
         "maxDiffPct": 0,
         "worstPair": "2143:14658",
-        "generatedAt": "2026-12-10T21:00:04.885Z"
+        "generatedAt": "2026-12-11T20:04:35.223Z"
       },
       "pairs": [
         {
@@ -12190,7 +12268,7 @@
         "meanDiffPct": 0.55,
         "maxDiffPct": 0.56,
         "worstPair": "624:23642",
-        "generatedAt": "2026-12-10T21:00:04.885Z"
+        "generatedAt": "2026-12-11T20:04:35.223Z"
       },
       "pairs": [
         {
@@ -12286,7 +12364,7 @@
         "meanDiffPct": 2.54,
         "maxDiffPct": 2.62,
         "worstPair": "2136:2352",
-        "generatedAt": "2026-12-10T21:00:04.885Z"
+        "generatedAt": "2026-12-11T20:04:35.223Z"
       },
       "pairs": [
         {
@@ -12564,7 +12642,7 @@
         "meanDiffPct": 0.7,
         "maxDiffPct": 0.7,
         "worstPair": "2104:22325",
-        "generatedAt": "2026-12-10T21:00:04.885Z"
+        "generatedAt": "2026-12-11T20:04:35.223Z"
       },
       "pairs": [
         {
@@ -12631,7 +12709,7 @@
         "meanDiffPct": 0.48,
         "maxDiffPct": 0.54,
         "worstPair": "2153:7835",
-        "generatedAt": "2026-12-10T21:00:04.885Z"
+        "generatedAt": "2026-12-11T20:04:35.223Z"
       },
       "pairs": [
         {
@@ -12727,7 +12805,7 @@
         "meanDiffPct": 0,
         "maxDiffPct": 0,
         "worstPair": "2087:8485",
-        "generatedAt": "2026-12-10T21:00:04.885Z"
+        "generatedAt": "2026-12-11T20:04:35.223Z"
       },
       "pairs": [
         {
@@ -12794,7 +12872,7 @@
         "meanDiffPct": 0,
         "maxDiffPct": 0,
         "worstPair": "2087:8483",
-        "generatedAt": "2026-12-10T21:00:04.885Z"
+        "generatedAt": "2026-12-11T20:04:35.223Z"
       },
       "pairs": [
         {
@@ -12861,7 +12939,7 @@
         "meanDiffPct": 0.04,
         "maxDiffPct": 0.04,
         "worstPair": "322:9322",
-        "generatedAt": "2026-12-10T21:00:04.885Z"
+        "generatedAt": "2026-12-11T20:04:35.223Z"
       },
       "pairs": [
         {
@@ -12957,7 +13035,7 @@
         "meanDiffPct": 0.07,
         "maxDiffPct": 0.07,
         "worstPair": "2153:7973",
-        "generatedAt": "2026-12-10T21:00:04.885Z"
+        "generatedAt": "2026-12-11T20:04:35.223Z"
       },
       "pairs": [
         {
@@ -13024,7 +13102,7 @@
         "meanDiffPct": 0.04,
         "maxDiffPct": 0.04,
         "worstPair": "2103:22303",
-        "generatedAt": "2026-12-10T21:00:04.885Z"
+        "generatedAt": "2026-12-11T20:04:35.223Z"
       },
       "pairs": [
         {
@@ -13091,7 +13169,7 @@
         "meanDiffPct": 0,
         "maxDiffPct": 0,
         "worstPair": "2103:22298",
-        "generatedAt": "2026-12-10T21:00:04.885Z"
+        "generatedAt": "2026-12-11T20:04:35.223Z"
       },
       "pairs": [
         {
@@ -13158,7 +13236,7 @@
         "meanDiffPct": 0,
         "maxDiffPct": 0,
         "worstPair": "2087:8491",
-        "generatedAt": "2026-12-10T21:00:04.885Z"
+        "generatedAt": "2026-12-11T20:04:35.223Z"
       },
       "pairs": [
         {
@@ -13225,7 +13303,7 @@
         "meanDiffPct": 0,
         "maxDiffPct": 0,
         "worstPair": "2087:8490",
-        "generatedAt": "2026-12-10T21:00:04.885Z"
+        "generatedAt": "2026-12-11T20:04:35.223Z"
       },
       "pairs": [
         {
@@ -13292,7 +13370,7 @@
         "meanDiffPct": 8.08,
         "maxDiffPct": 9.52,
         "worstPair": "315:32713",
-        "generatedAt": "2026-12-10T21:00:04.885Z"
+        "generatedAt": "2026-12-11T20:04:35.223Z"
       },
       "pairs": [
         {
@@ -13458,7 +13536,7 @@
         "meanDiffPct": 0.52,
         "maxDiffPct": 0.72,
         "worstPair": "185:977",
-        "generatedAt": "2026-12-10T21:00:04.885Z"
+        "generatedAt": "2026-12-11T20:04:35.223Z"
       },
       "pairs": [
         {
@@ -13828,7 +13906,7 @@
         "meanDiffPct": 0.44,
         "maxDiffPct": 0.44,
         "worstPair": "4333:9262",
-        "generatedAt": "2026-12-11T18:51:33.345Z"
+        "generatedAt": "2026-12-11T20:04:35.223Z"
       },
       "pairs": [
         {
@@ -13895,7 +13973,7 @@
         "meanDiffPct": 0,
         "maxDiffPct": 0,
         "worstPair": "4333:9360",
-        "generatedAt": "2026-12-11T18:51:33.345Z"
+        "generatedAt": "2026-12-11T20:04:35.223Z"
       },
       "pairs": [
         {
@@ -14095,11 +14173,11 @@
         "worstPair": "4333:10557"
       },
       "previous": {
-        "passPct": 1,
+        "passPct": 5,
         "variants": 1,
         "diffed": 1,
-        "pass": 0,
-        "fail": 1,
+        "pass": 1,
+        "fail": 0,
         "noStory": 0,
         "noBaseline": 0,
         "deferred": 0,
@@ -14109,7 +14187,7 @@
         "meanDiffPct": 4.69,
         "maxDiffPct": 4.69,
         "worstPair": "4333:10557",
-        "generatedAt": "2026-12-11T18:51:33.345Z"
+        "generatedAt": "2026-12-11T20:04:35.223Z"
       },
       "pairs": [
         {
@@ -14166,11 +14244,11 @@
         "worstPair": "4333:10858"
       },
       "previous": {
-        "passPct": 1,
+        "passPct": 5.5,
         "variants": 1,
         "diffed": 1,
-        "pass": 0,
-        "fail": 1,
+        "pass": 1,
+        "fail": 0,
         "noStory": 0,
         "noBaseline": 0,
         "deferred": 0,
@@ -14180,7 +14258,7 @@
         "meanDiffPct": 5.07,
         "maxDiffPct": 5.07,
         "worstPair": "4333:10858",
-        "generatedAt": "2026-12-11T18:51:33.345Z"
+        "generatedAt": "2026-12-11T20:04:35.223Z"
       },
       "pairs": [
         {
@@ -14237,11 +14315,11 @@
         "worstPair": "4333:12221"
       },
       "previous": {
-        "passPct": 1,
+        "passPct": 4.5,
         "variants": 1,
         "diffed": 1,
-        "pass": 0,
-        "fail": 1,
+        "pass": 1,
+        "fail": 0,
         "noStory": 0,
         "noBaseline": 0,
         "deferred": 0,
@@ -14251,7 +14329,7 @@
         "meanDiffPct": 4.19,
         "maxDiffPct": 4.19,
         "worstPair": "4333:12221",
-        "generatedAt": "2026-12-11T18:51:33.345Z"
+        "generatedAt": "2026-12-11T20:04:35.223Z"
       },
       "pairs": [
         {
@@ -14282,6 +14360,445 @@
           "passPct": 4.5,
           "diffPng": "diff/react/components/calendarYearField/4333-12221.png",
           "triptychPng": "diff/react/components/calendarYearField/4333-12221.triptych.png"
+        }
+      ]
+    },
+    "aiChatBox": {
+      "title": "AI Chat Box",
+      "priority": {
+        "depth": 0,
+        "leaf": false
+      },
+      "summary": {
+        "passPct": 2,
+        "variants": 2,
+        "diffed": 2,
+        "pass": 2,
+        "fail": 0,
+        "noStory": 0,
+        "noBaseline": 0,
+        "deferred": 0,
+        "unsupported": 0,
+        "ignored": 0,
+        "slotHug": 0,
+        "meanDiffPct": 1.54,
+        "maxDiffPct": 1.55,
+        "worstPair": "4309:7637"
+      },
+      "previous": {
+        "passPct": 1,
+        "variants": 2,
+        "diffed": 2,
+        "pass": 0,
+        "fail": 2,
+        "noStory": 0,
+        "noBaseline": 0,
+        "deferred": 0,
+        "unsupported": 0,
+        "ignored": 0,
+        "slotHug": 0,
+        "meanDiffPct": 1.54,
+        "maxDiffPct": 1.55,
+        "worstPair": "4309:7637",
+        "generatedAt": "2026-12-11T20:04:35.223Z"
+      },
+      "pairs": [
+        {
+          "nodeId": "4309:3610",
+          "config": {
+            "State": "Default"
+          },
+          "storyId": "components-ai-chat-box--default",
+          "url": "http://localhost:6007/iframe.html?id=components-ai-chat-box--default&viewMode=story",
+          "status": "diffed",
+          "pass": true,
+          "dims": {
+            "baseline": [
+              800,
+              220
+            ],
+            "render": [
+              800,
+              220
+            ],
+            "dw": 0,
+            "dh": 0
+          },
+          "nodeOverflow": [
+            1,
+            1
+          ],
+          "diffPixels": 2701,
+          "diffPct": 1.53,
+          "passPct": 2,
+          "diffPng": "diff/react/components/aiChatBox/4309-3610.png",
+          "triptychPng": "diff/react/components/aiChatBox/4309-3610.triptych.png"
+        },
+        {
+          "nodeId": "4309:7637",
+          "config": {
+            "State": "Active"
+          },
+          "storyId": "components-ai-chat-box--state-active",
+          "url": "http://localhost:6007/iframe.html?id=components-ai-chat-box--state-active&viewMode=story",
+          "status": "diffed",
+          "pass": true,
+          "dims": {
+            "baseline": [
+              800,
+              220
+            ],
+            "render": [
+              800,
+              220
+            ],
+            "dw": 0,
+            "dh": 0
+          },
+          "nodeOverflow": [
+            1,
+            1
+          ],
+          "diffPixels": 2727,
+          "diffPct": 1.55,
+          "passPct": 2,
+          "diffPng": "diff/react/components/aiChatBox/4309-7637.png",
+          "triptychPng": "diff/react/components/aiChatBox/4309-7637.triptych.png"
+        }
+      ]
+    },
+    "aiChatChatResponse": {
+      "title": "AI Chat -> Chat Response",
+      "priority": {
+        "depth": 0,
+        "leaf": false
+      },
+      "summary": {
+        "passPct": 1,
+        "variants": 1,
+        "diffed": 1,
+        "pass": 1,
+        "fail": 0,
+        "noStory": 0,
+        "noBaseline": 0,
+        "deferred": 0,
+        "unsupported": 0,
+        "ignored": 0,
+        "slotHug": 0,
+        "meanDiffPct": 0.1,
+        "maxDiffPct": 0.1,
+        "worstPair": "4317:10912"
+      },
+      "previous": {
+        "passPct": 1,
+        "variants": 1,
+        "diffed": 1,
+        "pass": 1,
+        "fail": 0,
+        "noStory": 0,
+        "noBaseline": 0,
+        "deferred": 0,
+        "unsupported": 0,
+        "ignored": 0,
+        "slotHug": 0,
+        "meanDiffPct": 0.1,
+        "maxDiffPct": 0.1,
+        "worstPair": "4317:10912",
+        "generatedAt": "2026-12-11T20:04:35.223Z"
+      },
+      "pairs": [
+        {
+          "nodeId": "4317:10912",
+          "config": {},
+          "storyId": "components-ai-chat-chat-response--default",
+          "url": "http://localhost:6007/iframe.html?id=components-ai-chat-chat-response--default&viewMode=story",
+          "status": "diffed",
+          "pass": true,
+          "dims": {
+            "baseline": [
+              1120,
+              176
+            ],
+            "render": [
+              1120,
+              176
+            ],
+            "dw": 0,
+            "dh": 0
+          },
+          "diffPixels": 189,
+          "diffPct": 0.1,
+          "passPct": 1,
+          "diffPng": "diff/react/components/aiChatChatResponse/4317-10912.png",
+          "triptychPng": "diff/react/components/aiChatChatResponse/4317-10912.triptych.png"
+        }
+      ]
+    },
+    "aiChatCodeBlock": {
+      "title": "AI Chat -> Code Block",
+      "priority": {
+        "depth": 0,
+        "leaf": false
+      },
+      "summary": {
+        "passPct": 1,
+        "variants": 1,
+        "diffed": 1,
+        "pass": 1,
+        "fail": 0,
+        "noStory": 0,
+        "noBaseline": 0,
+        "deferred": 0,
+        "unsupported": 0,
+        "ignored": 0,
+        "slotHug": 0,
+        "meanDiffPct": 0.38,
+        "maxDiffPct": 0.38,
+        "worstPair": "4317:355"
+      },
+      "previous": {
+        "passPct": 1,
+        "variants": 1,
+        "diffed": 1,
+        "pass": 1,
+        "fail": 0,
+        "noStory": 0,
+        "noBaseline": 0,
+        "deferred": 0,
+        "unsupported": 0,
+        "ignored": 0,
+        "slotHug": 0,
+        "meanDiffPct": 0.38,
+        "maxDiffPct": 0.38,
+        "worstPair": "4317:355",
+        "generatedAt": "2026-12-11T20:04:35.223Z"
+      },
+      "pairs": [
+        {
+          "nodeId": "4317:355",
+          "config": {},
+          "storyId": "components-ai-chat-code-block--default",
+          "url": "http://localhost:6007/iframe.html?id=components-ai-chat-code-block--default&viewMode=story",
+          "status": "diffed",
+          "pass": true,
+          "dims": {
+            "baseline": [
+              1600,
+              1366
+            ],
+            "render": [
+              1600,
+              1366
+            ],
+            "dw": 0,
+            "dh": 0
+          },
+          "diffPixels": 8307,
+          "diffPct": 0.38,
+          "passPct": 1,
+          "diffPng": "diff/react/components/aiChatCodeBlock/4317-355.png",
+          "triptychPng": "diff/react/components/aiChatCodeBlock/4317-355.triptych.png"
+        }
+      ]
+    },
+    "aiChatUserMessage": {
+      "title": "AI Chat -> User message",
+      "priority": {
+        "depth": 0,
+        "leaf": false
+      },
+      "summary": {
+        "passPct": 1,
+        "variants": 1,
+        "diffed": 1,
+        "pass": 1,
+        "fail": 0,
+        "noStory": 0,
+        "noBaseline": 0,
+        "deferred": 0,
+        "unsupported": 0,
+        "ignored": 0,
+        "slotHug": 0,
+        "meanDiffPct": 0.11,
+        "maxDiffPct": 0.11,
+        "worstPair": "4317:10907"
+      },
+      "previous": {
+        "passPct": 1,
+        "variants": 1,
+        "diffed": 1,
+        "pass": 1,
+        "fail": 0,
+        "noStory": 0,
+        "noBaseline": 0,
+        "deferred": 0,
+        "unsupported": 0,
+        "ignored": 0,
+        "slotHug": 0,
+        "meanDiffPct": 0.11,
+        "maxDiffPct": 0.11,
+        "worstPair": "4317:10907",
+        "generatedAt": "2026-12-11T20:04:35.223Z"
+      },
+      "pairs": [
+        {
+          "nodeId": "4317:10907",
+          "config": {},
+          "storyId": "components-ai-chat-user-message--default",
+          "url": "http://localhost:6007/iframe.html?id=components-ai-chat-user-message--default&viewMode=story",
+          "status": "diffed",
+          "pass": true,
+          "dims": {
+            "baseline": [
+              960,
+              68
+            ],
+            "render": [
+              960,
+              68
+            ],
+            "dw": 0,
+            "dh": 0
+          },
+          "diffPixels": 71,
+          "diffPct": 0.11,
+          "passPct": 1,
+          "diffPng": "diff/react/components/aiChatUserMessage/4317-10907.png",
+          "triptychPng": "diff/react/components/aiChatUserMessage/4317-10907.triptych.png"
+        }
+      ]
+    },
+    "aiConversation": {
+      "title": "AI -> Conversation",
+      "priority": {
+        "depth": 0,
+        "leaf": false
+      },
+      "summary": {
+        "passPct": 1,
+        "variants": 1,
+        "diffed": 1,
+        "pass": 1,
+        "fail": 0,
+        "noStory": 0,
+        "noBaseline": 0,
+        "deferred": 0,
+        "unsupported": 0,
+        "ignored": 0,
+        "slotHug": 0,
+        "meanDiffPct": 0.16,
+        "maxDiffPct": 0.16,
+        "worstPair": "4317:10976"
+      },
+      "previous": {
+        "passPct": 1,
+        "variants": 1,
+        "diffed": 1,
+        "pass": 1,
+        "fail": 0,
+        "noStory": 0,
+        "noBaseline": 0,
+        "deferred": 0,
+        "unsupported": 0,
+        "ignored": 0,
+        "slotHug": 0,
+        "meanDiffPct": 0.16,
+        "maxDiffPct": 0.16,
+        "worstPair": "4317:10976",
+        "generatedAt": "2026-12-11T20:04:35.223Z"
+      },
+      "pairs": [
+        {
+          "nodeId": "4317:10976",
+          "config": {},
+          "storyId": "components-ai-conversation--default",
+          "url": "http://localhost:6007/iframe.html?id=components-ai-conversation--default&viewMode=story",
+          "status": "diffed",
+          "pass": true,
+          "dims": {
+            "baseline": [
+              1608,
+              1706
+            ],
+            "render": [
+              1608,
+              1706
+            ],
+            "dw": 0,
+            "dh": 0
+          },
+          "diffPixels": 4382,
+          "diffPct": 0.16,
+          "passPct": 1,
+          "diffPng": "diff/react/components/aiConversation/4317-10976.png",
+          "triptychPng": "diff/react/components/aiConversation/4317-10976.triptych.png"
+        }
+      ]
+    },
+    "aiSidebar": {
+      "title": "AI Sidebar",
+      "priority": {
+        "depth": 0,
+        "leaf": false
+      },
+      "summary": {
+        "passPct": 1,
+        "variants": 1,
+        "diffed": 1,
+        "pass": 1,
+        "fail": 0,
+        "noStory": 0,
+        "noBaseline": 0,
+        "deferred": 0,
+        "unsupported": 0,
+        "ignored": 0,
+        "slotHug": 0,
+        "meanDiffPct": 0.14,
+        "maxDiffPct": 0.14,
+        "worstPair": "4317:11295"
+      },
+      "previous": {
+        "passPct": 1,
+        "variants": 1,
+        "diffed": 1,
+        "pass": 1,
+        "fail": 0,
+        "noStory": 0,
+        "noBaseline": 0,
+        "deferred": 0,
+        "unsupported": 0,
+        "ignored": 0,
+        "slotHug": 0,
+        "meanDiffPct": 0.14,
+        "maxDiffPct": 0.14,
+        "worstPair": "4317:11295",
+        "generatedAt": "2026-12-11T20:04:35.223Z"
+      },
+      "pairs": [
+        {
+          "nodeId": "4317:11295",
+          "config": {},
+          "storyId": "components-ai-sidebar--default",
+          "url": "http://localhost:6007/iframe.html?id=components-ai-sidebar--default&viewMode=story",
+          "status": "diffed",
+          "pass": true,
+          "dims": {
+            "baseline": [
+              640,
+              1600
+            ],
+            "render": [
+              640,
+              1600
+            ],
+            "dw": 0,
+            "dh": 0
+          },
+          "diffPixels": 1398,
+          "diffPct": 0.14,
+          "passPct": 1,
+          "diffPng": "diff/react/components/aiSidebar/4317-11295.png",
+          "triptychPng": "diff/react/components/aiSidebar/4317-11295.triptych.png"
         }
       ]
     }
@@ -14324,7 +14841,7 @@
         "meanDiffPct": 5.96,
         "maxDiffPct": 5.96,
         "worstPair": "321:9427",
-        "generatedAt": "2026-12-10T21:00:04.885Z"
+        "generatedAt": "2026-12-11T20:04:35.223Z"
       },
       "pairs": [
         {
@@ -14395,7 +14912,7 @@
         "meanDiffPct": 44.17,
         "maxDiffPct": 44.17,
         "worstPair": "321:9970",
-        "generatedAt": "2026-12-10T21:00:04.885Z"
+        "generatedAt": "2026-12-11T20:04:35.223Z"
       },
       "pairs": [
         {
@@ -14466,7 +14983,7 @@
         "meanDiffPct": 2.85,
         "maxDiffPct": 2.85,
         "worstPair": "321:9718",
-        "generatedAt": "2026-12-10T21:00:04.885Z"
+        "generatedAt": "2026-12-11T20:04:35.223Z"
       },
       "pairs": [
         {
@@ -14537,7 +15054,7 @@
         "meanDiffPct": 32.62,
         "maxDiffPct": 32.62,
         "worstPair": "321:9974",
-        "generatedAt": "2026-12-10T21:00:04.885Z"
+        "generatedAt": "2026-12-11T20:04:35.223Z"
       },
       "pairs": [
         {
@@ -14608,7 +15125,7 @@
         "meanDiffPct": 1.19,
         "maxDiffPct": 1.19,
         "worstPair": "227:18235",
-        "generatedAt": "2026-12-10T21:00:04.885Z"
+        "generatedAt": "2026-12-11T20:04:35.223Z"
       },
       "pairs": [
         {
@@ -14679,7 +15196,7 @@
         "meanDiffPct": 8.53,
         "maxDiffPct": 8.53,
         "worstPair": "315:30280",
-        "generatedAt": "2026-12-10T21:00:04.885Z"
+        "generatedAt": "2026-12-11T20:04:35.223Z"
       },
       "pairs": [
         {
@@ -14750,7 +15267,7 @@
         "meanDiffPct": 8.69,
         "maxDiffPct": 8.69,
         "worstPair": "321:9967",
-        "generatedAt": "2026-12-10T21:00:04.885Z"
+        "generatedAt": "2026-12-11T20:04:35.223Z"
       },
       "pairs": [
         {

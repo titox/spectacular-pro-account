@@ -1,0 +1,87 @@
+default:
+  layout:
+    - root:
+        - whatWouldYouLikeToKnow
+        - block:
+            - block:
+                - iconButton
+                - iconButton
+                - iconButton
+            - iconButton
+  elements:
+    root:
+      styles:
+        clipsContent: true
+        cornerRadius:
+          $token: Size/Radius/400
+          $type: dimension
+        width: 400
+        minWidth: 240
+        minHeight: 80
+        layoutMode: VERTICAL
+        layoutSizingVertical: HUG
+        strokes:
+          $token: Color/Border/Default/Default
+          $type: color
+        strokeAlign: CENTER
+        strokeWeight:
+          $token: Size/Stroke/Border
+          $type: dimension
+        itemSpacing:
+          $token: Size/Space/600
+          $type: dimension
+        padding:
+          $token: Size/Space/400
+          $type: dimension
+        backgroundColor:
+          $token: Color/Background/Default/Default
+          $type: color
+    whatWouldYouLikeToKnow:
+      styles:
+        height: 22
+        layoutSizingHorizontal: FILL
+        textColor:
+          $token: Color/Text/Default/Tertiary
+          $type: color
+        typography:
+          $token: Body Base
+          $type: typography
+      content: What would you like to know?
+    block:
+      styles:
+        crossAxisAlignment: CENTER
+        layoutMode: HORIZONTAL
+        layoutSizingHorizontal: HUG
+        layoutSizingVertical: HUG
+        itemSpacing:
+          $token: Size/Space/200
+          $type: dimension
+    iconButton:
+      styles:
+        layoutSizingHorizontal: HUG
+        layoutSizingVertical: HUG
+      propConfigurations:
+        icon: arrowUp
+        variant: Primary
+        state: Disabled
+        size: Small
+      instanceOf: iconButton
+variants:
+  - configuration:
+      state: Active
+    elements:
+      whatWouldYouLikeToKnow:
+        styles:
+          textColor:
+            $token: Color/Text/Default/Default
+            $type: color
+      iconButton:
+        propConfigurations:
+          state: Default
+metadata:
+  source:
+    pageId: 4309:529
+    nodeId: 4309:7636
+    nodeType: COMPONENT_SET
+  lastUpdated: 2026-12-11T18:39:26.000Z
+  concern: variants

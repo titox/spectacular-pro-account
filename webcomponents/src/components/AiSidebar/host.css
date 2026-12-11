@@ -1,0 +1,100 @@
+/* Generated. Do not edit — regenerate with `specs webcomponents`. */
+
+@layer specs {
+
+:host, :host * {
+  box-sizing: border-box;
+}
+
+:host {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 16px;
+  background: var(--color-background-default-secondary);
+  border-color: var(--color-border-default-default);
+  border-style: solid;
+  border-block-width: 0;
+  border-inline-width: 0 1px;
+  width: 320px;
+  height: 800px;
+  padding: var(--size-space-400);
+}
+
+.ai-sidebar__block {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: var(--size-space-400);
+  flex-shrink: 0;
+}
+
+.ai-sidebar__menu {
+  flex-shrink: 0;
+  background-color: var(--color-icon-default-default);
+  width: 24px;
+  height: 24px;
+  mask: var(--glyph, none) no-repeat center / contain;
+  -webkit-mask: var(--glyph, none) no-repeat center / contain;
+  display: block;
+}
+
+.ai-sidebar__flippy-chats {
+  flex: 1 0 0;
+  height: fit-content;
+  color: var(--color-text-default-default);
+  font: var(--body-strong);
+  letter-spacing: var(--body-strong-letter-spacing, normal);
+  display: inline-block;
+}
+
+.ai-sidebar__search.ai-sidebar__search {
+  flex: 1 0 0;
+  height: fit-content;
+}
+
+.ai-sidebar__message-circle {
+  flex-shrink: 0;
+  background-color: var(--color-icon-default-default);
+  width: 24px;
+  height: 24px;
+  display: none;
+  mask: var(--glyph, none) no-repeat center / contain;
+  -webkit-mask: var(--glyph, none) no-repeat center / contain;
+}
+
+.ai-sidebar__plus-circle {
+  flex-shrink: 0;
+  background-color: var(--color-icon-default-default);
+  width: 24px;
+  height: 24px;
+  mask: var(--glyph, none) no-repeat center / contain;
+  -webkit-mask: var(--glyph, none) no-repeat center / contain;
+  display: block;
+}
+
+.ai-sidebar__chats {
+  flex: 1 0 0;
+  height: fit-content;
+  color: var(--color-text-default-secondary);
+  font: var(--body-small-strong);
+  letter-spacing: var(--body-small-strong-letter-spacing, normal);
+  display: inline-block;
+}
+
+.ai-sidebar__avatar.ai-sidebar__avatar {
+  flex-shrink: 0;
+  width: var(--size-icon-small);
+  height: var(--size-icon-small);
+}
+
+.ai-sidebar__flippy-figma-com {
+  flex: 1 0 0;
+  height: fit-content;
+  color: var(--color-text-default-default);
+  font: var(--body-base);
+  letter-spacing: var(--body-base-letter-spacing, normal);
+  display: inline-block;
+}
+
+}

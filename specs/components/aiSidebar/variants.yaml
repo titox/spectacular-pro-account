@@ -1,0 +1,140 @@
+default:
+  layout:
+    - root:
+        - block:
+            - block:
+                - menu
+                - flippyChats
+                - search
+                - messageCircle
+                - plusCircle
+            - search
+            - block:
+                - block:
+                    - chats
+                - block
+        - block:
+            - avatar
+            - flippyFigmaCom
+  elements:
+    root:
+      styles:
+        width: 320
+        height: 800
+        mainAxisAlignment: SPACE_BETWEEN
+        primaryAxisSizingMode: FIXED
+        layoutMode: VERTICAL
+        strokes:
+          $token: Color/Border/Default/Default
+          $type: color
+        strokeWeight:
+          top: 0
+          bottom: 0
+          start: 0
+          end: 1
+        itemSpacing: 16
+        padding:
+          $token: Size/Space/400
+          $type: dimension
+        backgroundColor:
+          $token: Color/Background/Default/Secondary
+          $type: color
+    block:
+      styles:
+        primaryAxisSizingMode: FIXED
+        crossAxisAlignment: CENTER
+        layoutMode: HORIZONTAL
+        layoutSizingHorizontal: FILL
+        layoutSizingVertical: HUG
+        itemSpacing:
+          $token: Size/Space/400
+          $type: dimension
+    menu:
+      styles:
+        width: 24
+        height: 24
+        fillColor:
+          $token: Color/Icon/Default/Default
+          $type: color
+      content: menu
+    flippyChats:
+      styles:
+        layoutSizingHorizontal: FILL
+        layoutSizingVertical: HUG
+        textColor:
+          $token: Color/Text/Default/Default
+          $type: color
+        typography:
+          $token: Body Strong
+          $type: typography
+      content: Flippy chats
+    search:
+      styles:
+        layoutSizingHorizontal: FILL
+        layoutSizingVertical: HUG
+      propConfigurations:
+        value: Search
+        state: Default
+        valueType: Placeholder
+      instanceOf: search
+    messageCircle:
+      styles:
+        visible: false
+        width: 24
+        height: 24
+        fillColor:
+          $token: Color/Icon/Default/Default
+          $type: color
+      content: messageCircle
+    plusCircle:
+      styles:
+        width: 24
+        height: 24
+        fillColor:
+          $token: Color/Icon/Default/Default
+          $type: color
+      content: plusCircle
+    chats:
+      styles:
+        layoutSizingHorizontal: FILL
+        layoutSizingVertical: HUG
+        textColor:
+          $token: Color/Text/Default/Secondary
+          $type: color
+        typography:
+          $token: Body Small Strong
+          $type: typography
+      content: Chats
+    avatar:
+      styles:
+        width:
+          $token: Size/Icon/Small
+          $type: dimension
+        height:
+          $token: Size/Icon/Small
+          $type: dimension
+      propConfigurations:
+        initials: F
+        type: Image
+        size: Small
+        shape: Circle
+      instanceOf: avatar
+    flippyFigmaCom:
+      styles:
+        layoutSizingHorizontal: FILL
+        layoutSizingVertical: HUG
+        textColor:
+          $token: Color/Text/Default/Default
+          $type: color
+        typography:
+          $token: Body Base
+          $type: typography
+      content: flippy@figma.com
+variants: []
+metadata:
+  source:
+    pageId: 4309:529
+    nodeId: 4317:11295
+    nodeType: COMPONENT
+  lastUpdated: 2026-12-11T18:39:26.000Z
+  concern: variants

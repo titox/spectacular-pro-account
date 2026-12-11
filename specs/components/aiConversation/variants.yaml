@@ -1,0 +1,21 @@
+default:
+  elements:
+    root:
+      children:
+        $binding: "#/props/content"
+        examples:
+          - $slotContent: "#/components/aiConversation/slotContentExamples/aiConversation__content__default"
+      styles:
+        layoutMode: VERTICAL
+        layoutSizingHorizontal: FILL
+        layoutSizingVertical: HUG
+        itemSpacing: 24
+        width: 804
+variants: []
+metadata:
+  source:
+    pageId: 4309:529
+    nodeId: 4317:10976
+    nodeType: COMPONENT
+  lastUpdated: 2026-12-11T18:39:26.000Z
+  concern: variants

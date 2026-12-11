@@ -1,0 +1,21 @@
+/* Override: every frame in Figma is named "Block", so the emit gave them one class with one
+   (row) layout. Extra classes restore each frame: column stacks, the chat list and its rows. */
+.ai-sidebar__top, .ai-sidebar__chats-group, .ai-sidebar__chat-list {
+  flex-direction: column;
+  align-items: stretch;
+}
+.ai-sidebar__top { gap: var(--size-space-400); }
+.ai-sidebar__chats-group, .ai-sidebar__chat-list { gap: var(--size-space-200); }
+.ai-sidebar__header, .ai-sidebar__footer { width: 100%; }
+.ai-sidebar__chat-item {
+  padding: var(--size-space-100) var(--size-space-150);
+  border-radius: var(--size-radius-200);
+  color: var(--color-text-default-default);
+  font: var(--body-base);
+  letter-spacing: var(--body-base-letter-spacing, normal);
+  line-height: 22px;
+}
+.ai-sidebar__chat-item[data-active] { background: var(--color-background-default-default); }
+.ai-sidebar__flippy-chats, .ai-sidebar__flippy-figma-com { line-height: 22px; }
+.ai-sidebar__chats { line-height: 20px; }
+.ai-sidebar__top > .ai-sidebar__search.ai-sidebar__search { flex: 0 0 auto; width: 100%; }

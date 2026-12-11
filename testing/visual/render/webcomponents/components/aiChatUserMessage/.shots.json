@@ -1,0 +1,14 @@
+{
+  "shotAt": "2026-12-11T20:05:54.118Z",
+  "target": "webcomponents",
+  "shots": [
+    {
+      "nodeId": "4317:10907",
+      "status": "shot",
+      "storyId": "web-components-ai-chat-user-message--default",
+      "join": "exact",
+      "overlay": {},
+      "url": "http://localhost:6007/iframe.html?id=web-components-ai-chat-user-message--default&viewMode=story"
+    }
+  ]
+}

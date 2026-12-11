@@ -1,0 +1,14 @@
+{
+  "shotAt": "2026-12-11T20:05:21.531Z",
+  "target": "react",
+  "shots": [
+    {
+      "nodeId": "4317:10912",
+      "status": "shot",
+      "storyId": "components-ai-chat-chat-response--default",
+      "join": "exact",
+      "overlay": {},
+      "url": "http://localhost:6007/iframe.html?id=components-ai-chat-chat-response--default&viewMode=story"
+    }
+  ]
+}
