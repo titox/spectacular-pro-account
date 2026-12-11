@@ -4,7 +4,7 @@ import { LitElement, html, css, unsafeCSS, nothing } from 'lit';
 import styles0 from './host.css?inline';
 import './light.css';
 import { CardGridIconDefaults, type CardGridIconProps } from './contract';
-import '../TextContentHeading/scaffold';
+import '../TextContentHeading/component';
 
 const TAG = 'card-grid-icon';
 

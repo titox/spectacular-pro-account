@@ -1,7 +1,7 @@
 // Generated. Do not edit — regenerate with `specs react`.
 import type { Meta, StoryObj } from '@storybook/react';
 import * as React from 'react';
-import { TextContentHeading } from './scaffold';
+import { TextContentHeading } from './component';
 import { TextContentHeadingDefaults } from './contract';
 
 type StoryArgs = React.ComponentProps<typeof TextContentHeading>;

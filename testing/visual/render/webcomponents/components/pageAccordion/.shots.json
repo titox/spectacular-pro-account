@@ -1,15 +1,7 @@
 {
-  "shotAt": "2026-12-11T20:35:21.673Z",
+  "shotAt": "2026-12-11T20:52:21.823Z",
   "target": "webcomponents",
   "shots": [
-    {
-      "nodeId": "2142:11009",
-      "status": "shot",
-      "storyId": "web-components-page-accordion--default",
-      "join": "exact",
-      "overlay": {},
-      "url": "http://localhost:6007/iframe.html?id=web-components-page-accordion--default&viewMode=story"
-    },
     {
       "nodeId": "348:13174",
       "status": "shot",
@@ -17,6 +9,14 @@
       "join": "exact",
       "overlay": {},
       "url": "http://localhost:6007/iframe.html?id=web-components-page-accordion--platform-mobile&viewMode=story"
+    },
+    {
+      "nodeId": "2142:11009",
+      "status": "shot",
+      "storyId": "web-components-page-accordion--default",
+      "join": "exact",
+      "overlay": {},
+      "url": "http://localhost:6007/iframe.html?id=web-components-page-accordion--default&viewMode=story"
     }
   ]
 }

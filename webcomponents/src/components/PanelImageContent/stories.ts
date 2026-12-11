@@ -5,7 +5,7 @@ import { html, nothing } from 'lit';
 import { LitHost } from '../../../../storybook/lib/LitHost';
 import './scaffold';
 import { PanelImageContentDefaults, type PanelImageContentProps } from './contract';
-import '../TextContentHeading/scaffold';
+import '../TextContentHeading/component';
 import '../Text/scaffold';
 
 type Args = PanelImageContentProps & {

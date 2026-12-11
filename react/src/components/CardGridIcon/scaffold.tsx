@@ -3,7 +3,7 @@ import * as React from 'react';
 import './styles.css';
 import { CardGridIconDefaults, type CardGridIconProps } from './contract';
 import { definedProps, restProps } from '../../_runtime';
-import { TextContentHeading } from '../TextContentHeading/scaffold';
+import { TextContentHeading } from '../TextContentHeading/component';
 
 export interface CardGridIconScaffoldProps
   extends CardGridIconProps,

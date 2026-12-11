@@ -3,7 +3,7 @@ import * as React from 'react';
 import './styles.css';
 import { PageAccordionDefaults, type PageAccordionProps } from './contract';
 import { definedProps, restProps } from '../../_runtime';
-import { TextContentHeading } from '../TextContentHeading/scaffold';
+import { TextContentHeading } from '../TextContentHeading/component';
 import { Accordion } from '../Accordion/scaffold';
 
 export interface PageAccordionScaffoldProps

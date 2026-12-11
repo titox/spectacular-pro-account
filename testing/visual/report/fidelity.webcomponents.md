@@ -1,6 +1,6 @@
 # Web Components: fidelity to Figma
 
-Generated 2026-12-11T20:39:35.851Z · platform: Web Components · baseline: Figma exports · scale 2 · default threshold 0.12 · default passPct 1%
+Generated 2026-12-11T20:52:55.510Z · platform: Web Components · baseline: Figma exports · scale 2 · default threshold 0.12 · default passPct 1%
 
 ## Components
 
@@ -15,10 +15,10 @@ Generated 2026-12-11T20:39:35.851Z · platform: Web Components · baseline: Figm
 | ChatUserMessage | 0 | 1 | 0 | 0% | 1 |  | 0.11 | 0.11 | 1% | 0.00 |
 | Conversation | 0 | 1 | 0 | 0% | 1 |  | 0.16 | 0.16 | 1% | 0.00 |
 | Sidebar | 0 | 1 | 0 | 0% | 1 |  | 0.14 | 0.14 | 1% | 0.00 |
-| avatar | 0 | 12 | 0 | 0% | 12 |  | 0.12 | 0.39 | 1% | -1.50 |
-| Block | 0 | 1 | 0 | 0% | 1 |  | 0.04 | 0.04 | 1% | -2.78 |
-| button | 0 | 18 | 0 | 0% | 18 |  | 0.57 | 1.12 | 1.5% | -0.23 |
-| Danger | 0 | 4 | 4 | 25% | 8 |  | 0.53 | 1.03 | 1% | -0.62 |
+| avatar | 0 | 12 | 0 | 0% | 12 |  | 0.12 | 0.39 | 1% | 0.00 |
+| Block | 0 | 1 | 0 | 0% | 1 |  | 0.04 | 0.04 | 1% | 0.00 |
+| button | 0 | 18 | 0 | 0% | 18 |  | 0.57 | 1.12 | 1.5% | 0.00 |
+| Danger | 0 | 4 | 4 | 25% | 8 |  | 0.53 | 1.03 | 1% | 0.00 |
 | Group | 1 | 3 | 2 | 40% | 5 |  | 1.12 | 2.89 | 1% | 0.00 |
 | calendar | 0 | 1 | 0 | 0% | 1 |  | 0.44 | 0.44 | 1% | 0.00 |
 | Button | 0 | 6 | 0 | 0% | 6 |  | 0.04 | 0.09 | 1% | 0.00 |
@@ -26,7 +26,7 @@ Generated 2026-12-11T20:39:35.851Z · platform: Web Components · baseline: Figm
 | SelectGroup | 0 | 1 | 0 | 0% | 1 |  | 5.07 | 5.07 | 5.5% | 0.00 |
 | YearField | 0 | 1 | 0 | 0% | 1 |  | 4.19 | 4.19 | 4.5% | 0.00 |
 | card | 0 | 0 | 0 | 0% | 0 |  | — | — | 1% | — |
-| GridIcon | 0 | 0 | 2 | 100% | 2 |  | 2.3 | 2.94 | 1% | 0.00 |
+| GridIcon | 0 | 0 | 2 | 100% | 2 |  | 2.28 | 2.91 | 1% | -0.02 |
 | GridPricing | 0 | 0 | 2 | 100% | 2 |  | 18.75 | 26.59 | 1% | 0.00 |
 | Slot | 0 | 1 | 0 | 0% | 1 |  | 0.56 | 0.56 | 1% | 0.00 |
 | Field | 0 | 9 | 0 | 0% | 9 |  | 0.3 | 1.99 | 2.5% | 0.00 |
@@ -51,20 +51,20 @@ Generated 2026-12-11T20:39:35.851Z · platform: Web Components · baseline: Figm
 | Image | 0 | 1 | 1 | 50% | 2 |  | 1.43 | 2.63 | 1% | 0.00 |
 | Newsletter | 0 | 0 | 2 | 100% | 2 |  | 1.41 | 2.63 | 1% | 0.00 |
 | Slot | 0 | 0 | 0 | 0% | 0 |  | — | — | 1% | — |
-| Button | 0 | 12 | 0 | 0% | 12 |  | 0.02 | 0.17 | 1% | -0.34 |
+| Button | 0 | 12 | 0 | 0% | 12 |  | 0.02 | 0.17 | 1% | 0.00 |
 | Field | 0 | 6 | 0 | 0% | 6 |  | 2.56 | 2.87 | 3.5% | 0.00 |
 | menu | 0 | 1 | 0 | 0% | 1 |  | 0.17 | 0.17 | 1% | 0.00 |
 | Header | 0 | 1 | 0 | 0% | 1 |  | 0.94 | 0.94 | 1% | 0.00 |
 | Heading | 0 | 1 | 0 | 0% | 1 |  | 0.01 | 0.01 | 1% | 0.00 |
 | Item | 0 | 2 | 0 | 0% | 2 |  | 0.04 | 0.07 | 1% | 0.00 |
 | Separator | 0 | 1 | 0 | 0% | 1 |  | 0 | 0 | 1% | 0.00 |
-| Shortcut | 0 | 1 | 0 | 0% | 1 |  | 0.28 | 0.28 | 1% | -2.18 |
+| Shortcut | 0 | 1 | 0 | 0% | 1 |  | 0.28 | 0.28 | 1% | 0.00 |
 | Button | 0 | 8 | 0 | 0% | 8 |  | 0.2 | 0.6 | 1% | 0.00 |
 | ButtonList | 0 | 2 | 0 | 0% | 2 |  | 0.15 | 0.27 | 1% | 0.00 |
 | Pill | 0 | 3 | 0 | 0% | 3 |  | 0.02 | 0.03 | 1% | 0.00 |
 | PillList | 0 | 2 | 0 | 0% | 2 |  | 0.3 | 0.6 | 1% | 0.00 |
-| notification | 0 | 0 | 2 | 100% | 2 |  | 3.31 | 4.74 | 1% | -0.44 |
-| Accordion | 0 | 0 | 2 | 100% | 2 |  | 2.32 | 3.42 | 1% | 0.00 |
+| notification | 0 | 0 | 2 | 100% | 2 |  | 3.31 | 4.74 | 1% | 0.00 |
+| Accordion | 0 | 0 | 2 | 100% | 2 |  | 2.34 | 3.44 | 1% | 0.02 |
 | Product | 0 | 0 | 2 | 100% | 2 |  | 7.8 | 11.18 | 1% | 0.00 |
 | ProductResults | 1 | 0 | 2 | 100% | 2 |  | 4.86 | 8.04 | 1% | 0.00 |
 | pagination | 0 | 0 | 1 | 100% | 1 |  | 2.17 | 2.17 | 1% | 0.00 |
@@ -74,8 +74,8 @@ Generated 2026-12-11T20:39:35.851Z · platform: Web Components · baseline: Figm
 | Page | 0 | 3 | 0 | 0% | 3 |  | 0.05 | 0.15 | 1% | 0.00 |
 | Previous | 0 | 2 | 0 | 0% | 2 |  | 0.02 | 0.04 | 1% | 0.00 |
 | Image | 0 | 2 | 0 | 0% | 2 |  | 0 | 0 | 1% | 0.00 |
-| ImageContent | 0 | 1 | 1 | 50% | 2 |  | 3.63 | 6.83 | 1% | 0.00 |
-| ImageContentReverse | 0 | 1 | 1 | 50% | 2 |  | 2.1 | 3.77 | 1% | 0.00 |
+| ImageContent | 0 | 1 | 1 | 50% | 2 |  | 3.56 | 6.84 | 1% | -0.07 |
+| ImageContentReverse | 0 | 1 | 1 | 50% | 2 |  | 2.05 | 3.82 | 1% | -0.05 |
 | ImageDouble | 0 | 2 | 0 | 0% | 2 |  | 0 | 0 | 1% | 0.00 |
 | Card | 0 | 4 | 0 | 0% | 4 |  | 1.11 | 1.5 | 2.5% | 0.00 |
 | InfoCard | 0 | 1 | 0 | 0% | 1 |  | 0.4 | 0.4 | 1% | 0.00 |
@@ -84,7 +84,7 @@ Generated 2026-12-11T20:39:35.851Z · platform: Web Components · baseline: Figm
 | Card | 0 | 1 | 0 | 0% | 1 |  | 0.01 | 0.01 | 1% | 0.00 |
 | search | 0 | 4 | 0 | 0% | 4 |  | 4.34 | 5.11 | 5.5% | 0.00 |
 | Field | 0 | 0 | 6 | 60% | 6 |  | 2.8 | 3.34 | 1% | 0.00 |
-| Field | 0 | 2 | 0 | 0% | 2 |  | 0.02 | 0.03 | 1% | -0.64 |
+| Field | 0 | 2 | 0 | 0% | 2 |  | 0.02 | 0.03 | 1% | 0.00 |
 | Card | 0 | 1 | 0 | 0% | 1 |  | 0.62 | 0.62 | 1% | 0.00 |
 | Field | 0 | 4 | 0 | 0% | 4 |  | 0.12 | 0.34 | 1% | 0.00 |
 | tab | 0 | 2 | 0 | 0% | 2 |  | 0.05 | 0.1 | 1% | 0.00 |
@@ -96,7 +96,7 @@ Generated 2026-12-11T20:39:35.851Z · platform: Web Components · baseline: Figm
 | text | 0 | 1 | 0 | 0% | 1 |  | 0.1 | 0.1 | 1% | 0.00 |
 | Field | 0 | 6 | 0 | 0% | 6 |  | 2.08 | 2.54 | 3% | 0.00 |
 | Code | 0 | 1 | 0 | 0% | 1 |  | 0.21 | 0.21 | 1% | 0.00 |
-| ContentHeading | 0 | 0 | 2 | 100% | 2 |  | 1.3 | 1.38 | 1% | 0.00 |
+| ContentHeading | 0 | 2 | 0 | 0% | 2 |  | 0.46 | 0.51 | 1% | 0.00 |
 | ContentTitle | 0 | 2 | 0 | 0% | 2 |  | 0.04 | 0.09 | 1% | 0.00 |
 | Emphasis | 0 | 1 | 0 | 0% | 1 |  | 0 | 0 | 1% | 0.00 |
 | Heading | 0 | 1 | 0 | 0% | 1 |  | 0.52 | 0.52 | 1% | 0.00 |
@@ -106,7 +106,7 @@ Generated 2026-12-11T20:39:35.851Z · platform: Web Components · baseline: Figm
 | List | 0 | 2 | 0 | 0% | 2 |  | 0 | 0 | 1% | 0.00 |
 | ListItem | 0 | 1 | 0 | 0% | 1 |  | 0 | 0 | 1% | 0.00 |
 | Price | 0 | 2 | 0 | 0% | 2 |  | 0 | 0 | 1% | 0.00 |
-| Small | 0 | 1 | 0 | 0% | 1 |  | 0.2 | 0.2 | 1% | -2.06 |
+| Small | 0 | 1 | 0 | 0% | 1 |  | 0.2 | 0.2 | 1% | 0.00 |
 | Strong | 0 | 1 | 0 | 0% | 1 |  | 0.04 | 0.04 | 1% | 0.00 |
 | Subheading | 0 | 1 | 0 | 0% | 1 |  | 0.04 | 0.04 | 1% | 0.00 |
 | Subtitle | 0 | 1 | 0 | 0% | 1 |  | 0 | 0 | 1% | 0.00 |
@@ -178,9 +178,9 @@ Exported larger than the component; the baseline is cropped to the node box befo
 
 ## GridIcon — worst failures
 
-- 2.94% (dw 0, dh -1380) — {"Platform":"Mobile"}
+- 2.91% (dw 0, dh -1380) — {"Platform":"Mobile"}
   - diff/webcomponents/components/cardGridIcon/348-13222.triptych.png
-- 1.67% (dw 0, dh -188) — {"Platform":"Desktop"}
+- 1.65% (dw 0, dh -188) — {"Platform":"Desktop"}
   - diff/webcomponents/components/cardGridIcon/2143-14417.triptych.png
 
 ## GridPricing — worst failures
@@ -286,9 +286,9 @@ Exported larger than the component; the baseline is cropped to the node box befo
 
 ## Accordion — worst failures
 
-- 3.42% (dw 0, dh -710) — {"Platform":"Mobile"}
+- 3.44% (dw 0, dh -708) — {"Platform":"Mobile"}
   - diff/webcomponents/components/pageAccordion/348-13174.triptych.png
-- 1.22% (dw 0, dh -666) — {"Platform":"Desktop"}
+- 1.24% (dw 0, dh -664) — {"Platform":"Desktop"}
   - diff/webcomponents/components/pageAccordion/2142-11009.triptych.png
 
 ## Product — worst failures
@@ -317,12 +317,12 @@ Exported larger than the component; the baseline is cropped to the node box befo
 
 ## ImageContent — worst failures
 
-- 6.83% (dw 0, dh -702) — {"Platform":"Mobile"}
+- 6.84% (dw 0, dh -700) — {"Platform":"Mobile"}
   - diff/webcomponents/components/panelImageContent/348-13475.triptych.png
 
 ## ImageContentReverse — worst failures
 
-- 3.77% (dw 0, dh -922) — {"Platform":"Mobile"}
+- 3.82% (dw 0, dh -920) — {"Platform":"Mobile"}
   - diff/webcomponents/components/panelImageContentReverse/348-15102.triptych.png
 
 ## Field — worst failures
@@ -333,13 +333,6 @@ Exported larger than the component; the baseline is cropped to the node box befo
   - diff/webcomponents/components/selectField/622-21385.triptych.png
 - 2.62% (dw 0, dh 0) — {"State":"Disabled","Value Type":"Default"}
   - diff/webcomponents/components/selectField/2136-2352.triptych.png
-
-## ContentHeading — worst failures
-
-- 1.38% (dw 0, dh -2) — {"Align":"Center"}
-  - diff/webcomponents/components/textContentHeading/2153-7835.triptych.png
-- 1.23% (dw 0, dh -2) — {"Align":"Start"}
-  - diff/webcomponents/components/textContentHeading/2144-3863.triptych.png
 
 ## tooltip — worst failures
 

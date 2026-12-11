@@ -3,7 +3,7 @@ import type { Meta, StoryObj } from '@storybook/react';
 import * as React from 'react';
 import { PanelImageContent } from './scaffold';
 import { PanelImageContentDefaults } from './contract';
-import { TextContentHeading } from '../TextContentHeading/scaffold';
+import { TextContentHeading } from '../TextContentHeading/component';
 import { Text } from '../Text/scaffold';
 
 const meta = {
