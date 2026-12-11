@@ -1,5 +1,5 @@
 {
-  "shotAt": "2026-12-09T07:41:30.286Z",
+  "shotAt": "2026-12-11T20:35:21.678Z",
   "target": "webcomponents",
   "shots": [
     {
@@ -19,6 +19,14 @@
       "status": "deferred-interaction"
     },
     {
+      "nodeId": "2136:2347",
+      "status": "shot",
+      "storyId": "web-components-select-field--default",
+      "join": "exact",
+      "overlay": {},
+      "url": "http://localhost:6007/iframe.html?id=web-components-select-field--default&viewMode=story&args=label:Label;error:Error;open:!false;description:!null;value:Value"
+    },
+    {
       "nodeId": "622:21367",
       "status": "shot",
       "storyId": "web-components-select-field--value-type-placeholder",
@@ -27,12 +35,12 @@
       "url": "http://localhost:6007/iframe.html?id=web-components-select-field--value-type-placeholder&viewMode=story&args=label:Label;error:Error;open:!false;description:!null;value:Value"
     },
     {
-      "nodeId": "2136:2347",
+      "nodeId": "589:17424",
       "status": "shot",
-      "storyId": "web-components-select-field--default",
+      "storyId": "web-components-select-field--state-error",
       "join": "exact",
       "overlay": {},
-      "url": "http://localhost:6007/iframe.html?id=web-components-select-field--default&viewMode=story&args=label:Label;error:Error;open:!false;description:!null;value:Value"
+      "url": "http://localhost:6007/iframe.html?id=web-components-select-field--state-error&viewMode=story&args=label:Label;error:Error;open:!false;description:!null;value:Value"
     },
     {
       "nodeId": "622:21385",
@@ -61,14 +69,6 @@
         "state": "disabled"
       },
       "url": "http://localhost:6007/iframe.html?id=web-components-select-field--value-type-placeholder&viewMode=story&args=label:Label;error:Error;open:!false;description:!null;value:Value;state:disabled"
-    },
-    {
-      "nodeId": "589:17424",
-      "status": "shot",
-      "storyId": "web-components-select-field--state-error",
-      "join": "exact",
-      "overlay": {},
-      "url": "http://localhost:6007/iframe.html?id=web-components-select-field--state-error&viewMode=story&args=label:Label;error:Error;open:!false;description:!null;value:Value"
     }
   ]
 }

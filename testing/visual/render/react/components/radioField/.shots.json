@@ -1,5 +1,5 @@
 {
-  "shotAt": "2026-12-09T07:41:08.789Z",
+  "shotAt": "2026-12-11T20:34:20.218Z",
   "target": "react",
   "shots": [
     {
@@ -17,6 +17,14 @@
     {
       "nodeId": "3111:4275",
       "status": "deferred-interaction"
+    },
+    {
+      "nodeId": "587:16950",
+      "status": "shot",
+      "storyId": "components-radio-field--value-type-unchecked",
+      "join": "exact",
+      "overlay": {},
+      "url": "http://localhost:6007/iframe.html?id=components-radio-field--value-type-unchecked&viewMode=story&args=hasDescription:!true;description:Description;label:Label;hasError:!false;error:Error"
     },
     {
       "nodeId": "9762:1413",
@@ -37,20 +45,12 @@
       "url": "http://localhost:6007/iframe.html?id=components-radio-field--value-type-unchecked&viewMode=story&args=hasDescription:!true;description:Description;label:Label;hasError:!false;error:Error;state:disabled"
     },
     {
-      "nodeId": "587:16950",
+      "nodeId": "9762:1419",
       "status": "shot",
-      "storyId": "components-radio-field--value-type-unchecked",
+      "storyId": "components-radio-field--state-disabled",
       "join": "exact",
       "overlay": {},
-      "url": "http://localhost:6007/iframe.html?id=components-radio-field--value-type-unchecked&viewMode=story&args=hasDescription:!true;description:Description;label:Label;hasError:!false;error:Error"
-    },
-    {
-      "nodeId": "3174:12708",
-      "status": "shot",
-      "storyId": "components-radio-field--state-error",
-      "join": "exact",
-      "overlay": {},
-      "url": "http://localhost:6007/iframe.html?id=components-radio-field--state-error&viewMode=story&args=hasDescription:!true;description:Description;label:Label;hasError:!false;error:Error"
+      "url": "http://localhost:6007/iframe.html?id=components-radio-field--state-disabled&viewMode=story&args=hasDescription:!true;description:Description;label:Label;hasError:!false;error:Error"
     },
     {
       "nodeId": "3174:12716",
@@ -63,12 +63,12 @@
       "url": "http://localhost:6007/iframe.html?id=components-radio-field--value-type-unchecked&viewMode=story&args=hasDescription:!true;description:Description;label:Label;hasError:!false;error:Error;state:error"
     },
     {
-      "nodeId": "9762:1419",
+      "nodeId": "3174:12708",
       "status": "shot",
-      "storyId": "components-radio-field--state-disabled",
+      "storyId": "components-radio-field--state-error",
       "join": "exact",
       "overlay": {},
-      "url": "http://localhost:6007/iframe.html?id=components-radio-field--state-disabled&viewMode=story&args=hasDescription:!true;description:Description;label:Label;hasError:!false;error:Error"
+      "url": "http://localhost:6007/iframe.html?id=components-radio-field--state-error&viewMode=story&args=hasDescription:!true;description:Description;label:Label;hasError:!false;error:Error"
     }
   ]
 }

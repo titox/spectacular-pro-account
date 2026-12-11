@@ -51,7 +51,6 @@
 
 .textarea-field__value {
   flex: 1 0 0;
-  height: fit-content;
   color: var(--color-text-default-default);
   font: var(--body-base);
   letter-spacing: var(--body-base-letter-spacing, normal);

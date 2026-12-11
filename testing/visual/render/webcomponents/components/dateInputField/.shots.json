@@ -1,5 +1,5 @@
 {
-  "shotAt": "2026-12-09T07:37:29.685Z",
+  "shotAt": "2026-12-11T20:35:21.665Z",
   "target": "webcomponents",
   "shots": [
     {
@@ -19,6 +19,14 @@
       "status": "deferred-interaction"
     },
     {
+      "nodeId": "4302:7512",
+      "status": "shot",
+      "storyId": "web-components-date-input-field--value-type-placeholder",
+      "join": "exact",
+      "overlay": {},
+      "url": "http://localhost:6007/iframe.html?id=web-components-date-input-field--value-type-placeholder&viewMode=story&args=label:Label;error:Error;description:!null;day:DD;month:MM;year:YYYY"
+    },
+    {
       "nodeId": "4302:7506",
       "status": "shot",
       "storyId": "web-components-date-input-field--default",
@@ -33,6 +41,16 @@
       "join": "exact",
       "overlay": {},
       "url": "http://localhost:6007/iframe.html?id=web-components-date-input-field--state-error&viewMode=story&args=label:Label;error:Error;description:!null;day:DD;month:MM;year:YYYY"
+    },
+    {
+      "nodeId": "4302:7525",
+      "status": "shot",
+      "storyId": "web-components-date-input-field--value-type-placeholder",
+      "join": "overlay",
+      "overlay": {
+        "state": "error"
+      },
+      "url": "http://localhost:6007/iframe.html?id=web-components-date-input-field--value-type-placeholder&viewMode=story&args=label:Label;error:Error;description:!null;day:DD;month:MM;year:YYYY;state:error"
     },
     {
       "nodeId": "4302:7538",
@@ -51,24 +69,6 @@
       "join": "exact",
       "overlay": {},
       "url": "http://localhost:6007/iframe.html?id=web-components-date-input-field--state-disabled&viewMode=story&args=label:Label;error:Error;description:!null;day:DD;month:MM;year:YYYY"
-    },
-    {
-      "nodeId": "4302:7512",
-      "status": "shot",
-      "storyId": "web-components-date-input-field--value-type-placeholder",
-      "join": "exact",
-      "overlay": {},
-      "url": "http://localhost:6007/iframe.html?id=web-components-date-input-field--value-type-placeholder&viewMode=story&args=label:Label;error:Error;description:!null;day:DD;month:MM;year:YYYY"
-    },
-    {
-      "nodeId": "4302:7525",
-      "status": "shot",
-      "storyId": "web-components-date-input-field--value-type-placeholder",
-      "join": "overlay",
-      "overlay": {
-        "state": "error"
-      },
-      "url": "http://localhost:6007/iframe.html?id=web-components-date-input-field--value-type-placeholder&viewMode=story&args=label:Label;error:Error;description:!null;day:DD;month:MM;year:YYYY;state:error"
     }
   ]
 }

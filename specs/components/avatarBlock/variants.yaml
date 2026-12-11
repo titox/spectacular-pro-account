@@ -8,9 +8,8 @@ default:
   elements:
     root:
       styles:
-        width: 139
-        primaryAxisSizingMode: FIXED
         layoutMode: HORIZONTAL
+        layoutSizingHorizontal: HUG
         layoutSizingVertical: HUG
         itemSpacing:
           $token: Size/Space/300
@@ -32,12 +31,14 @@ default:
     info:
       styles:
         layoutMode: VERTICAL
-        layoutSizingHorizontal: FILL
+        layoutSizingHorizontal: HUG
         layoutSizingVertical: HUG
-        itemSpacing: 2
+        itemSpacing:
+          $token: Size/Space/050
+          $type: dimension
     title:
       styles:
-        layoutSizingHorizontal: FILL
+        layoutSizingHorizontal: HUG
         layoutSizingVertical: HUG
         textColor:
           $token: Color/Text/Default/Secondary
@@ -50,10 +51,10 @@ default:
         $binding: "#/props/title"
     description:
       styles:
-        layoutSizingHorizontal: FILL
+        layoutSizingHorizontal: HUG
         layoutSizingVertical: HUG
         textColor:
-          $token: Color/Text/Default/Tertiary
+          $token: Color/Text/Default/Secondary
           $type: color
         typography:
           $token: Body Base
@@ -67,5 +68,5 @@ metadata:
     pageId: 128:10526
     nodeId: 2010:15581
     nodeType: COMPONENT
-  lastUpdated: 2026-12-08T16:15:31.000Z
+  lastUpdated: 2026-12-11T18:39:26.000Z
   concern: variants

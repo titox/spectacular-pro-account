@@ -1,5 +1,5 @@
 {
-  "shotAt": "2026-12-09T07:36:52.544Z",
+  "shotAt": "2026-12-11T20:38:50.529Z",
   "target": "webcomponents",
   "shots": [
     {
@@ -69,14 +69,6 @@
       "url": "http://localhost:6007/iframe.html?id=web-components-button-danger--size-small&viewMode=story&args=label:Button;iconEnd:!null;iconStart:!null;variant:subtle"
     },
     {
-      "nodeId": "196:10071",
-      "status": "shot",
-      "storyId": "web-components-button-danger--variant-subtle-state-disabled",
-      "join": "exact",
-      "overlay": {},
-      "url": "http://localhost:6007/iframe.html?id=web-components-button-danger--variant-subtle-state-disabled&viewMode=story&args=label:Button;iconEnd:!null;iconStart:!null"
-    },
-    {
       "nodeId": "196:10075",
       "status": "shot",
       "storyId": "web-components-button-danger--size-small",
@@ -85,14 +77,6 @@
         "state": "disabled"
       },
       "url": "http://localhost:6007/iframe.html?id=web-components-button-danger--size-small&viewMode=story&args=label:Button;iconEnd:!null;iconStart:!null;state:disabled"
-    },
-    {
-      "nodeId": "196:10059",
-      "status": "shot",
-      "storyId": "web-components-button-danger--state-disabled",
-      "join": "exact",
-      "overlay": {},
-      "url": "http://localhost:6007/iframe.html?id=web-components-button-danger--state-disabled&viewMode=story&args=label:Button;iconEnd:!null;iconStart:!null"
     },
     {
       "nodeId": "196:10087",
@@ -104,6 +88,22 @@
         "state": "disabled"
       },
       "url": "http://localhost:6007/iframe.html?id=web-components-button-danger--size-small&viewMode=story&args=label:Button;iconEnd:!null;iconStart:!null;variant:subtle;state:disabled"
+    },
+    {
+      "nodeId": "196:10071",
+      "status": "shot",
+      "storyId": "web-components-button-danger--variant-subtle-state-disabled",
+      "join": "exact",
+      "overlay": {},
+      "url": "http://localhost:6007/iframe.html?id=web-components-button-danger--variant-subtle-state-disabled&viewMode=story&args=label:Button;iconEnd:!null;iconStart:!null"
+    },
+    {
+      "nodeId": "196:10059",
+      "status": "shot",
+      "storyId": "web-components-button-danger--state-disabled",
+      "join": "exact",
+      "overlay": {},
+      "url": "http://localhost:6007/iframe.html?id=web-components-button-danger--state-disabled&viewMode=story&args=label:Button;iconEnd:!null;iconStart:!null"
     }
   ]
 }

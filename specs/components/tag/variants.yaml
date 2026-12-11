@@ -2,7 +2,7 @@ default:
   layout:
     - root:
         - tag
-        - x
+        - container
   elements:
     root:
       styles:
@@ -35,7 +35,7 @@ default:
           $type: typography
       content:
         $binding: "#/props/label"
-    x:
+    container:
       styles:
         visible:
           $binding: "#/props/removable"
@@ -59,7 +59,7 @@ variants:
           textColor:
             $token: Color/Text/Brand/On Brand Tertiary
             $type: color
-      x:
+      container:
         styles:
           fillColor:
             $token: Color/Icon/Brand/On Brand Tertiary
@@ -85,7 +85,7 @@ variants:
           textColor:
             $token: Color/Text/Default/Default
             $type: color
-      x:
+      container:
         styles:
           fillColor:
             $token: Color/Icon/Default/Default
@@ -103,7 +103,7 @@ variants:
           textColor:
             $token: Color/Text/Positive/On Positive
             $type: color
-      x:
+      container:
         styles:
           fillColor:
             $token: Color/Icon/Positive/On Positive
@@ -121,7 +121,7 @@ variants:
           textColor:
             $token: Color/Text/Danger/On Danger
             $type: color
-      x:
+      container:
         styles:
           fillColor:
             $token: Color/Icon/Danger/On Danger
@@ -139,7 +139,7 @@ variants:
           textColor:
             $token: Color/Text/Warning/On Warning
             $type: color
-      x:
+      container:
         styles:
           fillColor:
             $token: Color/Icon/Warning/On Warning
@@ -185,7 +185,7 @@ variants:
           textColor:
             $token: Color/Text/Positive/On Positive Secondary
             $type: color
-      x:
+      container:
         styles:
           fillColor:
             $token: Color/Icon/Positive/On Positive Secondary
@@ -213,7 +213,7 @@ variants:
           textColor:
             $token: Color/Text/Danger/On Danger Secondary
             $type: color
-      x:
+      container:
         styles:
           fillColor:
             $token: Color/Icon/Danger/On Danger Secondary
@@ -241,7 +241,7 @@ variants:
           textColor:
             $token: Color/Text/Warning/On Warning Secondary
             $type: color
-      x:
+      container:
         styles:
           fillColor:
             $token: Color/Icon/Warning/On Warning Secondary
@@ -300,5 +300,5 @@ metadata:
     pageId: 128:10523
     nodeId: 56:8830
     nodeType: COMPONENT_SET
-  lastUpdated: 2026-12-07T14:55:08.000Z
+  lastUpdated: 2026-12-11T18:39:26.000Z
   concern: variants

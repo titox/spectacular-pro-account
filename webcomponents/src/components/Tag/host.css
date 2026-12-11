@@ -28,7 +28,7 @@
   display: inline-block;
 }
 
-.tag__x {
+.tag__container {
   flex-shrink: 0;
   background-color: var(--color-icon-brand-on-brand);
   width: 16px;
@@ -48,8 +48,8 @@
   color: var(--color-text-brand-on-brand-tertiary);
 }
 
-/* Variant: variant=Secondary — x */
-:host([variant="secondary"]) .tag__x {
+/* Variant: variant=Secondary — container */
+:host([variant="secondary"]) .tag__container {
   background-color: var(--color-icon-brand-on-brand-tertiary);
 }
 
@@ -68,8 +68,8 @@
   color: var(--color-text-default-default);
 }
 
-/* Variant: scheme=Neutral — x */
-:host([scheme="neutral"]) .tag__x {
+/* Variant: scheme=Neutral — container */
+:host([scheme="neutral"]) .tag__container {
   background-color: var(--color-icon-default-default);
 }
 
@@ -83,8 +83,8 @@
   color: var(--color-text-positive-on-positive);
 }
 
-/* Variant: scheme=Positive — x */
-:host([scheme="positive"]) .tag__x {
+/* Variant: scheme=Positive — container */
+:host([scheme="positive"]) .tag__container {
   background-color: var(--color-icon-positive-on-positive);
 }
 
@@ -98,8 +98,8 @@
   color: var(--color-text-danger-on-danger);
 }
 
-/* Variant: scheme=Danger — x */
-:host([scheme="danger"]) .tag__x {
+/* Variant: scheme=Danger — container */
+:host([scheme="danger"]) .tag__container {
   background-color: var(--color-icon-danger-on-danger);
 }
 
@@ -113,8 +113,8 @@
   color: var(--color-text-warning-on-warning);
 }
 
-/* Variant: scheme=Warning — x */
-:host([scheme="warning"]) .tag__x {
+/* Variant: scheme=Warning — container */
+:host([scheme="warning"]) .tag__container {
   background-color: var(--color-icon-warning-on-warning);
 }
 
@@ -143,8 +143,8 @@
   color: var(--color-text-positive-on-positive-secondary);
 }
 
-/* Variant: scheme=Positive, variant=Secondary — x */
-:host([scheme="positive"][variant="secondary"]) .tag__x {
+/* Variant: scheme=Positive, variant=Secondary — container */
+:host([scheme="positive"][variant="secondary"]) .tag__container {
   background-color: var(--color-icon-positive-on-positive-secondary);
 }
 
@@ -163,8 +163,8 @@
   color: var(--color-text-danger-on-danger-secondary);
 }
 
-/* Variant: scheme=Danger, variant=Secondary — x */
-:host([scheme="danger"][variant="secondary"]) .tag__x {
+/* Variant: scheme=Danger, variant=Secondary — container */
+:host([scheme="danger"][variant="secondary"]) .tag__container {
   background-color: var(--color-icon-danger-on-danger-secondary);
 }
 
@@ -183,8 +183,8 @@
   color: var(--color-text-warning-on-warning-secondary);
 }
 
-/* Variant: scheme=Warning, variant=Secondary — x */
-:host([scheme="warning"][variant="secondary"]) .tag__x {
+/* Variant: scheme=Warning, variant=Secondary — container */
+:host([scheme="warning"][variant="secondary"]) .tag__container {
   background-color: var(--color-icon-warning-on-warning-secondary);
 }
 

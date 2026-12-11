@@ -1,22 +1,14 @@
 {
-  "shotAt": "2026-12-09T07:40:59.434Z",
+  "shotAt": "2026-12-11T20:34:20.218Z",
   "target": "react",
   "shots": [
     {
-      "nodeId": "1444:13098",
+      "nodeId": "7722:3736",
       "status": "shot",
-      "storyId": "components-pricing-card--variant-brand",
+      "storyId": "components-pricing-card--default",
       "join": "exact",
       "overlay": {},
-      "url": "http://localhost:6007/iframe.html?id=components-pricing-card--variant-brand&viewMode=story"
-    },
-    {
-      "nodeId": "1444:11847",
-      "status": "shot",
-      "storyId": "components-pricing-card--device-mobile",
-      "join": "exact",
-      "overlay": {},
-      "url": "http://localhost:6007/iframe.html?id=components-pricing-card--device-mobile&viewMode=story"
+      "url": "http://localhost:6007/iframe.html?id=components-pricing-card--default&viewMode=story"
     },
     {
       "nodeId": "1444:13104",
@@ -29,12 +21,20 @@
       "url": "http://localhost:6007/iframe.html?id=components-pricing-card--variant-brand&viewMode=story&args=device:mobile"
     },
     {
-      "nodeId": "7722:3736",
+      "nodeId": "1444:11847",
       "status": "shot",
-      "storyId": "components-pricing-card--default",
+      "storyId": "components-pricing-card--device-mobile",
       "join": "exact",
       "overlay": {},
-      "url": "http://localhost:6007/iframe.html?id=components-pricing-card--default&viewMode=story"
+      "url": "http://localhost:6007/iframe.html?id=components-pricing-card--device-mobile&viewMode=story"
+    },
+    {
+      "nodeId": "1444:13098",
+      "status": "shot",
+      "storyId": "components-pricing-card--variant-brand",
+      "join": "exact",
+      "overlay": {},
+      "url": "http://localhost:6007/iframe.html?id=components-pricing-card--variant-brand&viewMode=story"
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "shotAt": "2026-12-09T07:50:23.253Z",
+  "shotAt": "2026-12-11T20:35:21.685Z",
   "target": "webcomponents",
   "shots": [
     {
@@ -11,12 +11,12 @@
       "url": "http://localhost:6007/iframe.html?id=web-components-tooltip--default&viewMode=story&args=title:Title;body:Body%20text;hasBody:!true"
     },
     {
-      "nodeId": "315:32710",
+      "nodeId": "315:32713",
       "status": "shot",
-      "storyId": "web-components-tooltip--placement-right",
+      "storyId": "web-components-tooltip--placement-left",
       "join": "exact",
       "overlay": {},
-      "url": "http://localhost:6007/iframe.html?id=web-components-tooltip--placement-right&viewMode=story&args=title:Title;body:Body%20text;hasBody:!true"
+      "url": "http://localhost:6007/iframe.html?id=web-components-tooltip--placement-left&viewMode=story&args=title:Title;body:Body%20text;hasBody:!true"
     },
     {
       "nodeId": "315:32701",
@@ -27,12 +27,12 @@
       "url": "http://localhost:6007/iframe.html?id=web-components-tooltip--placement-bottom&viewMode=story&args=title:Title;body:Body%20text;hasBody:!true"
     },
     {
-      "nodeId": "315:32713",
+      "nodeId": "315:32710",
       "status": "shot",
-      "storyId": "web-components-tooltip--placement-left",
+      "storyId": "web-components-tooltip--placement-right",
       "join": "exact",
       "overlay": {},
-      "url": "http://localhost:6007/iframe.html?id=web-components-tooltip--placement-left&viewMode=story&args=title:Title;body:Body%20text;hasBody:!true"
+      "url": "http://localhost:6007/iframe.html?id=web-components-tooltip--placement-right&viewMode=story&args=title:Title;body:Body%20text;hasBody:!true"
     }
   ]
 }

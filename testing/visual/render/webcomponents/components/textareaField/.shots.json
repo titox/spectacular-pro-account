@@ -1,5 +1,5 @@
 {
-  "shotAt": "2026-12-09T07:43:35.835Z",
+  "shotAt": "2026-12-11T20:35:21.685Z",
   "target": "webcomponents",
   "shots": [
     {
@@ -17,6 +17,22 @@
     {
       "nodeId": "3114:6365",
       "status": "deferred-interaction"
+    },
+    {
+      "nodeId": "9762:3109",
+      "status": "shot",
+      "storyId": "web-components-textarea-field--value-type-placeholder",
+      "join": "exact",
+      "overlay": {},
+      "url": "http://localhost:6007/iframe.html?id=web-components-textarea-field--value-type-placeholder&viewMode=story&args=label:Label;error:!null;description:!null;value:Value"
+    },
+    {
+      "nodeId": "589:17838",
+      "status": "shot",
+      "storyId": "web-components-textarea-field--default",
+      "join": "exact",
+      "overlay": {},
+      "url": "http://localhost:6007/iframe.html?id=web-components-textarea-field--default&viewMode=story&args=label:Label;error:!null;description:!null;value:Value"
     },
     {
       "nodeId": "589:17760",
@@ -37,16 +53,6 @@
       "url": "http://localhost:6007/iframe.html?id=web-components-textarea-field--state-error&viewMode=story&args=label:Label;error:!null;description:!null;value:Value"
     },
     {
-      "nodeId": "622:21308",
-      "status": "shot",
-      "storyId": "web-components-textarea-field--value-type-placeholder",
-      "join": "overlay",
-      "overlay": {
-        "state": "disabled"
-      },
-      "url": "http://localhost:6007/iframe.html?id=web-components-textarea-field--value-type-placeholder&viewMode=story&args=label:Label;error:!null;description:!null;value:Value;state:disabled"
-    },
-    {
       "nodeId": "9762:3114",
       "status": "shot",
       "storyId": "web-components-textarea-field--state-disabled",
@@ -55,20 +61,14 @@
       "url": "http://localhost:6007/iframe.html?id=web-components-textarea-field--state-disabled&viewMode=story&args=label:Label;error:!null;description:!null;value:Value"
     },
     {
-      "nodeId": "9762:3109",
+      "nodeId": "622:21308",
       "status": "shot",
       "storyId": "web-components-textarea-field--value-type-placeholder",
-      "join": "exact",
-      "overlay": {},
-      "url": "http://localhost:6007/iframe.html?id=web-components-textarea-field--value-type-placeholder&viewMode=story&args=label:Label;error:!null;description:!null;value:Value"
-    },
-    {
-      "nodeId": "589:17838",
-      "status": "shot",
-      "storyId": "web-components-textarea-field--default",
-      "join": "exact",
-      "overlay": {},
-      "url": "http://localhost:6007/iframe.html?id=web-components-textarea-field--default&viewMode=story&args=label:Label;error:!null;description:!null;value:Value"
+      "join": "overlay",
+      "overlay": {
+        "state": "disabled"
+      },
+      "url": "http://localhost:6007/iframe.html?id=web-components-textarea-field--value-type-placeholder&viewMode=story&args=label:Label;error:!null;description:!null;value:Value;state:disabled"
     }
   ]
 }

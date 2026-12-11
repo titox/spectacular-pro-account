@@ -7,11 +7,8 @@ anatomy:
     $extensions:
       com.figma:
         name: Tag
-  x:
+  container:
     type: glyph
-    $extensions:
-      com.figma:
-        name: X
 props:
   scheme:
     type: string
@@ -64,5 +61,5 @@ metadata:
     pageId: 128:10523
     nodeId: 56:8830
     nodeType: COMPONENT_SET
-  lastUpdated: 2026-12-07T14:55:08.000Z
+  lastUpdated: 2026-12-11T18:39:26.000Z
   concern: api

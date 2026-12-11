@@ -1,10 +1,10 @@
 {
-  "capturedAt": "2026-12-07T13:31:48.332Z",
+  "capturedAt": "2026-12-11T20:33:35.936Z",
   "fileKey": "28ihPotpwxXSMpDSDmai5v",
   "scale": 2,
-  "nodeHash": "731b3e40be6f3367daf0738b3b01c9bb9c0945139da0674c12f43660e87dbd21",
-  "fileLastModified": "2026-12-07T13:29:40Z",
-  "payloadFetchedAt": "2026-12-07T13:29:59.184Z",
+  "nodeHash": "772df845747b78d059d635776c684e69bae795ddef477857a0ef2c0cc7ab9fb7",
+  "fileLastModified": "2026-12-11T18:39:26Z",
+  "payloadFetchedAt": "2026-12-11T18:39:53.343Z",
   "files": {
     "321:9967": "321-9967.png"
   }

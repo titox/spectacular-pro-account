@@ -1,5 +1,5 @@
 {
-  "shotAt": "2026-12-09T07:41:25.086Z",
+  "shotAt": "2026-12-11T20:35:21.677Z",
   "target": "webcomponents",
   "shots": [
     {
@@ -19,14 +19,6 @@
       "status": "deferred-interaction"
     },
     {
-      "nodeId": "2236:15000",
-      "status": "shot",
-      "storyId": "web-components-search--state-disabled",
-      "join": "exact",
-      "overlay": {},
-      "url": "http://localhost:6007/iframe.html?id=web-components-search--state-disabled&viewMode=story&args=value:Value"
-    },
-    {
       "nodeId": "2236:14990",
       "status": "shot",
       "storyId": "web-components-search--value-type-filled",
@@ -35,20 +27,28 @@
       "url": "http://localhost:6007/iframe.html?id=web-components-search--value-type-filled&viewMode=story&args=value:Value"
     },
     {
-      "nodeId": "2236:14996",
-      "status": "shot",
-      "storyId": "web-components-search--default",
-      "join": "exact",
-      "overlay": {},
-      "url": "http://localhost:6007/iframe.html?id=web-components-search--default&viewMode=story&args=value:Value"
-    },
-    {
       "nodeId": "2236:14994",
       "status": "shot",
       "storyId": "web-components-search--state-disabled-value-type-filled",
       "join": "exact",
       "overlay": {},
       "url": "http://localhost:6007/iframe.html?id=web-components-search--state-disabled-value-type-filled&viewMode=story&args=value:Value"
+    },
+    {
+      "nodeId": "2236:15000",
+      "status": "shot",
+      "storyId": "web-components-search--state-disabled",
+      "join": "exact",
+      "overlay": {},
+      "url": "http://localhost:6007/iframe.html?id=web-components-search--state-disabled&viewMode=story&args=value:Value"
+    },
+    {
+      "nodeId": "2236:14996",
+      "status": "shot",
+      "storyId": "web-components-search--default",
+      "join": "exact",
+      "overlay": {},
+      "url": "http://localhost:6007/iframe.html?id=web-components-search--default&viewMode=story&args=value:Value"
     }
   ]
 }

@@ -29,9 +29,9 @@
 }
 
 .testimonial-card__avatar-block.testimonial-card__avatar-block {
+  width: fit-content;
   height: fit-content;
   flex-shrink: 0;
-  width: 139px;
 }
 
 }

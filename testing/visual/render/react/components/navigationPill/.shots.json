@@ -1,5 +1,5 @@
 {
-  "shotAt": "2026-12-09T07:39:46.981Z",
+  "shotAt": "2026-12-11T20:34:20.214Z",
   "target": "react",
   "shots": [
     {
@@ -19,20 +19,20 @@
       "url": "http://localhost:6007/iframe.html?id=components-navigation-pill--state-disabled&viewMode=story&args=label:Link"
     },
     {
-      "nodeId": "7768:19969",
-      "status": "shot",
-      "storyId": "components-navigation-pill--state-active",
-      "join": "exact",
-      "overlay": {},
-      "url": "http://localhost:6007/iframe.html?id=components-navigation-pill--state-active&viewMode=story&args=label:Link"
-    },
-    {
       "nodeId": "7768:19968",
       "status": "shot",
       "storyId": "components-navigation-pill--default",
       "join": "exact",
       "overlay": {},
       "url": "http://localhost:6007/iframe.html?id=components-navigation-pill--default&viewMode=story&args=label:Link"
+    },
+    {
+      "nodeId": "7768:19969",
+      "status": "shot",
+      "storyId": "components-navigation-pill--state-active",
+      "join": "exact",
+      "overlay": {},
+      "url": "http://localhost:6007/iframe.html?id=components-navigation-pill--state-active&viewMode=story&args=label:Link"
     }
   ]
 }

@@ -38,7 +38,7 @@ export function Tag(props: TagScaffoldProps) {
         {p.label}
       </span>
       {p.removable && (
-        <span className="tag__x" data-element="x" style={{ ['--glyph' as string]: glyphUrl("x") } as React.CSSProperties} aria-hidden="true" />
+        <span className="tag__container" data-element="container" style={{ ['--glyph' as string]: glyphUrl("x") } as React.CSSProperties} aria-hidden="true" />
       )}
     </div>
   );
