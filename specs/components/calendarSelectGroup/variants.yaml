@@ -1,0 +1,40 @@
+default:
+  layout:
+    - root:
+        - calendarMonthField
+        - calendarYearField
+  elements:
+    root:
+      styles:
+        width: 184
+        primaryAxisSizingMode: FIXED
+        layoutMode: HORIZONTAL
+        itemReverseZIndex: true
+        layoutSizingVertical: HUG
+        itemSpacing:
+          $token: Size/Space/200
+          $type: dimension
+    calendarMonthField:
+      styles:
+        layoutSizingHorizontal: FILL
+        layoutSizingVertical: HUG
+      propConfigurations:
+        open: false
+        label: null
+        value: Sep
+      instanceOf: calendarMonthField
+    calendarYearField:
+      styles:
+        layoutSizingHorizontal: FILL
+        layoutSizingVertical: HUG
+      propConfigurations:
+        value: "2025"
+      instanceOf: calendarYearField
+variants: []
+metadata:
+  source:
+    pageId: 4333:9150
+    nodeId: 4333:10858
+    nodeType: COMPONENT
+  lastUpdated: 2026-12-11T18:39:26.000Z
+  concern: variants

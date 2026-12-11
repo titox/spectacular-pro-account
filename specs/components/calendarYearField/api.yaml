@@ -1,0 +1,63 @@
+title: Calendar Year Field
+anatomy:
+  "2014":
+    type: text
+  "2015":
+    type: text
+  "2016":
+    type: text
+  "2017":
+    type: text
+  "2018":
+    type: text
+  "2019":
+    type: text
+  "2020":
+    type: text
+  "2021":
+    type: text
+  "2022":
+    type: text
+  "2023":
+    type: text
+  "2024":
+    type: text
+  "2025":
+    type: text
+  root:
+    type: container
+  label:
+    type: text
+    $extensions:
+      com.figma:
+        name: Label
+  select:
+    type: container
+    $extensions:
+      com.figma:
+        name: Select
+  chevronDown:
+    type: glyph
+    $extensions:
+      com.figma:
+        name: Chevron down
+  options:
+    type: container
+    $extensions:
+      com.figma:
+        name: Options
+props:
+  value:
+    type: string
+    examples:
+      - "2025"
+    $extensions:
+      com.figma:
+        name: Value
+metadata:
+  source:
+    pageId: 4333:9150
+    nodeId: 4333:12221
+    nodeType: COMPONENT
+  lastUpdated: 2026-12-11T18:39:26.000Z
+  concern: api

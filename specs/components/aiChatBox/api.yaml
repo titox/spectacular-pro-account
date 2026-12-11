@@ -1,0 +1,38 @@
+title: AI Chat Box
+anatomy:
+  root:
+    type: container
+  whatWouldYouLikeToKnow:
+    type: text
+    $extensions:
+      com.figma:
+        name: What would you like to know?
+  block:
+    type: container
+    $extensions:
+      com.figma:
+        name: Block
+  iconButton:
+    type: instance
+    instanceOf: iconButton
+    $extensions:
+      com.figma:
+        name: Icon Button
+props:
+  state:
+    type: string
+    default: Default
+    enum:
+      - Default
+      - Active
+    nullable: false
+    $extensions:
+      com.figma:
+        name: State
+metadata:
+  source:
+    pageId: 4309:529
+    nodeId: 4309:7636
+    nodeType: COMPONENT_SET
+  lastUpdated: 2026-12-11T18:39:26.000Z
+  concern: api

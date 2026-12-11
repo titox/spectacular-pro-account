@@ -1,0 +1,58 @@
+{
+  "shotAt": "2026-12-11T18:51:20.415Z",
+  "target": "webcomponents",
+  "shots": [
+    {
+      "nodeId": "4333:9362",
+      "status": "deferred-interaction"
+    },
+    {
+      "nodeId": "4333:9370",
+      "status": "shot",
+      "storyId": "web-components-calendar-button--state-range-disabled",
+      "join": "exact",
+      "overlay": {},
+      "url": "http://localhost:6007/iframe.html?id=web-components-calendar-button--state-range-disabled&viewMode=story&args=number:1"
+    },
+    {
+      "nodeId": "4333:9366",
+      "status": "shot",
+      "storyId": "web-components-calendar-button--state-disabled",
+      "join": "exact",
+      "overlay": {},
+      "url": "http://localhost:6007/iframe.html?id=web-components-calendar-button--state-disabled&viewMode=story&args=number:1"
+    },
+    {
+      "nodeId": "4333:9360",
+      "status": "shot",
+      "storyId": "web-components-calendar-button--default",
+      "join": "exact",
+      "overlay": {},
+      "url": "http://localhost:6007/iframe.html?id=web-components-calendar-button--default&viewMode=story&args=number:1"
+    },
+    {
+      "nodeId": "4333:11025",
+      "status": "shot",
+      "storyId": "web-components-calendar-button--state-hidden",
+      "join": "exact",
+      "overlay": {},
+      "url": "http://localhost:6007/iframe.html?id=web-components-calendar-button--state-hidden&viewMode=story&args=number:1"
+    },
+    {
+      "nodeId": "4333:9368",
+      "status": "shot",
+      "storyId": "web-components-calendar-button--state-range",
+      "join": "exact",
+      "overlay": {},
+      "url": "http://localhost:6007/iframe.html?id=web-components-calendar-button--state-range&viewMode=story&args=number:1"
+    },
+    {
+      "nodeId": "4333:9364",
+      "status": "shot",
+      "storyId": "web-components-calendar-button--state-active",
+      "join": "exact",
+      "overlay": {},
+      "url": "http://localhost:6007/iframe.html?id=web-components-calendar-button--state-active&viewMode=story&args=number:1"
+    }
+  ]
+}

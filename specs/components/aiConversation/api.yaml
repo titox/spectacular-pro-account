@@ -1,0 +1,20 @@
+title: AI -> Conversation
+anatomy:
+  root:
+    type: container
+    $extensions:
+      com.figma:
+        name: Content
+props:
+  content:
+    type: slot
+    $extensions:
+      com.figma:
+        name: Content
+metadata:
+  source:
+    pageId: 4309:529
+    nodeId: 4317:10976
+    nodeType: COMPONENT
+  lastUpdated: 2026-12-11T18:39:26.000Z
+  concern: api

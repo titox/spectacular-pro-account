@@ -76,3 +76,15 @@ components:
   pricingCard:
     passPct: 2.5
     note: card, title row, list and button sit at the same x/y/size as Figma (checked in the browser for Mobile Stroke). What is left is text edges, the CSS-drawn list bullets (Figma has no bullet node, so the dot is approximated) and the price glyph widths. Measured worst 1.2% (React), 1.92% (Web Components).
+  calendarMonthField:
+    passPct: 5
+    note: Figma centres the 1px Select stroke, so its export is 241x29 against the 240x28 render; the whole ring and the text sit half a pixel apart. Layout, colours and text match (checked in the triptych). Measured worst 4.69% in both targets.
+  calendarYearField:
+    passPct: 4.5
+    note: same half-pixel stroke offset as calendarMonthField (export 241x29, render 240x28). Measured worst 4.19% in both targets.
+  calendarSelectGroup:
+    passPct: 5.5
+    note: two Calendar fields side by side, so the same half-pixel stroke offset twice (export 185x29, render 184x28). Measured worst 5.07% in both targets.
+  aiChatBox:
+    passPct: 2
+    note: box, text and all four buttons sit at the same x/y/size as Figma (400x110, checked in the browser). What is left is the anti-aliasing of Figma's centred 1px box stroke (nodeOverflow 1px), the send button's ring and text edges. Measured worst 1.55% in both targets.

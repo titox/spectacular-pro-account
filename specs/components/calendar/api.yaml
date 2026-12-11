@@ -1,0 +1,65 @@
+title: Calendar
+anatomy:
+  root:
+    type: container
+  block:
+    type: container
+    $extensions:
+      com.figma:
+        name: Block
+  iconButton:
+    type: instance
+    instanceOf: iconButton
+    $extensions:
+      com.figma:
+        name: Icon Button
+  calendarSelectGroup:
+    type: instance
+    instanceOf: calendarSelectGroup
+    $extensions:
+      com.figma:
+        name: Calendar Select Group
+  table:
+    type: container
+    $extensions:
+      com.figma:
+        name: Table
+  thead:
+    type: container
+    $extensions:
+      com.figma:
+        name: Thead
+  td:
+    type: container
+    $extensions:
+      com.figma:
+        name: Td
+  dayPicker:
+    type: text
+    $extensions:
+      com.figma:
+        name: Day picker
+  tbody:
+    type: container
+    $extensions:
+      com.figma:
+        name: Tbody
+  row:
+    type: container
+    $extensions:
+      com.figma:
+        name: Row
+  calendarButton:
+    type: instance
+    instanceOf: calendarButton
+    $extensions:
+      com.figma:
+        name: Calendar Button
+props: {}
+metadata:
+  source:
+    pageId: 4333:9150
+    nodeId: 4333:9262
+    nodeType: COMPONENT
+  lastUpdated: 2026-12-11T18:39:26.000Z
+  concern: api

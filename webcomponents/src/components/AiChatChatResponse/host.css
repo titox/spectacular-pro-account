@@ -1,0 +1,38 @@
+/* Generated. Do not edit — regenerate with `specs webcomponents`. */
+
+@layer specs {
+
+:host, :host * {
+  box-sizing: border-box;
+}
+
+:host {
+  display: flex;
+  flex-direction: row;
+  gap: var(--size-space-200);
+  height: fit-content;
+  border-radius: 8px;
+  width: 560px;
+  overflow: hidden;
+}
+
+.ai-chat-chat-response__figma {
+  flex-shrink: 0;
+  background-color: var(--color-icon-default-default);
+  width: 20px;
+  height: 20px;
+  mask: var(--glyph, none) no-repeat center / contain;
+  -webkit-mask: var(--glyph, none) no-repeat center / contain;
+  display: block;
+}
+
+.ai-chat-chat-response__sure-here-is-a-typescript-code-block-for-your-analog-clock-project-it-is-built-using-react-and-uses-the-local-time-for-london-england-as-standard-let-me-know-if-you-would-like-to-make-any-refinements-to-the-code {
+  flex: 1 0 0;
+  height: fit-content;
+  color: var(--color-text-default-default);
+  font: var(--body-base);
+  letter-spacing: var(--body-base-letter-spacing, normal);
+  display: inline-block;
+}
+
+}

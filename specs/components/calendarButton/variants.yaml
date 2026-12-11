@@ -1,0 +1,109 @@
+default:
+  layout:
+    - root:
+        - dayPicker
+  elements:
+    root:
+      styles:
+        cornerRadius:
+          $token: Size/Radius/200
+          $type: dimension
+        width: 40
+        height: 40
+        mainAxisAlignment: CENTER
+        primaryAxisSizingMode: FIXED
+        crossAxisAlignment: CENTER
+        layoutMode: HORIZONTAL
+        padding:
+          $token: Size/Space/400
+          $type: dimension
+    dayPicker:
+      styles:
+        layoutSizingHorizontal: HUG
+        layoutSizingVertical: HUG
+        textColor:
+          $token: Color/Text/Default/Default
+          $type: color
+        typography:
+          $token: Body Base
+          $type: typography
+        textAlignHorizontal: CENTER
+        textAlignVertical: CENTER
+      content:
+        $binding: "#/props/number"
+variants:
+  - configuration:
+      state: Hover
+    elements:
+      root:
+        styles:
+          strokes:
+            $token: Color/Border/Default/Default
+            $type: color
+          strokeWeight:
+            $token: Size/Stroke/Border
+            $type: dimension
+          backgroundColor:
+            $token: Color/Background/Default/Default
+            $type: color
+      dayPicker:
+        styles:
+          textColor:
+            $token: Color/Background/Brand/Default
+            $type: color
+  - configuration:
+      state: Active
+    elements:
+      root:
+        styles:
+          backgroundColor:
+            $token: Color/Background/Brand/Default
+            $type: color
+      dayPicker:
+        styles:
+          textColor:
+            $token: Color/Text/Brand/On Brand
+            $type: color
+  - configuration:
+      state: Disabled
+    elements:
+      dayPicker:
+        styles:
+          textColor:
+            $token: Color/Text/Disabled/Default
+            $type: color
+  - configuration:
+      state: Range
+    elements:
+      root:
+        styles:
+          backgroundColor:
+            $token: Color/Background/Default/Secondary
+            $type: color
+      dayPicker:
+        styles:
+          textColor:
+            $token: Color/Text/Brand/Default
+            $type: color
+  - configuration:
+      state: Range Disabled
+    elements:
+      dayPicker:
+        styles:
+          textColor:
+            $token: Color/Text/Disabled/Default
+            $type: color
+  - configuration:
+      state: Hidden
+    elements:
+      dayPicker:
+        styles:
+          visible: false
+        content: "1"
+metadata:
+  source:
+    pageId: 4333:9150
+    nodeId: 4333:9359
+    nodeType: COMPONENT_SET
+  lastUpdated: 2026-12-11T18:39:26.000Z
+  concern: variants

@@ -1,0 +1,12 @@
+@layer specs {
+  /* Figma: the text fills the row (chevron at the right edge) and its line height is 16px (field 28px tall). */
+  .calendar-month-field__select > .calendar-month-field__september {
+    flex: 1 1 0;
+    min-width: 0;
+    line-height: 16px;
+  }
+  /* Figma: the field shrinks to fit inside the Select Group. */
+  .calendar-month-field { min-width: 0; }
+  /* Figma centres the 1px stroke on the 28px box edge. */
+  .calendar-month-field__select { outline-offset: -0.5px; }
+}

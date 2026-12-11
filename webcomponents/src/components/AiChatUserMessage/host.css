@@ -1,0 +1,32 @@
+/* Generated. Do not edit — regenerate with `specs webcomponents`. */
+
+@layer specs {
+
+:host, :host * {
+  box-sizing: border-box;
+}
+
+:host {
+  display: flex;
+  flex-direction: column;
+  height: fit-content;
+  background: var(--color-background-default-secondary);
+  outline-color: var(--color-border-default-default);
+  outline-style: solid;
+  outline-width: var(--size-stroke-border);
+  outline-offset: calc(-1 * var(--size-stroke-border));
+  border-radius: var(--size-radius-200);
+  width: 480px;
+  padding-block: var(--size-space-150);
+  padding-inline: var(--size-space-200);
+  overflow: hidden;
+}
+
+.ai-chat-user-message__hey-flippy-write-me-a-script-for-building-an-analag-clock {
+  flex-shrink: 0;
+  color: var(--color-text-default-default);
+  font: var(--body-base);
+  letter-spacing: var(--body-base-letter-spacing, normal);
+}
+
+}

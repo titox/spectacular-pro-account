@@ -1,0 +1,13 @@
+@layer specs {
+  /* Figma: the value is regular weight (400), fills the row (chevron at the right edge), line height 16px. */
+  .calendar-year-field__select > .calendar-year-field__2025 {
+    flex: 1 1 0;
+    min-width: 0;
+    font: var(--body-base);
+    letter-spacing: var(--body-base-letter-spacing, normal);
+    line-height: 16px;
+  }
+  .calendar-year-field { min-width: 0; }
+  /* Figma centres the 1px stroke on the 28px box edge. */
+  .calendar-year-field__select { outline-offset: -0.5px; }
+}

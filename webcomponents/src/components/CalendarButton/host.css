@@ -1,0 +1,54 @@
+/* Generated. Do not edit — regenerate with `specs webcomponents`. */
+
+@layer specs {
+
+:host, :host * {
+  box-sizing: border-box;
+}
+
+:host {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  border-radius: var(--size-radius-200);
+  width: 40px;
+  height: 40px;
+  padding: var(--size-space-400);
+}
+
+.calendar-button__day-picker {
+  height: fit-content;
+  flex-shrink: 0;
+  color: var(--color-text-default-default);
+  font: var(--body-base);
+  letter-spacing: var(--body-base-letter-spacing, normal);
+  text-align: center;
+  display: inline-block;
+}
+
+/* Variant: state=Hover */
+:host(:hover:not([aria-disabled="true"])) {
+  background: var(--color-background-default-default);
+  outline-color: var(--color-border-default-default);
+  outline-style: solid;
+  outline-width: var(--size-stroke-border);
+  outline-offset: calc(-1 * var(--size-stroke-border));
+}
+
+/* Variant: state=Hover — dayPicker */
+:host(:hover:not([aria-disabled="true"])) .calendar-button__day-picker {
+  color: var(--color-background-brand-default);
+}
+
+/* Variant: state=Disabled — dayPicker */
+:host([aria-disabled="true"]) .calendar-button__day-picker {
+  color: var(--color-text-disabled-default);
+}
+
+/* Disabled affordance: the states convention names a disabled concept. */
+:host([aria-disabled="true"]) {
+  cursor: not-allowed;
+}
+
+}

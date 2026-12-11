@@ -1,0 +1,55 @@
+default:
+  layout:
+    - root:
+        - heyFlippyWriteMeAScriptForBuildingAnAnalagClock
+  elements:
+    root:
+      styles:
+        clipsContent: true
+        cornerRadius:
+          $token: Size/Radius/200
+          $type: dimension
+        width: 480
+        layoutMode: VERTICAL
+        layoutSizingVertical: HUG
+        strokes:
+          $token: Color/Border/Default/Default
+          $type: color
+        strokeWeight:
+          $token: Size/Stroke/Border
+          $type: dimension
+        padding:
+          top:
+            $token: Size/Space/150
+            $type: dimension
+          bottom:
+            $token: Size/Space/150
+            $type: dimension
+          start:
+            $token: Size/Space/200
+            $type: dimension
+          end:
+            $token: Size/Space/200
+            $type: dimension
+        backgroundColor:
+          $token: Color/Background/Default/Secondary
+          $type: color
+    heyFlippyWriteMeAScriptForBuildingAnAnalagClock:
+      styles:
+        layoutSizingHorizontal: FILL
+        layoutSizingVertical: HUG
+        textColor:
+          $token: Color/Text/Default/Default
+          $type: color
+        typography:
+          $token: Body Base
+          $type: typography
+      content: Hey Flippy! Write me a script for building an Analag Clock.
+variants: []
+metadata:
+  source:
+    pageId: 4309:529
+    nodeId: 4317:10907
+    nodeType: COMPONENT
+  lastUpdated: 2026-12-11T18:39:26.000Z
+  concern: variants

@@ -1,0 +1,50 @@
+/* Generated. Do not edit — regenerate with `specs react`. */
+
+@layer specs {
+
+.ai-chat-box, .ai-chat-box * {
+  box-sizing: border-box;
+}
+
+.ai-chat-box {
+  display: flex;
+  flex-direction: column;
+  gap: var(--size-space-600);
+  height: fit-content;
+  background: var(--color-background-default-default);
+  outline-color: var(--color-border-default-default);
+  outline-style: solid;
+  outline-width: var(--size-stroke-border);
+  border-radius: var(--size-radius-400);
+  width: 400px;
+  min-width: 240px;
+  min-height: 80px;
+  padding: var(--size-space-400);
+  overflow: hidden;
+}
+
+.ai-chat-box__what-would-you-like-to-know {
+  flex-shrink: 0;
+  color: var(--color-text-default-tertiary);
+  height: 22px;
+  font: var(--body-base);
+  letter-spacing: var(--body-base-letter-spacing, normal);
+  display: inline-block;
+}
+
+.ai-chat-box__block {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: var(--size-space-200);
+  width: fit-content;
+  flex-shrink: 0;
+}
+
+.ai-chat-box__icon-button.ai-chat-box__icon-button {
+  width: fit-content;
+  height: fit-content;
+  flex-shrink: 0;
+}
+
+}

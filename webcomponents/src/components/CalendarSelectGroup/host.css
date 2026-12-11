@@ -1,0 +1,27 @@
+/* Generated. Do not edit — regenerate with `specs webcomponents`. */
+
+@layer specs {
+
+:host, :host * {
+  box-sizing: border-box;
+}
+
+:host {
+  display: flex;
+  flex-direction: row;
+  gap: var(--size-space-200);
+  height: fit-content;
+  width: 184px;
+}
+
+.calendar-select-group__calendar-month-field.calendar-select-group__calendar-month-field {
+  flex: 1 0 0;
+  height: fit-content;
+}
+
+.calendar-select-group__calendar-year-field.calendar-select-group__calendar-year-field {
+  flex: 1 0 0;
+  height: fit-content;
+}
+
+}

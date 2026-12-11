@@ -1,9 +1,9 @@
 # Component Manifest
 
 **Scan format version:** 2  
-**Generated:** 2026-12-08T16:19:28.687Z  
+**Generated:** 2026-12-11T18:39:54.388Z  
 **File:** <workspace>/data/localSimpleDesignSystem.file
-**File last modified:** 2026-12-08T16:15:31Z
+**File last modified:** 2026-12-11T18:39:26Z
 
 ---
 
@@ -16,24 +16,24 @@
 | [ ] | .Slot | 108:12609 | COMPONENT | NONE |
 | [x] | Accordion | 7753:4779 | COMPONENT | NONE |
 | [x] | Accordion Item | 7753:4634 | COMPONENT_SET | NONE |
-| [ ] | AI -> Conversation | 4317:10976 | COMPONENT | NONE |
-| [ ] | AI Chat -> Chat Response | 4317:10912 | COMPONENT | NONE |
-| [ ] | AI Chat -> Code Block | 4317:355 | COMPONENT | NONE |
-| [ ] | AI Chat -> User message | 4317:10907 | COMPONENT | NONE |
-| [ ] | AI Chat Box | 4309:7636 | COMPONENT_SET | NONE |
+| [x] | AI -> Conversation | 4317:10976 | COMPONENT | NONE |
+| [x] | AI Chat -> Chat Response | 4317:10912 | COMPONENT | NONE |
+| [x] | AI Chat -> Code Block | 4317:355 | COMPONENT | NONE |
+| [x] | AI Chat -> User message | 4317:10907 | COMPONENT | NONE |
+| [x] | AI Chat Box | 4309:7636 | COMPONENT_SET | NONE |
 | [x] | AI Chatbot | 4331:7191 | COMPONENT_SET | READY_FOR_DEV |
-| [ ] | AI Sidebar | 4317:11295 | COMPONENT | NONE |
+| [x] | AI Sidebar | 4317:11295 | COMPONENT | NONE |
 | [x] | Avatar | 9762:1103 | COMPONENT_SET | NONE |
 | [x] | Avatar Block | 2010:15581 | COMPONENT | NONE |
 | [ ] | Avatar Group | 56:15608 | COMPONENT_SET | NONE |
 | [x] | Button | 4185:3778 | COMPONENT_SET | NONE |
 | [x] | Button Danger | 185:852 | COMPONENT_SET | NONE |
 | [x] | Button Group | 2072:9432 | COMPONENT_SET | NONE |
-| [ ] | Calendar | 4333:9262 | COMPONENT | NONE |
-| [ ] | Calendar Button | 4333:9359 | COMPONENT_SET | NONE |
-| [ ] | Calendar Month Field | 4333:10557 | COMPONENT | NONE |
-| [ ] | Calendar Select Group | 4333:10858 | COMPONENT | NONE |
-| [ ] | Calendar Year Field | 4333:12221 | COMPONENT | NONE |
+| [x] | Calendar | 4333:9262 | COMPONENT | NONE |
+| [x] | Calendar Button | 4333:9359 | COMPONENT_SET | NONE |
+| [x] | Calendar Month Field | 4333:10557 | COMPONENT | NONE |
+| [x] | Calendar Select Group | 4333:10858 | COMPONENT | NONE |
+| [x] | Calendar Year Field | 4333:12221 | COMPONENT | NONE |
 | [x] | Card | 2142:11380 | COMPONENT_SET | READY_FOR_DEV |
 | [x] | Card (Slot) | 6062:16211 | COMPONENT | READY_FOR_DEV |
 | [ ] | Card Grid Content List | 348:13407 | COMPONENT_SET | NONE |

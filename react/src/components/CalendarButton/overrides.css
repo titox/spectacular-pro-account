@@ -1,0 +1,12 @@
+@layer specs {
+  /* Figma State=Active: brand fill, on-brand text. */
+  .calendar-button[data-state="active"] { background: var(--color-background-brand-default); }
+  .calendar-button[data-state="active"] .calendar-button__day-picker { color: var(--color-text-brand-on-brand); }
+  /* Figma State=Range: secondary fill, brand text. */
+  .calendar-button[data-state="range"] { background: var(--color-background-default-secondary); }
+  .calendar-button[data-state="range"] .calendar-button__day-picker { color: var(--color-text-brand-default); }
+  /* Figma State=Range Disabled: disabled text, no fill. */
+  .calendar-button[data-state="range disabled"] .calendar-button__day-picker { color: var(--color-text-disabled-default); }
+  /* Figma State=Hidden: the number layer is hidden, the 40px cell stays. */
+  .calendar-button[data-state="hidden"] .calendar-button__day-picker { visibility: hidden; }
+}

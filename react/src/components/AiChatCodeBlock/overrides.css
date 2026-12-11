@@ -1,0 +1,8 @@
+/* Override: Figma rounds the 20.8px code line height to 21px per line (31 lines = 651px), and
+   code keeps its line breaks and spaces and wraps at the slot width as Figma does. Run colours come from figmaSample.ts. */
+.ai-chat-code-block__12345678910111213141516171819202122232425262728293031,
+.ai-chat-code-block__code { line-height: 21px; white-space: pre-wrap; }
+.ai-chat-code-block__sample, .ai-chat-code-block__run { white-space: pre-wrap; }
+/* Figma strokes take no layout space; the emitted 1px right border would narrow the text by 1px
+   and wrap a line Figma keeps whole. */
+.ai-chat-code-block__code { padding-inline-end: calc(var(--size-space-200) - var(--size-stroke-border)); }

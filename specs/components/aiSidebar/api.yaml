@@ -1,0 +1,64 @@
+title: AI Sidebar
+anatomy:
+  root:
+    type: container
+  block:
+    type: container
+    $extensions:
+      com.figma:
+        name: Block
+  menu:
+    type: glyph
+    $extensions:
+      com.figma:
+        name: Menu
+  flippyChats:
+    type: text
+    $extensions:
+      com.figma:
+        name: Flippy chats
+  search:
+    type: instance
+    instanceOf: search
+    $extensions:
+      com.figma:
+        name: Search
+  messageCircle:
+    type: glyph
+    $extensions:
+      com.figma:
+        name: Message circle
+  plusCircle:
+    type: glyph
+    $extensions:
+      com.figma:
+        name: Plus circle
+  chats:
+    type: text
+    $extensions:
+      com.figma:
+        name: Chats
+  avatar:
+    type: instance
+    instanceOf: avatar
+    $extensions:
+      com.figma:
+        name: Avatar
+  flippyFigmaCom:
+    type: text
+    $extensions:
+      com.figma:
+        name: flippy@figma.com
+props:
+  block:
+    type: slot
+    $extensions:
+      com.figma:
+        name: Block
+metadata:
+  source:
+    pageId: 4309:529
+    nodeId: 4317:11295
+    nodeType: COMPONENT
+  lastUpdated: 2026-12-11T18:39:26.000Z
+  concern: api

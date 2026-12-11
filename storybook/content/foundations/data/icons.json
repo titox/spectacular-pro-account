@@ -2498,7 +2498,7 @@
     },
     {
       "name": "figma",
-      "referenced": false
+      "referenced": true
     },
     {
       "name": "figma-4039-11508",
@@ -3770,7 +3770,7 @@
     },
     {
       "name": "message-circle",
-      "referenced": false
+      "referenced": true
     },
     {
       "name": "message-circle-4039-11460",
@@ -4634,7 +4634,7 @@
     },
     {
       "name": "plus-circle",
-      "referenced": false
+      "referenced": true
     },
     {
       "name": "plus-circle-4039-11362",

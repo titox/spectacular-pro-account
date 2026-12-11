@@ -1,0 +1,107 @@
+/* Generated. Do not edit — regenerate with `specs react`. */
+
+@layer specs {
+
+.calendar, .calendar * {
+  box-sizing: border-box;
+}
+
+.calendar {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: fit-content;
+  height: fit-content;
+  background: var(--color-background-default-default);
+  outline-color: var(--color-border-default-default);
+  outline-style: solid;
+  outline-width: var(--size-stroke-border);
+  outline-offset: calc(-1 * var(--size-stroke-border));
+  border-radius: var(--size-radius-400);
+  padding: var(--size-space-400);
+}
+
+.calendar__block {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: var(--size-space-400);
+  width: 100%;
+  flex-shrink: 0;
+}
+
+.calendar__icon-button.calendar__icon-button {
+  width: fit-content;
+  height: fit-content;
+  flex-shrink: 0;
+}
+
+.calendar__calendar-select-group.calendar__calendar-select-group {
+  flex: 1 0 0;
+  height: fit-content;
+}
+
+.calendar__table {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: fit-content;
+  flex-shrink: 0;
+  padding-block: var(--size-space-400) 0;
+  padding-inline: 0;
+}
+
+.calendar__thead {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  gap: 1px;
+  width: 100%;
+  flex-shrink: 0;
+}
+
+.calendar__td {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  flex: 1 0 0;
+  height: fit-content;
+}
+
+.calendar__day-picker {
+  height: fit-content;
+  flex-shrink: 0;
+  color: var(--color-text-default-secondary);
+  font: var(--text-extra-small);
+  letter-spacing: var(--text-extra-small-letter-spacing, normal);
+  text-align: center;
+  display: inline-block;
+}
+
+.calendar__tbody {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1px;
+  width: fit-content;
+  flex-shrink: 0;
+}
+
+.calendar__row {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 1px;
+  width: fit-content;
+  flex-shrink: 0;
+}
+
+.calendar__calendar-button.calendar__calendar-button {
+  flex-shrink: 0;
+  width: 40px;
+  height: 40px;
+}
+
+}

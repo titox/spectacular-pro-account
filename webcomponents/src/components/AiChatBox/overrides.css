@@ -1,0 +1,11 @@
+/* Override: the emit lost the Active text colour (no states concept for "Active") and the
+   outer row's space-between (send button sits at the far right in Figma). */
+:host([data-state="active"]) .ai-chat-box__what-would-you-like-to-know {
+  color: var(--color-text-default-default);
+}
+:host > .ai-chat-box__block {
+  width: 100%;
+  justify-content: space-between;
+}
+/* Figma rounds the 22.4px Body Base line height to 22px per text node. */
+.ai-chat-box__what-would-you-like-to-know { line-height: 22px; }

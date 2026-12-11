@@ -1,0 +1,115 @@
+title: Calendar Month Field
+anatomy:
+  root:
+    type: container
+  label:
+    type: text
+    $extensions:
+      com.figma:
+        name: Label
+  select:
+    type: container
+    $extensions:
+      com.figma:
+        name: Select
+  september:
+    type: text
+    $extensions:
+      com.figma:
+        name: September
+  chevronDown:
+    type: glyph
+    $extensions:
+      com.figma:
+        name: Chevron down
+  options:
+    type: container
+    $extensions:
+      com.figma:
+        name: Options
+  january:
+    type: text
+    $extensions:
+      com.figma:
+        name: January
+  february:
+    type: text
+    $extensions:
+      com.figma:
+        name: February
+  march:
+    type: text
+    $extensions:
+      com.figma:
+        name: March
+  april:
+    type: text
+    $extensions:
+      com.figma:
+        name: April
+  may:
+    type: text
+    $extensions:
+      com.figma:
+        name: May
+  june:
+    type: text
+    $extensions:
+      com.figma:
+        name: June
+  july:
+    type: text
+    $extensions:
+      com.figma:
+        name: July
+  august:
+    type: text
+    $extensions:
+      com.figma:
+        name: August
+  october:
+    type: text
+    $extensions:
+      com.figma:
+        name: October
+  november:
+    type: text
+    $extensions:
+      com.figma:
+        name: November
+  december:
+    type: text
+    $extensions:
+      com.figma:
+        name: December
+props:
+  label:
+    type: string
+    examples:
+      - Label
+    nullable: true
+    default: null
+    $extensions:
+      com.figma:
+        visibilityProp: Has Label
+        name: Label
+  open:
+    type: boolean
+    default: false
+    $extensions:
+      com.figma:
+        name: Open
+  value:
+    type: string
+    examples:
+      - September
+    $extensions:
+      com.figma:
+        name: Value
+metadata:
+  source:
+    pageId: 4333:9150
+    nodeId: 4333:10557
+    nodeType: COMPONENT
+  lastUpdated: 2026-12-11T18:39:26.000Z
+  concern: api
