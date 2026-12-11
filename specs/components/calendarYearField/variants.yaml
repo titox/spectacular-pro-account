@@ -1,0 +1,242 @@
+default:
+  layout:
+    - root:
+        - label
+        - select:
+            - "2025"
+            - chevronDown
+            - options:
+                - "2025"
+                - "2025"
+                - "2024"
+                - "2023"
+                - "2022"
+                - "2021"
+                - "2020"
+                - "2019"
+                - "2018"
+                - "2017"
+                - "2016"
+                - "2015"
+                - "2014"
+  elements:
+    "2014":
+      styles:
+        layoutSizingHorizontal: HUG
+        layoutSizingVertical: HUG
+        textColor:
+          $token: Color/Text/Default/Default
+          $type: color
+        typography:
+          $token: Body Base
+          $type: typography
+      content: "2014"
+    "2015":
+      styles:
+        layoutSizingHorizontal: HUG
+        layoutSizingVertical: HUG
+        textColor:
+          $token: Color/Text/Default/Default
+          $type: color
+        typography:
+          $token: Body Base
+          $type: typography
+      content: "2015"
+    "2016":
+      styles:
+        layoutSizingHorizontal: HUG
+        layoutSizingVertical: HUG
+        textColor:
+          $token: Color/Text/Default/Default
+          $type: color
+        typography:
+          $token: Body Base
+          $type: typography
+      content: "2016"
+    "2017":
+      styles:
+        layoutSizingHorizontal: HUG
+        layoutSizingVertical: HUG
+        textColor:
+          $token: Color/Text/Default/Default
+          $type: color
+        typography:
+          $token: Body Base
+          $type: typography
+      content: "2017"
+    "2018":
+      styles:
+        layoutSizingHorizontal: HUG
+        layoutSizingVertical: HUG
+        textColor:
+          $token: Color/Text/Default/Default
+          $type: color
+        typography:
+          $token: Body Base
+          $type: typography
+      content: "2018"
+    "2019":
+      styles:
+        layoutSizingHorizontal: HUG
+        layoutSizingVertical: HUG
+        textColor:
+          $token: Color/Text/Default/Default
+          $type: color
+        typography:
+          $token: Body Base
+          $type: typography
+      content: "2019"
+    "2020":
+      styles:
+        layoutSizingHorizontal: HUG
+        layoutSizingVertical: HUG
+        textColor:
+          $token: Color/Text/Default/Default
+          $type: color
+        typography:
+          $token: Body Base
+          $type: typography
+      content: "2020"
+    "2021":
+      styles:
+        layoutSizingHorizontal: HUG
+        layoutSizingVertical: HUG
+        textColor:
+          $token: Color/Text/Default/Default
+          $type: color
+        typography:
+          $token: Body Base
+          $type: typography
+      content: "2021"
+    "2022":
+      styles:
+        layoutSizingHorizontal: HUG
+        layoutSizingVertical: HUG
+        textColor:
+          $token: Color/Text/Default/Default
+          $type: color
+        typography:
+          $token: Body Base
+          $type: typography
+      content: "2022"
+    "2023":
+      styles:
+        layoutSizingHorizontal: HUG
+        layoutSizingVertical: HUG
+        textColor:
+          $token: Color/Text/Default/Default
+          $type: color
+        typography:
+          $token: Body Base
+          $type: typography
+      content: "2023"
+    "2024":
+      styles:
+        layoutSizingHorizontal: HUG
+        layoutSizingVertical: HUG
+        textColor:
+          $token: Color/Text/Default/Default
+          $type: color
+        typography:
+          $token: Body Base
+          $type: typography
+      content: "2024"
+    "2025":
+      styles:
+        layoutSizingHorizontal: HUG
+        layoutSizingVertical: HUG
+        textColor:
+          $token: Color/Text/Default/Default
+          $type: color
+        typography:
+          $token: Body Strong
+          $type: typography
+      content: "2025"
+    root:
+      styles:
+        width: 240
+        layoutMode: VERTICAL
+        layoutSizingVertical: HUG
+        itemSpacing:
+          $token: Size/Space/200
+          $type: dimension
+    label:
+      styles:
+        visible: false
+        width: 240
+        height: 22
+        textColor:
+          $token: Color/Text/Default/Default
+          $type: color
+        typography:
+          $token: Body Base
+          $type: typography
+      content: Label
+    select:
+      styles:
+        cornerRadius:
+          $token: Size/Radius/200
+          $type: dimension
+        primaryAxisSizingMode: FIXED
+        crossAxisAlignment: CENTER
+        layoutMode: HORIZONTAL
+        layoutSizingHorizontal: FILL
+        layoutSizingVertical: HUG
+        strokes:
+          $token: Color/Border/Default/Default
+          $type: color
+        strokeAlign: CENTER
+        strokeWeight:
+          $token: Size/Stroke/Border
+          $type: dimension
+        itemSpacing:
+          $token: Size/Space/200
+          $type: dimension
+        padding:
+          $token: Size/Space/150
+          $type: dimension
+        backgroundColor:
+          $token: Color/Background/Default/Default
+          $type: color
+    chevronDown:
+      styles:
+        width: 16
+        height: 16
+        fillColor:
+          $token: Color/Icon/Default/Default
+          $type: color
+      content: chevronDown
+    options:
+      styles:
+        visible: false
+        cornerRadius:
+          $token: Size/Radius/200
+          $type: dimension
+        layoutMode: VERTICAL
+        position: ABSOLUTE
+        top: 8
+        start: 8
+        strokes:
+          $token: Color/Border/Default/Default
+          $type: color
+        strokeWeight: 1
+        itemSpacing:
+          $token: Size/Space/200
+          $type: dimension
+        padding:
+          $token: Size/Space/200
+          $type: dimension
+        effects:
+          $token: Drop Shadow/200
+          $type: effects
+        backgroundColor:
+          $token: Color/Background/Default/Default
+          $type: color
+variants: []
+metadata:
+  source:
+    pageId: 4333:9150
+    nodeId: 4333:12221
+    nodeType: COMPONENT
+  lastUpdated: 2026-12-11T18:39:26.000Z
+  concern: variants

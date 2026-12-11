@@ -1,0 +1,181 @@
+/* Generated. Do not edit — regenerate with `specs react`. */
+
+@layer specs {
+
+.calendar-year-field, .calendar-year-field * {
+  box-sizing: border-box;
+}
+
+.calendar-year-field__2014 {
+  width: fit-content;
+  flex-shrink: 0;
+  color: var(--color-text-default-default);
+  font: var(--body-base);
+  letter-spacing: var(--body-base-letter-spacing, normal);
+  display: inline-block;
+}
+
+.calendar-year-field__2015 {
+  width: fit-content;
+  flex-shrink: 0;
+  color: var(--color-text-default-default);
+  font: var(--body-base);
+  letter-spacing: var(--body-base-letter-spacing, normal);
+  display: inline-block;
+}
+
+.calendar-year-field__2016 {
+  width: fit-content;
+  flex-shrink: 0;
+  color: var(--color-text-default-default);
+  font: var(--body-base);
+  letter-spacing: var(--body-base-letter-spacing, normal);
+  display: inline-block;
+}
+
+.calendar-year-field__2017 {
+  width: fit-content;
+  flex-shrink: 0;
+  color: var(--color-text-default-default);
+  font: var(--body-base);
+  letter-spacing: var(--body-base-letter-spacing, normal);
+  display: inline-block;
+}
+
+.calendar-year-field__2018 {
+  width: fit-content;
+  flex-shrink: 0;
+  color: var(--color-text-default-default);
+  font: var(--body-base);
+  letter-spacing: var(--body-base-letter-spacing, normal);
+  display: inline-block;
+}
+
+.calendar-year-field__2019 {
+  width: fit-content;
+  flex-shrink: 0;
+  color: var(--color-text-default-default);
+  font: var(--body-base);
+  letter-spacing: var(--body-base-letter-spacing, normal);
+  display: inline-block;
+}
+
+.calendar-year-field__2020 {
+  width: fit-content;
+  flex-shrink: 0;
+  color: var(--color-text-default-default);
+  font: var(--body-base);
+  letter-spacing: var(--body-base-letter-spacing, normal);
+  display: inline-block;
+}
+
+.calendar-year-field__2021 {
+  width: fit-content;
+  flex-shrink: 0;
+  color: var(--color-text-default-default);
+  font: var(--body-base);
+  letter-spacing: var(--body-base-letter-spacing, normal);
+  display: inline-block;
+}
+
+.calendar-year-field__2022 {
+  width: fit-content;
+  flex-shrink: 0;
+  color: var(--color-text-default-default);
+  font: var(--body-base);
+  letter-spacing: var(--body-base-letter-spacing, normal);
+  display: inline-block;
+}
+
+.calendar-year-field__2023 {
+  width: fit-content;
+  flex-shrink: 0;
+  color: var(--color-text-default-default);
+  font: var(--body-base);
+  letter-spacing: var(--body-base-letter-spacing, normal);
+  display: inline-block;
+}
+
+.calendar-year-field__2024 {
+  width: fit-content;
+  flex-shrink: 0;
+  color: var(--color-text-default-default);
+  font: var(--body-base);
+  letter-spacing: var(--body-base-letter-spacing, normal);
+  display: inline-block;
+}
+
+.calendar-year-field__2025 {
+  height: fit-content;
+  flex-shrink: 0;
+  color: var(--color-text-default-default);
+  font: var(--body-strong);
+  letter-spacing: var(--body-strong-letter-spacing, normal);
+  display: inline-block;
+  position: relative;
+}
+
+.calendar-year-field {
+  display: flex;
+  flex-direction: column;
+  gap: var(--size-space-200);
+  height: fit-content;
+  width: 240px;
+}
+
+.calendar-year-field__label {
+  flex-shrink: 0;
+  color: var(--color-text-default-default);
+  width: 240px;
+  height: 22px;
+  font: var(--body-base);
+  letter-spacing: var(--body-base-letter-spacing, normal);
+  display: none;
+}
+
+.calendar-year-field__select {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: var(--size-space-200);
+  flex-shrink: 0;
+  background: var(--color-background-default-default);
+  outline-color: var(--color-border-default-default);
+  outline-style: solid;
+  outline-width: var(--size-stroke-border);
+  border-radius: var(--size-radius-200);
+  padding: var(--size-space-150);
+  position: relative;
+}
+
+.calendar-year-field__chevron-down {
+  flex-shrink: 0;
+  background-color: var(--color-icon-default-default);
+  width: 16px;
+  height: 16px;
+  mask: var(--glyph, none) no-repeat center / contain;
+  -webkit-mask: var(--glyph, none) no-repeat center / contain;
+  display: block;
+  position: relative;
+}
+
+.calendar-year-field__options {
+  gap: var(--size-space-200);
+  flex-shrink: 0;
+  background: var(--color-background-default-default);
+  outline-color: var(--color-border-default-default);
+  outline-style: solid;
+  outline-width: 1px;
+  outline-offset: -1px;
+  border-radius: var(--size-radius-200);
+  box-shadow: var(--drop-shadow-200-shadows, none) /* effects */;
+  filter: var(--drop-shadow-200-layer-blur, none) /* effects */;
+  backdrop-filter: var(--drop-shadow-200-background-blur, none) /* effects */;
+  padding: var(--size-space-200);
+  display: none;
+  position: absolute;
+  inset-block-start: 8px;
+  inset-inline-start: 8px;
+}
+
+}

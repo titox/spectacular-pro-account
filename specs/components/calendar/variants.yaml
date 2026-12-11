@@ -1,0 +1,186 @@
+default:
+  layout:
+    - root:
+        - block:
+            - iconButton
+            - calendarSelectGroup
+            - iconButton
+        - table:
+            - thead:
+                - td:
+                    - dayPicker
+                - td:
+                    - dayPicker
+                - td:
+                    - dayPicker
+                - td:
+                    - dayPicker
+                - td:
+                    - dayPicker
+                - td:
+                    - dayPicker
+                - td:
+                    - dayPicker
+            - tbody:
+                - row:
+                    - calendarButton
+                    - calendarButton
+                    - calendarButton
+                    - calendarButton
+                    - calendarButton
+                    - calendarButton
+                    - calendarButton
+                - row:
+                    - calendarButton
+                    - calendarButton
+                    - calendarButton
+                    - calendarButton
+                    - calendarButton
+                    - calendarButton
+                    - calendarButton
+                - row:
+                    - calendarButton
+                    - calendarButton
+                    - calendarButton
+                    - calendarButton
+                    - calendarButton
+                    - calendarButton
+                    - calendarButton
+                - row:
+                    - calendarButton
+                    - calendarButton
+                    - calendarButton
+                    - calendarButton
+                    - calendarButton
+                    - calendarButton
+                    - calendarButton
+                - row:
+                    - calendarButton
+                    - calendarButton
+                    - calendarButton
+                    - calendarButton
+                    - calendarButton
+                    - calendarButton
+                    - calendarButton
+  elements:
+    root:
+      styles:
+        cornerRadius:
+          $token: Size/Radius/400
+          $type: dimension
+        crossAxisAlignment: CENTER
+        layoutMode: VERTICAL
+        itemReverseZIndex: true
+        layoutSizingHorizontal: HUG
+        layoutSizingVertical: HUG
+        strokes:
+          $token: Color/Border/Default/Default
+          $type: color
+        strokeWeight:
+          $token: Size/Stroke/Border
+          $type: dimension
+        padding:
+          $token: Size/Space/400
+          $type: dimension
+        backgroundColor:
+          $token: Color/Background/Default/Default
+          $type: color
+    block:
+      styles:
+        primaryAxisSizingMode: FIXED
+        crossAxisAlignment: CENTER
+        layoutMode: HORIZONTAL
+        layoutSizingHorizontal: FILL
+        layoutSizingVertical: HUG
+        itemSpacing:
+          $token: Size/Space/400
+          $type: dimension
+    iconButton:
+      styles:
+        layoutSizingHorizontal: HUG
+        layoutSizingVertical: HUG
+      propConfigurations:
+        icon: chevronRight
+        variant: Subtle
+        state: Default
+        size: Small
+      instanceOf: iconButton
+    calendarSelectGroup:
+      styles:
+        layoutSizingHorizontal: FILL
+        layoutSizingVertical: HUG
+      instanceOf: calendarSelectGroup
+    table:
+      styles:
+        crossAxisAlignment: CENTER
+        layoutMode: VERTICAL
+        layoutSizingHorizontal: HUG
+        layoutSizingVertical: HUG
+        padding:
+          top:
+            $token: Size/Space/400
+            $type: dimension
+          bottom: 0
+          start: 0
+          end: 0
+    thead:
+      styles:
+        mainAxisAlignment: CENTER
+        primaryAxisSizingMode: FIXED
+        crossAxisAlignment: CENTER
+        layoutMode: HORIZONTAL
+        layoutSizingHorizontal: FILL
+        layoutSizingVertical: HUG
+        itemSpacing: 1
+    td:
+      styles:
+        mainAxisAlignment: CENTER
+        primaryAxisSizingMode: FIXED
+        crossAxisAlignment: CENTER
+        layoutMode: HORIZONTAL
+        layoutSizingHorizontal: FILL
+        layoutSizingVertical: HUG
+    dayPicker:
+      styles:
+        layoutSizingHorizontal: HUG
+        layoutSizingVertical: HUG
+        textColor:
+          $token: Color/Text/Default/Secondary
+          $type: color
+        typography:
+          $token: Text/Extra Small
+          $type: typography
+        textAlignHorizontal: CENTER
+        textAlignVertical: CENTER
+      content: Sa
+    tbody:
+      styles:
+        crossAxisAlignment: CENTER
+        layoutMode: VERTICAL
+        itemReverseZIndex: true
+        layoutSizingHorizontal: HUG
+        layoutSizingVertical: HUG
+        itemSpacing: 1
+    row:
+      styles:
+        crossAxisAlignment: CENTER
+        layoutMode: HORIZONTAL
+        layoutSizingHorizontal: HUG
+        layoutSizingVertical: HUG
+        itemSpacing: 1
+    calendarButton:
+      styles:
+        width: 40
+        height: 40
+      propConfigurations:
+        number: "4"
+        state: Disabled
+      instanceOf: calendarButton
+variants: []
+metadata:
+  source:
+    pageId: 4333:9150
+    nodeId: 4333:9262
+    nodeType: COMPONENT
+  lastUpdated: 2026-12-11T18:39:26.000Z
+  concern: variants

@@ -1,0 +1,56 @@
+/* Generated. Do not edit — regenerate with `specs react`. */
+
+@layer specs {
+
+.calendar-button, .calendar-button * {
+  box-sizing: border-box;
+}
+
+.calendar-button {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  border-radius: var(--size-radius-200);
+  width: 40px;
+  height: 40px;
+  padding: var(--size-space-400);
+}
+
+.calendar-button__day-picker {
+  height: fit-content;
+  flex-shrink: 0;
+  color: var(--color-text-default-default);
+  font: var(--body-base);
+  letter-spacing: var(--body-base-letter-spacing, normal);
+  text-align: center;
+  display: inline-block;
+}
+
+/* Variant: state=Hover */
+.calendar-button:hover:not(:disabled):not([aria-disabled="true"]) {
+  background: var(--color-background-default-default);
+  outline-color: var(--color-border-default-default);
+  outline-style: solid;
+  outline-width: var(--size-stroke-border);
+  outline-offset: calc(-1 * var(--size-stroke-border));
+}
+
+/* Variant: state=Hover — dayPicker */
+.calendar-button:hover:not(:disabled):not([aria-disabled="true"]) .calendar-button__day-picker {
+  color: var(--color-background-brand-default);
+}
+
+/* Variant: state=Disabled — dayPicker */
+.calendar-button:disabled .calendar-button__day-picker,
+.calendar-button[aria-disabled="true"] .calendar-button__day-picker {
+  color: var(--color-text-disabled-default);
+}
+
+/* Disabled affordance: the states convention names a disabled concept. */
+.calendar-button:disabled,
+.calendar-button[aria-disabled="true"] {
+  cursor: not-allowed;
+}
+
+}

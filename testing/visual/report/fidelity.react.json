@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T07:50:49.605Z",
+  "generatedAt": "2026-12-11T18:51:48.828Z",
   "workspace": "spectacular-pro-account",
   "mode": "figma",
   "target": "react",
@@ -117,6 +117,71 @@
       "passPct": 1,
       "meanDiffPct": 1.02,
       "maxDiffPct": 2.89
+    },
+    {
+      "key": "calendar",
+      "depth": 0,
+      "pass": 1,
+      "fail": 0,
+      "diffed": 1,
+      "unsupported": 0,
+      "ignored": 0,
+      "slotHug": 0,
+      "passPct": 1,
+      "meanDiffPct": 0.44,
+      "maxDiffPct": 0.44
+    },
+    {
+      "key": "calendarButton",
+      "depth": 0,
+      "pass": 6,
+      "fail": 0,
+      "diffed": 6,
+      "unsupported": 0,
+      "ignored": 0,
+      "slotHug": 0,
+      "passPct": 1,
+      "meanDiffPct": 0,
+      "maxDiffPct": 0
+    },
+    {
+      "key": "calendarMonthField",
+      "depth": 0,
+      "pass": 1,
+      "fail": 0,
+      "diffed": 1,
+      "unsupported": 0,
+      "ignored": 0,
+      "slotHug": 0,
+      "passPct": 5,
+      "meanDiffPct": 4.69,
+      "maxDiffPct": 4.69
+    },
+    {
+      "key": "calendarSelectGroup",
+      "depth": 0,
+      "pass": 1,
+      "fail": 0,
+      "diffed": 1,
+      "unsupported": 0,
+      "ignored": 0,
+      "slotHug": 0,
+      "passPct": 5.5,
+      "meanDiffPct": 5.07,
+      "maxDiffPct": 5.07
+    },
+    {
+      "key": "calendarYearField",
+      "depth": 0,
+      "pass": 1,
+      "fail": 0,
+      "diffed": 1,
+      "unsupported": 0,
+      "ignored": 0,
+      "slotHug": 0,
+      "passPct": 4.5,
+      "meanDiffPct": 4.19,
+      "maxDiffPct": 4.19
     },
     {
       "key": "card",
@@ -1083,15 +1148,15 @@
     {
       "key": "textHeading",
       "depth": 0,
-      "pass": 0,
+      "pass": 1,
       "fail": 0,
-      "diffed": 0,
+      "diffed": 1,
       "unsupported": 0,
       "ignored": 0,
-      "slotHug": 1,
+      "slotHug": 0,
       "passPct": 1,
-      "meanDiffPct": null,
-      "maxDiffPct": null
+      "meanDiffPct": 0.52,
+      "maxDiffPct": 0.52
     },
     {
       "key": "textLink",
@@ -1394,7 +1459,7 @@
         "meanDiffPct": 0.14,
         "maxDiffPct": 0.9,
         "worstPair": "3168:13233",
-        "generatedAt": "2026-12-09T07:49:27.795Z"
+        "generatedAt": "2026-12-10T21:00:04.885Z"
       },
       "pairs": [
         {
@@ -1799,7 +1864,7 @@
         "meanDiffPct": 2.64,
         "maxDiffPct": 2.72,
         "worstPair": "587:17088",
-        "generatedAt": "2026-12-09T07:49:27.795Z"
+        "generatedAt": "2026-12-10T21:00:04.885Z"
       },
       "pairs": [
         {
@@ -2077,7 +2142,7 @@
         "meanDiffPct": 0.04,
         "maxDiffPct": 0.08,
         "worstPair": "9762:1903",
-        "generatedAt": "2026-12-09T07:49:27.795Z"
+        "generatedAt": "2026-12-10T21:00:04.885Z"
       },
       "pairs": [
         {
@@ -2275,7 +2340,7 @@
         "meanDiffPct": 3.07,
         "maxDiffPct": 3.62,
         "worstPair": "4302:7525",
-        "generatedAt": "2026-12-09T07:49:27.795Z"
+        "generatedAt": "2026-12-10T21:00:04.885Z"
       },
       "pairs": [
         {
@@ -2553,7 +2618,7 @@
         "meanDiffPct": 3.47,
         "maxDiffPct": 4.15,
         "worstPair": "4300:6967",
-        "generatedAt": "2026-12-09T07:49:27.795Z"
+        "generatedAt": "2026-12-10T21:00:04.885Z"
       },
       "pairs": [
         {
@@ -2831,7 +2896,7 @@
         "meanDiffPct": 0.78,
         "maxDiffPct": 1.41,
         "worstPair": "9762:1413",
-        "generatedAt": "2026-12-09T07:49:27.795Z"
+        "generatedAt": "2026-12-10T21:00:04.885Z"
       },
       "pairs": [
         {
@@ -3085,7 +3150,7 @@
         "meanDiffPct": 2.99,
         "maxDiffPct": 3.07,
         "worstPair": "2236:15000",
-        "generatedAt": "2026-12-09T07:49:27.795Z"
+        "generatedAt": "2026-12-10T21:00:04.885Z"
       },
       "pairs": [
         {
@@ -3299,7 +3364,7 @@
         "meanDiffPct": 2.02,
         "maxDiffPct": 2.07,
         "worstPair": "589:17890",
-        "generatedAt": "2026-12-09T07:49:27.795Z"
+        "generatedAt": "2026-12-10T21:00:04.885Z"
       },
       "pairs": [
         {
@@ -3577,7 +3642,7 @@
         "meanDiffPct": 0.47,
         "maxDiffPct": 0.65,
         "worstPair": "4185:3815",
-        "generatedAt": "2026-12-09T07:49:27.795Z"
+        "generatedAt": "2026-12-10T21:00:04.885Z"
       },
       "pairs": [
         {
@@ -4285,7 +4350,7 @@
         "meanDiffPct": 1.02,
         "maxDiffPct": 2.89,
         "worstPair": "2072:9433",
-        "generatedAt": "2026-12-09T07:49:27.795Z"
+        "generatedAt": "2026-12-10T21:00:04.885Z"
       },
       "pairs": [
         {
@@ -4462,7 +4527,7 @@
         "meanDiffPct": 0.88,
         "maxDiffPct": 0.88,
         "worstPair": "192:31534",
-        "generatedAt": "2026-12-09T07:49:27.795Z"
+        "generatedAt": "2026-12-10T21:00:04.885Z"
       },
       "pairs": [
         {
@@ -4529,7 +4594,7 @@
         "meanDiffPct": 1.16,
         "maxDiffPct": 1.23,
         "worstPair": "9762:697",
-        "generatedAt": "2026-12-09T07:49:27.795Z"
+        "generatedAt": "2026-12-10T21:00:04.885Z"
       },
       "pairs": [
         {
@@ -4633,7 +4698,7 @@
         "meanDiffPct": 1.47,
         "maxDiffPct": 1.47,
         "worstPair": "197:19741",
-        "generatedAt": "2026-12-09T07:49:27.795Z"
+        "generatedAt": "2026-12-10T21:00:04.885Z"
       },
       "pairs": [
         {
@@ -4700,7 +4765,7 @@
         "meanDiffPct": 0.48,
         "maxDiffPct": 0.73,
         "worstPair": "348:15934",
-        "generatedAt": "2026-12-09T07:49:27.795Z"
+        "generatedAt": "2026-12-10T21:00:04.885Z"
       },
       "pairs": [
         {
@@ -4796,7 +4861,7 @@
         "meanDiffPct": 0.02,
         "maxDiffPct": 0.14,
         "worstPair": "34:12247",
-        "generatedAt": "2026-12-09T07:49:27.795Z"
+        "generatedAt": "2026-12-10T21:00:04.885Z"
       },
       "pairs": [
         {
@@ -5330,7 +5395,7 @@
         "meanDiffPct": 3.1,
         "maxDiffPct": 4.52,
         "worstPair": "348:13518",
-        "generatedAt": "2026-12-09T07:49:27.795Z"
+        "generatedAt": "2026-12-10T21:00:04.885Z"
       },
       "pairs": [
         {
@@ -5426,7 +5491,7 @@
         "meanDiffPct": 4.77,
         "maxDiffPct": 4.77,
         "worstPair": "157:10352",
-        "generatedAt": "2026-12-09T07:49:27.795Z"
+        "generatedAt": "2026-12-10T21:00:04.885Z"
       },
       "pairs": [
         {
@@ -5493,7 +5558,7 @@
         "meanDiffPct": 0.16,
         "maxDiffPct": 0.24,
         "worstPair": "2153:7839",
-        "generatedAt": "2026-12-09T07:49:27.795Z"
+        "generatedAt": "2026-12-10T21:00:04.885Z"
       },
       "pairs": [
         {
@@ -5589,7 +5654,7 @@
         "meanDiffPct": 0.07,
         "maxDiffPct": 0.1,
         "worstPair": "56:8833",
-        "generatedAt": "2026-12-09T07:49:27.795Z"
+        "generatedAt": "2026-12-10T21:00:04.885Z"
       },
       "pairs": [
         {
@@ -6041,7 +6106,7 @@
         "meanDiffPct": 0.23,
         "maxDiffPct": 0.26,
         "worstPair": "157:10319",
-        "generatedAt": "2026-12-09T07:49:27.795Z"
+        "generatedAt": "2026-12-10T21:00:04.885Z"
       },
       "pairs": [
         {
@@ -6137,7 +6202,7 @@
         "meanDiffPct": 0.1,
         "maxDiffPct": 0.1,
         "worstPair": "2087:8487",
-        "generatedAt": "2026-12-09T07:49:27.795Z"
+        "generatedAt": "2026-12-10T21:00:04.885Z"
       },
       "pairs": [
         {
@@ -6204,7 +6269,7 @@
         "meanDiffPct": 0.04,
         "maxDiffPct": 0.04,
         "worstPair": "2087:8486",
-        "generatedAt": "2026-12-09T07:49:27.795Z"
+        "generatedAt": "2026-12-10T21:00:04.885Z"
       },
       "pairs": [
         {
@@ -6271,7 +6336,7 @@
         "meanDiffPct": 0,
         "maxDiffPct": 0,
         "worstPair": "6062:16211",
-        "generatedAt": "2026-12-09T07:49:27.795Z"
+        "generatedAt": "2026-12-10T21:00:04.885Z"
       },
       "pairs": [
         {
@@ -6338,7 +6403,7 @@
         "meanDiffPct": 0.88,
         "maxDiffPct": 0.88,
         "worstPair": "2236:16106",
-        "generatedAt": "2026-12-09T07:49:27.795Z"
+        "generatedAt": "2026-12-10T21:00:04.885Z"
       },
       "pairs": [
         {
@@ -6405,7 +6470,7 @@
         "meanDiffPct": 0.62,
         "maxDiffPct": 0.62,
         "worstPair": "2236:15082",
-        "generatedAt": "2026-12-09T07:49:27.795Z"
+        "generatedAt": "2026-12-10T21:00:04.885Z"
       },
       "pairs": [
         {
@@ -6472,7 +6537,7 @@
         "meanDiffPct": 1.17,
         "maxDiffPct": 1.17,
         "worstPair": "7717:3946",
-        "generatedAt": "2026-12-09T07:49:27.795Z"
+        "generatedAt": "2026-12-10T21:00:04.885Z"
       },
       "pairs": [
         {
@@ -6539,7 +6604,7 @@
         "meanDiffPct": null,
         "maxDiffPct": null,
         "worstPair": null,
-        "generatedAt": "2026-12-09T07:49:27.795Z"
+        "generatedAt": "2026-12-10T21:00:04.885Z"
       },
       "pairs": [
         {
@@ -6685,7 +6750,7 @@
         "meanDiffPct": 0.99,
         "maxDiffPct": 1.2,
         "worstPair": "7722:3736",
-        "generatedAt": "2026-12-09T07:49:27.795Z"
+        "generatedAt": "2026-12-10T21:00:04.885Z"
       },
       "pairs": [
         {
@@ -6839,7 +6904,7 @@
         "meanDiffPct": 0.29,
         "maxDiffPct": 0.29,
         "worstPair": "7753:4465",
-        "generatedAt": "2026-12-09T07:49:27.795Z"
+        "generatedAt": "2026-12-10T21:00:04.885Z"
       },
       "pairs": [
         {
@@ -6906,7 +6971,7 @@
         "meanDiffPct": 0.12,
         "maxDiffPct": 0.39,
         "worstPair": "9762:1125",
-        "generatedAt": "2026-12-09T07:49:27.795Z"
+        "generatedAt": "2026-12-10T21:00:04.885Z"
       },
       "pairs": [
         {
@@ -7296,7 +7361,7 @@
         "meanDiffPct": 0.01,
         "maxDiffPct": 0.01,
         "worstPair": "2010:15581",
-        "generatedAt": "2026-12-09T07:49:27.795Z"
+        "generatedAt": "2026-12-10T21:00:04.885Z"
       },
       "pairs": [
         {
@@ -7335,35 +7400,35 @@
       "summary": {
         "passPct": 1,
         "variants": 1,
-        "diffed": 0,
-        "pass": 0,
+        "diffed": 1,
+        "pass": 1,
         "fail": 0,
         "noStory": 0,
         "noBaseline": 0,
         "deferred": 0,
         "unsupported": 0,
         "ignored": 0,
-        "slotHug": 1,
-        "meanDiffPct": null,
-        "maxDiffPct": null,
-        "worstPair": null
+        "slotHug": 0,
+        "meanDiffPct": 0.52,
+        "maxDiffPct": 0.52,
+        "worstPair": "2087:8488"
       },
       "previous": {
         "passPct": 1,
         "variants": 1,
-        "diffed": 0,
-        "pass": 0,
+        "diffed": 1,
+        "pass": 1,
         "fail": 0,
         "noStory": 0,
         "noBaseline": 0,
         "deferred": 0,
         "unsupported": 0,
         "ignored": 0,
-        "slotHug": 1,
-        "meanDiffPct": null,
-        "maxDiffPct": null,
-        "worstPair": null,
-        "generatedAt": "2026-12-09T07:49:27.795Z"
+        "slotHug": 0,
+        "meanDiffPct": 0.52,
+        "maxDiffPct": 0.52,
+        "worstPair": "2087:8488",
+        "generatedAt": "2026-12-10T21:00:04.885Z"
       },
       "pairs": [
         {
@@ -7371,8 +7436,8 @@
           "config": {},
           "storyId": "components-text-heading--default",
           "url": "http://localhost:6007/iframe.html?id=components-text-heading--default&viewMode=story&args=text:Text%20Heading",
-          "status": "slot-hug",
-          "pass": null,
+          "status": "diffed",
+          "pass": true,
           "dims": {
             "baseline": [
               298,
@@ -7380,13 +7445,13 @@
             ],
             "render": [
               298,
-              56
+              58
             ],
             "dw": 0,
-            "dh": -2
+            "dh": 0
           },
-          "diffPixels": 0,
-          "diffPct": 0,
+          "diffPixels": 90,
+          "diffPct": 0.52,
           "passPct": 1,
           "diffPng": "diff/react/components/textHeading/2087-8488.png",
           "triptychPng": "diff/react/components/textHeading/2087-8488.triptych.png"
@@ -7430,7 +7495,7 @@
         "meanDiffPct": 0,
         "maxDiffPct": 0,
         "worstPair": "2010:10204",
-        "generatedAt": "2026-12-09T07:49:27.795Z"
+        "generatedAt": "2026-12-10T21:00:04.885Z"
       },
       "pairs": [
         {
@@ -7526,7 +7591,7 @@
         "meanDiffPct": 0,
         "maxDiffPct": 0,
         "worstPair": "2077:11663",
-        "generatedAt": "2026-12-09T07:49:27.795Z"
+        "generatedAt": "2026-12-10T21:00:04.885Z"
       },
       "pairs": [
         {
@@ -7593,7 +7658,7 @@
         "meanDiffPct": 0,
         "maxDiffPct": 0,
         "worstPair": "2142:11622",
-        "generatedAt": "2026-12-09T07:49:27.795Z"
+        "generatedAt": "2026-12-10T21:00:04.885Z"
       },
       "pairs": [
         {
@@ -7689,7 +7754,7 @@
         "meanDiffPct": 0.2,
         "maxDiffPct": 0.2,
         "worstPair": "2087:8484",
-        "generatedAt": "2026-12-09T07:49:27.795Z"
+        "generatedAt": "2026-12-10T21:00:04.885Z"
       },
       "pairs": [
         {
@@ -7756,7 +7821,7 @@
         "meanDiffPct": 0.06,
         "maxDiffPct": 0.06,
         "worstPair": "9762:1426",
-        "generatedAt": "2026-12-09T07:49:27.795Z"
+        "generatedAt": "2026-12-10T21:00:04.885Z"
       },
       "pairs": [
         {
@@ -7852,7 +7917,7 @@
         "meanDiffPct": 0.17,
         "maxDiffPct": 0.17,
         "worstPair": "9762:720",
-        "generatedAt": "2026-12-09T07:49:27.795Z"
+        "generatedAt": "2026-12-10T21:00:04.885Z"
       },
       "pairs": [
         {
@@ -7923,7 +7988,7 @@
         "meanDiffPct": 0.84,
         "maxDiffPct": 0.84,
         "worstPair": "9762:728",
-        "generatedAt": "2026-12-09T07:49:27.795Z"
+        "generatedAt": "2026-12-10T21:00:04.885Z"
       },
       "pairs": [
         {
@@ -7990,7 +8055,7 @@
         "meanDiffPct": 0.01,
         "maxDiffPct": 0.01,
         "worstPair": "9762:760",
-        "generatedAt": "2026-12-09T07:49:27.795Z"
+        "generatedAt": "2026-12-10T21:00:04.885Z"
       },
       "pairs": [
         {
@@ -8057,7 +8122,7 @@
         "meanDiffPct": 0.04,
         "maxDiffPct": 0.07,
         "worstPair": "6:11063",
-        "generatedAt": "2026-12-09T07:49:27.795Z"
+        "generatedAt": "2026-12-10T21:00:04.885Z"
       },
       "pairs": [
         {
@@ -8163,7 +8228,7 @@
         "meanDiffPct": 0,
         "maxDiffPct": 0,
         "worstPair": "9762:731",
-        "generatedAt": "2026-12-09T07:49:27.795Z"
+        "generatedAt": "2026-12-10T21:00:04.885Z"
       },
       "pairs": [
         {
@@ -8230,7 +8295,7 @@
         "meanDiffPct": 0,
         "maxDiffPct": 0,
         "worstPair": "9762:739",
-        "generatedAt": "2026-12-09T07:49:27.795Z"
+        "generatedAt": "2026-12-10T21:00:04.885Z"
       },
       "pairs": [
         {
@@ -8297,7 +8362,7 @@
         "meanDiffPct": 0.05,
         "maxDiffPct": 0.08,
         "worstPair": "514:10844",
-        "generatedAt": "2026-12-09T07:49:27.795Z"
+        "generatedAt": "2026-12-10T21:00:04.885Z"
       },
       "pairs": [
         {
@@ -8619,7 +8684,7 @@
         "meanDiffPct": 0.02,
         "maxDiffPct": 0.03,
         "worstPair": "524:511",
-        "generatedAt": "2026-12-09T07:49:27.795Z"
+        "generatedAt": "2026-12-10T21:00:04.885Z"
       },
       "pairs": [
         {
@@ -8715,7 +8780,7 @@
         "meanDiffPct": 0.03,
         "maxDiffPct": 0.05,
         "worstPair": "7768:19969",
-        "generatedAt": "2026-12-09T07:49:27.795Z"
+        "generatedAt": "2026-12-10T21:00:04.885Z"
       },
       "pairs": [
         {
@@ -8858,7 +8923,7 @@
         "meanDiffPct": 0.3,
         "maxDiffPct": 0.6,
         "worstPair": "7753:4609",
-        "generatedAt": "2026-12-09T07:49:27.795Z"
+        "generatedAt": "2026-12-10T21:00:04.885Z"
       },
       "pairs": [
         {
@@ -8954,7 +9019,7 @@
         "meanDiffPct": 2.02,
         "maxDiffPct": 2.02,
         "worstPair": "9762:899",
-        "generatedAt": "2026-12-09T07:49:27.795Z"
+        "generatedAt": "2026-12-10T21:00:04.885Z"
       },
       "pairs": [
         {
@@ -9021,7 +9086,7 @@
         "meanDiffPct": 0,
         "maxDiffPct": 0,
         "worstPair": "9762:868",
-        "generatedAt": "2026-12-09T07:49:27.795Z"
+        "generatedAt": "2026-12-10T21:00:04.885Z"
       },
       "pairs": [
         {
@@ -9088,7 +9153,7 @@
         "meanDiffPct": 2,
         "maxDiffPct": 2,
         "worstPair": "9762:903",
-        "generatedAt": "2026-12-09T07:49:27.795Z"
+        "generatedAt": "2026-12-10T21:00:04.885Z"
       },
       "pairs": [
         {
@@ -9155,7 +9220,7 @@
         "meanDiffPct": 0.06,
         "maxDiffPct": 0.1,
         "worstPair": "9762:871",
-        "generatedAt": "2026-12-09T07:49:27.795Z"
+        "generatedAt": "2026-12-10T21:00:04.885Z"
       },
       "pairs": [
         {
@@ -9261,7 +9326,7 @@
         "meanDiffPct": 0.05,
         "maxDiffPct": 0.05,
         "worstPair": "9762:891",
-        "generatedAt": "2026-12-09T07:49:27.795Z"
+        "generatedAt": "2026-12-10T21:00:04.885Z"
       },
       "pairs": [
         {
@@ -9394,7 +9459,7 @@
         "meanDiffPct": 0.02,
         "maxDiffPct": 0.03,
         "worstPair": "9762:881",
-        "generatedAt": "2026-12-09T07:49:27.795Z"
+        "generatedAt": "2026-12-10T21:00:04.885Z"
       },
       "pairs": [
         {
@@ -9500,7 +9565,7 @@
         "meanDiffPct": 0.02,
         "maxDiffPct": 0.03,
         "worstPair": "589:17677",
-        "generatedAt": "2026-12-09T07:49:27.795Z"
+        "generatedAt": "2026-12-10T21:00:04.885Z"
       },
       "pairs": [
         {
@@ -9616,7 +9681,7 @@
         "meanDiffPct": 0.24,
         "maxDiffPct": 0.24,
         "worstPair": "3729:12962",
-        "generatedAt": "2026-12-09T07:49:27.795Z"
+        "generatedAt": "2026-12-10T21:00:04.885Z"
       },
       "pairs": [
         {
@@ -9736,7 +9801,7 @@
         "meanDiffPct": 0.06,
         "maxDiffPct": 0.06,
         "worstPair": "3729:13362",
-        "generatedAt": "2026-12-09T07:49:27.795Z"
+        "generatedAt": "2026-12-10T21:00:04.885Z"
       },
       "pairs": [
         {
@@ -9803,7 +9868,7 @@
         "meanDiffPct": 1.98,
         "maxDiffPct": 1.98,
         "worstPair": "7753:4779",
-        "generatedAt": "2026-12-09T07:49:27.795Z"
+        "generatedAt": "2026-12-10T21:00:04.885Z"
       },
       "pairs": [
         {
@@ -9870,7 +9935,7 @@
         "meanDiffPct": null,
         "maxDiffPct": null,
         "worstPair": null,
-        "generatedAt": "2026-12-09T07:49:27.795Z"
+        "generatedAt": "2026-12-10T21:00:04.885Z"
       },
       "pairs": [
         {
@@ -9934,7 +9999,7 @@
         "meanDiffPct": 3.07,
         "maxDiffPct": 4.36,
         "worstPair": "4331:7192",
-        "generatedAt": "2026-12-09T07:49:27.795Z"
+        "generatedAt": "2026-12-10T21:00:04.885Z"
       },
       "pairs": [
         {
@@ -10030,7 +10095,7 @@
         "meanDiffPct": 2.36,
         "maxDiffPct": 3.08,
         "worstPair": "348:13222",
-        "generatedAt": "2026-12-09T07:49:27.795Z"
+        "generatedAt": "2026-12-10T21:00:04.885Z"
       },
       "pairs": [
         {
@@ -10126,7 +10191,7 @@
         "meanDiffPct": 13.69,
         "maxDiffPct": 16.43,
         "worstPair": "348:14984",
-        "generatedAt": "2026-12-09T07:49:27.795Z"
+        "generatedAt": "2026-12-10T21:00:04.885Z"
       },
       "pairs": [
         {
@@ -10222,7 +10287,7 @@
         "meanDiffPct": 1.94,
         "maxDiffPct": 2.21,
         "worstPair": "321:11146",
-        "generatedAt": "2026-12-09T07:49:27.795Z"
+        "generatedAt": "2026-12-10T21:00:04.885Z"
       },
       "pairs": [
         {
@@ -10318,7 +10383,7 @@
         "meanDiffPct": 6.12,
         "maxDiffPct": 6.12,
         "worstPair": "197:19744",
-        "generatedAt": "2026-12-09T07:49:27.795Z"
+        "generatedAt": "2026-12-10T21:00:04.885Z"
       },
       "pairs": [
         {
@@ -10385,7 +10450,7 @@
         "meanDiffPct": 1.46,
         "maxDiffPct": 1.46,
         "worstPair": "197:19740",
-        "generatedAt": "2026-12-09T07:49:27.795Z"
+        "generatedAt": "2026-12-10T21:00:04.885Z"
       },
       "pairs": [
         {
@@ -10452,7 +10517,7 @@
         "meanDiffPct": 3.15,
         "maxDiffPct": 3.15,
         "worstPair": "197:19743",
-        "generatedAt": "2026-12-09T07:49:27.795Z"
+        "generatedAt": "2026-12-10T21:00:04.885Z"
       },
       "pairs": [
         {
@@ -10523,7 +10588,7 @@
         "meanDiffPct": 1.34,
         "maxDiffPct": 1.34,
         "worstPair": "197:19742",
-        "generatedAt": "2026-12-09T07:49:27.795Z"
+        "generatedAt": "2026-12-10T21:00:04.885Z"
       },
       "pairs": [
         {
@@ -10590,7 +10655,7 @@
         "meanDiffPct": 2.02,
         "maxDiffPct": 2.02,
         "worstPair": "197:23153",
-        "generatedAt": "2026-12-09T07:49:27.795Z"
+        "generatedAt": "2026-12-10T21:00:04.885Z"
       },
       "pairs": [
         {
@@ -10657,7 +10722,7 @@
         "meanDiffPct": 1.2,
         "maxDiffPct": 1.2,
         "worstPair": "6031:11534",
-        "generatedAt": "2026-12-09T07:49:27.795Z"
+        "generatedAt": "2026-12-10T21:00:04.885Z"
       },
       "pairs": [
         {
@@ -10724,7 +10789,7 @@
         "meanDiffPct": 4.08,
         "maxDiffPct": 5.09,
         "worstPair": "7717:3642",
-        "generatedAt": "2026-12-09T07:49:27.795Z"
+        "generatedAt": "2026-12-10T21:00:04.885Z"
       },
       "pairs": [
         {
@@ -10850,7 +10915,7 @@
         "meanDiffPct": 18.01,
         "maxDiffPct": 27.14,
         "worstPair": "18:9387",
-        "generatedAt": "2026-12-09T07:49:27.795Z"
+        "generatedAt": "2026-12-10T21:00:04.885Z"
       },
       "pairs": [
         {
@@ -10973,7 +11038,7 @@
         "meanDiffPct": 2.98,
         "maxDiffPct": 5.83,
         "worstPair": "348:15902",
-        "generatedAt": "2026-12-09T07:49:27.795Z"
+        "generatedAt": "2026-12-10T21:00:04.885Z"
       },
       "pairs": [
         {
@@ -11069,7 +11134,7 @@
         "meanDiffPct": 1.57,
         "maxDiffPct": 3.06,
         "worstPair": "348:15897",
-        "generatedAt": "2026-12-09T07:49:27.795Z"
+        "generatedAt": "2026-12-10T21:00:04.885Z"
       },
       "pairs": [
         {
@@ -11165,7 +11230,7 @@
         "meanDiffPct": 2.46,
         "maxDiffPct": 4.72,
         "worstPair": "348:15971",
-        "generatedAt": "2026-12-09T07:49:27.795Z"
+        "generatedAt": "2026-12-10T21:00:04.885Z"
       },
       "pairs": [
         {
@@ -11261,7 +11326,7 @@
         "meanDiffPct": 2.63,
         "maxDiffPct": 5.14,
         "worstPair": "348:15920",
-        "generatedAt": "2026-12-09T07:49:27.795Z"
+        "generatedAt": "2026-12-10T21:00:04.885Z"
       },
       "pairs": [
         {
@@ -11357,7 +11422,7 @@
         "meanDiffPct": null,
         "maxDiffPct": null,
         "worstPair": null,
-        "generatedAt": "2026-12-09T07:49:27.795Z"
+        "generatedAt": "2026-12-10T21:00:04.885Z"
       },
       "pairs": [
         {
@@ -11453,7 +11518,7 @@
         "meanDiffPct": 0.28,
         "maxDiffPct": 0.28,
         "worstPair": "56:11759",
-        "generatedAt": "2026-12-09T07:49:27.795Z"
+        "generatedAt": "2026-12-10T21:00:04.885Z"
       },
       "pairs": [
         {
@@ -11549,7 +11614,7 @@
         "meanDiffPct": 2.08,
         "maxDiffPct": 2.93,
         "worstPair": "348:13174",
-        "generatedAt": "2026-12-09T07:49:27.795Z"
+        "generatedAt": "2026-12-10T21:00:04.885Z"
       },
       "pairs": [
         {
@@ -11645,7 +11710,7 @@
         "meanDiffPct": 7.67,
         "maxDiffPct": 10.91,
         "worstPair": "348:15148",
-        "generatedAt": "2026-12-09T07:49:27.795Z"
+        "generatedAt": "2026-12-10T21:00:04.885Z"
       },
       "pairs": [
         {
@@ -11741,7 +11806,7 @@
         "meanDiffPct": 0,
         "maxDiffPct": 0,
         "worstPair": "2171:21434",
-        "generatedAt": "2026-12-09T07:49:27.795Z"
+        "generatedAt": "2026-12-10T21:00:04.885Z"
       },
       "pairs": [
         {
@@ -11837,7 +11902,7 @@
         "meanDiffPct": 3.56,
         "maxDiffPct": 6.84,
         "worstPair": "348:13475",
-        "generatedAt": "2026-12-09T07:49:27.795Z"
+        "generatedAt": "2026-12-10T21:00:04.885Z"
       },
       "pairs": [
         {
@@ -11933,7 +11998,7 @@
         "meanDiffPct": 2.05,
         "maxDiffPct": 3.82,
         "worstPair": "348:15102",
-        "generatedAt": "2026-12-09T07:49:27.795Z"
+        "generatedAt": "2026-12-10T21:00:04.885Z"
       },
       "pairs": [
         {
@@ -12029,7 +12094,7 @@
         "meanDiffPct": 0,
         "maxDiffPct": 0,
         "worstPair": "2143:14658",
-        "generatedAt": "2026-12-09T07:49:27.795Z"
+        "generatedAt": "2026-12-10T21:00:04.885Z"
       },
       "pairs": [
         {
@@ -12125,7 +12190,7 @@
         "meanDiffPct": 0.55,
         "maxDiffPct": 0.56,
         "worstPair": "624:23642",
-        "generatedAt": "2026-12-09T07:49:27.795Z"
+        "generatedAt": "2026-12-10T21:00:04.885Z"
       },
       "pairs": [
         {
@@ -12221,7 +12286,7 @@
         "meanDiffPct": 2.54,
         "maxDiffPct": 2.62,
         "worstPair": "2136:2352",
-        "generatedAt": "2026-12-09T07:49:27.795Z"
+        "generatedAt": "2026-12-10T21:00:04.885Z"
       },
       "pairs": [
         {
@@ -12499,7 +12564,7 @@
         "meanDiffPct": 0.7,
         "maxDiffPct": 0.7,
         "worstPair": "2104:22325",
-        "generatedAt": "2026-12-09T07:49:27.795Z"
+        "generatedAt": "2026-12-10T21:00:04.885Z"
       },
       "pairs": [
         {
@@ -12566,7 +12631,7 @@
         "meanDiffPct": 0.48,
         "maxDiffPct": 0.54,
         "worstPair": "2153:7835",
-        "generatedAt": "2026-12-09T07:49:27.795Z"
+        "generatedAt": "2026-12-10T21:00:04.885Z"
       },
       "pairs": [
         {
@@ -12662,7 +12727,7 @@
         "meanDiffPct": 0,
         "maxDiffPct": 0,
         "worstPair": "2087:8485",
-        "generatedAt": "2026-12-09T07:49:27.795Z"
+        "generatedAt": "2026-12-10T21:00:04.885Z"
       },
       "pairs": [
         {
@@ -12729,7 +12794,7 @@
         "meanDiffPct": 0,
         "maxDiffPct": 0,
         "worstPair": "2087:8483",
-        "generatedAt": "2026-12-09T07:49:27.795Z"
+        "generatedAt": "2026-12-10T21:00:04.885Z"
       },
       "pairs": [
         {
@@ -12796,7 +12861,7 @@
         "meanDiffPct": 0.04,
         "maxDiffPct": 0.04,
         "worstPair": "322:9322",
-        "generatedAt": "2026-12-09T07:49:27.795Z"
+        "generatedAt": "2026-12-10T21:00:04.885Z"
       },
       "pairs": [
         {
@@ -12892,7 +12957,7 @@
         "meanDiffPct": 0.07,
         "maxDiffPct": 0.07,
         "worstPair": "2153:7973",
-        "generatedAt": "2026-12-09T07:49:27.795Z"
+        "generatedAt": "2026-12-10T21:00:04.885Z"
       },
       "pairs": [
         {
@@ -12959,7 +13024,7 @@
         "meanDiffPct": 0.04,
         "maxDiffPct": 0.04,
         "worstPair": "2103:22303",
-        "generatedAt": "2026-12-09T07:49:27.795Z"
+        "generatedAt": "2026-12-10T21:00:04.885Z"
       },
       "pairs": [
         {
@@ -13026,7 +13091,7 @@
         "meanDiffPct": 0,
         "maxDiffPct": 0,
         "worstPair": "2103:22298",
-        "generatedAt": "2026-12-09T07:49:27.795Z"
+        "generatedAt": "2026-12-10T21:00:04.885Z"
       },
       "pairs": [
         {
@@ -13093,7 +13158,7 @@
         "meanDiffPct": 0,
         "maxDiffPct": 0,
         "worstPair": "2087:8491",
-        "generatedAt": "2026-12-09T07:49:27.795Z"
+        "generatedAt": "2026-12-10T21:00:04.885Z"
       },
       "pairs": [
         {
@@ -13160,7 +13225,7 @@
         "meanDiffPct": 0,
         "maxDiffPct": 0,
         "worstPair": "2087:8490",
-        "generatedAt": "2026-12-09T07:49:27.795Z"
+        "generatedAt": "2026-12-10T21:00:04.885Z"
       },
       "pairs": [
         {
@@ -13227,7 +13292,7 @@
         "meanDiffPct": 8.08,
         "maxDiffPct": 9.52,
         "worstPair": "315:32713",
-        "generatedAt": "2026-12-09T07:49:27.795Z"
+        "generatedAt": "2026-12-10T21:00:04.885Z"
       },
       "pairs": [
         {
@@ -13393,7 +13458,7 @@
         "meanDiffPct": 0.52,
         "maxDiffPct": 0.72,
         "worstPair": "185:977",
-        "generatedAt": "2026-12-09T07:49:27.795Z"
+        "generatedAt": "2026-12-10T21:00:04.885Z"
       },
       "pairs": [
         {
@@ -13725,6 +13790,500 @@
           "pass": null
         }
       ]
+    },
+    "calendar": {
+      "title": "Calendar",
+      "priority": {
+        "depth": 0,
+        "leaf": false
+      },
+      "summary": {
+        "passPct": 1,
+        "variants": 1,
+        "diffed": 1,
+        "pass": 1,
+        "fail": 0,
+        "noStory": 0,
+        "noBaseline": 0,
+        "deferred": 0,
+        "unsupported": 0,
+        "ignored": 0,
+        "slotHug": 0,
+        "meanDiffPct": 0.44,
+        "maxDiffPct": 0.44,
+        "worstPair": "4333:9262"
+      },
+      "previous": {
+        "passPct": 1,
+        "variants": 1,
+        "diffed": 1,
+        "pass": 1,
+        "fail": 0,
+        "noStory": 0,
+        "noBaseline": 0,
+        "deferred": 0,
+        "unsupported": 0,
+        "ignored": 0,
+        "slotHug": 0,
+        "meanDiffPct": 0.44,
+        "maxDiffPct": 0.44,
+        "worstPair": "4333:9262",
+        "generatedAt": "2026-12-11T18:51:33.345Z"
+      },
+      "pairs": [
+        {
+          "nodeId": "4333:9262",
+          "config": {},
+          "storyId": "components-calendar--default",
+          "url": "http://localhost:6007/iframe.html?id=components-calendar--default&viewMode=story",
+          "status": "diffed",
+          "pass": true,
+          "dims": {
+            "baseline": [
+              636,
+              608
+            ],
+            "render": [
+              636,
+              608
+            ],
+            "dw": 0,
+            "dh": 0
+          },
+          "diffPixels": 1694,
+          "diffPct": 0.44,
+          "passPct": 1,
+          "diffPng": "diff/react/components/calendar/4333-9262.png",
+          "triptychPng": "diff/react/components/calendar/4333-9262.triptych.png"
+        }
+      ]
+    },
+    "calendarButton": {
+      "title": "Calendar Button",
+      "priority": {
+        "depth": 0,
+        "leaf": false
+      },
+      "summary": {
+        "passPct": 1,
+        "variants": 7,
+        "diffed": 6,
+        "pass": 6,
+        "fail": 0,
+        "noStory": 0,
+        "noBaseline": 0,
+        "deferred": 1,
+        "unsupported": 0,
+        "ignored": 0,
+        "slotHug": 0,
+        "meanDiffPct": 0,
+        "maxDiffPct": 0,
+        "worstPair": "4333:9360"
+      },
+      "previous": {
+        "passPct": 1,
+        "variants": 7,
+        "diffed": 6,
+        "pass": 6,
+        "fail": 0,
+        "noStory": 0,
+        "noBaseline": 0,
+        "deferred": 1,
+        "unsupported": 0,
+        "ignored": 0,
+        "slotHug": 0,
+        "meanDiffPct": 0,
+        "maxDiffPct": 0,
+        "worstPair": "4333:9360",
+        "generatedAt": "2026-12-11T18:51:33.345Z"
+      },
+      "pairs": [
+        {
+          "nodeId": "4333:9360",
+          "config": {
+            "State": "Default"
+          },
+          "storyId": "components-calendar-button--default",
+          "url": "http://localhost:6007/iframe.html?id=components-calendar-button--default&viewMode=story&args=number:1",
+          "status": "diffed",
+          "pass": true,
+          "dims": {
+            "baseline": [
+              80,
+              80
+            ],
+            "render": [
+              80,
+              80
+            ],
+            "dw": 0,
+            "dh": 0
+          },
+          "diffPixels": 0,
+          "diffPct": 0,
+          "passPct": 1,
+          "diffPng": "diff/react/components/calendarButton/4333-9360.png",
+          "triptychPng": "diff/react/components/calendarButton/4333-9360.triptych.png"
+        },
+        {
+          "nodeId": "4333:9362",
+          "config": {
+            "State": "Hover"
+          },
+          "storyId": null,
+          "url": null,
+          "status": "deferred-interaction",
+          "pass": null
+        },
+        {
+          "nodeId": "4333:9364",
+          "config": {
+            "State": "Active"
+          },
+          "storyId": "components-calendar-button--state-active",
+          "url": "http://localhost:6007/iframe.html?id=components-calendar-button--state-active&viewMode=story&args=number:1",
+          "status": "diffed",
+          "pass": true,
+          "dims": {
+            "baseline": [
+              80,
+              80
+            ],
+            "render": [
+              80,
+              80
+            ],
+            "dw": 0,
+            "dh": 0
+          },
+          "diffPixels": 0,
+          "diffPct": 0,
+          "passPct": 1,
+          "diffPng": "diff/react/components/calendarButton/4333-9364.png",
+          "triptychPng": "diff/react/components/calendarButton/4333-9364.triptych.png"
+        },
+        {
+          "nodeId": "4333:11025",
+          "config": {
+            "State": "Hidden"
+          },
+          "storyId": "components-calendar-button--state-hidden",
+          "url": "http://localhost:6007/iframe.html?id=components-calendar-button--state-hidden&viewMode=story&args=number:1",
+          "status": "diffed",
+          "pass": true,
+          "dims": {
+            "baseline": [
+              80,
+              80
+            ],
+            "render": [
+              80,
+              80
+            ],
+            "dw": 0,
+            "dh": 0
+          },
+          "diffPixels": 0,
+          "diffPct": 0,
+          "passPct": 1,
+          "diffPng": "diff/react/components/calendarButton/4333-11025.png",
+          "triptychPng": "diff/react/components/calendarButton/4333-11025.triptych.png"
+        },
+        {
+          "nodeId": "4333:9366",
+          "config": {
+            "State": "Disabled"
+          },
+          "storyId": "components-calendar-button--state-disabled",
+          "url": "http://localhost:6007/iframe.html?id=components-calendar-button--state-disabled&viewMode=story&args=number:1",
+          "status": "diffed",
+          "pass": true,
+          "dims": {
+            "baseline": [
+              80,
+              80
+            ],
+            "render": [
+              80,
+              80
+            ],
+            "dw": 0,
+            "dh": 0
+          },
+          "diffPixels": 0,
+          "diffPct": 0,
+          "passPct": 1,
+          "diffPng": "diff/react/components/calendarButton/4333-9366.png",
+          "triptychPng": "diff/react/components/calendarButton/4333-9366.triptych.png"
+        },
+        {
+          "nodeId": "4333:9368",
+          "config": {
+            "State": "Range"
+          },
+          "storyId": "components-calendar-button--state-range",
+          "url": "http://localhost:6007/iframe.html?id=components-calendar-button--state-range&viewMode=story&args=number:1",
+          "status": "diffed",
+          "pass": true,
+          "dims": {
+            "baseline": [
+              80,
+              80
+            ],
+            "render": [
+              80,
+              80
+            ],
+            "dw": 0,
+            "dh": 0
+          },
+          "diffPixels": 0,
+          "diffPct": 0,
+          "passPct": 1,
+          "diffPng": "diff/react/components/calendarButton/4333-9368.png",
+          "triptychPng": "diff/react/components/calendarButton/4333-9368.triptych.png"
+        },
+        {
+          "nodeId": "4333:9370",
+          "config": {
+            "State": "Range Disabled"
+          },
+          "storyId": "components-calendar-button--state-range-disabled",
+          "url": "http://localhost:6007/iframe.html?id=components-calendar-button--state-range-disabled&viewMode=story&args=number:1",
+          "status": "diffed",
+          "pass": true,
+          "dims": {
+            "baseline": [
+              80,
+              80
+            ],
+            "render": [
+              80,
+              80
+            ],
+            "dw": 0,
+            "dh": 0
+          },
+          "diffPixels": 0,
+          "diffPct": 0,
+          "passPct": 1,
+          "diffPng": "diff/react/components/calendarButton/4333-9370.png",
+          "triptychPng": "diff/react/components/calendarButton/4333-9370.triptych.png"
+        }
+      ]
+    },
+    "calendarMonthField": {
+      "title": "Calendar Month Field",
+      "priority": {
+        "depth": 0,
+        "leaf": false
+      },
+      "summary": {
+        "passPct": 5,
+        "variants": 1,
+        "diffed": 1,
+        "pass": 1,
+        "fail": 0,
+        "noStory": 0,
+        "noBaseline": 0,
+        "deferred": 0,
+        "unsupported": 0,
+        "ignored": 0,
+        "slotHug": 0,
+        "meanDiffPct": 4.69,
+        "maxDiffPct": 4.69,
+        "worstPair": "4333:10557"
+      },
+      "previous": {
+        "passPct": 1,
+        "variants": 1,
+        "diffed": 1,
+        "pass": 0,
+        "fail": 1,
+        "noStory": 0,
+        "noBaseline": 0,
+        "deferred": 0,
+        "unsupported": 0,
+        "ignored": 0,
+        "slotHug": 0,
+        "meanDiffPct": 4.69,
+        "maxDiffPct": 4.69,
+        "worstPair": "4333:10557",
+        "generatedAt": "2026-12-11T18:51:33.345Z"
+      },
+      "pairs": [
+        {
+          "nodeId": "4333:10557",
+          "config": {},
+          "storyId": "components-calendar-month-field--default",
+          "url": "http://localhost:6007/iframe.html?id=components-calendar-month-field--default&viewMode=story&args=label:!null;open:!false;value:September",
+          "status": "diffed",
+          "pass": true,
+          "dims": {
+            "baseline": [
+              480,
+              56
+            ],
+            "render": [
+              480,
+              56
+            ],
+            "dw": 0,
+            "dh": 0
+          },
+          "nodeOverflow": [
+            1,
+            1
+          ],
+          "diffPixels": 1261,
+          "diffPct": 4.69,
+          "passPct": 5,
+          "diffPng": "diff/react/components/calendarMonthField/4333-10557.png",
+          "triptychPng": "diff/react/components/calendarMonthField/4333-10557.triptych.png"
+        }
+      ]
+    },
+    "calendarSelectGroup": {
+      "title": "Calendar Select Group",
+      "priority": {
+        "depth": 0,
+        "leaf": false
+      },
+      "summary": {
+        "passPct": 5.5,
+        "variants": 1,
+        "diffed": 1,
+        "pass": 1,
+        "fail": 0,
+        "noStory": 0,
+        "noBaseline": 0,
+        "deferred": 0,
+        "unsupported": 0,
+        "ignored": 0,
+        "slotHug": 0,
+        "meanDiffPct": 5.07,
+        "maxDiffPct": 5.07,
+        "worstPair": "4333:10858"
+      },
+      "previous": {
+        "passPct": 1,
+        "variants": 1,
+        "diffed": 1,
+        "pass": 0,
+        "fail": 1,
+        "noStory": 0,
+        "noBaseline": 0,
+        "deferred": 0,
+        "unsupported": 0,
+        "ignored": 0,
+        "slotHug": 0,
+        "meanDiffPct": 5.07,
+        "maxDiffPct": 5.07,
+        "worstPair": "4333:10858",
+        "generatedAt": "2026-12-11T18:51:33.345Z"
+      },
+      "pairs": [
+        {
+          "nodeId": "4333:10858",
+          "config": {},
+          "storyId": "components-calendar-select-group--default",
+          "url": "http://localhost:6007/iframe.html?id=components-calendar-select-group--default&viewMode=story",
+          "status": "diffed",
+          "pass": true,
+          "dims": {
+            "baseline": [
+              368,
+              56
+            ],
+            "render": [
+              368,
+              56
+            ],
+            "dw": 0,
+            "dh": 0
+          },
+          "nodeOverflow": [
+            1,
+            1
+          ],
+          "diffPixels": 1044,
+          "diffPct": 5.07,
+          "passPct": 5.5,
+          "diffPng": "diff/react/components/calendarSelectGroup/4333-10858.png",
+          "triptychPng": "diff/react/components/calendarSelectGroup/4333-10858.triptych.png"
+        }
+      ]
+    },
+    "calendarYearField": {
+      "title": "Calendar Year Field",
+      "priority": {
+        "depth": 0,
+        "leaf": false
+      },
+      "summary": {
+        "passPct": 4.5,
+        "variants": 1,
+        "diffed": 1,
+        "pass": 1,
+        "fail": 0,
+        "noStory": 0,
+        "noBaseline": 0,
+        "deferred": 0,
+        "unsupported": 0,
+        "ignored": 0,
+        "slotHug": 0,
+        "meanDiffPct": 4.19,
+        "maxDiffPct": 4.19,
+        "worstPair": "4333:12221"
+      },
+      "previous": {
+        "passPct": 1,
+        "variants": 1,
+        "diffed": 1,
+        "pass": 0,
+        "fail": 1,
+        "noStory": 0,
+        "noBaseline": 0,
+        "deferred": 0,
+        "unsupported": 0,
+        "ignored": 0,
+        "slotHug": 0,
+        "meanDiffPct": 4.19,
+        "maxDiffPct": 4.19,
+        "worstPair": "4333:12221",
+        "generatedAt": "2026-12-11T18:51:33.345Z"
+      },
+      "pairs": [
+        {
+          "nodeId": "4333:12221",
+          "config": {},
+          "storyId": "components-calendar-year-field--default",
+          "url": "http://localhost:6007/iframe.html?id=components-calendar-year-field--default&viewMode=story&args=value:2025",
+          "status": "diffed",
+          "pass": true,
+          "dims": {
+            "baseline": [
+              480,
+              56
+            ],
+            "render": [
+              480,
+              56
+            ],
+            "dw": 0,
+            "dh": 0
+          },
+          "nodeOverflow": [
+            1,
+            1
+          ],
+          "diffPixels": 1126,
+          "diffPct": 4.19,
+          "passPct": 4.5,
+          "diffPng": "diff/react/components/calendarYearField/4333-12221.png",
+          "triptychPng": "diff/react/components/calendarYearField/4333-12221.triptych.png"
+        }
+      ]
     }
   },
   "compositions": {
@@ -13765,7 +14324,7 @@
         "meanDiffPct": 5.96,
         "maxDiffPct": 5.96,
         "worstPair": "321:9427",
-        "generatedAt": "2026-12-09T07:49:27.795Z"
+        "generatedAt": "2026-12-10T21:00:04.885Z"
       },
       "pairs": [
         {
@@ -13836,7 +14395,7 @@
         "meanDiffPct": 44.17,
         "maxDiffPct": 44.17,
         "worstPair": "321:9970",
-        "generatedAt": "2026-12-09T07:49:27.795Z"
+        "generatedAt": "2026-12-10T21:00:04.885Z"
       },
       "pairs": [
         {
@@ -13907,7 +14466,7 @@
         "meanDiffPct": 2.85,
         "maxDiffPct": 2.85,
         "worstPair": "321:9718",
-        "generatedAt": "2026-12-09T07:49:27.795Z"
+        "generatedAt": "2026-12-10T21:00:04.885Z"
       },
       "pairs": [
         {
@@ -13978,7 +14537,7 @@
         "meanDiffPct": 32.62,
         "maxDiffPct": 32.62,
         "worstPair": "321:9974",
-        "generatedAt": "2026-12-09T07:49:27.795Z"
+        "generatedAt": "2026-12-10T21:00:04.885Z"
       },
       "pairs": [
         {
@@ -14049,7 +14608,7 @@
         "meanDiffPct": 1.19,
         "maxDiffPct": 1.19,
         "worstPair": "227:18235",
-        "generatedAt": "2026-12-09T07:49:27.795Z"
+        "generatedAt": "2026-12-10T21:00:04.885Z"
       },
       "pairs": [
         {
@@ -14120,7 +14679,7 @@
         "meanDiffPct": 8.53,
         "maxDiffPct": 8.53,
         "worstPair": "315:30280",
-        "generatedAt": "2026-12-09T07:49:27.795Z"
+        "generatedAt": "2026-12-10T21:00:04.885Z"
       },
       "pairs": [
         {
@@ -14191,7 +14750,7 @@
         "meanDiffPct": 8.69,
         "maxDiffPct": 8.69,
         "worstPair": "321:9967",
-        "generatedAt": "2026-12-09T07:49:27.795Z"
+        "generatedAt": "2026-12-10T21:00:04.885Z"
       },
       "pairs": [
         {

@@ -1,0 +1,39 @@
+title: Calendar Button
+anatomy:
+  root:
+    type: container
+  dayPicker:
+    type: text
+    $extensions:
+      com.figma:
+        name: Day picker
+props:
+  state:
+    type: string
+    default: Default
+    enum:
+      - Default
+      - Hover
+      - Active
+      - Disabled
+      - Range
+      - Range Disabled
+      - Hidden
+    nullable: false
+    $extensions:
+      com.figma:
+        name: State
+  number:
+    type: string
+    examples:
+      - "1"
+    $extensions:
+      com.figma:
+        name: Number
+metadata:
+  source:
+    pageId: 4333:9150
+    nodeId: 4333:9359
+    nodeType: COMPONENT_SET
+  lastUpdated: 2026-12-11T18:39:26.000Z
+  concern: api

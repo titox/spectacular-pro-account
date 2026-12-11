@@ -1,0 +1,252 @@
+default:
+  layout:
+    - root:
+        - label
+        - select:
+            - september
+            - chevronDown
+            - options:
+                - january
+                - february
+                - march
+                - april
+                - may
+                - june
+                - july
+                - august
+                - september
+                - october
+                - november
+                - december
+  elements:
+    root:
+      styles:
+        width: 240
+        layoutMode: VERTICAL
+        layoutSizingVertical: HUG
+        itemSpacing:
+          $token: Size/Space/200
+          $type: dimension
+    label:
+      styles:
+        visible:
+          if:
+            condition:
+              operation: isNull
+              args:
+                value:
+                  $binding: "#/props/label"
+            then: false
+            else: true
+        width: 240
+        height: 22
+        textColor:
+          $token: Color/Text/Default/Default
+          $type: color
+        typography:
+          $token: Body Base
+          $type: typography
+      content:
+        $binding: "#/props/label"
+    select:
+      styles:
+        cornerRadius:
+          $token: Size/Radius/200
+          $type: dimension
+        primaryAxisSizingMode: FIXED
+        crossAxisAlignment: CENTER
+        layoutMode: HORIZONTAL
+        layoutSizingHorizontal: FILL
+        layoutSizingVertical: HUG
+        strokes:
+          $token: Color/Border/Default/Default
+          $type: color
+        strokeAlign: CENTER
+        strokeWeight:
+          $token: Size/Stroke/Border
+          $type: dimension
+        itemSpacing:
+          $token: Size/Space/200
+          $type: dimension
+        padding:
+          $token: Size/Space/150
+          $type: dimension
+        backgroundColor:
+          $token: Color/Background/Default/Default
+          $type: color
+    september:
+      styles:
+        layoutSizingHorizontal: HUG
+        layoutSizingVertical: HUG
+        textColor:
+          $token: Color/Text/Default/Default
+          $type: color
+        typography:
+          $token: Body Base
+          $type: typography
+      content: September
+    chevronDown:
+      styles:
+        width: 16
+        height: 16
+        fillColor:
+          $token: Color/Icon/Default/Default
+          $type: color
+      content: chevronDown
+    options:
+      styles:
+        visible:
+          $binding: "#/props/open"
+        cornerRadius:
+          $token: Size/Radius/200
+          $type: dimension
+        crossAxisAlignment: CENTER
+        layoutMode: VERTICAL
+        position: ABSOLUTE
+        top: 8
+        start: 8
+        strokes:
+          $token: Color/Border/Default/Default
+          $type: color
+        strokeWeight: 1
+        itemSpacing:
+          $token: Size/Space/200
+          $type: dimension
+        padding:
+          $token: Size/Space/200
+          $type: dimension
+        effects:
+          $token: Drop Shadow/200
+          $type: effects
+        backgroundColor:
+          $token: Color/Background/Default/Default
+          $type: color
+    january:
+      styles:
+        layoutSizingHorizontal: HUG
+        layoutSizingVertical: HUG
+        textColor:
+          $token: Color/Text/Default/Default
+          $type: color
+        typography:
+          $token: Body Base
+          $type: typography
+      content: January
+    february:
+      styles:
+        layoutSizingHorizontal: HUG
+        layoutSizingVertical: HUG
+        textColor:
+          $token: Color/Text/Default/Default
+          $type: color
+        typography:
+          $token: Body Base
+          $type: typography
+      content: February
+    march:
+      styles:
+        layoutSizingHorizontal: HUG
+        layoutSizingVertical: HUG
+        textColor:
+          $token: Color/Text/Default/Default
+          $type: color
+        typography:
+          $token: Body Base
+          $type: typography
+      content: March
+    april:
+      styles:
+        layoutSizingHorizontal: HUG
+        layoutSizingVertical: HUG
+        textColor:
+          $token: Color/Text/Default/Default
+          $type: color
+        typography:
+          $token: Body Base
+          $type: typography
+      content: April
+    may:
+      styles:
+        layoutSizingHorizontal: HUG
+        layoutSizingVertical: HUG
+        textColor:
+          $token: Color/Text/Default/Default
+          $type: color
+        typography:
+          $token: Body Base
+          $type: typography
+      content: May
+    june:
+      styles:
+        layoutSizingHorizontal: HUG
+        layoutSizingVertical: HUG
+        textColor:
+          $token: Color/Text/Default/Default
+          $type: color
+        typography:
+          $token: Body Base
+          $type: typography
+      content: June
+    july:
+      styles:
+        layoutSizingHorizontal: HUG
+        layoutSizingVertical: HUG
+        textColor:
+          $token: Color/Text/Default/Default
+          $type: color
+        typography:
+          $token: Body Base
+          $type: typography
+      content: July
+    august:
+      styles:
+        layoutSizingHorizontal: HUG
+        layoutSizingVertical: HUG
+        textColor:
+          $token: Color/Text/Default/Default
+          $type: color
+        typography:
+          $token: Body Base
+          $type: typography
+      content: August
+    october:
+      styles:
+        layoutSizingHorizontal: HUG
+        layoutSizingVertical: HUG
+        textColor:
+          $token: Color/Text/Default/Default
+          $type: color
+        typography:
+          $token: Body Base
+          $type: typography
+      content: October
+    november:
+      styles:
+        layoutSizingHorizontal: HUG
+        layoutSizingVertical: HUG
+        textColor:
+          $token: Color/Text/Default/Default
+          $type: color
+        typography:
+          $token: Body Base
+          $type: typography
+      content: November
+    december:
+      styles:
+        layoutSizingHorizontal: HUG
+        layoutSizingVertical: HUG
+        textColor:
+          $token: Color/Text/Default/Default
+          $type: color
+        typography:
+          $token: Body Base
+          $type: typography
+      content: December
+variants: []
+metadata:
+  source:
+    pageId: 4333:9150
+    nodeId: 4333:10557
+    nodeType: COMPONENT
+  lastUpdated: 2026-12-11T18:39:26.000Z
+  concern: variants

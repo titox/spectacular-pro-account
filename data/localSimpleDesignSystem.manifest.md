@@ -1,9 +1,9 @@
 # Component Manifest
 
 **Scan format version:** 2  
-**Generated:** 2026-12-08T16:19:28.687Z  
+**Generated:** 2026-12-11T18:39:54.388Z  
 **File:** <workspace>/data/localSimpleDesignSystem.file
-**File last modified:** 2026-12-08T16:15:31Z
+**File last modified:** 2026-12-11T18:39:26Z
 
 ---
 
@@ -29,11 +29,11 @@
 | [x] | Button | 4185:3778 | COMPONENT_SET | NONE |
 | [x] | Button Danger | 185:852 | COMPONENT_SET | NONE |
 | [x] | Button Group | 2072:9432 | COMPONENT_SET | NONE |
-| [ ] | Calendar | 4333:9262 | COMPONENT | NONE |
-| [ ] | Calendar Button | 4333:9359 | COMPONENT_SET | NONE |
-| [ ] | Calendar Month Field | 4333:10557 | COMPONENT | NONE |
-| [ ] | Calendar Select Group | 4333:10858 | COMPONENT | NONE |
-| [ ] | Calendar Year Field | 4333:12221 | COMPONENT | NONE |
+| [x] | Calendar | 4333:9262 | COMPONENT | NONE |
+| [x] | Calendar Button | 4333:9359 | COMPONENT_SET | NONE |
+| [x] | Calendar Month Field | 4333:10557 | COMPONENT | NONE |
+| [x] | Calendar Select Group | 4333:10858 | COMPONENT | NONE |
+| [x] | Calendar Year Field | 4333:12221 | COMPONENT | NONE |
 | [x] | Card | 2142:11380 | COMPONENT_SET | READY_FOR_DEV |
 | [x] | Card (Slot) | 6062:16211 | COMPONENT | READY_FOR_DEV |
 | [ ] | Card Grid Content List | 348:13407 | COMPONENT_SET | NONE |

@@ -1,6 +1,6 @@
 # React: fidelity to Figma
 
-Generated 2026-12-09T07:50:49.605Z · platform: React · baseline: Figma exports · scale 2 · default threshold 0.12 · default passPct 1%
+Generated 2026-12-11T18:51:48.828Z · platform: React · baseline: Figma exports · scale 2 · default threshold 0.12 · default passPct 1%
 
 ## Components
 
@@ -14,6 +14,11 @@ Generated 2026-12-09T07:50:49.605Z · platform: React · baseline: Figma exports
 | button | 0 | 18 | 0 | 0% | 18 |  | 0.47 | 0.65 | 1.5% | 0.00 |
 | Danger | 0 | 8 | 0 | 0% | 8 |  | 0.52 | 0.72 | 1% | 0.00 |
 | Group | 1 | 3 | 2 | 40% | 5 |  | 1.02 | 2.89 | 1% | 0.00 |
+| calendar | 0 | 1 | 0 | 0% | 1 |  | 0.44 | 0.44 | 1% | 0.00 |
+| Button | 0 | 6 | 0 | 0% | 6 |  | 0 | 0 | 1% | 0.00 |
+| MonthField | 0 | 1 | 0 | 0% | 1 |  | 4.69 | 4.69 | 5% | 0.00 |
+| SelectGroup | 0 | 1 | 0 | 0% | 1 |  | 5.07 | 5.07 | 5.5% | 0.00 |
+| YearField | 0 | 1 | 0 | 0% | 1 |  | 4.19 | 4.19 | 4.5% | 0.00 |
 | card | 0 | 0 | 0 | 0% | 0 |  | — | — | 1% | — |
 | GridIcon | 0 | 0 | 2 | 100% | 2 |  | 2.36 | 3.08 | 1% | 0.00 |
 | GridPricing | 0 | 0 | 2 | 100% | 2 |  | 13.69 | 16.43 | 1% | 0.00 |
@@ -88,7 +93,7 @@ Generated 2026-12-09T07:50:49.605Z · platform: React · baseline: Figma exports
 | ContentHeading | 0 | 2 | 0 | 0% | 2 |  | 0.48 | 0.54 | 1% | 0.00 |
 | ContentTitle | 0 | 2 | 0 | 0% | 2 |  | 0.16 | 0.24 | 1% | 0.00 |
 | Emphasis | 0 | 1 | 0 | 0% | 1 |  | 0 | 0 | 1% | 0.00 |
-| Heading | 0 | 0 | 0 | 0% | 0 |  | — | — | 1% | — |
+| Heading | 0 | 1 | 0 | 0% | 1 |  | 0.52 | 0.52 | 1% | 0.00 |
 | Link | 0 | 1 | 0 | 0% | 1 |  | 0 | 0 | 1% | 0.00 |
 | LinkList | 0 | 2 | 0 | 0% | 2 |  | 0.04 | 0.04 | 1% | 0.00 |
 | LinkListItem | 0 | 1 | 0 | 0% | 1 |  | 0.07 | 0.07 | 1% | 0.00 |
@@ -121,6 +126,9 @@ These results don't fail a run. A page is built from components, so when a compo
 
 Exported larger than the component; the baseline is cropped to the node box before scoring.
 
+- MonthField — 1 variant, up to 1×1px beyond the node
+- SelectGroup — 1 variant, up to 1×1px beyond the node
+- YearField — 1 variant, up to 1×1px beyond the node
 - Field — 3 variants, up to 1×0px beyond the node
 - InputField — 6 variants, up to 1×1px beyond the node
 - PickerField — 6 variants, up to 1×1px beyond the node

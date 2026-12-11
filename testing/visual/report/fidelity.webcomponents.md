@@ -1,6 +1,6 @@
 # Web Components: fidelity to Figma
 
-Generated 2026-12-09T07:51:16.096Z · platform: Web Components · baseline: Figma exports · scale 2 · default threshold 0.12 · default passPct 1%
+Generated 2026-12-11T18:51:49.330Z · platform: Web Components · baseline: Figma exports · scale 2 · default threshold 0.12 · default passPct 1%
 
 ## Components
 
@@ -14,6 +14,11 @@ Generated 2026-12-09T07:51:16.096Z · platform: Web Components · baseline: Figm
 | button | 0 | 18 | 0 | 0% | 18 |  | 0.57 | 1.12 | 1.5% | 0.00 |
 | Danger | 0 | 4 | 4 | 25% | 8 |  | 0.53 | 1.03 | 1% | 0.00 |
 | Group | 1 | 3 | 2 | 40% | 5 |  | 1.02 | 2.89 | 1% | 0.00 |
+| calendar | 0 | 1 | 0 | 0% | 1 |  | 0.44 | 0.44 | 1% | 0.00 |
+| Button | 0 | 6 | 0 | 0% | 6 |  | 0 | 0 | 1% | 0.00 |
+| MonthField | 0 | 1 | 0 | 0% | 1 |  | 4.69 | 4.69 | 5% | 0.00 |
+| SelectGroup | 0 | 1 | 0 | 0% | 1 |  | 5.07 | 5.07 | 5.5% | 0.00 |
+| YearField | 0 | 1 | 0 | 0% | 1 |  | 4.19 | 4.19 | 4.5% | 0.00 |
 | card | 0 | 0 | 0 | 0% | 0 |  | — | — | 1% | — |
 | GridIcon | 0 | 0 | 2 | 100% | 2 |  | 2.27 | 2.89 | 1% | 0.00 |
 | GridPricing | 0 | 0 | 2 | 100% | 2 |  | 18.7 | 26.59 | 1% | 0.00 |
@@ -23,7 +28,7 @@ Generated 2026-12-09T07:51:16.096Z · platform: Web Components · baseline: Figm
 | InputField | 0 | 6 | 0 | 0% | 6 |  | 3.07 | 3.62 | 4.5% | 0.00 |
 | PickerField | 0 | 6 | 0 | 0% | 6 |  | 3.58 | 4.4 | 5% | 0.00 |
 | dialog | 2 | 1 | 0 | 0% | 1 |  | 0.79 | 0.79 | 1% | 0.00 |
-| Body | 1 | 0 | 2 | 100% | 2 |  | 1.16 | 1.23 | 1% | 0.00 |
+| Body | 1 | 0 | 2 | 100% | 2 |  | 1.29 | 1.32 | 1% | 0.00 |
 | footer | 0 | 0 | 2 | 100% | 2 |  | 1.94 | 2.21 | 1% | 0.00 |
 | Contact | 2 | 0 | 1 | 100% | 1 |  | 1.47 | 1.47 | 1% | 0.00 |
 | ForgotPassword | 0 | 0 | 1 | 100% | 1 |  | 8.74 | 8.74 | 1% | 0.00 |
@@ -74,7 +79,7 @@ Generated 2026-12-09T07:51:16.096Z · platform: Web Components · baseline: Figm
 | search | 0 | 4 | 0 | 0% | 4 |  | 4.06 | 4.53 | 5.5% | 0.00 |
 | Field | 0 | 0 | 6 | 60% | 6 |  | 2.75 | 3.34 | 1% | 0.00 |
 | Field | 0 | 2 | 0 | 0% | 2 |  | 0.02 | 0.03 | 1% | 0.00 |
-| Card | 0 | 1 | 0 | 0% | 1 |  | 0.62 | 0.62 | 1% | 0.00 |
+| Card | 0 | 1 | 0 | 0% | 1 |  | 0.62 | 0.62 | 1% | — |
 | Field | 0 | 4 | 0 | 0% | 4 |  | 0.04 | 0.08 | 1% | 0.00 |
 | tab | 0 | 2 | 0 | 0% | 2 |  | 0.11 | 0.11 | 1% | 0.00 |
 | tabs | 0 | 1 | 0 | 0% | 1 |  | 0.06 | 0.06 | 1% | 0.00 |
@@ -88,7 +93,7 @@ Generated 2026-12-09T07:51:16.096Z · platform: Web Components · baseline: Figm
 | ContentHeading | 0 | 2 | 0 | 0% | 2 |  | 0.46 | 0.51 | 1% | 0.00 |
 | ContentTitle | 0 | 2 | 0 | 0% | 2 |  | 0.1 | 0.11 | 1% | 0.00 |
 | Emphasis | 0 | 1 | 0 | 0% | 1 |  | 0 | 0 | 1% | 0.00 |
-| Heading | 0 | 0 | 0 | 0% | 0 |  | — | — | 1% | — |
+| Heading | 0 | 1 | 0 | 0% | 1 |  | 0.52 | 0.52 | 1% | 0.00 |
 | Link | 0 | 1 | 0 | 0% | 1 |  | 0 | 0 | 1% | 0.00 |
 | LinkList | 0 | 2 | 0 | 0% | 2 |  | 0.04 | 0.04 | 1% | 0.00 |
 | LinkListItem | 0 | 1 | 0 | 0% | 1 |  | 0.07 | 0.07 | 1% | 0.00 |
@@ -101,7 +106,7 @@ Generated 2026-12-09T07:51:16.096Z · platform: Web Components · baseline: Figm
 | Subtitle | 0 | 1 | 0 | 0% | 1 |  | 0 | 0 | 1% | 0.00 |
 | TitleHero | 0 | 1 | 0 | 0% | 1 |  | 0 | 0 | 1% | 0.00 |
 | TitlePage | 0 | 1 | 0 | 0% | 1 |  | 0 | 0 | 1% | 0.00 |
-| tooltip | 0 | 0 | 4 | 100% | 4 |  | 10.26 | 11.59 | 1% | 2.18 |
+| tooltip | 0 | 0 | 4 | 100% | 4 |  | 10.26 | 11.59 | 1% | 0.00 |
 
 ## Compositions (informational)
 
@@ -121,6 +126,9 @@ These results don't fail a run. A page is built from components, so when a compo
 
 Exported larger than the component; the baseline is cropped to the node box before scoring.
 
+- MonthField — 1 variant, up to 1×1px beyond the node
+- SelectGroup — 1 variant, up to 1×1px beyond the node
+- YearField — 1 variant, up to 1×1px beyond the node
 - Field — 3 variants, up to 1×0px beyond the node
 - InputField — 6 variants, up to 1×1px beyond the node
 - PickerField — 6 variants, up to 1×1px beyond the node
@@ -177,9 +185,9 @@ Exported larger than the component; the baseline is cropped to the node box befo
 
 ## Body — worst failures
 
-- 1.23% (dw 0, dh 0) — {"Type":"Card"}
+- 1.32% (dw 0, dh -2) — {"Type":"Card"}
   - diff/webcomponents/components/dialogBody/9762-697.triptych.png
-- 1.08% (dw 0, dh 0) — {"Type":"Sheet"}
+- 1.25% (dw 0, dh 0) — {"Type":"Sheet"}
   - diff/webcomponents/components/dialogBody/228-12297.triptych.png
 
 ## footer — worst failures
