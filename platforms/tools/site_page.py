@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Build the published showcase page for one native platform.
 
-Usage: site_page.py <ios|android> <compare-dir> <out-dir> <java>
+Usage: site_page.py <ios|android> <compare-dir> <out-dir> <java> [storybook-href]
 Writes <out-dir>/index.html and copies the images it shows into <out-dir>/img/.
 The API reference (DocC or Dokka) is expected at <out-dir>/api/ (built by build_site.sh).
 """
@@ -85,6 +85,7 @@ def diffs(java, figma, renders):
 
 def main():
     plat, cdir, out, java = sys.argv[1:5]
+    storybook = sys.argv[5] if len(sys.argv) > 5 else '../'
     P = PLATFORMS[plat]
     img = os.path.join(out, 'img')
     os.makedirs(os.path.join(img, 'figma'), exist_ok=True)
@@ -149,7 +150,7 @@ footer a{{color:inherit}}
 right size; what is left is font smoothing.</p>
 <div class="btns"><a class="btn" href="{P['api']}">API reference ({P['api_tool']})</a>
 <a class="btn ghost" href="../{other}/">See {PLATFORMS[other]['title']}</a>
-<a class="btn ghost" href="../">Storybook</a></div>
+<a class="btn ghost" href="{storybook}">Storybook</a></div>
 </main></div>
 <main>
 <div class="stats">
