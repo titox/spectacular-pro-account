@@ -1,0 +1,7 @@
+meta:
+  concern: cardGridPricing
+  status: proposed
+  author: "Claude, from the spec"
+  updated: "2026-12-11"
+  sources:
+    - "specs/components/cardGridPricing/api.yaml"

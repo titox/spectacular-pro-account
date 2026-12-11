@@ -1,0 +1,27 @@
+meta:
+  concern: search
+  status: proposed
+  author: Claude, from the Figma component description
+  updated: "2026-12-11"
+  sources:
+    - Figma component Search (2236:14989), description sections PURPOSE, BEHAVIOUR and USAGE
+    - specs/components/search/api.yaml
+
+props:
+  - statement: "Set `state` to `Hover` or `Focus` yourself."
+    level: must-not
+    instead: "Set only `Default` or `Disabled`; pointer and keyboard interaction produce hover and focus."
+  - statement: "Use `valueType: Placeholder` for the empty prompt and `Filled` once there is a query."
+    level: should
+
+behavior:
+  - statement: "Use Search for query entry in toolbars, page headers, list filters and pickers."
+    level: should
+  - statement: "Use Search for input that is not a query."
+    level: must-not
+    alternatives:
+      - to: inputField
+  - statement: "Use Search to pick from a fixed set of options."
+    level: must-not
+    alternatives:
+      - to: selectField

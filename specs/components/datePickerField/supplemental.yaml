@@ -1,0 +1,46 @@
+meta:
+  concern: datePickerField
+  status: proposed
+  author: Claude, from the Figma component description and the hand-written overrides
+  updated: "2026-12-11"
+  sources:
+    - Figma component set Date Picker Field (4300:6892), description sections PURPOSE, BEHAVIOUR, COMPOSITION, USAGE and CODE GENERATION NOTES
+    - react/src/components/DatePickerField/component.tsx
+    - react/src/components/DatePickerField/overrides.css
+    - webcomponents/src/components/DatePickerField/overrides.css
+
+accessibility:
+  - intent: "The error message is linked to the input for assistive technology."
+    schemaGap:
+      path: component.schema.json#/definitions/StringProp
+      need: "a text prop cannot declare that it describes another element or which ARIA relationship links them"
+    platforms: [web]
+    checkedBy: manual
+  - intent: "With `state: Disabled` the input is taken out of the tab order."
+    schemaGap:
+      path: component.schema.json#/definitions/EnumProp
+      need: "an enum value cannot declare that it removes the input from keyboard focus"
+    platforms: [web]
+    checkedBy: manual
+
+behavior:
+  - intent: "The hover appearance comes from `:hover` and the focus ring from `:focus-visible`, not from separate variants."
+    schemaGap:
+      path: component.schema.json#/definitions/EnumProp
+      need: "the `Hover` and `Focus` values of `state` are visual states in Figma; an enum value cannot declare that it is driven by an interaction pseudo-class"
+    platforms: [web]
+    checkedBy: manual
+  - intent: "The calendar overlay, keyboard date entry, parsing and formatting are supplied by wiring the field to `calendar`; the field itself only shows the value."
+    schemaGap:
+      path: specs/components/datePickerField/api.yaml
+      need: "the spec holds the trigger icon and value text only and cannot describe behaviour wired to another component"
+    platforms: [react, webcomponents]
+    checkedBy: manual
+
+styles:
+  - intent: "With `valueType: Placeholder` and any `state` other than `Disabled` the value text uses `color-text-default-tertiary`; `Disabled` keeps its own colour."
+    schemaGap:
+      path: react/src/components/DatePickerField/overrides.css
+      need: "the value renders in a real input that the generated code does not mark with the value type, so the placeholder colour is applied by hand"
+    platforms: [react, webcomponents]
+    checkedBy: manual

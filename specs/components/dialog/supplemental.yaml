@@ -1,0 +1,22 @@
+meta:
+  concern: dialog
+  status: proposed
+  author: "Claude, from the spec and the hand-written overrides"
+  updated: "2026-12-11"
+  sources:
+    - "react/src/components/Dialog/component.tsx"
+    - "webcomponents/src/components/Dialog/component.ts"
+
+slotComposition:
+  - intent: "The dialog passes body content (`heading`, `body`, actions and the `slot` or `layer` content) through to its `dialogBody` instead of fixing it."
+    schemaGap:
+      path: "specs/components/dialog/api.yaml"
+      need: "the spec lists `dialogBody` as an instance with no props, so it cannot declare that the dialog forwards the body's props and slots"
+    platforms: [react, webcomponents]
+    checkedBy: manual
+  - intent: "The web component takes the body `type` as a property and forwards the body's `slot` for `Card` and `layer` for `Sheet`."
+    schemaGap:
+      path: "specs/components/dialog/api.yaml"
+      need: "the spec has no prop on `dialog` for choosing the nested body's `type`"
+    platforms: [webcomponents]
+    checkedBy: manual

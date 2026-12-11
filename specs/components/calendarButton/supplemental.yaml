@@ -1,0 +1,35 @@
+meta:
+  concern: calendarButton
+  status: proposed
+  author: Claude, from the spec and the hand-written overrides
+  updated: "2026-12-11"
+  sources:
+    - specs/components/calendarButton/api.yaml
+    - react/src/components/CalendarButton/component.tsx
+    - react/src/components/CalendarButton/overrides.css
+
+props:
+  - intent: "With `state: Active` the cell has the brand fill `Background/Brand/Default` and the text `Text/Brand/On Brand`."
+    schemaGap:
+      path: specs/components/calendarButton/variants.yaml
+      need: "the generated styles dropped the `Active` state; an enum value cannot declare the fill and text colour it applies"
+    platforms: [react, webcomponents]
+    checkedBy: manual
+  - intent: "With `state: Range` the cell has the fill `Background/Default/Secondary` and the text `Text/Brand/Default`."
+    schemaGap:
+      path: specs/components/calendarButton/variants.yaml
+      need: "the generated styles dropped the `Range` state; an enum value cannot declare the fill and text colour it applies"
+    platforms: [react, webcomponents]
+    checkedBy: manual
+  - intent: "With `state: Range Disabled` the text uses `Text/Disabled/Default` and the cell has no fill."
+    schemaGap:
+      path: specs/components/calendarButton/variants.yaml
+      need: "the generated styles dropped the `Range Disabled` state; an enum value cannot declare its colours"
+    platforms: [react, webcomponents]
+    checkedBy: manual
+  - intent: "With `state: Hidden` the number is invisible but the cell keeps its size, so the grid does not collapse."
+    schemaGap:
+      path: specs/components/calendarButton/variants.yaml
+      need: "an enum value cannot declare that a layer is hidden while the box keeps its size"
+    platforms: [react, webcomponents]
+    checkedBy: manual

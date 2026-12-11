@@ -1,0 +1,23 @@
+meta:
+  concern: header
+  status: proposed
+  author: Claude, from the spec
+  updated: "2026-12-11"
+  sources:
+    - specs/components/header/api.yaml
+    - specs/components/header/api.yaml
+
+props:
+  - statement: "Set `platform` to `Mobile` for narrow screens and `Desktop` for wide ones."
+    level: should
+  - statement: "Set `state` to `Open` with `platform: Desktop`."
+    level: must-not
+    instead: "Use `state: Open` with `platform: Mobile` only; the spec lists the Desktop and Open pair as invalid."
+
+behavior:
+  - statement: "Show the page navigation with `navigationPillList` and the sign-in area with `headerAuth`."
+    level: should
+  - statement: "Build a second header from loose buttons and links."
+    level: should-not
+    alternatives:
+      - to: navigationPillList

@@ -1,0 +1,55 @@
+aiChatBox:
+  variables:
+    - name: Color/Background/Default/Default
+      type: color
+      appliedAs: backgroundColor
+      appliedTo:
+        root: 1
+    - name: Color/Border/Default/Default
+      type: color
+      appliedAs: strokes
+      appliedTo:
+        root: 1
+    - name: Color/Text/Default/Default
+      type: color
+      appliedAs: textColor
+      appliedTo:
+        whatWouldYouLikeToKnow: 1
+    - name: Color/Text/Default/Tertiary
+      type: color
+      appliedAs: textColor
+      appliedTo:
+        whatWouldYouLikeToKnow: 1
+    - name: Size/Radius/400
+      type: dimension
+      appliedAs: cornerRadius
+      appliedTo:
+        root: 1
+    - name: Size/Space/200
+      type: dimension
+      appliedAs: itemSpacing
+      appliedTo:
+        block: 1
+    - name: Size/Space/400
+      type: dimension
+      appliedAs: padding
+      appliedTo:
+        root: 1
+    - name: Size/Space/600
+      type: dimension
+      appliedAs: itemSpacing
+      appliedTo:
+        root: 1
+    - name: Size/Stroke/Border
+      type: dimension
+      appliedAs: strokeWeight
+      appliedTo:
+        root: 1
+  colorStyles: []
+  textStyles:
+    - name: Body Base
+      type: typography
+      appliedAs: typography
+      appliedTo:
+        whatWouldYouLikeToKnow: 1
+  effectStyles: []

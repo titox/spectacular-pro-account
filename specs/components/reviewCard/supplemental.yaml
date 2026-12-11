@@ -1,0 +1,17 @@
+meta:
+  concern: reviewCard
+  status: proposed
+  author: Claude, from the spec and the hand-written overrides
+  updated: "2026-12-11"
+  sources:
+    - specs/components/reviewCard/api.yaml
+    - react/src/components/ReviewCard/overrides.css
+    - webcomponents/src/components/ReviewCard/overrides.css
+
+styles:
+  - intent: "The heading inside the card uses a line height of 29px and the body text a line height of 22px."
+    schemaGap:
+      path: specs/components/reviewCard/styles.yaml
+      need: "Figma rounds the generated line heights per text node; a style on the card cannot say that a rounding applies to the nested `textHeading` and `text` instances"
+    platforms: [react, webcomponents]
+    checkedBy: manual

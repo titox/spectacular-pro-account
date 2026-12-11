@@ -1,0 +1,18 @@
+meta:
+  concern: textStrong
+  status: proposed
+  author: Claude, from the spec and the hand-written overrides
+  updated: "2026-12-11"
+  sources:
+    - react/src/components/TextStrong/component.tsx
+    - react/src/components/TextStrong/overrides.css
+    - webcomponents/src/components/TextStrong/component.ts
+    - specs/components/textStrong/api.yaml
+
+styles:
+  - intent: "The text renders at font weight 600 (Semi Bold), set explicitly in code."
+    schemaGap:
+      path: specs/components/textStrong/styling.yaml
+      need: "the generated emit writes weight 700 for the Semi Bold style, and the spec cannot say which numeric weight a named style must resolve to"
+    platforms: [react, webcomponents]
+    checkedBy: manual

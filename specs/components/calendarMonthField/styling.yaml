@@ -1,0 +1,89 @@
+calendarMonthField:
+  variables:
+    - name: Color/Background/Default/Default
+      type: color
+      appliedAs: backgroundColor
+      appliedTo:
+        options: 1
+        select: 1
+    - name: Color/Border/Default/Default
+      type: color
+      appliedAs: strokes
+      appliedTo:
+        options: 1
+        select: 1
+    - name: Color/Icon/Default/Default
+      type: color
+      appliedAs: fillColor
+      appliedTo:
+        chevronDown: 1
+    - name: Color/Text/Default/Default
+      type: color
+      appliedAs: textColor
+      appliedTo:
+        april: 1
+        august: 1
+        december: 1
+        february: 1
+        january: 1
+        july: 1
+        june: 1
+        label: 1
+        march: 1
+        may: 1
+        november: 1
+        october: 1
+        september: 1
+    - name: Size/Radius/200
+      type: dimension
+      appliedAs: cornerRadius
+      appliedTo:
+        options: 1
+        select: 1
+    - name: Size/Space/150
+      type: dimension
+      appliedAs: padding
+      appliedTo:
+        select: 1
+    - name: Size/Space/200
+      type: dimension
+      appliedAs: itemSpacing
+      appliedTo:
+        options: 1
+        root: 1
+        select: 1
+    - name: Size/Space/200
+      type: dimension
+      appliedAs: padding
+      appliedTo:
+        options: 1
+    - name: Size/Stroke/Border
+      type: dimension
+      appliedAs: strokeWeight
+      appliedTo:
+        select: 1
+  colorStyles: []
+  textStyles:
+    - name: Body Base
+      type: typography
+      appliedAs: typography
+      appliedTo:
+        april: 1
+        august: 1
+        december: 1
+        february: 1
+        january: 1
+        july: 1
+        june: 1
+        label: 1
+        march: 1
+        may: 1
+        november: 1
+        october: 1
+        september: 1
+  effectStyles:
+    - name: Drop Shadow/200
+      type: effects
+      appliedAs: effects
+      appliedTo:
+        options: 1

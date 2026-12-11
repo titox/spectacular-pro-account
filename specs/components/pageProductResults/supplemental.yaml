@@ -1,0 +1,25 @@
+meta:
+  concern: pageProductResults
+  status: proposed
+  author: Claude, from the spec and the hand-written overrides
+  updated: "2026-12-11"
+  sources:
+    - specs/components/pageProductResults/api.yaml
+    - react/src/components/PageProductResults/component.tsx
+    - react/src/components/PageProductResults/overrides.css
+
+slotComposition:
+  - intent: "The content of `slot` is drawn once, in the filter menu; it is not passed on to the Tag Toggle Group in the filter bar."
+    schemaGap:
+      path: specs/components/pageProductResults/api.yaml
+      need: "the spec records `slot` and the nested `tagToggleGroup` separately, so the generated code passes the slot content to both and the filter options draw twice"
+    platforms: [react]
+    checkedBy: manual
+
+layout:
+  - intent: "With `platform: Mobile` the product grid hugs its content instead of filling the height of the page."
+    schemaGap:
+      path: specs/components/pageProductResults/variants.yaml
+      need: "the generated styles give the grid `flex: 1 0 0` in a column, which collapses the page to its padding; the Figma frame hugs the content"
+    platforms: [react]
+    checkedBy: manual

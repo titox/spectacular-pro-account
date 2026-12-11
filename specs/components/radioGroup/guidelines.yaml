@@ -1,0 +1,33 @@
+meta:
+  concern: radioGroup
+  status: proposed
+  author: "Claude, from the Figma component description"
+  updated: "2026-12-11"
+  sources:
+    - "Figma component Radio Group (3119:10470), description sections PURPOSE, BEHAVIOUR and USAGE"
+    - "specs/components/radioGroup/api.yaml"
+    - "specs/analysis/dependencies.byComponent.yaml"
+
+props:
+  - statement: "Use `orientation: horizontal` for two or three short labels."
+    level: should
+  - statement: "Use `orientation: vertical` for longer labels or options with descriptions."
+    level: should
+  - statement: "Use Radio Group when every option should be visible at once and only one can be chosen."
+    level: should
+
+slotComposition:
+  - statement: "Build each option from a `radioField`."
+    level: should
+  - statement: "Treat options as data and map over them."
+    level: should
+
+behavior:
+  - statement: "Use Radio Group for a long list of options."
+    level: should-not
+    alternatives:
+      - to: selectField
+  - statement: "Use Radio Group when more than one answer is allowed."
+    level: should-not
+    alternatives:
+      - to: checkboxGroup

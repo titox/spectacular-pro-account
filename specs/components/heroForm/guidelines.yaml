@@ -1,0 +1,21 @@
+meta:
+  concern: heroForm
+  status: proposed
+  author: Claude, from the spec
+  updated: "2026-12-11"
+  sources:
+    - specs/components/heroForm/api.yaml
+    - specs/components/heroForm/variants.yaml
+    - specs/analysis/dependencies.byComponent.yaml
+
+props:
+  - statement: "Set `platform: Mobile` for a small-screen layout and `platform: Desktop` otherwise."
+    level: should
+
+slotComposition:
+  - statement: "Use Hero Form for a hero that pairs the title block with a contact form (`formContact`)."
+    level: should
+  - statement: "Use Hero Form for a newsletter sign-up."
+    level: should-not
+    alternatives:
+      - to: heroNewsletter

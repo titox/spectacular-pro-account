@@ -1,0 +1,18 @@
+meta:
+  concern: formContact
+  status: proposed
+  author: Claude, from the spec and the hand-written overrides
+  updated: "2026-12-11"
+  sources:
+    - specs/components/formContact/api.yaml
+    - specs/analysis/dependencies.byComponent.yaml
+    - react/src/components/FormContact/component.tsx
+    - react/src/components/FormContact/overrides.css
+
+behavior:
+  - statement: "Build the fields from `inputField` and `textareaField` and the action from `buttonGroup`, as this form does."
+    level: should
+  - statement: "Use this form for fields other than the ones it holds."
+    level: should-not
+    alternatives:
+      - to: formSlot

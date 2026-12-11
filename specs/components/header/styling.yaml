@@ -1,0 +1,96 @@
+header:
+  variables:
+    - name: "[collection-name-unresolved]/Unavailable variable"
+      type: string
+      appliedAs: visible
+      appliedTo:
+        menu: 1
+      rawValue: false
+    - name: Color/Background/Default/Default
+      type: color
+      appliedAs: backgroundColor
+      appliedTo:
+        root: 1
+    - name: Color/Border/Default/Default
+      type: color
+      appliedAs: strokes
+      appliedTo:
+        root: 1
+    - name: Color/Icon/Brand/Default
+      type: color
+      appliedAs: fillColor
+      appliedTo:
+        menu: 1
+    - name: Color/Icon/Default/Default
+      type: color
+      appliedAs: fillColor
+      appliedTo:
+        icon: 1
+    - name: Color/Icon/Default/Default
+      type: color
+      appliedAs: strokes
+      appliedTo:
+        icon: 1
+    - name: Responsive/Device Width
+      type: dimension
+      appliedAs: width
+      appliedTo:
+        root: 1
+    - name: Size/Space/1600
+      type: dimension
+      appliedAs: itemSpacing
+      appliedTo:
+        root: 1
+    - name: Size/Space/600
+      type: dimension
+      appliedAs: itemSpacing.horizontal
+      appliedTo:
+        root: 1
+    - name: Size/Space/600
+      type: dimension
+      appliedAs: padding
+      appliedTo:
+        root: 1
+    - name: Size/Space/600
+      type: dimension
+      appliedAs: padding.end
+      appliedTo:
+        root: 1
+    - name: Size/Space/600
+      type: dimension
+      appliedAs: padding.start
+      appliedTo:
+        root: 1
+    - name: Size/Space/800
+      type: dimension
+      appliedAs: padding
+      appliedTo:
+        root: 1
+    - name: Size/Space/800
+      type: dimension
+      appliedAs: padding.bottom
+      appliedTo:
+        root: 1
+    - name: Size/Space/800
+      type: dimension
+      appliedAs: padding.top
+      appliedTo:
+        root: 1
+    - name: Size/Stroke/Border
+      type: dimension
+      appliedAs: strokeWeight.bottom
+      appliedTo:
+        root: 1
+    - name: Typography Primitives/Scale 07
+      type: dimension
+      appliedAs: height
+      appliedTo:
+        iconButton: 1
+    - name: Typography Primitives/Scale 07
+      type: dimension
+      appliedAs: width
+      appliedTo:
+        iconButton: 1
+  colorStyles: []
+  textStyles: []
+  effectStyles: []

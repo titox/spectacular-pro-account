@@ -1,0 +1,21 @@
+meta:
+  concern: heroNewsletter
+  status: proposed
+  author: Claude, from the spec
+  updated: "2026-12-11"
+  sources:
+    - specs/components/heroNewsletter/api.yaml
+    - specs/components/heroNewsletter/variants.yaml
+    - specs/analysis/dependencies.byComponent.yaml
+
+props:
+  - statement: "Set `platform: Mobile` for a small-screen layout and `platform: Desktop` otherwise."
+    level: should
+
+slotComposition:
+  - statement: "Use Hero Newsletter for a hero that pairs the title block with a newsletter sign-up (`formNewsletter`)."
+    level: should
+  - statement: "Use Hero Newsletter for a contact form."
+    level: should-not
+    alternatives:
+      - to: heroForm

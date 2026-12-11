@@ -1,0 +1,23 @@
+meta:
+  concern: tab
+  status: proposed
+  author: Claude, from the spec and the hand-written overrides
+  updated: "2026-12-11"
+  sources:
+    - specs/components/tab/api.yaml
+    - react/src/components/Tab/overrides.css
+
+props:
+  - statement: "Set `active` to `On` for the selected tab only, one at a time in a group."
+    level: should
+  - statement: "Set `state` to `Hover` yourself."
+    level: must-not
+    instead: "Leave `state` as `Default`; pointer interaction produces hover."
+
+behavior:
+  - statement: "Group Tab components in `tabs`."
+    level: should
+  - statement: "Use Tab to move between pages or routes."
+    level: should-not
+    alternatives:
+      - to: navigationPill

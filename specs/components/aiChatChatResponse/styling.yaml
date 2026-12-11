@@ -1,0 +1,25 @@
+aiChatChatResponse:
+  variables:
+    - name: Color/Icon/Default/Default
+      type: color
+      appliedAs: fillColor
+      appliedTo:
+        figma: 1
+    - name: Color/Text/Default/Default
+      type: color
+      appliedAs: textColor
+      appliedTo:
+        sureHereIsATypescriptCodeBlockForYourAnalogClockProjectItIsBuiltUsingReactAndUsesTheLocalTimeForLondonEnglandAsStandardLetMeKnowIfYouWouldLikeToMakeAnyRefinementsToTheCode: 1
+    - name: Size/Space/200
+      type: dimension
+      appliedAs: itemSpacing
+      appliedTo:
+        root: 1
+  colorStyles: []
+  textStyles:
+    - name: Body Base
+      type: typography
+      appliedAs: typography
+      appliedTo:
+        sureHereIsATypescriptCodeBlockForYourAnalogClockProjectItIsBuiltUsingReactAndUsesTheLocalTimeForLondonEnglandAsStandardLetMeKnowIfYouWouldLikeToMakeAnyRefinementsToTheCode: 1
+  effectStyles: []

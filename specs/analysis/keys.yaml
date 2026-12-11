@@ -1,9 +1,9 @@
 summary:
   namingConvention: null
   measured: false
-  totalComponents: 20
+  totalComponents: 107
   componentsWithDivergence: 0
-  totalNames: 185
+  totalNames: 661
   divergentNames: 0
   detections: 0
   causeDistribution: {}

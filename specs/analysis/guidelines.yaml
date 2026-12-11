@@ -1,25 +1,1535 @@
 summary:
-  specsWithDocument: 0
-  specsWithout: 27
-  rules: 0
-  proposed: 0
+  specsWithDocument: 114
+  specsWithout: 0
+  rules: 369
+  proposed: 114
   ratified: 0
-  unverifiable: 0
-byLevel: []
+  unverifiable: 369
+byLevel:
+  - level: may
+    rules: 33
+    specs:
+      - accordionItem
+      - card
+      - checkboxGroup
+      - dialogCookiesDesktop
+      - dialogCookiesMobileDark
+      - dialogCookiesMobileLight
+      - dialogUpgradeDesktopDark
+      - dialogUpgradeDesktopLight
+      - dialogUpgradeMobileDark
+      - dialogUpgradeMobileOverride
+      - footer
+      - heroSlot
+      - iconButton
+      - menu
+      - menuHeader
+      - menuSeparator
+      - navigationButton
+      - navigationButtonList
+      - navigationPillList
+      - pageProduct
+      - pricingCard
+      - productInfoCard
+      - sliderField
+      - switchField
+      - tag
+      - textLinkList
+      - textList
+      - tooltip
+  - level: must
+    rules: 1
+    specs:
+      - iconButton
+  - level: must-not
+    rules: 31
+    specs:
+      - button
+      - buttonDanger
+      - checkboxField
+      - datePickerField
+      - header
+      - headerAuth
+      - iconButton
+      - inputField
+      - menuItem
+      - navigationButton
+      - navigationPill
+      - search
+      - switchField
+      - tab
+      - textareaField
+  - level: should
+    rules: 178
+    specs:
+      - accordion
+      - accordionItem
+      - aiChatBox
+      - aiChatChatResponse
+      - aiChatCodeBlock
+      - aiChatUserMessage
+      - aiChatbot
+      - aiConversation
+      - aiSidebar
+      - avatar
+      - avatarBlock
+      - button
+      - buttonDanger
+      - buttonGroup
+      - calendar
+      - calendarButton
+      - calendarMonthField
+      - calendarSelectGroup
+      - calendarYearField
+      - cardGridIcon
+      - cardGridPricing
+      - cardSlot
+      - checkboxField
+      - checkboxGroup
+      - dateInputField
+      - datePickerField
+      - dialog
+      - dialogBody
+      - dialogCookiesDesktop
+      - dialogCookiesMobileDark
+      - dialogCookiesMobileLight
+      - dialogUpgradeDesktopDark
+      - dialogUpgradeDesktopLight
+      - dialogUpgradeMobileDark
+      - dialogUpgradeMobileOverride
+      - footer
+      - formContact
+      - formForgotPassword
+      - formLogIn
+      - formNewsletter
+      - formRegister
+      - formShipping
+      - formSlot
+      - header
+      - headerAuth
+      - heroActions
+      - heroBasic
+      - heroForm
+      - heroImage
+      - heroNewsletter
+      - heroSlot
+      - iconButton
+      - inputField
+      - menuHeading
+      - menuItem
+      - menuShortcut
+      - navigationButton
+      - navigationButtonList
+      - navigationPill
+      - navigationPillList
+      - notification
+      - pageAccordion
+      - pageProduct
+      - pageProductResults
+      - pagination
+      - paginationGap
+      - paginationList
+      - paginationNext
+      - paginationPage
+      - paginationPrevious
+      - panelImage
+      - panelImageContent
+      - panelImageContentReverse
+      - panelImageDouble
+      - pricingCard
+      - productInfoCard
+      - radioField
+      - radioGroup
+      - reviewCard
+      - search
+      - selectField
+      - sliderField
+      - statsCard
+      - switchField
+      - tab
+      - tabs
+      - tagToggle
+      - tagToggleGroup
+      - testimonialCard
+      - text
+      - textCode
+      - textContentHeading
+      - textContentTitle
+      - textEmphasis
+      - textHeading
+      - textLink
+      - textLinkList
+      - textLinkListItem
+      - textList
+      - textListItem
+      - textPrice
+      - textSmall
+      - textStrong
+      - textSubheading
+      - textSubtitle
+      - textTitleHero
+      - textTitlePage
+      - textareaField
+      - tooltip
+  - level: should-not
+    rules: 126
+    specs:
+      - accordion
+      - accordionItem
+      - aiChatBox
+      - aiChatChatResponse
+      - aiChatCodeBlock
+      - aiChatUserMessage
+      - aiChatbot
+      - aiSidebar
+      - avatar
+      - avatarBlock
+      - button
+      - buttonDanger
+      - buttonGroup
+      - calendar
+      - calendarButton
+      - calendarSelectGroup
+      - card
+      - cardGridIcon
+      - cardGridPricing
+      - cardSlot
+      - checkboxField
+      - checkboxGroup
+      - dateInputField
+      - dialog
+      - dialogBody
+      - dialogCookiesDesktop
+      - dialogCookiesMobileDark
+      - dialogCookiesMobileLight
+      - dialogUpgradeDesktopDark
+      - dialogUpgradeDesktopLight
+      - dialogUpgradeMobileDark
+      - dialogUpgradeMobileOverride
+      - footer
+      - formContact
+      - formForgotPassword
+      - formLogIn
+      - formNewsletter
+      - formRegister
+      - formShipping
+      - formSlot
+      - header
+      - heroActions
+      - heroBasic
+      - heroForm
+      - heroImage
+      - heroNewsletter
+      - heroSlot
+      - iconButton
+      - inputField
+      - menu
+      - menuHeader
+      - menuHeading
+      - menuItem
+      - menuSeparator
+      - menuShortcut
+      - navigationButton
+      - navigationButtonList
+      - navigationPillList
+      - notification
+      - pageAccordion
+      - pageProductResults
+      - pagination
+      - paginationGap
+      - paginationList
+      - paginationNext
+      - paginationPage
+      - paginationPrevious
+      - panelImage
+      - panelImageContent
+      - panelImageContentReverse
+      - panelImageDouble
+      - productInfoCard
+      - radioField
+      - radioGroup
+      - reviewCard
+      - selectField
+      - sliderField
+      - statsCard
+      - switchField
+      - tab
+      - tabs
+      - tag
+      - tagToggle
+      - tagToggleGroup
+      - testimonialCard
+      - text
+      - textCode
+      - textContentHeading
+      - textContentTitle
+      - textEmphasis
+      - textHeading
+      - textLink
+      - textLinkList
+      - textLinkListItem
+      - textList
+      - textListItem
+      - textPrice
+      - textSmall
+      - textStrong
+      - textSubheading
+      - textSubtitle
+      - textTitleHero
+      - textTitlePage
+      - textareaField
 prohibitionsWithoutRemedy: []
 remedyForm:
-  alternatives: 0
-  instead: 0
-  both: 0
-  none: 0
-byConcern: []
-bySpec: []
+  alternatives: 89
+  instead: 51
+  both: 17
+  none: 212
+byConcern:
+  - concern: anatomy
+    rules: 2
+    specs:
+      - paginationGap
+    levels:
+      - should
+      - should-not
+  - concern: props
+    rules: 188
+    specs:
+      - accordionItem
+      - aiChatBox
+      - aiChatCodeBlock
+      - aiChatbot
+      - aiConversation
+      - aiSidebar
+      - avatar
+      - avatarBlock
+      - button
+      - buttonDanger
+      - buttonGroup
+      - calendarButton
+      - calendarMonthField
+      - calendarYearField
+      - cardGridIcon
+      - cardGridPricing
+      - checkboxField
+      - checkboxGroup
+      - dateInputField
+      - datePickerField
+      - dialogBody
+      - footer
+      - header
+      - headerAuth
+      - heroActions
+      - heroBasic
+      - heroForm
+      - heroImage
+      - heroNewsletter
+      - heroSlot
+      - iconButton
+      - inputField
+      - menuItem
+      - menuShortcut
+      - navigationButton
+      - navigationButtonList
+      - navigationPill
+      - navigationPillList
+      - notification
+      - pageAccordion
+      - pageProduct
+      - pageProductResults
+      - paginationNext
+      - paginationPage
+      - paginationPrevious
+      - panelImage
+      - panelImageContent
+      - panelImageContentReverse
+      - panelImageDouble
+      - pricingCard
+      - productInfoCard
+      - radioField
+      - radioGroup
+      - search
+      - selectField
+      - sliderField
+      - statsCard
+      - switchField
+      - tab
+      - tag
+      - tagToggle
+      - text
+      - textCode
+      - textContentHeading
+      - textContentTitle
+      - textEmphasis
+      - textHeading
+      - textLink
+      - textLinkList
+      - textLinkListItem
+      - textList
+      - textListItem
+      - textPrice
+      - textSmall
+      - textStrong
+      - textSubheading
+      - textSubtitle
+      - textTitleHero
+      - textTitlePage
+      - textareaField
+      - tooltip
+    levels:
+      - may
+      - must-not
+      - should
+      - should-not
+  - concern: slotComposition
+    rules: 76
+    specs:
+      - accordion
+      - avatarBlock
+      - card
+      - cardGridIcon
+      - cardGridPricing
+      - cardSlot
+      - checkboxGroup
+      - datePickerField
+      - dialog
+      - dialogCookiesDesktop
+      - dialogCookiesMobileDark
+      - dialogCookiesMobileLight
+      - dialogUpgradeDesktopDark
+      - dialogUpgradeDesktopLight
+      - dialogUpgradeMobileDark
+      - dialogUpgradeMobileOverride
+      - footer
+      - formSlot
+      - heroActions
+      - heroBasic
+      - heroForm
+      - heroImage
+      - heroNewsletter
+      - heroSlot
+      - notification
+      - pageAccordion
+      - pageProduct
+      - pageProductResults
+      - pagination
+      - paginationList
+      - panelImageContent
+      - panelImageContentReverse
+      - pricingCard
+      - productInfoCard
+      - radioGroup
+      - reviewCard
+      - tabs
+      - tagToggle
+      - tagToggleGroup
+      - testimonialCard
+      - tooltip
+    levels:
+      - may
+      - should
+      - should-not
+  - concern: accessibility
+    rules: 2
+    specs:
+      - iconButton
+    levels:
+      - must
+      - should
+  - concern: behavior
+    rules: 88
+    specs:
+      - aiChatBox
+      - aiChatChatResponse
+      - aiChatCodeBlock
+      - aiChatUserMessage
+      - aiChatbot
+      - aiSidebar
+      - button
+      - buttonDanger
+      - buttonGroup
+      - calendar
+      - calendarSelectGroup
+      - checkboxField
+      - dateInputField
+      - dialog
+      - formContact
+      - formForgotPassword
+      - formLogIn
+      - formNewsletter
+      - formRegister
+      - formShipping
+      - header
+      - inputField
+      - menu
+      - menuHeader
+      - menuHeading
+      - menuItem
+      - menuSeparator
+      - menuShortcut
+      - navigationButton
+      - navigationPill
+      - notification
+      - radioField
+      - radioGroup
+      - search
+      - sliderField
+      - statsCard
+      - switchField
+      - tab
+      - tag
+      - tagToggle
+    levels:
+      - may
+      - must-not
+      - should
+      - should-not
+  - concern: layout
+    rules: 13
+    specs:
+      - accordionItem
+      - card
+      - dialogBody
+      - dialogCookiesDesktop
+      - dialogCookiesMobileDark
+      - dialogCookiesMobileLight
+      - dialogUpgradeDesktopDark
+      - dialogUpgradeDesktopLight
+      - dialogUpgradeMobileDark
+      - dialogUpgradeMobileOverride
+    levels:
+      - may
+      - should
+      - should-not
+bySpec:
+  - spec: inputField
+    rules: 9
+    concerns:
+      - behavior
+      - props
+    levels:
+      - must-not
+      - should
+      - should-not
+    status: proposed
+  - spec: button
+    rules: 7
+    concerns:
+      - behavior
+      - props
+    levels:
+      - must-not
+      - should
+      - should-not
+    status: proposed
+  - spec: buttonDanger
+    rules: 7
+    concerns:
+      - behavior
+      - props
+    levels:
+      - must-not
+      - should
+      - should-not
+    status: proposed
+  - spec: iconButton
+    rules: 7
+    concerns:
+      - accessibility
+      - props
+    levels:
+      - may
+      - must
+      - must-not
+      - should
+      - should-not
+    status: proposed
+  - spec: navigationPill
+    rules: 7
+    concerns:
+      - behavior
+      - props
+    levels:
+      - must-not
+      - should
+    status: proposed
+  - spec: radioGroup
+    rules: 7
+    concerns:
+      - behavior
+      - props
+      - slotComposition
+    levels:
+      - should
+      - should-not
+    status: proposed
+  - spec: checkboxField
+    rules: 6
+    concerns:
+      - behavior
+      - props
+    levels:
+      - must-not
+      - should
+      - should-not
+    status: proposed
+  - spec: dateInputField
+    rules: 6
+    concerns:
+      - behavior
+      - props
+    levels:
+      - should
+      - should-not
+    status: proposed
+  - spec: datePickerField
+    rules: 6
+    concerns:
+      - props
+      - slotComposition
+    levels:
+      - must-not
+      - should
+    status: proposed
+  - spec: menuItem
+    rules: 6
+    concerns:
+      - behavior
+      - props
+    levels:
+      - must-not
+      - should
+      - should-not
+    status: proposed
+  - spec: navigationButton
+    rules: 6
+    concerns:
+      - behavior
+      - props
+    levels:
+      - may
+      - must-not
+      - should
+      - should-not
+    status: proposed
+  - spec: notification
+    rules: 6
+    concerns:
+      - behavior
+      - props
+      - slotComposition
+    levels:
+      - should
+      - should-not
+    status: proposed
+  - spec: radioField
+    rules: 6
+    concerns:
+      - behavior
+      - props
+    levels:
+      - should
+      - should-not
+    status: proposed
+  - spec: sliderField
+    rules: 6
+    concerns:
+      - behavior
+      - props
+    levels:
+      - may
+      - should
+      - should-not
+    status: proposed
+  - spec: switchField
+    rules: 6
+    concerns:
+      - behavior
+      - props
+    levels:
+      - may
+      - must-not
+      - should
+      - should-not
+    status: proposed
+  - spec: buttonGroup
+    rules: 5
+    concerns:
+      - behavior
+      - props
+    levels:
+      - should
+      - should-not
+    status: proposed
+  - spec: search
+    rules: 5
+    concerns:
+      - behavior
+      - props
+    levels:
+      - must-not
+      - should
+    status: proposed
+  - spec: avatar
+    rules: 4
+    concerns:
+      - props
+    levels:
+      - should
+      - should-not
+    status: proposed
+  - spec: avatarBlock
+    rules: 4
+    concerns:
+      - props
+      - slotComposition
+    levels:
+      - should
+      - should-not
+    status: proposed
+  - spec: calendarButton
+    rules: 4
+    concerns:
+      - props
+    levels:
+      - should
+      - should-not
+    status: proposed
+  - spec: dialogBody
+    rules: 4
+    concerns:
+      - layout
+      - props
+    levels:
+      - should
+      - should-not
+    status: proposed
+  - spec: header
+    rules: 4
+    concerns:
+      - behavior
+      - props
+    levels:
+      - must-not
+      - should
+      - should-not
+    status: proposed
+  - spec: pageProductResults
+    rules: 4
+    concerns:
+      - props
+      - slotComposition
+    levels:
+      - should
+      - should-not
+    status: proposed
+  - spec: selectField
+    rules: 4
+    concerns:
+      - props
+    levels:
+      - should
+      - should-not
+    status: proposed
+  - spec: tab
+    rules: 4
+    concerns:
+      - behavior
+      - props
+    levels:
+      - must-not
+      - should
+      - should-not
+    status: proposed
+  - spec: tag
+    rules: 4
+    concerns:
+      - behavior
+      - props
+    levels:
+      - may
+      - should-not
+    status: proposed
+  - spec: textareaField
+    rules: 4
+    concerns:
+      - props
+    levels:
+      - must-not
+      - should
+      - should-not
+    status: proposed
+  - spec: textLinkList
+    rules: 4
+    concerns:
+      - props
+    levels:
+      - may
+      - should
+      - should-not
+    status: proposed
+  - spec: textList
+    rules: 4
+    concerns:
+      - props
+    levels:
+      - may
+      - should
+      - should-not
+    status: proposed
+  - spec: accordionItem
+    rules: 3
+    concerns:
+      - layout
+      - props
+    levels:
+      - may
+      - should
+      - should-not
+    status: proposed
+  - spec: aiChatbot
+    rules: 3
+    concerns:
+      - behavior
+      - props
+    levels:
+      - should
+      - should-not
+    status: proposed
+  - spec: aiChatBox
+    rules: 3
+    concerns:
+      - behavior
+      - props
+    levels:
+      - should
+      - should-not
+    status: proposed
+  - spec: aiChatCodeBlock
+    rules: 3
+    concerns:
+      - behavior
+      - props
+    levels:
+      - should
+      - should-not
+    status: proposed
+  - spec: aiSidebar
+    rules: 3
+    concerns:
+      - behavior
+      - props
+    levels:
+      - should
+      - should-not
+    status: proposed
+  - spec: calendar
+    rules: 3
+    concerns:
+      - behavior
+    levels:
+      - should
+      - should-not
+    status: proposed
+  - spec: cardGridIcon
+    rules: 3
+    concerns:
+      - props
+      - slotComposition
+    levels:
+      - should
+      - should-not
+    status: proposed
+  - spec: cardGridPricing
+    rules: 3
+    concerns:
+      - props
+      - slotComposition
+    levels:
+      - should
+      - should-not
+    status: proposed
+  - spec: checkboxGroup
+    rules: 3
+    concerns:
+      - props
+      - slotComposition
+    levels:
+      - may
+      - should
+      - should-not
+    status: proposed
+  - spec: dialog
+    rules: 3
+    concerns:
+      - behavior
+      - slotComposition
+    levels:
+      - should
+      - should-not
+    status: proposed
+  - spec: dialogCookiesDesktop
+    rules: 3
+    concerns:
+      - layout
+      - slotComposition
+    levels:
+      - may
+      - should
+      - should-not
+    status: proposed
+  - spec: dialogCookiesMobileDark
+    rules: 3
+    concerns:
+      - layout
+      - slotComposition
+    levels:
+      - may
+      - should
+      - should-not
+    status: proposed
+  - spec: dialogCookiesMobileLight
+    rules: 3
+    concerns:
+      - layout
+      - slotComposition
+    levels:
+      - may
+      - should
+      - should-not
+    status: proposed
+  - spec: dialogUpgradeDesktopDark
+    rules: 3
+    concerns:
+      - layout
+      - slotComposition
+    levels:
+      - may
+      - should
+      - should-not
+    status: proposed
+  - spec: dialogUpgradeDesktopLight
+    rules: 3
+    concerns:
+      - layout
+      - slotComposition
+    levels:
+      - may
+      - should
+      - should-not
+    status: proposed
+  - spec: dialogUpgradeMobileDark
+    rules: 3
+    concerns:
+      - layout
+      - slotComposition
+    levels:
+      - may
+      - should
+      - should-not
+    status: proposed
+  - spec: dialogUpgradeMobileOverride
+    rules: 3
+    concerns:
+      - layout
+      - slotComposition
+    levels:
+      - may
+      - should
+      - should-not
+    status: proposed
+  - spec: footer
+    rules: 3
+    concerns:
+      - props
+      - slotComposition
+    levels:
+      - may
+      - should
+      - should-not
+    status: proposed
+  - spec: formLogIn
+    rules: 3
+    concerns:
+      - behavior
+    levels:
+      - should
+      - should-not
+    status: proposed
+  - spec: formShipping
+    rules: 3
+    concerns:
+      - behavior
+    levels:
+      - should
+      - should-not
+    status: proposed
+  - spec: heroActions
+    rules: 3
+    concerns:
+      - props
+      - slotComposition
+    levels:
+      - should
+      - should-not
+    status: proposed
+  - spec: heroBasic
+    rules: 3
+    concerns:
+      - props
+      - slotComposition
+    levels:
+      - should
+      - should-not
+    status: proposed
+  - spec: heroForm
+    rules: 3
+    concerns:
+      - props
+      - slotComposition
+    levels:
+      - should
+      - should-not
+    status: proposed
+  - spec: heroImage
+    rules: 3
+    concerns:
+      - props
+      - slotComposition
+    levels:
+      - should
+      - should-not
+    status: proposed
+  - spec: heroNewsletter
+    rules: 3
+    concerns:
+      - props
+      - slotComposition
+    levels:
+      - should
+      - should-not
+    status: proposed
+  - spec: heroSlot
+    rules: 3
+    concerns:
+      - props
+      - slotComposition
+    levels:
+      - may
+      - should
+      - should-not
+    status: proposed
+  - spec: menu
+    rules: 3
+    concerns:
+      - behavior
+    levels:
+      - may
+      - should-not
+    status: proposed
+  - spec: menuShortcut
+    rules: 3
+    concerns:
+      - behavior
+      - props
+    levels:
+      - should
+      - should-not
+    status: proposed
+  - spec: navigationButtonList
+    rules: 3
+    concerns:
+      - props
+    levels:
+      - may
+      - should
+      - should-not
+    status: proposed
+  - spec: navigationPillList
+    rules: 3
+    concerns:
+      - props
+    levels:
+      - may
+      - should
+      - should-not
+    status: proposed
+  - spec: pageAccordion
+    rules: 3
+    concerns:
+      - props
+      - slotComposition
+    levels:
+      - should
+      - should-not
+    status: proposed
+  - spec: pageProduct
+    rules: 3
+    concerns:
+      - props
+      - slotComposition
+    levels:
+      - may
+      - should
+    status: proposed
+  - spec: panelImageContent
+    rules: 3
+    concerns:
+      - props
+      - slotComposition
+    levels:
+      - should
+      - should-not
+    status: proposed
+  - spec: panelImageContentReverse
+    rules: 3
+    concerns:
+      - props
+      - slotComposition
+    levels:
+      - should
+      - should-not
+    status: proposed
+  - spec: pricingCard
+    rules: 3
+    concerns:
+      - props
+      - slotComposition
+    levels:
+      - may
+      - should
+    status: proposed
+  - spec: productInfoCard
+    rules: 3
+    concerns:
+      - props
+      - slotComposition
+    levels:
+      - may
+      - should
+      - should-not
+    status: proposed
+  - spec: statsCard
+    rules: 3
+    concerns:
+      - behavior
+      - props
+    levels:
+      - should
+      - should-not
+    status: proposed
+  - spec: tagToggle
+    rules: 3
+    concerns:
+      - behavior
+      - props
+      - slotComposition
+    levels:
+      - should
+      - should-not
+    status: proposed
+  - spec: text
+    rules: 3
+    concerns:
+      - props
+    levels:
+      - should
+      - should-not
+    status: proposed
+  - spec: textContentHeading
+    rules: 3
+    concerns:
+      - props
+    levels:
+      - should
+      - should-not
+    status: proposed
+  - spec: textContentTitle
+    rules: 3
+    concerns:
+      - props
+    levels:
+      - should
+      - should-not
+    status: proposed
+  - spec: textHeading
+    rules: 3
+    concerns:
+      - props
+    levels:
+      - should
+      - should-not
+    status: proposed
+  - spec: textPrice
+    rules: 3
+    concerns:
+      - props
+    levels:
+      - should
+      - should-not
+    status: proposed
+  - spec: tooltip
+    rules: 3
+    concerns:
+      - props
+      - slotComposition
+    levels:
+      - may
+      - should
+    status: proposed
+  - spec: accordion
+    rules: 2
+    concerns:
+      - slotComposition
+    levels:
+      - should
+      - should-not
+    status: proposed
+  - spec: aiChatChatResponse
+    rules: 2
+    concerns:
+      - behavior
+    levels:
+      - should
+      - should-not
+    status: proposed
+  - spec: aiChatUserMessage
+    rules: 2
+    concerns:
+      - behavior
+    levels:
+      - should
+      - should-not
+    status: proposed
+  - spec: calendarMonthField
+    rules: 2
+    concerns:
+      - props
+    levels:
+      - should
+    status: proposed
+  - spec: calendarSelectGroup
+    rules: 2
+    concerns:
+      - behavior
+    levels:
+      - should
+      - should-not
+    status: proposed
+  - spec: calendarYearField
+    rules: 2
+    concerns:
+      - props
+    levels:
+      - should
+    status: proposed
+  - spec: card
+    rules: 2
+    concerns:
+      - layout
+      - slotComposition
+    levels:
+      - may
+      - should-not
+    status: proposed
+  - spec: cardSlot
+    rules: 2
+    concerns:
+      - slotComposition
+    levels:
+      - should
+      - should-not
+    status: proposed
+  - spec: formContact
+    rules: 2
+    concerns:
+      - behavior
+    levels:
+      - should
+      - should-not
+    status: proposed
+  - spec: formForgotPassword
+    rules: 2
+    concerns:
+      - behavior
+    levels:
+      - should
+      - should-not
+    status: proposed
+  - spec: formNewsletter
+    rules: 2
+    concerns:
+      - behavior
+    levels:
+      - should
+      - should-not
+    status: proposed
+  - spec: formRegister
+    rules: 2
+    concerns:
+      - behavior
+    levels:
+      - should
+      - should-not
+    status: proposed
+  - spec: formSlot
+    rules: 2
+    concerns:
+      - slotComposition
+    levels:
+      - should
+      - should-not
+    status: proposed
+  - spec: headerAuth
+    rules: 2
+    concerns:
+      - props
+    levels:
+      - must-not
+      - should
+    status: proposed
+  - spec: menuHeader
+    rules: 2
+    concerns:
+      - behavior
+    levels:
+      - may
+      - should-not
+    status: proposed
+  - spec: menuHeading
+    rules: 2
+    concerns:
+      - behavior
+    levels:
+      - should
+      - should-not
+    status: proposed
+  - spec: menuSeparator
+    rules: 2
+    concerns:
+      - behavior
+    levels:
+      - may
+      - should-not
+    status: proposed
+  - spec: pagination
+    rules: 2
+    concerns:
+      - slotComposition
+    levels:
+      - should
+      - should-not
+    status: proposed
+  - spec: paginationGap
+    rules: 2
+    concerns:
+      - anatomy
+    levels:
+      - should
+      - should-not
+    status: proposed
+  - spec: paginationList
+    rules: 2
+    concerns:
+      - slotComposition
+    levels:
+      - should
+      - should-not
+    status: proposed
+  - spec: paginationNext
+    rules: 2
+    concerns:
+      - props
+    levels:
+      - should
+      - should-not
+    status: proposed
+  - spec: paginationPage
+    rules: 2
+    concerns:
+      - props
+    levels:
+      - should
+      - should-not
+    status: proposed
+  - spec: paginationPrevious
+    rules: 2
+    concerns:
+      - props
+    levels:
+      - should
+      - should-not
+    status: proposed
+  - spec: panelImage
+    rules: 2
+    concerns:
+      - props
+    levels:
+      - should
+      - should-not
+    status: proposed
+  - spec: panelImageDouble
+    rules: 2
+    concerns:
+      - props
+    levels:
+      - should
+      - should-not
+    status: proposed
+  - spec: reviewCard
+    rules: 2
+    concerns:
+      - slotComposition
+    levels:
+      - should
+      - should-not
+    status: proposed
+  - spec: tabs
+    rules: 2
+    concerns:
+      - slotComposition
+    levels:
+      - should
+      - should-not
+    status: proposed
+  - spec: tagToggleGroup
+    rules: 2
+    concerns:
+      - slotComposition
+    levels:
+      - should
+      - should-not
+    status: proposed
+  - spec: testimonialCard
+    rules: 2
+    concerns:
+      - slotComposition
+    levels:
+      - should
+      - should-not
+    status: proposed
+  - spec: textCode
+    rules: 2
+    concerns:
+      - props
+    levels:
+      - should
+      - should-not
+    status: proposed
+  - spec: textEmphasis
+    rules: 2
+    concerns:
+      - props
+    levels:
+      - should
+      - should-not
+    status: proposed
+  - spec: textLink
+    rules: 2
+    concerns:
+      - props
+    levels:
+      - should
+      - should-not
+    status: proposed
+  - spec: textLinkListItem
+    rules: 2
+    concerns:
+      - props
+    levels:
+      - should
+      - should-not
+    status: proposed
+  - spec: textListItem
+    rules: 2
+    concerns:
+      - props
+    levels:
+      - should
+      - should-not
+    status: proposed
+  - spec: textSmall
+    rules: 2
+    concerns:
+      - props
+    levels:
+      - should
+      - should-not
+    status: proposed
+  - spec: textStrong
+    rules: 2
+    concerns:
+      - props
+    levels:
+      - should
+      - should-not
+    status: proposed
+  - spec: textSubheading
+    rules: 2
+    concerns:
+      - props
+    levels:
+      - should
+      - should-not
+    status: proposed
+  - spec: textSubtitle
+    rules: 2
+    concerns:
+      - props
+    levels:
+      - should
+      - should-not
+    status: proposed
+  - spec: textTitleHero
+    rules: 2
+    concerns:
+      - props
+    levels:
+      - should
+      - should-not
+    status: proposed
+  - spec: textTitlePage
+    rules: 2
+    concerns:
+      - props
+    levels:
+      - should
+      - should-not
+    status: proposed
+  - spec: aiConversation
+    rules: 1
+    concerns:
+      - props
+    levels:
+      - should
+    status: proposed
 coverage:
-  withDocument: []
-  without:
+  withDocument:
+    - accordion
+    - accordionItem
+    - aiChatBox
+    - aiChatChatResponse
+    - aiChatCodeBlock
+    - aiChatUserMessage
+    - aiChatbot
+    - aiConversation
+    - aiSidebar
+    - avatar
+    - avatarBlock
     - button
+    - buttonDanger
     - buttonGroup
+    - calendar
+    - calendarButton
+    - calendarMonthField
+    - calendarSelectGroup
+    - calendarYearField
+    - card
+    - cardGridIcon
+    - cardGridPricing
+    - cardSlot
     - checkboxField
+    - checkboxGroup
     - dateInputField
     - datePickerField
     - dialog
@@ -31,17 +1541,197 @@ coverage:
     - dialogUpgradeDesktopLight
     - dialogUpgradeMobileDark
     - dialogUpgradeMobileOverride
+    - footer
     - formContact
+    - formForgotPassword
+    - formLogIn
+    - formNewsletter
+    - formRegister
+    - formShipping
+    - formSlot
+    - header
+    - headerAuth
+    - heroActions
+    - heroBasic
     - heroForm
+    - heroImage
+    - heroNewsletter
+    - heroSlot
     - iconButton
     - inputField
+    - menu
+    - menuHeader
+    - menuHeading
+    - menuItem
+    - menuSeparator
+    - menuShortcut
+    - navigationButton
+    - navigationButtonList
+    - navigationPill
+    - navigationPillList
+    - notification
+    - pageAccordion
+    - pageProduct
     - pageProductResults
+    - pagination
+    - paginationGap
+    - paginationList
+    - paginationNext
+    - paginationPage
+    - paginationPrevious
+    - panelImage
+    - panelImageContent
+    - panelImageContentReverse
+    - panelImageDouble
+    - pricingCard
+    - productInfoCard
     - radioField
+    - radioGroup
+    - reviewCard
     - search
+    - selectField
+    - sliderField
+    - statsCard
     - switchField
+    - tab
+    - tabs
     - tag
     - tagToggle
     - tagToggleGroup
+    - testimonialCard
+    - text
+    - textCode
+    - textContentHeading
     - textContentTitle
+    - textEmphasis
+    - textHeading
+    - textLink
+    - textLinkList
+    - textLinkListItem
+    - textList
+    - textListItem
+    - textPrice
+    - textSmall
+    - textStrong
+    - textSubheading
+    - textSubtitle
+    - textTitleHero
+    - textTitlePage
     - textareaField
-awaitingRatification: []
+    - tooltip
+  without: []
+awaitingRatification:
+  - accordion
+  - accordionItem
+  - aiChatBox
+  - aiChatChatResponse
+  - aiChatCodeBlock
+  - aiChatUserMessage
+  - aiChatbot
+  - aiConversation
+  - aiSidebar
+  - avatar
+  - avatarBlock
+  - button
+  - buttonDanger
+  - buttonGroup
+  - calendar
+  - calendarButton
+  - calendarMonthField
+  - calendarSelectGroup
+  - calendarYearField
+  - card
+  - cardGridIcon
+  - cardGridPricing
+  - cardSlot
+  - checkboxField
+  - checkboxGroup
+  - dateInputField
+  - datePickerField
+  - dialog
+  - dialogBody
+  - dialogCookiesDesktop
+  - dialogCookiesMobileDark
+  - dialogCookiesMobileLight
+  - dialogUpgradeDesktopDark
+  - dialogUpgradeDesktopLight
+  - dialogUpgradeMobileDark
+  - dialogUpgradeMobileOverride
+  - footer
+  - formContact
+  - formForgotPassword
+  - formLogIn
+  - formNewsletter
+  - formRegister
+  - formShipping
+  - formSlot
+  - header
+  - headerAuth
+  - heroActions
+  - heroBasic
+  - heroForm
+  - heroImage
+  - heroNewsletter
+  - heroSlot
+  - iconButton
+  - inputField
+  - menu
+  - menuHeader
+  - menuHeading
+  - menuItem
+  - menuSeparator
+  - menuShortcut
+  - navigationButton
+  - navigationButtonList
+  - navigationPill
+  - navigationPillList
+  - notification
+  - pageAccordion
+  - pageProduct
+  - pageProductResults
+  - pagination
+  - paginationGap
+  - paginationList
+  - paginationNext
+  - paginationPage
+  - paginationPrevious
+  - panelImage
+  - panelImageContent
+  - panelImageContentReverse
+  - panelImageDouble
+  - pricingCard
+  - productInfoCard
+  - radioField
+  - radioGroup
+  - reviewCard
+  - search
+  - selectField
+  - sliderField
+  - statsCard
+  - switchField
+  - tab
+  - tabs
+  - tag
+  - tagToggle
+  - tagToggleGroup
+  - testimonialCard
+  - text
+  - textCode
+  - textContentHeading
+  - textContentTitle
+  - textEmphasis
+  - textHeading
+  - textLink
+  - textLinkList
+  - textLinkListItem
+  - textList
+  - textListItem
+  - textPrice
+  - textSmall
+  - textStrong
+  - textSubheading
+  - textSubtitle
+  - textTitleHero
+  - textTitlePage
+  - textareaField
+  - tooltip

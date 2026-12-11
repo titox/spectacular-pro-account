@@ -1,0 +1,18 @@
+meta:
+  concern: textContentHeading
+  status: proposed
+  author: Claude, from the spec
+  updated: "2026-12-11"
+  sources:
+    - specs/components/textContentHeading/api.yaml
+    - specs/components/textContentHeading/variants.yaml
+    - specs/analysis/dependencies.byComponent.yaml
+
+props:
+  - statement: "Set `heading`, and set `subheading` only when a supporting line is needed."
+    level: should
+  - statement: "Set `align: Center` only where the surrounding content is centred; otherwise keep `align: Start`."
+    level: should
+  - statement: "Build a heading and subheading pair from two separate text components."
+    level: should-not
+    instead: "Use `textContentHeading`, which holds both lines."

@@ -1,0 +1,31 @@
+meta:
+  concern: formContact
+  status: proposed
+  author: Claude, from the spec and the hand-written overrides
+  updated: "2026-12-11"
+  sources:
+    - specs/components/formContact/api.yaml
+    - react/src/components/FormContact/component.tsx
+    - react/src/components/FormContact/overrides.css
+
+anatomy:
+  - intent: "The three input fields are labelled `Name`, `Surname` and `Email` and the textarea field is labelled `Message`; each label is distinct."
+    schemaGap:
+      path: specs/components/formContact/api.yaml
+      need: "`props` is empty, so the field labels the Figma component carries cannot be declared; the generated code repeated the `Email` label for every input field"
+    platforms: [react, webcomponents]
+    checkedBy: manual
+  - intent: "The textarea field's value text uses the placeholder colour `Text/Default/Tertiary`, as the input fields do."
+    schemaGap:
+      path: specs/components/formContact/api.yaml
+      need: "the instance configuration for `textareaField` cannot carry the placeholder look of its value"
+    platforms: [react]
+    checkedBy: manual
+
+behavior:
+  - intent: "Only the end button of the `buttonGroup` shows, labelled `Submit`, and it fills the width (`align: Justify`)."
+    schemaGap:
+      path: specs/components/formContact/api.yaml
+      need: "the button labels of a nested `buttonGroup` are not props, so the `Submit` label and the hidden start button cannot be declared"
+    platforms: [react, webcomponents]
+    checkedBy: manual

@@ -1,0 +1,9 @@
+meta:
+  concern: textLinkList
+  status: proposed
+  author: Claude, from the spec
+  updated: "2026-12-11"
+  sources:
+    - specs/components/textLinkList/api.yaml
+    - specs/components/textLinkList/variants.yaml
+    - specs/analysis/dependencies.byComponent.yaml

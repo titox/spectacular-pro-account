@@ -1,16 +1,111 @@
 variables:
   "[collection-name-unresolved]/Unavailable variable":
+    - component: accordionItem
+      type: dimension
+      appliedAs: padding
+      appliedTo:
+        root: 1
+    - component: header
+      type: string
+      appliedAs: visible
+      appliedTo:
+        menu: 1
+    - component: menuHeader
+      type: dimension
+      appliedAs: padding.bottom
+      appliedTo:
+        root: 1
+    - component: menuHeader
+      type: dimension
+      appliedAs: padding.end
+      appliedTo:
+        root: 1
+    - component: menuHeader
+      type: dimension
+      appliedAs: padding.start
+      appliedTo:
+        root: 1
+    - component: menuHeader
+      type: dimension
+      appliedAs: padding.top
+      appliedTo:
+        root: 1
+    - component: menuHeading
+      type: dimension
+      appliedAs: padding.bottom
+      appliedTo:
+        root: 1
+    - component: menuHeading
+      type: dimension
+      appliedAs: padding.end
+      appliedTo:
+        root: 1
+    - component: menuHeading
+      type: dimension
+      appliedAs: padding.start
+      appliedTo:
+        root: 1
+    - component: menuHeading
+      type: dimension
+      appliedAs: padding.top
+      appliedTo:
+        root: 1
+    - component: menuItem
+      type: dimension
+      appliedAs: cornerRadius
+      appliedTo:
+        root: 1
+    - component: menuSeparator
+      type: dimension
+      appliedAs: padding.bottom
+      appliedTo:
+        root: 1
+    - component: menuSeparator
+      type: dimension
+      appliedAs: padding.end
+      appliedTo:
+        root: 1
+    - component: menuSeparator
+      type: dimension
+      appliedAs: padding.start
+      appliedTo:
+        root: 1
+    - component: menuSeparator
+      type: dimension
+      appliedAs: padding.top
+      appliedTo:
+        root: 1
     - component: pageProductResults
       type: dimension
       appliedAs: padding
       appliedTo:
         filterMenu: 1
+    - component: paginationGap
+      type: color
+      appliedAs: textColor
+      appliedTo:
+        "": 1
   Color/Background/Brand/Default:
+    - component: avatar
+      type: color
+      appliedAs: backgroundColor
+      appliedTo:
+        root: 1
     - component: button
       type: color
       appliedAs: backgroundColor
       appliedTo:
         root: 1
+    - component: calendarButton
+      type: color
+      appliedAs: backgroundColor
+      appliedTo:
+        root: 1
+    - component: calendarButton
+      type: color
+      appliedAs: textColor
+      appliedTo:
+        dayPicker: 1
     - component: checkboxField
       type: color
       appliedAs: backgroundColor
@@ -21,6 +116,27 @@ variables:
       appliedAs: backgroundColor
       appliedTo:
         root: 1
+    - component: menuItem
+      type: color
+      appliedAs: backgroundColor
+      appliedTo:
+        root: 1
+    - component: paginationPage
+      type: color
+      appliedAs: backgroundColor
+      appliedTo:
+        root: 1
+    - component: pricingCard
+      type: color
+      appliedAs: backgroundColor
+      appliedTo:
+        root: 1
+    - component: sliderField
+      type: color
+      appliedAs: backgroundColor
+      appliedTo:
+        knobEnd: 1
+        knobStart: 1
     - component: switchField
       type: color
       appliedAs: backgroundColor
@@ -52,6 +168,11 @@ variables:
       appliedAs: backgroundColor
       appliedTo:
         root: 1
+    - component: paginationPage
+      type: color
+      appliedAs: backgroundColor
+      appliedTo:
+        root: 1
     - component: tag
       type: color
       appliedAs: backgroundColor
@@ -63,6 +184,11 @@ variables:
       appliedAs: backgroundColor
       appliedTo:
         radio: 1
+    - component: sliderField
+      type: color
+      appliedAs: backgroundColor
+      appliedTo:
+        block: 1
   Color/Background/Brand/Secondary Hover:
     - component: radioField
       type: color
@@ -70,6 +196,11 @@ variables:
       appliedTo:
         radio: 1
   Color/Background/Brand/Tertiary:
+    - component: navigationPill
+      type: color
+      appliedAs: backgroundColor
+      appliedTo:
+        root: 1
     - component: tag
       type: color
       appliedAs: backgroundColor
@@ -87,12 +218,22 @@ variables:
       appliedTo:
         root: 1
   Color/Background/Danger/Default:
+    - component: buttonDanger
+      type: color
+      appliedAs: backgroundColor
+      appliedTo:
+        root: 1
     - component: tag
       type: color
       appliedAs: backgroundColor
       appliedTo:
         root: 1
   Color/Background/Danger/Hover:
+    - component: buttonDanger
+      type: color
+      appliedAs: backgroundColor
+      appliedTo:
+        root: 1
     - component: tag
       type: color
       appliedAs: backgroundColor
@@ -110,7 +251,76 @@ variables:
       appliedAs: backgroundColor
       appliedTo:
         root: 1
+  Color/Background/Danger/Tertiary:
+    - component: notification
+      type: color
+      appliedAs: backgroundColor
+      appliedTo:
+        root: 1
+  Color/Background/Danger/Tertiary Hover:
+    - component: buttonDanger
+      type: color
+      appliedAs: backgroundColor
+      appliedTo:
+        root: 1
   Color/Background/Default/Default:
+    - component: accordionItem
+      type: color
+      appliedAs: backgroundColor
+      appliedTo:
+        root: 1
+    - component: aiChatBox
+      type: color
+      appliedAs: backgroundColor
+      appliedTo:
+        root: 1
+    - component: aiChatCodeBlock
+      type: color
+      appliedAs: backgroundColor
+      appliedTo:
+        lineNumber: 1
+    - component: calendar
+      type: color
+      appliedAs: backgroundColor
+      appliedTo:
+        root: 1
+    - component: calendarButton
+      type: color
+      appliedAs: backgroundColor
+      appliedTo:
+        root: 1
+    - component: calendarMonthField
+      type: color
+      appliedAs: backgroundColor
+      appliedTo:
+        options: 1
+        select: 1
+    - component: calendarYearField
+      type: color
+      appliedAs: backgroundColor
+      appliedTo:
+        options: 1
+        select: 1
+    - component: card
+      type: color
+      appliedAs: backgroundColor
+      appliedTo:
+        root: 1
+    - component: cardGridIcon
+      type: color
+      appliedAs: backgroundColor
+      appliedTo:
+        root: 1
+    - component: cardGridPricing
+      type: color
+      appliedAs: backgroundColor
+      appliedTo:
+        root: 1
+    - component: cardSlot
+      type: color
+      appliedAs: backgroundColor
+      appliedTo:
+        root: 1
     - component: checkboxField
       type: color
       appliedAs: backgroundColor
@@ -131,7 +341,42 @@ variables:
       appliedAs: backgroundColor
       appliedTo:
         root: 1
+    - component: footer
+      type: color
+      appliedAs: backgroundColor
+      appliedTo:
+        root: 1
     - component: formContact
+      type: color
+      appliedAs: backgroundColor
+      appliedTo:
+        root: 1
+    - component: formForgotPassword
+      type: color
+      appliedAs: backgroundColor
+      appliedTo:
+        root: 1
+    - component: formLogIn
+      type: color
+      appliedAs: backgroundColor
+      appliedTo:
+        root: 1
+    - component: formRegister
+      type: color
+      appliedAs: backgroundColor
+      appliedTo:
+        root: 1
+    - component: formShipping
+      type: color
+      appliedAs: backgroundColor
+      appliedTo:
+        root: 1
+    - component: formSlot
+      type: color
+      appliedAs: backgroundColor
+      appliedTo:
+        root: 1
+    - component: header
       type: color
       appliedAs: backgroundColor
       appliedTo:
@@ -141,18 +386,84 @@ variables:
       appliedAs: backgroundColor
       appliedTo:
         input: 1
+    - component: menu
+      type: color
+      appliedAs: backgroundColor
+      appliedTo:
+        root: 1
+    - component: notification
+      type: color
+      appliedAs: backgroundColor
+      appliedTo:
+        root: 1
+    - component: pageAccordion
+      type: color
+      appliedAs: backgroundColor
+      appliedTo:
+        root: 1
+    - component: pageProduct
+      type: color
+      appliedAs: backgroundColor
+      appliedTo:
+        root: 1
     - component: pageProductResults
       type: color
       appliedAs: backgroundColor
       appliedTo:
         filterMenu: 1
         root: 1
+    - component: panelImage
+      type: color
+      appliedAs: backgroundColor
+      appliedTo:
+        root: 1
+    - component: panelImageContent
+      type: color
+      appliedAs: backgroundColor
+      appliedTo:
+        root: 1
+    - component: panelImageContentReverse
+      type: color
+      appliedAs: backgroundColor
+      appliedTo:
+        root: 1
+    - component: panelImageDouble
+      type: color
+      appliedAs: backgroundColor
+      appliedTo:
+        root: 1
+    - component: pricingCard
+      type: color
+      appliedAs: backgroundColor
+      appliedTo:
+        root: 1
+    - component: productInfoCard
+      type: color
+      appliedAs: backgroundColor
+      appliedTo:
+        root: 1
     - component: radioField
       type: color
       appliedAs: backgroundColor
       appliedTo:
         radio: 1
+    - component: reviewCard
+      type: color
+      appliedAs: backgroundColor
+      appliedTo:
+        root: 1
     - component: search
+      type: color
+      appliedAs: backgroundColor
+      appliedTo:
+        root: 1
+    - component: selectField
+      type: color
+      appliedAs: backgroundColor
+      appliedTo:
+        options: 1
+        select: 1
+    - component: statsCard
       type: color
       appliedAs: backgroundColor
       appliedTo:
@@ -162,18 +473,58 @@ variables:
       appliedAs: backgroundColor
       appliedTo:
         switch: 1
+    - component: testimonialCard
+      type: color
+      appliedAs: backgroundColor
+      appliedTo:
+        root: 1
     - component: textareaField
       type: color
       appliedAs: backgroundColor
       appliedTo:
         textarea: 1
+    - component: tooltip
+      type: color
+      appliedAs: backgroundColor
+      appliedTo:
+        root: 1
   Color/Background/Default/Default Hover:
     - component: checkboxField
       type: color
       appliedAs: backgroundColor
       appliedTo:
         checkbox: 1
+    - component: headerAuth
+      type: color
+      appliedAs: backgroundColor
+      appliedTo:
+        root: 1
     - component: iconButton
+      type: color
+      appliedAs: backgroundColor
+      appliedTo:
+        root: 1
+    - component: navigationButton
+      type: color
+      appliedAs: backgroundColor
+      appliedTo:
+        root: 1
+    - component: navigationPill
+      type: color
+      appliedAs: backgroundColor
+      appliedTo:
+        root: 1
+    - component: paginationNext
+      type: color
+      appliedAs: backgroundColor
+      appliedTo:
+        root: 1
+    - component: paginationPage
+      type: color
+      appliedAs: backgroundColor
+      appliedTo:
+        root: 1
+    - component: paginationPrevious
       type: color
       appliedAs: backgroundColor
       appliedTo:
@@ -183,8 +534,63 @@ variables:
       appliedAs: backgroundColor
       appliedTo:
         radio: 1
+    - component: tab
+      type: color
+      appliedAs: backgroundColor
+      appliedTo:
+        root: 1
   Color/Background/Default/Secondary:
+    - component: accordionItem
+      type: color
+      appliedAs: backgroundColor
+      appliedTo:
+        root: 1
+    - component: aiChatbot
+      type: color
+      appliedAs: backgroundColor
+      appliedTo:
+        root: 1
+    - component: aiChatCodeBlock
+      type: color
+      appliedAs: backgroundColor
+      appliedTo:
+        code: 1
+    - component: aiChatUserMessage
+      type: color
+      appliedAs: backgroundColor
+      appliedTo:
+        root: 1
+    - component: aiSidebar
+      type: color
+      appliedAs: backgroundColor
+      appliedTo:
+        root: 1
+    - component: calendarButton
+      type: color
+      appliedAs: backgroundColor
+      appliedTo:
+        root: 1
+    - component: heroActions
+      type: color
+      appliedAs: backgroundColor
+      appliedTo:
+        root: 1
+    - component: heroBasic
+      type: color
+      appliedAs: backgroundColor
+      appliedTo:
+        root: 1
     - component: heroForm
+      type: color
+      appliedAs: backgroundColor
+      appliedTo:
+        root: 1
+    - component: heroNewsletter
+      type: color
+      appliedAs: backgroundColor
+      appliedTo:
+        root: 1
+    - component: heroSlot
       type: color
       appliedAs: backgroundColor
       appliedTo:
@@ -228,6 +634,11 @@ variables:
       appliedAs: backgroundColor
       appliedTo:
         root: 3
+    - component: buttonDanger
+      type: color
+      appliedAs: backgroundColor
+      appliedTo:
+        root: 2
     - component: checkboxField
       type: color
       appliedAs: backgroundColor
@@ -263,6 +674,17 @@ variables:
       appliedAs: backgroundColor
       appliedTo:
         root: 1
+    - component: selectField
+      type: color
+      appliedAs: backgroundColor
+      appliedTo:
+        select: 1
+    - component: sliderField
+      type: color
+      appliedAs: backgroundColor
+      appliedTo:
+        knobEnd: 1
+        knobStart: 1
     - component: switchField
       type: color
       appliedAs: backgroundColor
@@ -350,6 +772,11 @@ variables:
       appliedAs: strokes
       appliedTo:
         root: 1
+    - component: pricingCard
+      type: color
+      appliedAs: strokes
+      appliedTo:
+        root: 1
     - component: radioField
       type: color
       appliedAs: strokes
@@ -377,6 +804,11 @@ variables:
       appliedTo:
         switch: 1
   Color/Border/Danger/Default:
+    - component: buttonDanger
+      type: color
+      appliedAs: strokes
+      appliedTo:
+        root: 2
     - component: checkboxField
       type: color
       appliedAs: strokes
@@ -402,13 +834,89 @@ variables:
       appliedAs: strokes
       appliedTo:
         radio: 1
+    - component: selectField
+      type: color
+      appliedAs: strokes
+      appliedTo:
+        select: 1
     - component: textareaField
       type: color
       appliedAs: strokes
       appliedTo:
         textarea: 1
+  Color/Border/Danger/Secondary:
+    - component: buttonDanger
+      type: color
+      appliedAs: strokes
+      appliedTo:
+        root: 1
+  Color/Border/Danger/Tertiary:
+    - component: notification
+      type: color
+      appliedAs: strokes
+      appliedTo:
+        root: 1
   Color/Border/Default/Default:
+    - component: accordionItem
+      type: color
+      appliedAs: strokes
+      appliedTo:
+        root: 1
+    - component: aiChatBox
+      type: color
+      appliedAs: strokes
+      appliedTo:
+        root: 1
+    - component: aiChatCodeBlock
+      type: color
+      appliedAs: strokes
+      appliedTo:
+        code: 1
+        lineNumber: 1
+        root: 1
+    - component: aiChatUserMessage
+      type: color
+      appliedAs: strokes
+      appliedTo:
+        root: 1
+    - component: aiSidebar
+      type: color
+      appliedAs: strokes
+      appliedTo:
+        root: 1
     - component: button
+      type: color
+      appliedAs: strokes
+      appliedTo:
+        root: 1
+    - component: calendar
+      type: color
+      appliedAs: strokes
+      appliedTo:
+        root: 1
+    - component: calendarButton
+      type: color
+      appliedAs: strokes
+      appliedTo:
+        root: 1
+    - component: calendarMonthField
+      type: color
+      appliedAs: strokes
+      appliedTo:
+        options: 1
+        select: 1
+    - component: calendarYearField
+      type: color
+      appliedAs: strokes
+      appliedTo:
+        options: 1
+        select: 1
+    - component: card
+      type: color
+      appliedAs: strokes
+      appliedTo:
+        root: 1
+    - component: cardSlot
       type: color
       appliedAs: strokes
       appliedTo:
@@ -428,7 +936,42 @@ variables:
       appliedAs: strokes
       appliedTo:
         root: 1
+    - component: footer
+      type: color
+      appliedAs: strokes
+      appliedTo:
+        root: 1
     - component: formContact
+      type: color
+      appliedAs: strokes
+      appliedTo:
+        root: 1
+    - component: formForgotPassword
+      type: color
+      appliedAs: strokes
+      appliedTo:
+        root: 1
+    - component: formLogIn
+      type: color
+      appliedAs: strokes
+      appliedTo:
+        root: 1
+    - component: formRegister
+      type: color
+      appliedAs: strokes
+      appliedTo:
+        root: 1
+    - component: formShipping
+      type: color
+      appliedAs: strokes
+      appliedTo:
+        root: 1
+    - component: formSlot
+      type: color
+      appliedAs: strokes
+      appliedTo:
+        root: 1
+    - component: header
       type: color
       appliedAs: strokes
       appliedTo:
@@ -443,12 +986,53 @@ variables:
       appliedAs: strokes
       appliedTo:
         input: 1
+    - component: menu
+      type: color
+      appliedAs: strokes
+      appliedTo:
+        root: 1
+    - component: menuSeparator
+      type: color
+      appliedAs: backgroundColor
+      appliedTo:
+        rule: 1
     - component: pageProductResults
       type: color
       appliedAs: strokes
       appliedTo:
         filterMenu: 1
+    - component: pricingCard
+      type: color
+      appliedAs: strokes
+      appliedTo:
+        root: 1
+    - component: productInfoCard
+      type: color
+      appliedAs: strokes
+      appliedTo:
+        root: 1
+    - component: reviewCard
+      type: color
+      appliedAs: strokes
+      appliedTo:
+        root: 1
     - component: search
+      type: color
+      appliedAs: strokes
+      appliedTo:
+        root: 1
+    - component: selectField
+      type: color
+      appliedAs: strokes
+      appliedTo:
+        options: 1
+        select: 1
+    - component: statsCard
+      type: color
+      appliedAs: strokes
+      appliedTo:
+        root: 1
+    - component: testimonialCard
       type: color
       appliedAs: strokes
       appliedTo:
@@ -458,18 +1042,33 @@ variables:
       appliedAs: strokes
       appliedTo:
         textarea: 1
+    - component: tooltip
+      type: color
+      appliedAs: strokes
+      appliedTo:
+        root: 1
   Color/Border/Default/Secondary:
     - component: inputField
       type: color
       appliedAs: strokes
       appliedTo:
         input: 1
+    - component: notification
+      type: color
+      appliedAs: strokes
+      appliedTo:
+        root: 1
   Color/Border/Disabled/default:
     - component: button
       type: color
       appliedAs: strokes
       appliedTo:
         root: 3
+    - component: buttonDanger
+      type: color
+      appliedAs: strokes
+      appliedTo:
+        root: 2
     - component: checkboxField
       type: color
       appliedAs: strokes
@@ -500,6 +1099,17 @@ variables:
       appliedAs: strokes
       appliedTo:
         root: 1
+    - component: selectField
+      type: color
+      appliedAs: strokes
+      appliedTo:
+        select: 1
+    - component: sliderField
+      type: color
+      appliedAs: strokes
+      appliedTo:
+        knobEnd: 1
+        knobStart: 1
     - component: switchField
       type: color
       appliedAs: strokes
@@ -531,6 +1141,11 @@ variables:
       appliedAs: strokes
       appliedTo:
         input: 1
+    - component: navigationPill
+      type: color
+      appliedAs: strokes
+      appliedTo:
+        root: 1
     - component: radioField
       type: color
       appliedAs: strokes
@@ -541,6 +1156,16 @@ variables:
       appliedAs: strokes
       appliedTo:
         root: 1
+    - component: selectField
+      type: color
+      appliedAs: strokes
+      appliedTo:
+        select: 1
+    - component: sliderField
+      type: color
+      appliedAs: strokes
+      appliedTo:
+        knobStart: 1
     - component: switchField
       type: color
       appliedAs: strokes
@@ -551,6 +1176,12 @@ variables:
       appliedAs: strokes
       appliedTo:
         textarea: 1
+  Color/Border/Neutral/Default:
+    - component: tab
+      type: color
+      appliedAs: strokes
+      appliedTo:
+        root: 1
   Color/Border/Neutral/Secondary:
     - component: button
       type: color
@@ -563,12 +1194,32 @@ variables:
       appliedAs: strokes
       appliedTo:
         input: 1
+    - component: tab
+      type: color
+      appliedAs: strokes
+      appliedTo:
+        root: 1
   Color/Icon/Brand/Default:
     - component: checkboxField
       type: color
       appliedAs: fillColor
       appliedTo:
         check: 1
+    - component: header
+      type: color
+      appliedAs: fillColor
+      appliedTo:
+        menu: 1
+    - component: navigationButton
+      type: color
+      appliedAs: fillColor
+      appliedTo:
+        star: 1
+    - component: reviewCard
+      type: color
+      appliedAs: fillColor
+      appliedTo:
+        star: 1
   Color/Icon/Brand/On Brand:
     - component: button
       type: color
@@ -586,11 +1237,16 @@ variables:
       appliedAs: fillColor
       appliedTo:
         container: 1
+    - component: menuItem
+      type: color
+      appliedAs: fillColor
+      appliedTo:
+        star: 1
     - component: tag
       type: color
       appliedAs: fillColor
       appliedTo:
-        x: 1
+        container: 1
     - component: tagToggle
       type: color
       appliedAs: fillColor
@@ -601,52 +1257,147 @@ variables:
       type: color
       appliedAs: fillColor
       appliedTo:
-        x: 1
+        container: 1
+  Color/Icon/Danger/Default:
+    - component: buttonDanger
+      type: color
+      appliedAs: fillColor
+      appliedTo:
+        container: 1
   Color/Icon/Danger/On Danger:
+    - component: buttonDanger
+      type: color
+      appliedAs: fillColor
+      appliedTo:
+        container: 1
     - component: tag
       type: color
       appliedAs: fillColor
       appliedTo:
-        x: 1
+        container: 1
   Color/Icon/Danger/On Danger Secondary:
     - component: tag
       type: color
       appliedAs: fillColor
       appliedTo:
-        x: 1
+        container: 1
   Color/Icon/Danger/Tertiary:
+    - component: buttonDanger
+      type: color
+      appliedAs: strokes
+      appliedTo:
+        root: 2
     - component: iconButton
       type: color
       appliedAs: strokes
       appliedTo:
         root: 3
   Color/Icon/Default/Default:
+    - component: accordionItem
+      type: color
+      appliedAs: fillColor
+      appliedTo:
+        chevronDown: 1
+        chevronUp: 1
+    - component: aiChatChatResponse
+      type: color
+      appliedAs: fillColor
+      appliedTo:
+        figma: 1
+    - component: aiSidebar
+      type: color
+      appliedAs: fillColor
+      appliedTo:
+        menu: 1
+        messageCircle: 1
+        plusCircle: 1
     - component: button
       type: color
       appliedAs: fillColor
       appliedTo:
         container: 2
+    - component: calendarMonthField
+      type: color
+      appliedAs: fillColor
+      appliedTo:
+        chevronDown: 1
+    - component: calendarYearField
+      type: color
+      appliedAs: fillColor
+      appliedTo:
+        chevronDown: 1
+    - component: card
+      type: color
+      appliedAs: fillColor
+      appliedTo:
+        info: 1
     - component: datePickerField
       type: color
       appliedAs: fillColor
       appliedTo:
         calendar: 1
+    - component: header
+      type: color
+      appliedAs: fillColor
+      appliedTo:
+        icon: 1
+    - component: header
+      type: color
+      appliedAs: strokes
+      appliedTo:
+        icon: 1
+    - component: headerAuth
+      type: color
+      appliedAs: fillColor
+      appliedTo:
+        chevronDown: 1
     - component: iconButton
       type: color
       appliedAs: fillColor
       appliedTo:
         container: 2
+    - component: menuItem
+      type: color
+      appliedAs: fillColor
+      appliedTo:
+        star: 1
+    - component: paginationNext
+      type: color
+      appliedAs: fillColor
+      appliedTo:
+        arrowRight: 1
+    - component: paginationPrevious
+      type: color
+      appliedAs: fillColor
+      appliedTo:
+        arrowLeft: 1
     - component: search
       type: color
       appliedAs: fillColor
       appliedTo:
         clear: 1
         search: 1
+    - component: selectField
+      type: color
+      appliedAs: fillColor
+      appliedTo:
+        chevronDown: 1
+    - component: statsCard
+      type: color
+      appliedAs: fillColor
+      appliedTo:
+        clock: 1
     - component: tag
       type: color
       appliedAs: fillColor
       appliedTo:
-        x: 1
+        container: 1
+  Color/Icon/Default/Secondary:
+    - component: navigationButton
+      type: color
+      appliedAs: fillColor
+      appliedTo:
+        star: 1
   Color/Icon/Default/Tertiary:
     - component: textareaField
       type: color
@@ -658,12 +1409,23 @@ variables:
       appliedAs: strokes
       appliedTo:
         drag: 1
+  Color/Icon/Disabled/Default:
+    - component: menuItem
+      type: color
+      appliedAs: fillColor
+      appliedTo:
+        star: 1
   Color/Icon/Disabled/On Disabled:
     - component: button
       type: color
       appliedAs: fillColor
       appliedTo:
         container: 3
+    - component: buttonDanger
+      type: color
+      appliedAs: fillColor
+      appliedTo:
+        container: 2
     - component: checkboxField
       type: color
       appliedAs: fillColor
@@ -686,42 +1448,85 @@ variables:
       appliedTo:
         clear: 1
         search: 1
+    - component: selectField
+      type: color
+      appliedAs: fillColor
+      appliedTo:
+        chevronDown: 1
   Color/Icon/Positive/On Positive:
     - component: tag
       type: color
       appliedAs: fillColor
       appliedTo:
-        x: 1
+        container: 1
   Color/Icon/Positive/On Positive Secondary:
     - component: tag
       type: color
       appliedAs: fillColor
       appliedTo:
-        x: 1
+        container: 1
   Color/Icon/Warning/On Warning:
     - component: tag
       type: color
       appliedAs: fillColor
       appliedTo:
-        x: 1
+        container: 1
   Color/Icon/Warning/On Warning Secondary:
     - component: tag
       type: color
       appliedAs: fillColor
       appliedTo:
-        x: 1
+        container: 1
+  Color/Text/Brand/Default:
+    - component: calendarButton
+      type: color
+      appliedAs: textColor
+      appliedTo:
+        dayPicker: 1
+    - component: navigationButton
+      type: color
+      appliedAs: textColor
+      appliedTo:
+        label: 1
   Color/Text/Brand/On Brand:
+    - component: avatar
+      type: color
+      appliedAs: textColor
+      appliedTo:
+        initials: 1
     - component: button
       type: color
       appliedAs: textColor
       appliedTo:
         button: 1
+    - component: calendarButton
+      type: color
+      appliedAs: textColor
+      appliedTo:
+        dayPicker: 1
+    - component: menuItem
+      type: color
+      appliedAs: textColor
+      appliedTo:
+        description: 1
+        label: 1
+    - component: paginationPage
+      type: color
+      appliedAs: textColor
+      appliedTo:
+        "1": 2
     - component: tag
       type: color
       appliedAs: textColor
       appliedTo:
         tag: 1
     - component: tagToggle
+      type: color
+      appliedAs: textColor
+      appliedTo:
+        title: 1
+  Color/Text/Brand/On Brand Secondary:
+    - component: navigationPill
       type: color
       appliedAs: textColor
       appliedTo:
@@ -739,6 +1544,11 @@ variables:
       appliedTo:
         title: 1
   Color/Text/Danger/Default:
+    - component: buttonDanger
+      type: color
+      appliedAs: textColor
+      appliedTo:
+        button: 1
     - component: checkboxField
       type: color
       appliedAs: textColor
@@ -764,12 +1574,22 @@ variables:
       appliedAs: textColor
       appliedTo:
         error: 1
+    - component: selectField
+      type: color
+      appliedAs: textColor
+      appliedTo:
+        error: 1
     - component: textareaField
       type: color
       appliedAs: textColor
       appliedTo:
         hint: 1
   Color/Text/Danger/On Danger:
+    - component: buttonDanger
+      type: color
+      appliedAs: textColor
+      appliedTo:
+        button: 1
     - component: tag
       type: color
       appliedAs: textColor
@@ -782,11 +1602,77 @@ variables:
       appliedTo:
         tag: 1
   Color/Text/Default/Default:
+    - component: accordionItem
+      type: color
+      appliedAs: textColor
+      appliedTo:
+        body: 1
+        title: 1
+    - component: aiChatBox
+      type: color
+      appliedAs: textColor
+      appliedTo:
+        whatWouldYouLikeToKnow: 1
+    - component: aiChatChatResponse
+      type: color
+      appliedAs: textColor
+      appliedTo:
+        sureHereIsATypescriptCodeBlockForYourAnalogClockProjectItIsBuiltUsingReactAndUsesTheLocalTimeForLondonEnglandAsStandardLetMeKnowIfYouWouldLikeToMakeAnyRefinementsToTheCode: 1
+    - component: aiChatUserMessage
+      type: color
+      appliedAs: textColor
+      appliedTo:
+        heyFlippyWriteMeAScriptForBuildingAnAnalagClock: 1
+    - component: aiSidebar
+      type: color
+      appliedAs: textColor
+      appliedTo:
+        flippyChats: 1
+        flippyFigmaCom: 1
     - component: button
       type: color
       appliedAs: textColor
       appliedTo:
         button: 2
+    - component: calendarButton
+      type: color
+      appliedAs: textColor
+      appliedTo:
+        dayPicker: 1
+    - component: calendarMonthField
+      type: color
+      appliedAs: textColor
+      appliedTo:
+        april: 1
+        august: 1
+        december: 1
+        february: 1
+        january: 1
+        july: 1
+        june: 1
+        label: 1
+        march: 1
+        may: 1
+        november: 1
+        october: 1
+        september: 1
+    - component: calendarYearField
+      type: color
+      appliedAs: textColor
+      appliedTo:
+        "2014": 1
+        "2015": 1
+        "2016": 1
+        "2017": 1
+        "2018": 1
+        "2019": 1
+        "2020": 1
+        "2021": 1
+        "2022": 1
+        "2023": 1
+        "2024": 1
+        "2025": 1
+        label: 1
     - component: checkboxField
       type: color
       appliedAs: textColor
@@ -806,6 +1692,11 @@ variables:
       appliedTo:
         label: 1
         value: 1
+    - component: formShipping
+      type: color
+      appliedAs: textColor
+      appliedTo:
+        shippingInformation: 1
     - component: inputField
       type: color
       appliedAs: textColor
@@ -813,6 +1704,36 @@ variables:
         error: 1
         label: 1
         value: 1
+    - component: menuItem
+      type: color
+      appliedAs: textColor
+      appliedTo:
+        label: 1
+    - component: menuShortcut
+      type: color
+      appliedAs: textColor
+      appliedTo:
+        a: 1
+    - component: navigationPill
+      type: color
+      appliedAs: textColor
+      appliedTo:
+        title: 1
+    - component: paginationNext
+      type: color
+      appliedAs: textColor
+      appliedTo:
+        next: 1
+    - component: paginationPage
+      type: color
+      appliedAs: textColor
+      appliedTo:
+        "1": 1
+    - component: paginationPrevious
+      type: color
+      appliedAs: textColor
+      appliedTo:
+        previous: 1
     - component: radioField
       type: color
       appliedAs: textColor
@@ -822,6 +1743,24 @@ variables:
       type: color
       appliedAs: textColor
       appliedTo:
+        value: 1
+    - component: selectField
+      type: color
+      appliedAs: textColor
+      appliedTo:
+        helloWorld: 1
+        label: 1
+        textOption2: 1
+        textOption3: 1
+        textOption4: 1
+        textOption5: 1
+        value: 1
+    - component: sliderField
+      type: color
+      appliedAs: textColor
+      appliedTo:
+        label: 1
+        prefix: 1
         value: 1
     - component: switchField
       type: color
@@ -833,18 +1772,106 @@ variables:
       appliedAs: textColor
       appliedTo:
         tag: 1
+    - component: text
+      type: color
+      appliedAs: textColor
+      appliedTo:
+        root: 1
     - component: textareaField
       type: color
       appliedAs: textColor
       appliedTo:
         label: 1
         value: 1
+    - component: textCode
+      type: color
+      appliedAs: textColor
+      appliedTo:
+        root: 1
+    - component: textContentHeading
+      type: color
+      appliedAs: textColor
+      appliedTo:
+        heading: 1
     - component: textContentTitle
       type: color
       appliedAs: textColor
       appliedTo:
         title: 1
+    - component: textEmphasis
+      type: color
+      appliedAs: textColor
+      appliedTo:
+        root: 1
+    - component: textHeading
+      type: color
+      appliedAs: textColor
+      appliedTo:
+        root: 1
+    - component: textLink
+      type: color
+      appliedAs: textColor
+      appliedTo:
+        root: 1
+    - component: textLinkListItem
+      type: color
+      appliedAs: textColor
+      appliedTo:
+        root: 1
+    - component: textPrice
+      type: color
+      appliedAs: textColor
+      appliedTo:
+        "50": 1
+        "": 1
+        mo: 1
+    - component: textSmall
+      type: color
+      appliedAs: textColor
+      appliedTo:
+        root: 1
+    - component: textStrong
+      type: color
+      appliedAs: textColor
+      appliedTo:
+        root: 1
+    - component: textSubheading
+      type: color
+      appliedAs: textColor
+      appliedTo:
+        root: 1
+    - component: textSubtitle
+      type: color
+      appliedAs: textColor
+      appliedTo:
+        root: 1
+    - component: textTitleHero
+      type: color
+      appliedAs: textColor
+      appliedTo:
+        root: 1
+    - component: textTitlePage
+      type: color
+      appliedAs: textColor
+      appliedTo:
+        root: 1
   Color/Text/Default/Secondary:
+    - component: aiSidebar
+      type: color
+      appliedAs: textColor
+      appliedTo:
+        chats: 1
+    - component: avatarBlock
+      type: color
+      appliedAs: textColor
+      appliedTo:
+        description: 1
+        title: 1
+    - component: calendar
+      type: color
+      appliedAs: textColor
+      appliedTo:
+        dayPicker: 1
     - component: checkboxField
       type: color
       appliedAs: textColor
@@ -865,7 +1892,37 @@ variables:
       appliedAs: textColor
       appliedTo:
         description: 1
+    - component: menuItem
+      type: color
+      appliedAs: textColor
+      appliedTo:
+        description: 1
+    - component: navigationButton
+      type: color
+      appliedAs: textColor
+      appliedTo:
+        label: 1
+    - component: paginationNext
+      type: color
+      appliedAs: textColor
+      appliedTo:
+        next: 1
+    - component: paginationPrevious
+      type: color
+      appliedAs: textColor
+      appliedTo:
+        previous: 1
     - component: radioField
+      type: color
+      appliedAs: textColor
+      appliedTo:
+        description: 1
+    - component: selectField
+      type: color
+      appliedAs: textColor
+      appliedTo:
+        description: 1
+    - component: sliderField
       type: color
       appliedAs: textColor
       appliedTo:
@@ -881,12 +1938,32 @@ variables:
       appliedTo:
         description: 1
         hint: 1
+    - component: textContentHeading
+      type: color
+      appliedAs: textColor
+      appliedTo:
+        subheading: 1
     - component: textContentTitle
       type: color
       appliedAs: textColor
       appliedTo:
         subtitle: 1
+    - component: textListItem
+      type: color
+      appliedAs: textColor
+      appliedTo:
+        root: 1
   Color/Text/Default/Tertiary:
+    - component: aiChatBox
+      type: color
+      appliedAs: textColor
+      appliedTo:
+        whatWouldYouLikeToKnow: 1
+    - component: aiChatCodeBlock
+      type: color
+      appliedAs: textColor
+      appliedTo:
+        "12345678910111213141516171819202122232425262728293031": 1
     - component: dateInputField
       type: color
       appliedAs: textColor
@@ -909,12 +1986,27 @@ variables:
       appliedAs: textColor
       appliedTo:
         value: 1
+    - component: selectField
+      type: color
+      appliedAs: textColor
+      appliedTo:
+        value: 1
     - component: textareaField
       type: color
       appliedAs: textColor
       appliedTo:
         value: 1
   Color/Text/Disabled/Default:
+    - component: buttonDanger
+      type: color
+      appliedAs: textColor
+      appliedTo:
+        button: 1
+    - component: calendarButton
+      type: color
+      appliedAs: textColor
+      appliedTo:
+        dayPicker: 2
     - component: checkboxField
       type: color
       appliedAs: textColor
@@ -941,12 +2033,25 @@ variables:
       appliedAs: textColor
       appliedTo:
         label: 1
+    - component: menuItem
+      type: color
+      appliedAs: textColor
+      appliedTo:
+        description: 1
+        label: 1
     - component: radioField
       type: color
       appliedAs: textColor
       appliedTo:
         description: 1
         label: 1
+    - component: selectField
+      type: color
+      appliedAs: textColor
+      appliedTo:
+        description: 1
+        label: 1
+        value: 1
     - component: switchField
       type: color
       appliedAs: textColor
@@ -966,6 +2071,11 @@ variables:
       appliedAs: textColor
       appliedTo:
         button: 3
+    - component: buttonDanger
+      type: color
+      appliedAs: textColor
+      appliedTo:
+        button: 1
     - component: inputField
       type: color
       appliedAs: textColor
@@ -982,6 +2092,17 @@ variables:
       appliedAs: textColor
       appliedTo:
         button: 1
+    - component: tab
+      type: color
+      appliedAs: textColor
+      appliedTo:
+        label: 1
+  Color/Text/Neutral/Tertiary:
+    - component: tab
+      type: color
+      appliedAs: textColor
+      appliedTo:
+        label: 1
   Color/Text/Positive/On Positive:
     - component: tag
       type: color
@@ -1006,8 +2127,79 @@ variables:
       appliedAs: textColor
       appliedTo:
         tag: 1
+  Image Placeholder:
+    - component: card
+      type: colorStack
+      appliedAs: backgroundColor
+      appliedTo:
+        image: 1
+    - component: pageProduct
+      type: colorStack
+      appliedAs: backgroundColor
+      appliedTo:
+        image: 1
+    - component: panelImage
+      type: colorStack
+      appliedAs: backgroundColor
+      appliedTo:
+        image: 1
+    - component: panelImageContent
+      type: colorStack
+      appliedAs: backgroundColor
+      appliedTo:
+        image: 1
+    - component: panelImageContentReverse
+      type: colorStack
+      appliedAs: backgroundColor
+      appliedTo:
+        image: 1
+    - component: panelImageDouble
+      type: colorStack
+      appliedAs: backgroundColor
+      appliedTo:
+        image: 1
+    - component: productInfoCard
+      type: colorStack
+      appliedAs: backgroundColor
+      appliedTo:
+        image: 1
   Responsive/Device Width:
+    - component: aiChatbot
+      type: dimension
+      appliedAs: width
+      appliedTo:
+        root: 1
+    - component: cardGridIcon
+      type: dimension
+      appliedAs: width
+      appliedTo:
+        root: 1
+    - component: cardGridPricing
+      type: dimension
+      appliedAs: width
+      appliedTo:
+        root: 1
     - component: dialog
+      type: dimension
+      appliedAs: width
+      appliedTo:
+        root: 1
+    - component: footer
+      type: dimension
+      appliedAs: width
+      appliedTo:
+        root: 1
+    - component: header
+      type: dimension
+      appliedAs: width
+      appliedTo:
+        root: 1
+    - component: heroActions
+      type: dimension
+      appliedAs: width
+      appliedTo:
+        root: 1
+    - component: heroBasic
       type: dimension
       appliedAs: width
       appliedTo:
@@ -1017,19 +2209,189 @@ variables:
       appliedAs: width
       appliedTo:
         root: 1
+    - component: heroImage
+      type: dimension
+      appliedAs: width
+      appliedTo:
+        root: 1
+    - component: heroNewsletter
+      type: dimension
+      appliedAs: width
+      appliedTo:
+        root: 1
+    - component: heroSlot
+      type: dimension
+      appliedAs: width
+      appliedTo:
+        root: 1
+    - component: pageAccordion
+      type: dimension
+      appliedAs: width
+      appliedTo:
+        root: 1
+    - component: pageProduct
+      type: dimension
+      appliedAs: width
+      appliedTo:
+        root: 1
     - component: pageProductResults
       type: dimension
       appliedAs: width
       appliedTo:
         root: 1
+    - component: panelImage
+      type: dimension
+      appliedAs: width
+      appliedTo:
+        root: 1
+    - component: panelImageContent
+      type: dimension
+      appliedAs: width
+      appliedTo:
+        root: 1
+    - component: panelImageContentReverse
+      type: dimension
+      appliedAs: width
+      appliedTo:
+        root: 1
+    - component: panelImageDouble
+      type: dimension
+      appliedAs: width
+      appliedTo:
+        root: 1
+  Size/Icon/Large:
+    - component: avatar
+      type: dimension
+      appliedAs: height
+      appliedTo:
+        root: 1
+    - component: avatar
+      type: dimension
+      appliedAs: width
+      appliedTo:
+        root: 1
+    - component: avatarBlock
+      type: dimension
+      appliedAs: height
+      appliedTo:
+        avatar: 1
+    - component: avatarBlock
+      type: dimension
+      appliedAs: width
+      appliedTo:
+        avatar: 1
+    - component: headerAuth
+      type: dimension
+      appliedAs: height
+      appliedTo:
+        avatar: 1
+    - component: headerAuth
+      type: dimension
+      appliedAs: width
+      appliedTo:
+        avatar: 1
+  Size/Icon/Medium:
+    - component: avatar
+      type: dimension
+      appliedAs: height
+      appliedTo:
+        root: 1
+    - component: avatar
+      type: dimension
+      appliedAs: width
+      appliedTo:
+        root: 1
+  Size/Icon/Small:
+    - component: aiSidebar
+      type: dimension
+      appliedAs: height
+      appliedTo:
+        avatar: 1
+    - component: aiSidebar
+      type: dimension
+      appliedAs: width
+      appliedTo:
+        avatar: 1
+    - component: avatar
+      type: dimension
+      appliedAs: height
+      appliedTo:
+        root: 1
+    - component: avatar
+      type: dimension
+      appliedAs: width
+      appliedTo:
+        root: 1
   Size/Radius/100:
+    - component: avatar
+      type: dimension
+      appliedAs: cornerRadius
+      appliedTo:
+        root: 1
     - component: checkboxField
       type: dimension
       appliedAs: cornerRadius
       appliedTo:
         checkbox: 1
+    - component: tab
+      type: dimension
+      appliedAs: cornerRadius.topEnd
+      appliedTo:
+        root: 1
+    - component: tab
+      type: dimension
+      appliedAs: cornerRadius.topStart
+      appliedTo:
+        root: 1
   Size/Radius/200:
+    - component: accordionItem
+      type: dimension
+      appliedAs: cornerRadius
+      appliedTo:
+        root: 1
+    - component: aiChatUserMessage
+      type: dimension
+      appliedAs: cornerRadius
+      appliedTo:
+        root: 1
+    - component: avatar
+      type: dimension
+      appliedAs: cornerRadius
+      appliedTo:
+        root: 1
     - component: button
+      type: dimension
+      appliedAs: cornerRadius
+      appliedTo:
+        root: 1
+    - component: buttonDanger
+      type: dimension
+      appliedAs: cornerRadius
+      appliedTo:
+        root: 1
+    - component: calendarButton
+      type: dimension
+      appliedAs: cornerRadius
+      appliedTo:
+        root: 1
+    - component: calendarMonthField
+      type: dimension
+      appliedAs: cornerRadius
+      appliedTo:
+        options: 1
+        select: 1
+    - component: calendarYearField
+      type: dimension
+      appliedAs: cornerRadius
+      appliedTo:
+        options: 1
+        select: 1
+    - component: card
+      type: dimension
+      appliedAs: cornerRadius
+      appliedTo:
+        root: 1
+    - component: cardSlot
       type: dimension
       appliedAs: cornerRadius
       appliedTo:
@@ -1054,17 +2416,108 @@ variables:
       appliedAs: cornerRadius
       appliedTo:
         root: 1
+    - component: formForgotPassword
+      type: dimension
+      appliedAs: cornerRadius
+      appliedTo:
+        root: 1
+    - component: formLogIn
+      type: dimension
+      appliedAs: cornerRadius
+      appliedTo:
+        root: 1
+    - component: formRegister
+      type: dimension
+      appliedAs: cornerRadius
+      appliedTo:
+        root: 1
+    - component: formShipping
+      type: dimension
+      appliedAs: cornerRadius
+      appliedTo:
+        root: 1
+    - component: formSlot
+      type: dimension
+      appliedAs: cornerRadius
+      appliedTo:
+        root: 1
+    - component: headerAuth
+      type: dimension
+      appliedAs: cornerRadius
+      appliedTo:
+        root: 2
     - component: inputField
       type: dimension
       appliedAs: cornerRadius
       appliedTo:
         input: 1
+    - component: menu
+      type: dimension
+      appliedAs: cornerRadius
+      appliedTo:
+        root: 1
+    - component: menuItem
+      type: dimension
+      appliedAs: cornerRadius
+      appliedTo:
+        root: 1
+    - component: navigationPill
+      type: dimension
+      appliedAs: cornerRadius
+      appliedTo:
+        root: 1
+    - component: notification
+      type: dimension
+      appliedAs: cornerRadius
+      appliedTo:
+        root: 1
     - component: pageProductResults
       type: dimension
       appliedAs: cornerRadius
       appliedTo:
         filterMenu: 1
         sectionProductGrid: 1
+    - component: paginationNext
+      type: dimension
+      appliedAs: cornerRadius
+      appliedTo:
+        root: 1
+    - component: paginationPage
+      type: dimension
+      appliedAs: cornerRadius
+      appliedTo:
+        root: 1
+    - component: paginationPrevious
+      type: dimension
+      appliedAs: cornerRadius
+      appliedTo:
+        root: 1
+    - component: pricingCard
+      type: dimension
+      appliedAs: cornerRadius
+      appliedTo:
+        root: 1
+    - component: productInfoCard
+      type: dimension
+      appliedAs: cornerRadius
+      appliedTo:
+        root: 1
+    - component: reviewCard
+      type: dimension
+      appliedAs: cornerRadius
+      appliedTo:
+        root: 1
+    - component: selectField
+      type: dimension
+      appliedAs: cornerRadius
+      appliedTo:
+        options: 1
+        select: 1
+    - component: statsCard
+      type: dimension
+      appliedAs: cornerRadius
+      appliedTo:
+        root: 1
     - component: tag
       type: dimension
       appliedAs: cornerRadius
@@ -1075,12 +2528,43 @@ variables:
       appliedAs: cornerRadius
       appliedTo:
         root: 1
+    - component: testimonialCard
+      type: dimension
+      appliedAs: cornerRadius
+      appliedTo:
+        root: 1
     - component: textareaField
       type: dimension
       appliedAs: cornerRadius
       appliedTo:
         textarea: 1
+    - component: tooltip
+      type: dimension
+      appliedAs: cornerRadius
+      appliedTo:
+        root: 1
+  Size/Radius/400:
+    - component: aiChatBox
+      type: dimension
+      appliedAs: cornerRadius
+      appliedTo:
+        root: 1
+    - component: aiChatCodeBlock
+      type: dimension
+      appliedAs: cornerRadius
+      appliedTo:
+        root: 1
+    - component: calendar
+      type: dimension
+      appliedAs: cornerRadius
+      appliedTo:
+        root: 1
   Size/Radius/Full:
+    - component: avatar
+      type: dimension
+      appliedAs: cornerRadius
+      appliedTo:
+        root: 1
     - component: radioField
       type: dimension
       appliedAs: cornerRadius
@@ -1091,24 +2575,284 @@ variables:
       appliedAs: cornerRadius
       appliedTo:
         root: 1
+    - component: sliderField
+      type: dimension
+      appliedAs: cornerRadius
+      appliedTo:
+        block: 1
+        knobEnd: 1
+        knobStart: 1
     - component: switchField
       type: dimension
       appliedAs: cornerRadius
       appliedTo:
         switch: 1
+  Size/Space/0:
+    - component: navigationButtonList
+      type: dimension
+      appliedAs: itemSpacing
+      appliedTo:
+        root: 1
+    - component: navigationButtonList
+      type: dimension
+      appliedAs: itemSpacing.horizontal
+      appliedTo:
+        root: 1
+    - component: tooltip
+      type: dimension
+      appliedAs: itemSpacing
+      appliedTo:
+        root: 1
+  Size/Space/050:
+    - component: avatarBlock
+      type: dimension
+      appliedAs: itemSpacing
+      appliedTo:
+        info: 1
+  Size/Space/100:
+    - component: formShipping
+      type: dimension
+      appliedAs: itemSpacing
+      appliedTo:
+        legend: 1
+    - component: menuItem
+      type: dimension
+      appliedAs: itemSpacing
+      appliedTo:
+        body: 1
+    - component: reviewCard
+      type: dimension
+      appliedAs: itemSpacing
+      appliedTo:
+        rating: 1
+        reviewBody: 1
+    - component: statsCard
+      type: dimension
+      appliedAs: itemSpacing
+      appliedTo:
+        reviewBody: 1
+    - component: tab
+      type: dimension
+      appliedAs: padding.bottom
+      appliedTo:
+        root: 1
+    - component: tab
+      type: dimension
+      appliedAs: padding.top
+      appliedTo:
+        root: 1
+    - component: textLinkList
+      type: dimension
+      appliedAs: padding.bottom
+      appliedTo:
+        title: 1
   Size/Space/1200:
+    - component: cardGridIcon
+      type: dimension
+      appliedAs: itemSpacing
+      appliedTo:
+        root: 1
+    - component: cardGridPricing
+      type: dimension
+      appliedAs: itemSpacing
+      appliedTo:
+        root: 1
+    - component: pageAccordion
+      type: dimension
+      appliedAs: itemSpacing
+      appliedTo:
+        root: 1
     - component: pageProductResults
       type: dimension
       appliedAs: itemSpacing
       appliedTo:
         sectionProductGrid: 1
+    - component: panelImage
+      type: dimension
+      appliedAs: itemSpacing
+      appliedTo:
+        root: 1
+    - component: panelImageContent
+      type: dimension
+      appliedAs: itemSpacing
+      appliedTo:
+        root: 1
+    - component: panelImageContentReverse
+      type: dimension
+      appliedAs: itemSpacing
+      appliedTo:
+        root: 1
+    - component: panelImageDouble
+      type: dimension
+      appliedAs: itemSpacing
+      appliedTo:
+        root: 1
+  Size/Space/150:
+    - component: aiChatUserMessage
+      type: dimension
+      appliedAs: padding.bottom
+      appliedTo:
+        root: 1
+    - component: aiChatUserMessage
+      type: dimension
+      appliedAs: padding.top
+      appliedTo:
+        root: 1
+    - component: calendarMonthField
+      type: dimension
+      appliedAs: padding
+      appliedTo:
+        select: 1
+    - component: calendarYearField
+      type: dimension
+      appliedAs: padding
+      appliedTo:
+        select: 1
+    - component: navigationButton
+      type: dimension
+      appliedAs: itemSpacing
+      appliedTo:
+        root: 1
   Size/Space/1600:
+    - component: cardGridIcon
+      type: dimension
+      appliedAs: itemSpacing.horizontal
+      appliedTo:
+        cards: 1
+    - component: cardGridIcon
+      type: dimension
+      appliedAs: itemSpacing.vertical
+      appliedTo:
+        cards: 1
+    - component: cardGridIcon
+      type: dimension
+      appliedAs: padding
+      appliedTo:
+        root: 1
+    - component: cardGridPricing
+      type: dimension
+      appliedAs: itemSpacing.horizontal
+      appliedTo:
+        cardGrid: 1
+    - component: cardGridPricing
+      type: dimension
+      appliedAs: itemSpacing.vertical
+      appliedTo:
+        cardGrid: 1
+    - component: cardGridPricing
+      type: dimension
+      appliedAs: padding
+      appliedTo:
+        root: 1
+    - component: footer
+      type: dimension
+      appliedAs: itemSpacing
+      appliedTo:
+        root: 1
+    - component: header
+      type: dimension
+      appliedAs: itemSpacing
+      appliedTo:
+        root: 1
+    - component: heroBasic
+      type: dimension
+      appliedAs: padding.end
+      appliedTo:
+        root: 1
+    - component: heroBasic
+      type: dimension
+      appliedAs: padding.start
+      appliedTo:
+        root: 1
+    - component: heroSlot
+      type: dimension
+      appliedAs: padding.end
+      appliedTo:
+        root: 1
+    - component: heroSlot
+      type: dimension
+      appliedAs: padding.start
+      appliedTo:
+        root: 1
+    - component: pageAccordion
+      type: dimension
+      appliedAs: padding
+      appliedTo:
+        root: 1
+    - component: pageProduct
+      type: dimension
+      appliedAs: itemSpacing
+      appliedTo:
+        section: 1
+    - component: pageProduct
+      type: dimension
+      appliedAs: padding
+      appliedTo:
+        root: 1
     - component: pageProductResults
       type: dimension
       appliedAs: itemSpacing
       appliedTo:
         root: 1
+    - component: panelImage
+      type: dimension
+      appliedAs: padding
+      appliedTo:
+        root: 1
+    - component: panelImageContent
+      type: dimension
+      appliedAs: padding
+      appliedTo:
+        root: 1
+    - component: panelImageContentReverse
+      type: dimension
+      appliedAs: padding
+      appliedTo:
+        root: 1
+    - component: panelImageDouble
+      type: dimension
+      appliedAs: padding
+      appliedTo:
+        root: 1
   Size/Space/200:
+    - component: accordionItem
+      type: dimension
+      appliedAs: itemSpacing
+      appliedTo:
+        accordionTitle: 1
+        root: 1
+    - component: aiChatBox
+      type: dimension
+      appliedAs: itemSpacing
+      appliedTo:
+        block: 1
+    - component: aiChatChatResponse
+      type: dimension
+      appliedAs: itemSpacing
+      appliedTo:
+        root: 1
+    - component: aiChatCodeBlock
+      type: dimension
+      appliedAs: padding.end
+      appliedTo:
+        code: 1
+        lineNumber: 1
+    - component: aiChatCodeBlock
+      type: dimension
+      appliedAs: padding.start
+      appliedTo:
+        code: 1
+        lineNumber: 1
+    - component: aiChatUserMessage
+      type: dimension
+      appliedAs: padding.end
+      appliedTo:
+        root: 1
+    - component: aiChatUserMessage
+      type: dimension
+      appliedAs: padding.start
+      appliedTo:
+        root: 1
     - component: button
       type: dimension
       appliedAs: itemSpacing
@@ -1119,6 +2863,45 @@ variables:
       appliedAs: padding
       appliedTo:
         root: 1
+    - component: buttonDanger
+      type: dimension
+      appliedAs: itemSpacing
+      appliedTo:
+        root: 1
+    - component: buttonDanger
+      type: dimension
+      appliedAs: padding
+      appliedTo:
+        root: 1
+    - component: calendarMonthField
+      type: dimension
+      appliedAs: itemSpacing
+      appliedTo:
+        options: 1
+        root: 1
+        select: 1
+    - component: calendarMonthField
+      type: dimension
+      appliedAs: padding
+      appliedTo:
+        options: 1
+    - component: calendarSelectGroup
+      type: dimension
+      appliedAs: itemSpacing
+      appliedTo:
+        root: 1
+    - component: calendarYearField
+      type: dimension
+      appliedAs: itemSpacing
+      appliedTo:
+        options: 1
+        root: 1
+        select: 1
+    - component: calendarYearField
+      type: dimension
+      appliedAs: padding
+      appliedTo:
+        options: 1
     - component: dateInputField
       type: dimension
       appliedAs: itemSpacing
@@ -1132,6 +2915,21 @@ variables:
       appliedTo:
         input: 1
         root: 1
+    - component: headerAuth
+      type: dimension
+      appliedAs: itemSpacing
+      appliedTo:
+        root: 2
+    - component: headerAuth
+      type: dimension
+      appliedAs: padding.bottom
+      appliedTo:
+        root: 2
+    - component: headerAuth
+      type: dimension
+      appliedAs: padding.top
+      appliedTo:
+        root: 2
     - component: iconButton
       type: dimension
       appliedAs: itemSpacing
@@ -1147,11 +2945,118 @@ variables:
       appliedAs: itemSpacing
       appliedTo:
         root: 1
+    - component: menu
+      type: dimension
+      appliedAs: padding
+      appliedTo:
+        root: 1
+    - component: navigationButton
+      type: dimension
+      appliedAs: itemSpacing
+      appliedTo:
+        root: 1
+    - component: navigationButton
+      type: dimension
+      appliedAs: padding
+      appliedTo:
+        root: 1
+    - component: navigationPill
+      type: dimension
+      appliedAs: itemSpacing
+      appliedTo:
+        root: 1
+    - component: navigationPill
+      type: dimension
+      appliedAs: padding
+      appliedTo:
+        root: 1
+    - component: navigationPillList
+      type: dimension
+      appliedAs: itemSpacing
+      appliedTo:
+        root: 1
+    - component: navigationPillList
+      type: dimension
+      appliedAs: itemSpacing.horizontal
+      appliedTo:
+        root: 1
+    - component: pagination
+      type: dimension
+      appliedAs: itemSpacing
+      appliedTo:
+        root: 1
+    - component: paginationGap
+      type: dimension
+      appliedAs: padding.bottom
+      appliedTo:
+        root: 1
+    - component: paginationGap
+      type: dimension
+      appliedAs: padding.top
+      appliedTo:
+        root: 1
+    - component: paginationNext
+      type: dimension
+      appliedAs: itemSpacing
+      appliedTo:
+        root: 1
+    - component: paginationNext
+      type: dimension
+      appliedAs: padding.bottom
+      appliedTo:
+        root: 1
+    - component: paginationNext
+      type: dimension
+      appliedAs: padding.top
+      appliedTo:
+        root: 1
+    - component: paginationPage
+      type: dimension
+      appliedAs: padding.bottom
+      appliedTo:
+        root: 1
+    - component: paginationPage
+      type: dimension
+      appliedAs: padding.top
+      appliedTo:
+        root: 1
+    - component: paginationPrevious
+      type: dimension
+      appliedAs: itemSpacing
+      appliedTo:
+        root: 1
+    - component: paginationPrevious
+      type: dimension
+      appliedAs: padding.bottom
+      appliedTo:
+        root: 1
+    - component: paginationPrevious
+      type: dimension
+      appliedAs: padding.top
+      appliedTo:
+        root: 1
+    - component: productInfoCard
+      type: dimension
+      appliedAs: itemSpacing
+      appliedTo:
+        body: 1
     - component: search
       type: dimension
       appliedAs: itemSpacing
       appliedTo:
         root: 1
+    - component: selectField
+      type: dimension
+      appliedAs: itemSpacing
+      appliedTo:
+        options: 1
+        root: 1
+        select: 1
+    - component: selectField
+      type: dimension
+      appliedAs: padding
+      appliedTo:
+        options: 1
     - component: tag
       type: dimension
       appliedAs: itemSpacing
@@ -1177,13 +3082,48 @@ variables:
       appliedAs: itemSpacing
       appliedTo:
         root: 1
+    - component: textContentHeading
+      type: dimension
+      appliedAs: itemSpacing
+      appliedTo:
+        root: 1
     - component: textContentTitle
       type: dimension
       appliedAs: itemSpacing
       appliedTo:
         root: 1
+    - component: textLinkList
+      type: dimension
+      appliedAs: itemSpacing
+      appliedTo:
+        root: 1
+    - component: textList
+      type: dimension
+      appliedAs: itemSpacing
+      appliedTo:
+        root: 1
+    - component: tooltip
+      type: dimension
+      appliedAs: padding.bottom
+      appliedTo:
+        root: 1
+    - component: tooltip
+      type: dimension
+      appliedAs: padding.top
+      appliedTo:
+        root: 1
   Size/Space/300:
+    - component: avatarBlock
+      type: dimension
+      appliedAs: itemSpacing
+      appliedTo:
+        root: 1
     - component: button
+      type: dimension
+      appliedAs: padding
+      appliedTo:
+        root: 1
+    - component: buttonDanger
       type: dimension
       appliedAs: padding
       appliedTo:
@@ -1195,6 +3135,11 @@ variables:
         checkboxAndLabel: 1
         descriptionRow: 1
         errorRow: 1
+    - component: checkboxGroup
+      type: dimension
+      appliedAs: itemSpacing
+      appliedTo:
+        root: 1
     - component: dateInputField
       type: dimension
       appliedAs: padding.bottom
@@ -1215,6 +3160,26 @@ variables:
       appliedAs: padding.top
       appliedTo:
         input: 1
+    - component: formNewsletter
+      type: dimension
+      appliedAs: itemSpacing
+      appliedTo:
+        root: 1
+    - component: headerAuth
+      type: dimension
+      appliedAs: itemSpacing
+      appliedTo:
+        root: 1
+    - component: headerAuth
+      type: dimension
+      appliedAs: padding.end
+      appliedTo:
+        root: 2
+    - component: headerAuth
+      type: dimension
+      appliedAs: padding.start
+      appliedTo:
+        root: 2
     - component: iconButton
       type: dimension
       appliedAs: padding
@@ -1230,6 +3195,57 @@ variables:
       appliedAs: padding.top
       appliedTo:
         input: 1
+    - component: menuItem
+      type: dimension
+      appliedAs: itemSpacing
+      appliedTo:
+        root: 1
+    - component: menuItem
+      type: dimension
+      appliedAs: padding.bottom
+      appliedTo:
+        root: 1
+    - component: menuItem
+      type: dimension
+      appliedAs: padding.top
+      appliedTo:
+        root: 1
+    - component: notification
+      type: dimension
+      appliedAs: itemSpacing
+      appliedTo:
+        root: 1
+        title2: 1
+    - component: paginationNext
+      type: dimension
+      appliedAs: padding.end
+      appliedTo:
+        root: 1
+    - component: paginationNext
+      type: dimension
+      appliedAs: padding.start
+      appliedTo:
+        root: 1
+    - component: paginationPage
+      type: dimension
+      appliedAs: padding.end
+      appliedTo:
+        root: 1
+    - component: paginationPage
+      type: dimension
+      appliedAs: padding.start
+      appliedTo:
+        root: 1
+    - component: paginationPrevious
+      type: dimension
+      appliedAs: padding.end
+      appliedTo:
+        root: 1
+    - component: paginationPrevious
+      type: dimension
+      appliedAs: padding.start
+      appliedTo:
+        root: 1
     - component: radioField
       type: dimension
       appliedAs: itemSpacing
@@ -1237,6 +3253,11 @@ variables:
         checkboxAndLabel: 1
         descriptionRow: 1
         errorRow: 1
+    - component: radioGroup
+      type: dimension
+      appliedAs: itemSpacing
+      appliedTo:
+        root: 1
     - component: search
       type: dimension
       appliedAs: padding.bottom
@@ -1245,6 +3266,26 @@ variables:
     - component: search
       type: dimension
       appliedAs: padding.top
+      appliedTo:
+        root: 1
+    - component: selectField
+      type: dimension
+      appliedAs: padding.bottom
+      appliedTo:
+        select: 1
+    - component: selectField
+      type: dimension
+      appliedAs: padding.end
+      appliedTo:
+        select: 1
+    - component: selectField
+      type: dimension
+      appliedAs: padding.top
+      appliedTo:
+        select: 1
+    - component: sliderField
+      type: dimension
+      appliedAs: itemSpacing
       appliedTo:
         root: 1
     - component: switchField
@@ -1252,6 +3293,16 @@ variables:
       appliedAs: itemSpacing
       appliedTo:
         checkboxAndLabel: 1
+    - component: tab
+      type: dimension
+      appliedAs: padding.end
+      appliedTo:
+        root: 1
+    - component: tab
+      type: dimension
+      appliedAs: padding.start
+      appliedTo:
+        root: 1
     - component: textareaField
       type: dimension
       appliedAs: padding.bottom
@@ -1262,12 +3313,89 @@ variables:
       appliedAs: padding.top
       appliedTo:
         textarea: 1
+    - component: textLinkList
+      type: dimension
+      appliedAs: itemSpacing
+      appliedTo:
+        root: 1
+    - component: textList
+      type: dimension
+      appliedAs: itemSpacing
+      appliedTo:
+        root: 1
+    - component: tooltip
+      type: dimension
+      appliedAs: padding.end
+      appliedTo:
+        root: 1
+    - component: tooltip
+      type: dimension
+      appliedAs: padding.start
+      appliedTo:
+        root: 1
   Size/Space/400:
+    - component: accordion
+      type: dimension
+      appliedAs: itemSpacing
+      appliedTo:
+        root: 1
+    - component: aiChatBox
+      type: dimension
+      appliedAs: padding
+      appliedTo:
+        root: 1
+    - component: aiChatCodeBlock
+      type: dimension
+      appliedAs: padding.bottom
+      appliedTo:
+        code: 1
+        lineNumber: 1
+    - component: aiChatCodeBlock
+      type: dimension
+      appliedAs: padding.top
+      appliedTo:
+        code: 1
+        lineNumber: 1
+    - component: aiSidebar
+      type: dimension
+      appliedAs: itemSpacing
+      appliedTo:
+        block: 1
+    - component: aiSidebar
+      type: dimension
+      appliedAs: padding
+      appliedTo:
+        root: 1
     - component: buttonGroup
       type: dimension
       appliedAs: itemSpacing
       appliedTo:
         root: 1
+    - component: calendar
+      type: dimension
+      appliedAs: itemSpacing
+      appliedTo:
+        block: 1
+    - component: calendar
+      type: dimension
+      appliedAs: padding
+      appliedTo:
+        root: 1
+    - component: calendar
+      type: dimension
+      appliedAs: padding.top
+      appliedTo:
+        table: 1
+    - component: calendarButton
+      type: dimension
+      appliedAs: padding
+      appliedTo:
+        root: 1
+    - component: card
+      type: dimension
+      appliedAs: itemSpacing
+      appliedTo:
+        body2: 1
     - component: dateInputField
       type: dimension
       appliedAs: padding.end
@@ -1288,6 +3416,21 @@ variables:
       appliedAs: padding.start
       appliedTo:
         input: 1
+    - component: footer
+      type: dimension
+      appliedAs: itemSpacing.horizontal
+      appliedTo:
+        root: 1
+    - component: heroActions
+      type: dimension
+      appliedAs: padding.end
+      appliedTo:
+        root: 1
+    - component: heroActions
+      type: dimension
+      appliedAs: padding.start
+      appliedTo:
+        root: 1
     - component: inputField
       type: dimension
       appliedAs: padding.end
@@ -1298,11 +3441,51 @@ variables:
       appliedAs: padding.start
       appliedTo:
         input: 1
+    - component: menuItem
+      type: dimension
+      appliedAs: padding.end
+      appliedTo:
+        root: 1
+    - component: menuItem
+      type: dimension
+      appliedAs: padding.start
+      appliedTo:
+        root: 1
+    - component: notification
+      type: dimension
+      appliedAs: padding
+      appliedTo:
+        root: 1
     - component: pageProductResults
       type: dimension
       appliedAs: padding
       appliedTo:
         filterMenu: 1
+    - component: paginationGap
+      type: dimension
+      appliedAs: padding.end
+      appliedTo:
+        root: 1
+    - component: paginationGap
+      type: dimension
+      appliedAs: padding.start
+      appliedTo:
+        root: 1
+    - component: pricingCard
+      type: dimension
+      appliedAs: itemSpacing
+      appliedTo:
+        top: 1
+    - component: productInfoCard
+      type: dimension
+      appliedAs: itemSpacing
+      appliedTo:
+        root: 1
+    - component: productInfoCard
+      type: dimension
+      appliedAs: padding
+      appliedTo:
+        root: 1
     - component: search
       type: dimension
       appliedAs: padding.end
@@ -1313,6 +3496,11 @@ variables:
       appliedAs: padding.start
       appliedTo:
         root: 1
+    - component: selectField
+      type: dimension
+      appliedAs: padding.start
+      appliedTo:
+        select: 1
     - component: textareaField
       type: dimension
       appliedAs: padding.end
@@ -1323,7 +3511,42 @@ variables:
       appliedAs: padding.start
       appliedTo:
         textarea: 1
+    - component: textLinkList
+      type: dimension
+      appliedAs: padding.bottom
+      appliedTo:
+        title: 1
+    - component: textList
+      type: dimension
+      appliedAs: padding.bottom
+      appliedTo:
+        title: 1
   Size/Space/4000:
+    - component: footer
+      type: dimension
+      appliedAs: padding.bottom
+      appliedTo:
+        root: 1
+    - component: heroActions
+      type: dimension
+      appliedAs: padding.bottom
+      appliedTo:
+        root: 1
+    - component: heroActions
+      type: dimension
+      appliedAs: padding.top
+      appliedTo:
+        root: 1
+    - component: heroBasic
+      type: dimension
+      appliedAs: padding.bottom
+      appliedTo:
+        root: 1
+    - component: heroBasic
+      type: dimension
+      appliedAs: padding.top
+      appliedTo:
+        root: 1
     - component: heroForm
       type: dimension
       appliedAs: padding.bottom
@@ -1334,12 +3557,138 @@ variables:
       appliedAs: padding.top
       appliedTo:
         root: 1
+    - component: heroImage
+      type: dimension
+      appliedAs: padding.bottom
+      appliedTo:
+        root: 1
+    - component: heroImage
+      type: dimension
+      appliedAs: padding.top
+      appliedTo:
+        root: 1
+    - component: heroNewsletter
+      type: dimension
+      appliedAs: padding.bottom
+      appliedTo:
+        root: 1
+    - component: heroNewsletter
+      type: dimension
+      appliedAs: padding.top
+      appliedTo:
+        root: 1
+    - component: heroSlot
+      type: dimension
+      appliedAs: padding.bottom
+      appliedTo:
+        root: 1
+    - component: heroSlot
+      type: dimension
+      appliedAs: padding.top
+      appliedTo:
+        root: 1
   Size/Space/600:
+    - component: aiChatbot
+      type: dimension
+      appliedAs: itemSpacing
+      appliedTo:
+        block: 1
+    - component: aiChatbot
+      type: dimension
+      appliedAs: padding
+      appliedTo:
+        block: 1
+    - component: aiChatbot
+      type: dimension
+      appliedAs: padding.bottom
+      appliedTo:
+        block: 1
+    - component: aiChatbot
+      type: dimension
+      appliedAs: padding.end
+      appliedTo:
+        block: 1
+    - component: aiChatbot
+      type: dimension
+      appliedAs: padding.top
+      appliedTo:
+        block: 1
+    - component: aiChatBox
+      type: dimension
+      appliedAs: itemSpacing
+      appliedTo:
+        root: 1
+    - component: card
+      type: dimension
+      appliedAs: itemSpacing
+      appliedTo:
+        root: 1
+    - component: card
+      type: dimension
+      appliedAs: itemSpacing.horizontal
+      appliedTo:
+        root: 1
+    - component: card
+      type: dimension
+      appliedAs: padding
+      appliedTo:
+        root: 1
+    - component: cardGridIcon
+      type: dimension
+      appliedAs: itemSpacing.horizontal
+      appliedTo:
+        cards: 1
+    - component: cardGridIcon
+      type: dimension
+      appliedAs: itemSpacing.vertical
+      appliedTo:
+        cards: 1
+    - component: cardGridIcon
+      type: dimension
+      appliedAs: padding
+      appliedTo:
+        root: 1
+    - component: cardGridPricing
+      type: dimension
+      appliedAs: itemSpacing
+      appliedTo:
+        root: 1
+    - component: cardGridPricing
+      type: dimension
+      appliedAs: itemSpacing.horizontal
+      appliedTo:
+        cardGrid: 1
+    - component: cardGridPricing
+      type: dimension
+      appliedAs: itemSpacing.vertical
+      appliedTo:
+        cardGrid: 1
+    - component: cardGridPricing
+      type: dimension
+      appliedAs: padding
+      appliedTo:
+        root: 1
+    - component: cardSlot
+      type: dimension
+      appliedAs: itemSpacing
+      appliedTo:
+        root: 1
+    - component: cardSlot
+      type: dimension
+      appliedAs: padding
+      appliedTo:
+        root: 1
     - component: dialogBody
       type: dimension
       appliedAs: itemSpacing
       appliedTo:
         root: 1
+    - component: footer
+      type: dimension
+      appliedAs: itemSpacing
+      appliedTo:
+        links: 1
+        title: 1
     - component: formContact
       type: dimension
       appliedAs: itemSpacing
@@ -1350,6 +3699,96 @@ variables:
       appliedAs: padding
       appliedTo:
         root: 1
+    - component: formForgotPassword
+      type: dimension
+      appliedAs: itemSpacing
+      appliedTo:
+        root: 1
+    - component: formForgotPassword
+      type: dimension
+      appliedAs: padding
+      appliedTo:
+        root: 1
+    - component: formLogIn
+      type: dimension
+      appliedAs: itemSpacing
+      appliedTo:
+        root: 1
+    - component: formLogIn
+      type: dimension
+      appliedAs: padding
+      appliedTo:
+        root: 1
+    - component: formRegister
+      type: dimension
+      appliedAs: itemSpacing
+      appliedTo:
+        root: 1
+    - component: formRegister
+      type: dimension
+      appliedAs: padding
+      appliedTo:
+        root: 1
+    - component: formShipping
+      type: dimension
+      appliedAs: itemSpacing
+      appliedTo:
+        root: 1
+    - component: formShipping
+      type: dimension
+      appliedAs: padding
+      appliedTo:
+        root: 1
+    - component: formSlot
+      type: dimension
+      appliedAs: itemSpacing
+      appliedTo:
+        root: 1
+    - component: formSlot
+      type: dimension
+      appliedAs: padding
+      appliedTo:
+        root: 1
+    - component: header
+      type: dimension
+      appliedAs: itemSpacing.horizontal
+      appliedTo:
+        root: 1
+    - component: header
+      type: dimension
+      appliedAs: padding
+      appliedTo:
+        root: 1
+    - component: header
+      type: dimension
+      appliedAs: padding.end
+      appliedTo:
+        root: 1
+    - component: header
+      type: dimension
+      appliedAs: padding.start
+      appliedTo:
+        root: 1
+    - component: heroActions
+      type: dimension
+      appliedAs: padding.end
+      appliedTo:
+        root: 1
+    - component: heroActions
+      type: dimension
+      appliedAs: padding.start
+      appliedTo:
+        root: 1
+    - component: heroBasic
+      type: dimension
+      appliedAs: padding.end
+      appliedTo:
+        root: 1
+    - component: heroBasic
+      type: dimension
+      appliedAs: padding.start
+      appliedTo:
+        root: 1
     - component: heroForm
       type: dimension
       appliedAs: padding.end
@@ -1358,6 +3797,57 @@ variables:
     - component: heroForm
       type: dimension
       appliedAs: padding.start
+      appliedTo:
+        root: 1
+    - component: heroImage
+      type: dimension
+      appliedAs: padding.end
+      appliedTo:
+        root: 1
+    - component: heroImage
+      type: dimension
+      appliedAs: padding.start
+      appliedTo:
+        root: 1
+    - component: heroNewsletter
+      type: dimension
+      appliedAs: padding.end
+      appliedTo:
+        root: 1
+    - component: heroNewsletter
+      type: dimension
+      appliedAs: padding.start
+      appliedTo:
+        root: 1
+    - component: heroSlot
+      type: dimension
+      appliedAs: padding.end
+      appliedTo:
+        root: 1
+    - component: heroSlot
+      type: dimension
+      appliedAs: padding.start
+      appliedTo:
+        root: 1
+    - component: pageAccordion
+      type: dimension
+      appliedAs: itemSpacing
+      appliedTo:
+        root: 1
+    - component: pageAccordion
+      type: dimension
+      appliedAs: padding
+      appliedTo:
+        root: 1
+    - component: pageProduct
+      type: dimension
+      appliedAs: itemSpacing
+      appliedTo:
+        column: 1
+        root: 1
+    - component: pageProduct
+      type: dimension
+      appliedAs: padding
       appliedTo:
         root: 1
     - component: pageProductResults
@@ -1383,13 +3873,145 @@ variables:
       appliedAs: padding
       appliedTo:
         root: 1
+    - component: panelImage
+      type: dimension
+      appliedAs: padding
+      appliedTo:
+        root: 1
+    - component: panelImageContent
+      type: dimension
+      appliedAs: itemSpacing
+      appliedTo:
+        root: 1
+        textContentFlow: 1
+    - component: panelImageContent
+      type: dimension
+      appliedAs: padding
+      appliedTo:
+        root: 1
+    - component: panelImageContentReverse
+      type: dimension
+      appliedAs: itemSpacing
+      appliedTo:
+        root: 1
+        textContentFlow: 1
+    - component: panelImageContentReverse
+      type: dimension
+      appliedAs: padding
+      appliedTo:
+        root: 1
+    - component: panelImageDouble
+      type: dimension
+      appliedAs: itemSpacing
+      appliedTo:
+        root: 1
+    - component: panelImageDouble
+      type: dimension
+      appliedAs: padding
+      appliedTo:
+        root: 1
+    - component: pricingCard
+      type: dimension
+      appliedAs: itemSpacing
+      appliedTo:
+        root: 1
+    - component: pricingCard
+      type: dimension
+      appliedAs: padding
+      appliedTo:
+        root: 1
+    - component: reviewCard
+      type: dimension
+      appliedAs: itemSpacing
+      appliedTo:
+        root: 1
+    - component: reviewCard
+      type: dimension
+      appliedAs: padding
+      appliedTo:
+        root: 1
+    - component: statsCard
+      type: dimension
+      appliedAs: itemSpacing
+      appliedTo:
+        root: 1
+    - component: statsCard
+      type: dimension
+      appliedAs: padding
+      appliedTo:
+        root: 1
+    - component: testimonialCard
+      type: dimension
+      appliedAs: itemSpacing
+      appliedTo:
+        root: 1
+    - component: testimonialCard
+      type: dimension
+      appliedAs: padding
+      appliedTo:
+        root: 1
   Size/Space/800:
+    - component: aiChatbot
+      type: dimension
+      appliedAs: itemSpacing
+      appliedTo:
+        root: 1
     - component: dialogBody
       type: dimension
       appliedAs: padding
       appliedTo:
         root: 1
+    - component: footer
+      type: dimension
+      appliedAs: padding
+      appliedTo:
+        root: 1
+    - component: footer
+      type: dimension
+      appliedAs: padding.end
+      appliedTo:
+        root: 1
+    - component: footer
+      type: dimension
+      appliedAs: padding.start
+      appliedTo:
+        root: 1
+    - component: footer
+      type: dimension
+      appliedAs: padding.top
+      appliedTo:
+        root: 1
+    - component: header
+      type: dimension
+      appliedAs: padding
+      appliedTo:
+        root: 1
+    - component: header
+      type: dimension
+      appliedAs: padding.bottom
+      appliedTo:
+        root: 1
+    - component: header
+      type: dimension
+      appliedAs: padding.top
+      appliedTo:
+        root: 1
+    - component: heroActions
+      type: dimension
+      appliedAs: itemSpacing
+      appliedTo:
+        root: 1
     - component: heroForm
+      type: dimension
+      appliedAs: itemSpacing
+      appliedTo:
+        root: 1
+    - component: heroImage
+      type: dimension
+      appliedAs: itemSpacing
+      appliedTo:
+        root: 1
+    - component: heroNewsletter
       type: dimension
       appliedAs: itemSpacing
       appliedTo:
@@ -1399,12 +4021,78 @@ variables:
       appliedAs: padding
       appliedTo:
         root: 1
+    - component: pricingCard
+      type: dimension
+      appliedAs: padding
+      appliedTo:
+        root: 1
   Size/Stroke/Border:
+    - component: accordionItem
+      type: dimension
+      appliedAs: strokeWeight
+      appliedTo:
+        root: 1
+    - component: aiChatBox
+      type: dimension
+      appliedAs: strokeWeight
+      appliedTo:
+        root: 1
+    - component: aiChatCodeBlock
+      type: dimension
+      appliedAs: strokeWeight
+      appliedTo:
+        root: 1
+    - component: aiChatCodeBlock
+      type: dimension
+      appliedAs: strokeWeight.end
+      appliedTo:
+        code: 1
+        lineNumber: 1
+    - component: aiChatUserMessage
+      type: dimension
+      appliedAs: strokeWeight
+      appliedTo:
+        root: 1
     - component: button
       type: dimension
       appliedAs: strokeWeight
       appliedTo:
         root: 3
+    - component: buttonDanger
+      type: dimension
+      appliedAs: strokeWeight
+      appliedTo:
+        root: 3
+    - component: calendar
+      type: dimension
+      appliedAs: strokeWeight
+      appliedTo:
+        root: 1
+    - component: calendarButton
+      type: dimension
+      appliedAs: strokeWeight
+      appliedTo:
+        root: 1
+    - component: calendarMonthField
+      type: dimension
+      appliedAs: strokeWeight
+      appliedTo:
+        select: 1
+    - component: calendarYearField
+      type: dimension
+      appliedAs: strokeWeight
+      appliedTo:
+        select: 1
+    - component: card
+      type: dimension
+      appliedAs: strokeWeight
+      appliedTo:
+        root: 1
+    - component: cardSlot
+      type: dimension
+      appliedAs: strokeWeight
+      appliedTo:
+        root: 1
     - component: checkboxField
       type: dimension
       appliedAs: strokeWeight
@@ -1430,9 +4118,44 @@ variables:
       appliedAs: strokeWeight.top
       appliedTo:
         root: 1
+    - component: footer
+      type: dimension
+      appliedAs: strokeWeight.top
+      appliedTo:
+        root: 1
     - component: formContact
       type: dimension
       appliedAs: strokeWeight
+      appliedTo:
+        root: 1
+    - component: formForgotPassword
+      type: dimension
+      appliedAs: strokeWeight
+      appliedTo:
+        root: 1
+    - component: formLogIn
+      type: dimension
+      appliedAs: strokeWeight
+      appliedTo:
+        root: 1
+    - component: formRegister
+      type: dimension
+      appliedAs: strokeWeight
+      appliedTo:
+        root: 1
+    - component: formShipping
+      type: dimension
+      appliedAs: strokeWeight
+      appliedTo:
+        root: 1
+    - component: formSlot
+      type: dimension
+      appliedAs: strokeWeight
+      appliedTo:
+        root: 1
+    - component: header
+      type: dimension
+      appliedAs: strokeWeight.bottom
       appliedTo:
         root: 1
     - component: iconButton
@@ -1445,17 +4168,59 @@ variables:
       appliedAs: strokeWeight
       appliedTo:
         input: 1
+    - component: menu
+      type: dimension
+      appliedAs: strokeWeight
+      appliedTo:
+        root: 1
+    - component: notification
+      type: dimension
+      appliedAs: strokeWeight
+      appliedTo:
+        root: 1
     - component: pageProductResults
       type: dimension
       appliedAs: strokeWeight
       appliedTo:
         filterMenu: 1
+    - component: pricingCard
+      type: dimension
+      appliedAs: strokeWeight
+      appliedTo:
+        root: 1
+    - component: productInfoCard
+      type: dimension
+      appliedAs: strokeWeight
+      appliedTo:
+        root: 1
     - component: radioField
       type: dimension
       appliedAs: strokeWeight
       appliedTo:
         radio: 1
+    - component: reviewCard
+      type: dimension
+      appliedAs: strokeWeight
+      appliedTo:
+        root: 1
     - component: search
+      type: dimension
+      appliedAs: strokeWeight
+      appliedTo:
+        root: 1
+    - component: selectField
+      type: dimension
+      appliedAs: strokeWeight
+      appliedTo:
+        options: 1
+        select: 1
+    - component: sliderField
+      type: dimension
+      appliedAs: strokeWeight
+      appliedTo:
+        knobEnd: 1
+        knobStart: 1
+    - component: statsCard
       type: dimension
       appliedAs: strokeWeight
       appliedTo:
@@ -1465,13 +4230,33 @@ variables:
       appliedAs: strokeWeight
       appliedTo:
         switch: 1
+    - component: tab
+      type: dimension
+      appliedAs: strokeWeight.bottom
+      appliedTo:
+        root: 1
+    - component: testimonialCard
+      type: dimension
+      appliedAs: strokeWeight
+      appliedTo:
+        root: 1
     - component: textareaField
       type: dimension
       appliedAs: strokeWeight
       appliedTo:
         textarea: 1
+    - component: tooltip
+      type: dimension
+      appliedAs: strokeWeight
+      appliedTo:
+        root: 1
   Size/Stroke/Focus Ring:
     - component: button
+      type: dimension
+      appliedAs: strokeWeight
+      appliedTo:
+        root: 2
+    - component: buttonDanger
       type: dimension
       appliedAs: strokeWeight
       appliedTo:
@@ -1496,6 +4281,11 @@ variables:
       appliedAs: strokeWeight
       appliedTo:
         input: 1
+    - component: navigationPill
+      type: dimension
+      appliedAs: strokeWeight
+      appliedTo:
+        root: 1
     - component: radioField
       type: dimension
       appliedAs: strokeWeight
@@ -1506,6 +4296,16 @@ variables:
       appliedAs: strokeWeight
       appliedTo:
         root: 1
+    - component: selectField
+      type: dimension
+      appliedAs: strokeWeight
+      appliedTo:
+        select: 1
+    - component: sliderField
+      type: dimension
+      appliedAs: strokeWeight
+      appliedTo:
+        knobStart: 1
     - component: switchField
       type: dimension
       appliedAs: strokeWeight
@@ -1516,6 +4316,18 @@ variables:
       appliedAs: strokeWeight
       appliedTo:
         textarea: 1
+  Typography Primitives/Family Sans:
+    - component: paginationGap
+      type: string
+      appliedAs: typography.fontFamily
+      appliedTo:
+        "": 1
+  Typography Primitives/Scale 03:
+    - component: paginationGap
+      type: dimension
+      appliedAs: typography.fontSize
+      appliedTo:
+        "": 1
   Typography Primitives/Scale 05:
     - component: dialogBody
       type: dimension
@@ -1530,6 +4342,16 @@ variables:
       appliedTo:
         root: 1
   Typography Primitives/Scale 07:
+    - component: header
+      type: dimension
+      appliedAs: height
+      appliedTo:
+        iconButton: 1
+    - component: header
+      type: dimension
+      appliedAs: width
+      appliedTo:
+        iconButton: 1
     - component: iconButton
       type: dimension
       appliedAs: height
@@ -1540,9 +4362,132 @@ variables:
       appliedAs: width
       appliedTo:
         root: 1
+  Typography/Body/Font Family:
+    - component: textPrice
+      type: string
+      appliedAs: typography.fontFamily
+      appliedTo:
+        "": 1
+        mo: 2
+  Typography/Body/Size Medium:
+    - component: textPrice
+      type: dimension
+      appliedAs: typography.fontSize
+      appliedTo:
+        "": 1
+  Typography/Body/Size Small:
+    - component: textPrice
+      type: dimension
+      appliedAs: typography.fontSize
+      appliedTo:
+        mo: 2
+  Typography/Heading/Font Family:
+    - component: textPrice
+      type: string
+      appliedAs: typography.fontFamily
+      appliedTo:
+        "50": 1
+  Typography/Heading/Size Base:
+    - component: textPrice
+      type: dimension
+      appliedAs: typography.fontSize
+      appliedTo:
+        "50": 1
+  Typography/Subtitle/Size Small:
+    - component: textPrice
+      type: dimension
+      appliedAs: typography.fontSize
+      appliedTo:
+        "": 1
+  Typography/Title Page/Font Family:
+    - component: textPrice
+      type: string
+      appliedAs: typography.fontFamily
+      appliedTo:
+        "50": 1
+        "": 1
+  Typography/Title Page/Size Base:
+    - component: textPrice
+      type: dimension
+      appliedAs: typography.fontSize
+      appliedTo:
+        "50": 1
 colorStyles: {}
 textStyles:
   Body Base:
+    - component: accordionItem
+      type: typography
+      appliedAs: typography
+      appliedTo:
+        body: 1
+    - component: aiChatBox
+      type: typography
+      appliedAs: typography
+      appliedTo:
+        whatWouldYouLikeToKnow: 1
+    - component: aiChatChatResponse
+      type: typography
+      appliedAs: typography
+      appliedTo:
+        sureHereIsATypescriptCodeBlockForYourAnalogClockProjectItIsBuiltUsingReactAndUsesTheLocalTimeForLondonEnglandAsStandardLetMeKnowIfYouWouldLikeToMakeAnyRefinementsToTheCode: 1
+    - component: aiChatUserMessage
+      type: typography
+      appliedAs: typography
+      appliedTo:
+        heyFlippyWriteMeAScriptForBuildingAnAnalagClock: 1
+    - component: aiSidebar
+      type: typography
+      appliedAs: typography
+      appliedTo:
+        flippyFigmaCom: 1
+    - component: avatar
+      type: typography
+      appliedAs: typography
+      appliedTo:
+        initials: 1
+    - component: avatarBlock
+      type: typography
+      appliedAs: typography
+      appliedTo:
+        description: 1
+    - component: calendarButton
+      type: typography
+      appliedAs: typography
+      appliedTo:
+        dayPicker: 1
+    - component: calendarMonthField
+      type: typography
+      appliedAs: typography
+      appliedTo:
+        april: 1
+        august: 1
+        december: 1
+        february: 1
+        january: 1
+        july: 1
+        june: 1
+        label: 1
+        march: 1
+        may: 1
+        november: 1
+        october: 1
+        september: 1
+    - component: calendarYearField
+      type: typography
+      appliedAs: typography
+      appliedTo:
+        "2014": 1
+        "2015": 1
+        "2016": 1
+        "2017": 1
+        "2018": 1
+        "2019": 1
+        "2020": 1
+        "2021": 1
+        "2022": 1
+        "2023": 1
+        "2024": 1
+        label: 1
     - component: checkboxField
       type: typography
       appliedAs: typography
@@ -1571,6 +4516,11 @@ textStyles:
         description: 1
         error: 1
         label: 1
+    - component: menuItem
+      type: typography
+      appliedAs: typography
+      appliedTo:
+        label: 1
     - component: radioField
       type: typography
       appliedAs: typography
@@ -1578,12 +4528,39 @@ textStyles:
         description: 1
         error: 1
         label: 1
+    - component: selectField
+      type: typography
+      appliedAs: typography
+      appliedTo:
+        description: 1
+        error: 1
+        label: 1
+        textOption2: 1
+        textOption3: 1
+        textOption4: 1
+        textOption5: 1
+    - component: sliderField
+      type: typography
+      appliedAs: typography
+      appliedTo:
+        description: 1
+        label: 1
     - component: switchField
       type: typography
       appliedAs: typography
       appliedTo:
         description: 1
         label: 1
+    - component: tab
+      type: typography
+      appliedAs: typography
+      appliedTo:
+        label: 1
+    - component: text
+      type: typography
+      appliedAs: typography
+      appliedTo:
+        root: 1
     - component: textareaField
       type: typography
       appliedAs: typography
@@ -1592,8 +4569,121 @@ textStyles:
         hint: 1
         label: 1
         value: 1
+    - component: textLinkListItem
+      type: typography
+      appliedAs: typography
+      appliedTo:
+        root: 1
+    - component: textListItem
+      type: typography
+      appliedAs: typography
+      appliedTo:
+        root: 1
+  Body Code:
+    - component: aiChatCodeBlock
+      type: typography
+      appliedAs: typography
+      appliedTo:
+        "12345678910111213141516171819202122232425262728293031": 1
+    - component: textCode
+      type: typography
+      appliedAs: typography
+      appliedTo:
+        root: 1
+  Body Emphasis:
+    - component: textEmphasis
+      type: typography
+      appliedAs: typography
+      appliedTo:
+        root: 1
+  Body Link:
+    - component: textLink
+      type: typography
+      appliedAs: typography
+      appliedTo:
+        root: 1
+  Body Small:
+    - component: avatar
+      type: typography
+      appliedAs: typography
+      appliedTo:
+        initials: 1
+    - component: menuItem
+      type: typography
+      appliedAs: typography
+      appliedTo:
+        description: 1
+    - component: sliderField
+      type: typography
+      appliedAs: typography
+      appliedTo:
+        prefix: 1
+        value: 1
+    - component: textSmall
+      type: typography
+      appliedAs: typography
+      appliedTo:
+        root: 1
+  Body Small Strong:
+    - component: aiSidebar
+      type: typography
+      appliedAs: typography
+      appliedTo:
+        chats: 1
+  Body Strong:
+    - component: accordionItem
+      type: typography
+      appliedAs: typography
+      appliedTo:
+        title: 1
+    - component: aiSidebar
+      type: typography
+      appliedAs: typography
+      appliedTo:
+        flippyChats: 1
+    - component: avatarBlock
+      type: typography
+      appliedAs: typography
+      appliedTo:
+        title: 1
+    - component: calendarYearField
+      type: typography
+      appliedAs: typography
+      appliedTo:
+        "2025": 1
+    - component: selectField
+      type: typography
+      appliedAs: typography
+      appliedTo:
+        helloWorld: 1
+    - component: textStrong
+      type: typography
+      appliedAs: typography
+      appliedTo:
+        root: 1
+  Heading:
+    - component: formShipping
+      type: typography
+      appliedAs: typography
+      appliedTo:
+        shippingInformation: 1
+    - component: textContentHeading
+      type: typography
+      appliedAs: typography
+      appliedTo:
+        heading: 1
+    - component: textHeading
+      type: typography
+      appliedAs: typography
+      appliedTo:
+        root: 1
   Single Line/Body Base:
     - component: button
+      type: typography
+      appliedAs: typography
+      appliedTo:
+        button: 1
+    - component: buttonDanger
       type: typography
       appliedAs: typography
       appliedTo:
@@ -1615,7 +4705,42 @@ textStyles:
       appliedAs: typography
       appliedTo:
         value: 1
+    - component: menuShortcut
+      type: typography
+      appliedAs: typography
+      appliedTo:
+        a: 1
+    - component: navigationButton
+      type: typography
+      appliedAs: typography
+      appliedTo:
+        label: 1
+    - component: navigationPill
+      type: typography
+      appliedAs: typography
+      appliedTo:
+        title: 1
+    - component: paginationNext
+      type: typography
+      appliedAs: typography
+      appliedTo:
+        next: 1
+    - component: paginationPage
+      type: typography
+      appliedAs: typography
+      appliedTo:
+        "1": 1
+    - component: paginationPrevious
+      type: typography
+      appliedAs: typography
+      appliedTo:
+        previous: 1
     - component: search
+      type: typography
+      appliedAs: typography
+      appliedTo:
+        value: 1
+    - component: selectField
       type: typography
       appliedAs: typography
       appliedTo:
@@ -1630,21 +4755,92 @@ textStyles:
       appliedAs: typography
       appliedTo:
         title: 1
+  Single Line/Body Small Strong:
+    - component: navigationButton
+      type: typography
+      appliedAs: typography
+      appliedTo:
+        label: 1
+  Subheading:
+    - component: avatar
+      type: typography
+      appliedAs: typography
+      appliedTo:
+        initials: 1
+    - component: textContentHeading
+      type: typography
+      appliedAs: typography
+      appliedTo:
+        subheading: 1
+    - component: textSubheading
+      type: typography
+      appliedAs: typography
+      appliedTo:
+        root: 1
   Subtitle:
     - component: textContentTitle
       type: typography
       appliedAs: typography
       appliedTo:
         subtitle: 1
+    - component: textSubtitle
+      type: typography
+      appliedAs: typography
+      appliedTo:
+        root: 1
+  Text/Extra Small:
+    - component: calendar
+      type: typography
+      appliedAs: typography
+      appliedTo:
+        dayPicker: 1
   Title Hero:
     - component: textContentTitle
       type: typography
       appliedAs: typography
       appliedTo:
         title: 1
+    - component: textTitleHero
+      type: typography
+      appliedAs: typography
+      appliedTo:
+        root: 1
+  Title Page:
+    - component: textTitlePage
+      type: typography
+      appliedAs: typography
+      appliedTo:
+        root: 1
 effectStyles:
   Blur/Overlay:
     - component: dialog
+      type: effects
+      appliedAs: effects
+      appliedTo:
+        root: 1
+  Drop Shadow/200:
+    - component: calendarMonthField
+      type: effects
+      appliedAs: effects
+      appliedTo:
+        options: 1
+    - component: calendarYearField
+      type: effects
+      appliedAs: effects
+      appliedTo:
+        options: 1
+    - component: selectField
+      type: effects
+      appliedAs: effects
+      appliedTo:
+        options: 1
+    - component: tooltip
+      type: effects
+      appliedAs: effects
+      appliedTo:
+        root: 1
+  Drop Shadow/300:
+    - component: menu
       type: effects
       appliedAs: effects
       appliedTo:

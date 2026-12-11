@@ -1,0 +1,22 @@
+meta:
+  concern: dialogCookiesDesktop
+  status: proposed
+  author: "Claude, from the spec"
+  updated: "2026-12-11"
+  sources:
+    - "Figma composition Dialog Cookies Desktop (321:9427), no description"
+    - "specs/compositions/dialogCookiesDesktop/api.yaml"
+    - "specs/analysis/dependencies.byComponent.yaml"
+
+slotComposition:
+  - statement: "Compose a dialog screen by placing `dialog` over the page it covers (`pageProductResults` here) and keep the dialog's content in its body."
+    level: should
+  - statement: "Build a new dialog screen by copying this composition's page content into a custom overlay."
+    level: should-not
+    instead: "Place `dialog` over the page and let its scrim obscure the content underneath."
+    alternatives:
+      - to: dialog
+
+layout:
+  - statement: "Pick the Desktop arrangement of this dialog screen when the page behind it is shown on a wide screen."
+    level: may

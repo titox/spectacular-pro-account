@@ -1,0 +1,31 @@
+meta:
+  concern: sliderField
+  status: proposed
+  author: "Claude, from the Figma component description"
+  updated: "2026-12-11"
+  sources:
+    - "Figma component Slider Field (589:17676), description sections PURPOSE, BEHAVIOUR and USAGE"
+    - "specs/components/sliderField/api.yaml"
+
+props:
+  - statement: "Use Slider Field when the value is approximate and the range matters more than precision, such as volume, opacity or a price filter."
+    level: should
+  - statement: "Set `state` to `Hover` or `Focus` yourself."
+    level: should-not
+    instead: "Leave `state` at `Default` or `Disabled`; pointer and keyboard interaction produce hover and focus."
+  - statement: "Turn `hasLabel` or the `description` off when the field does not need them."
+    level: may
+
+behavior:
+  - statement: "Hide the slider output when the person needs to read back the exact number."
+    level: should-not
+    instead: "Keep the output visible next to the label."
+  - statement: "Use Slider Field when an exact figure is required."
+    level: should-not
+    instead: "Use `inputField` as a number input."
+    alternatives:
+      - to: inputField
+  - statement: "Use Slider Field when the choices are discrete and few."
+    level: should-not
+    alternatives:
+      - to: radioGroup

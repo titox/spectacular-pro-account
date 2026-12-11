@@ -1,0 +1,16 @@
+meta:
+  concern: paginationPage
+  status: proposed
+  author: Claude, from the spec
+  updated: "2026-12-11"
+  sources:
+    - specs/components/paginationPage/api.yaml
+    - specs/components/paginationPage/variants.yaml
+    - specs/analysis/dependencies.byComponent.yaml
+
+props:
+  - statement: "Set `state: Current` on the page being shown, and on only one page in a list."
+    level: should
+  - statement: "Set `state: Hover` or `state: Current Hover` yourself."
+    level: should-not
+    instead: "Set `Default` or `Current`; pointer interaction produces the hover appearance."

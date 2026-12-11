@@ -1,0 +1,15 @@
+meta:
+  concern: aiChatUserMessage
+  status: proposed
+  author: Claude, from the spec
+  updated: "2026-12-11"
+  sources:
+    - specs/components/aiChatUserMessage/api.yaml
+
+behavior:
+  - statement: "Use AI Chat User Message for what the person wrote in a conversation."
+    level: should
+  - statement: "Use AI Chat User Message for the reply of the assistant."
+    level: should-not
+    alternatives:
+      - to: aiChatChatResponse

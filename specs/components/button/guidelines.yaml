@@ -1,0 +1,32 @@
+meta:
+  concern: button
+  status: proposed
+  author: Claude, from the Figma component description
+  updated: "2026-12-11"
+  sources:
+    - Figma component set Button (4185:3778), description sections PURPOSE, USAGE and BEHAVIOUR
+
+props:
+  - statement: "Give the single most important action in a view `variant: Primary`."
+    level: should
+  - statement: "Place two `variant: Primary` buttons in the same view."
+    level: should-not
+    instead: "Keep `Primary` for the main action and give the supporting actions `variant: Neutral`."
+  - statement: "Use `variant: Subtle` where the button sits inside dense content or acts inline (a row action in a list)."
+    level: should
+  - statement: "Add `iconStart` or `iconEnd` only for decoration."
+    level: should-not
+    instead: "Add an icon only when it adds meaning to the label (an arrow for a next step)."
+  - statement: "Set `state` to `Hover` or `Focus` yourself."
+    level: must-not
+    instead: "Set only `Default`, `Disabled` or `Loading`; pointer and keyboard interaction produce hover and focus."
+
+behavior:
+  - statement: "Use Button to navigate to another page."
+    level: must-not
+    alternatives:
+      - to: textLink
+  - statement: "Use this Button for a destructive or irreversible action (delete, remove, revoke)."
+    level: must-not
+    alternatives:
+      - to: buttonDanger

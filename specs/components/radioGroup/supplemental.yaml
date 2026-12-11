@@ -1,0 +1,29 @@
+meta:
+  concern: radioGroup
+  status: proposed
+  author: "Claude, from the Figma component description"
+  updated: "2026-12-11"
+  sources:
+    - "Figma component Radio Group (3119:10470), description section CODE GENERATION NOTES"
+
+accessibility:
+  - intent: "The group renders as a `fieldset` with `groupLabel` as its `legend`, and every input shares one `name`, so single selection is handled by the browser."
+    schemaGap:
+      path: "specs/components/radioGroup/api.yaml"
+      need: "the spec has no way to declare the native elements behind a component or that a text prop becomes a `legend`"
+    platforms: [web]
+    checkedBy: manual
+  - intent: "The whole group takes one tab stop and arrow keys move between options."
+    schemaGap:
+      path: "specs/components/radioGroup/api.yaml"
+      need: "the spec cannot declare keyboard behaviour or roving focus"
+    platforms: [web]
+    checkedBy: manual
+
+layout:
+  - intent: "`orientation` is a layout prop of the one component, not a separate component, and the number of options is not fixed."
+    schemaGap:
+      path: "specs/components/radioGroup/variants.yaml"
+      need: "the Figma variants draw a fixed number of options, which the spec records as the anatomy"
+    platforms: [react, webcomponents]
+    checkedBy: manual

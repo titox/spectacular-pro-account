@@ -1,0 +1,18 @@
+meta:
+  concern: pricingCard
+  status: proposed
+  author: "Claude, from the spec"
+  updated: "2026-12-11"
+  sources:
+    - "specs/components/pricingCard/api.yaml"
+    - "specs/analysis/dependencies.byComponent.yaml"
+
+props:
+  - statement: "Set `device` to `Mobile` or `Desktop` to match the screen the card is shown on."
+    level: should
+  - statement: "Use `variant: Brand` for a card that should stand out from its `Stroke` siblings."
+    level: may
+
+slotComposition:
+  - statement: "Place pricing cards together in `cardGridPricing`."
+    level: should

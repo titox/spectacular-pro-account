@@ -1,0 +1,36 @@
+meta:
+  concern: calendar
+  status: proposed
+  author: Claude, from the spec and the hand-written overrides
+  updated: "2026-12-11"
+  sources:
+    - specs/components/calendar/api.yaml
+    - react/src/components/Calendar/component.tsx
+
+layout:
+  - intent: "The day grid has seven columns headed by the weekday labels `Su` to `Sa`, with one row per week."
+    schemaGap:
+      path: specs/components/calendar/api.yaml
+      need: "`anatomy` holds a single `td`, `row` and `calendarButton` and cannot say that they repeat; the generated code drew one day cell and one weekday label"
+    platforms: [react, webcomponents]
+    checkedBy: manual
+  - intent: "A leading empty cell uses `state: Hidden` and the days of the following month use `state: Disabled`."
+    schemaGap:
+      path: specs/components/calendar/api.yaml
+      need: "the day cells are nested `calendarButton` instances whose state per cell is not declared"
+    platforms: [react, webcomponents]
+    checkedBy: manual
+
+behavior:
+  - intent: "The previous arrow points left and the next arrow points right."
+    schemaGap:
+      path: specs/components/calendar/api.yaml
+      need: "the two `iconButton` instances have no prop that declares the direction of their glyph; the generated code pointed both right"
+    platforms: [react, webcomponents]
+    checkedBy: manual
+  - intent: "The selected start and end days use `state: Active` and the days between them use `state: Range`."
+    schemaGap:
+      path: specs/components/calendar/api.yaml
+      need: "a selected range is a pattern across the repeated `calendarButton` instances and has no representation in `anatomy`"
+    platforms: [react, webcomponents]
+    checkedBy: manual

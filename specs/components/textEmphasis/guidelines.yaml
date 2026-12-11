@@ -1,0 +1,17 @@
+meta:
+  concern: textEmphasis
+  status: proposed
+  author: Claude, from the spec
+  updated: "2026-12-11"
+  sources:
+    - specs/components/textEmphasis/api.yaml
+    - specs/components/textEmphasis/variants.yaml
+    - specs/analysis/dependencies.byComponent.yaml
+
+props:
+  - statement: "Use `textEmphasis` for a word or phrase that needs emphasis inside running text."
+    level: should
+  - statement: "Use `textEmphasis` for a stronger label or a list heading."
+    level: should-not
+    alternatives:
+      - to: textStrong

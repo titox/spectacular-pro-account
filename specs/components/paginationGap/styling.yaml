@@ -1,0 +1,47 @@
+paginationGap:
+  variables:
+    - name: "[collection-name-unresolved]/Unavailable variable"
+      type: color
+      appliedAs: textColor
+      appliedTo:
+        "": 1
+      rawValue:
+        colorSpace: srgb
+        components:
+          - 0
+          - 0
+          - 0
+        hex: "#000000"
+    - name: Size/Space/200
+      type: dimension
+      appliedAs: padding.bottom
+      appliedTo:
+        root: 1
+    - name: Size/Space/200
+      type: dimension
+      appliedAs: padding.top
+      appliedTo:
+        root: 1
+    - name: Size/Space/400
+      type: dimension
+      appliedAs: padding.end
+      appliedTo:
+        root: 1
+    - name: Size/Space/400
+      type: dimension
+      appliedAs: padding.start
+      appliedTo:
+        root: 1
+    - name: Typography Primitives/Family Sans
+      type: string
+      appliedAs: typography.fontFamily
+      appliedTo:
+        "": 1
+    - name: Typography Primitives/Scale 03
+      type: dimension
+      appliedAs: typography.fontSize
+      appliedTo:
+        "": 1
+  colorStyles: []
+  textStyles: []
+  effectStyles: []

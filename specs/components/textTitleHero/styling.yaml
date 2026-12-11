@@ -1,0 +1,15 @@
+textTitleHero:
+  variables:
+    - name: Color/Text/Default/Default
+      type: color
+      appliedAs: textColor
+      appliedTo:
+        root: 1
+  colorStyles: []
+  textStyles:
+    - name: Title Hero
+      type: typography
+      appliedAs: typography
+      appliedTo:
+        root: 1
+  effectStyles: []

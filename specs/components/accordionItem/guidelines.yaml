@@ -1,0 +1,19 @@
+meta:
+  concern: accordionItem
+  status: proposed
+  author: Claude, from the Figma component description
+  updated: "2026-12-11"
+  sources:
+    - Figma component set Accordion Item (7753:4634), description
+    - specs/components/accordionItem/api.yaml
+
+layout:
+  - statement: "Let the parent set the width and auto layout of an Accordion Item."
+    level: should
+  - statement: "Rely on the fixed width of 640 that the item has in the component set."
+    level: should-not
+    instead: "Size the item through its parent, for example the `accordion` that holds it."
+
+props:
+  - statement: "Set `state: Open` only for an item that should be expanded when it first appears."
+    level: may

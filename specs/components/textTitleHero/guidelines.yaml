@@ -1,0 +1,17 @@
+meta:
+  concern: textTitleHero
+  status: proposed
+  author: Claude, from the spec
+  updated: "2026-12-11"
+  sources:
+    - specs/components/textTitleHero/api.yaml
+    - specs/components/textTitleHero/variants.yaml
+    - specs/analysis/dependencies.byComponent.yaml
+
+props:
+  - statement: "Use `textTitleHero` for the hero title of a view."
+    level: should
+  - statement: "Use `textTitleHero` for an ordinary page title."
+    level: should-not
+    alternatives:
+      - to: textTitlePage

@@ -1,0 +1,9 @@
+meta:
+  concern: paginationList
+  status: proposed
+  author: Claude, from the spec
+  updated: "2026-12-11"
+  sources:
+    - specs/components/paginationList/api.yaml
+    - specs/components/paginationList/variants.yaml
+    - specs/analysis/dependencies.byComponent.yaml

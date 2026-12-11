@@ -1,0 +1,17 @@
+meta:
+  concern: textSmall
+  status: proposed
+  author: Claude, from the spec
+  updated: "2026-12-11"
+  sources:
+    - specs/components/textSmall/api.yaml
+    - specs/components/textSmall/variants.yaml
+    - specs/analysis/dependencies.byComponent.yaml
+
+props:
+  - statement: "Use `textSmall` for secondary or supporting text."
+    level: should
+  - statement: "Use `textSmall` for ordinary running text."
+    level: should-not
+    alternatives:
+      - to: text

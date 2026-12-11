@@ -1,0 +1,47 @@
+meta:
+  concern: inputField
+  status: proposed
+  author: Claude, from the Figma component description
+  updated: "2026-12-11"
+  sources:
+    - Figma component Input Field (2136:2263), description section CODE GENERATION NOTES
+    - specs/components/inputField/api.yaml
+    - react/src/components/InputField/component.tsx
+    - react/src/components/InputField/overrides.css
+    - webcomponents/src/components/InputField/overrides.css
+
+accessibility:
+  - intent: "Without a visible label the field still has an accessible name through `aria-label`."
+    schemaGap:
+      path: specs/components/inputField/api.yaml
+      need: "the `label` prop is nullable but the schema cannot require an alternative accessible name when it is hidden"
+    platforms: [web]
+    checkedBy: manual
+  - intent: "The label, description and error message are linked to the input, and the error is announced while the field is invalid."
+    schemaGap:
+      path: component.schema.json#/definitions/EnumProp
+      need: "an enum value cannot declare ARIA relationships or announcements"
+    platforms: [web]
+    checkedBy: manual
+
+behavior:
+  - intent: "Hover and focus come from interaction states (`data-hovered`, `data-focused`), not props; focus shows for pointer and keyboard alike."
+    schemaGap:
+      path: component.schema.json#/definitions/EnumProp
+      need: "the `Hover` and `Focus` values of `state` are visual states in Figma; an enum value cannot declare that interaction drives them"
+    platforms: [web]
+    checkedBy: manual
+  - intent: "The error message shows only while the field is invalid, whatever the value of the Figma `error` visibility."
+    schemaGap:
+      path: specs/components/inputField/api.yaml
+      need: "`state: Error` and the error message visibility are separate in Figma; the schema cannot tie the two together"
+    platforms: [react, webcomponents]
+    checkedBy: manual
+
+styles:
+  - intent: "`state: Disabled` uses `--color-text-disabled-on-disabled` for the value, and `valueType: Placeholder` uses `--color-text-default-tertiary`."
+    schemaGap:
+      path: component.schema.json#/definitions/EnumProp
+      need: "an enum value cannot carry a colour change for one anatomy element"
+    platforms: [react, webcomponents]
+    checkedBy: manual

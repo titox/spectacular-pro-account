@@ -1,0 +1,45 @@
+meta:
+  concern: sliderField
+  status: proposed
+  author: "Claude, from the spec and the hand-written overrides"
+  updated: "2026-12-11"
+  sources:
+    - "Figma component Slider Field (589:17676), description section CODE GENERATION NOTES"
+    - "react/src/components/SliderField/component.tsx"
+    - "react/src/components/SliderField/overrides.css"
+
+accessibility:
+  - intent: "The control is an `input` of type range or an element with `role=\"slider\"` carrying `aria-valuemin`, `aria-valuemax`, `aria-valuenow` and `aria-valuetext`; the label is tied with `for` or `aria-labelledby` and the description with `aria-describedby`."
+    schemaGap:
+      path: "specs/components/sliderField/api.yaml"
+      need: "the spec has no way to declare the native element, role or ARIA value attributes behind a component"
+    platforms: [web]
+    checkedBy: manual
+  - intent: "Arrow keys give single steps, Page Up and Page Down give larger jumps, and Home and End go to the bounds."
+    schemaGap:
+      path: "specs/components/sliderField/api.yaml"
+      need: "the spec cannot declare keyboard behaviour"
+    platforms: [web]
+    checkedBy: manual
+  - intent: "With `state: Disabled` the control blocks pointer and keyboard input and sets the `disabled` attribute."
+    schemaGap:
+      path: "component.schema.json#/definitions/EnumProp"
+      need: "an enum value cannot declare which native attribute it maps to or that it blocks activation"
+    platforms: [web]
+    checkedBy: manual
+
+behavior:
+  - intent: "Hover comes from `:hover` and the focus ring from `:focus-visible`; they are not separate components."
+    schemaGap:
+      path: "component.schema.json#/definitions/EnumProp"
+      need: "the `Hover` and `Focus` values of `state` are visual states; an enum value cannot declare that they come from interaction pseudo-classes"
+    platforms: [web]
+    checkedBy: manual
+
+layout:
+  - intent: "The label and the output sit in one header row with the space between them, above the track, with the description below."
+    schemaGap:
+      path: "specs/components/sliderField/api.yaml"
+      need: "the generator nests the label, the output and the track inside each other, so the spec's anatomy does not give the row structure"
+    platforms: [react, webcomponents]
+    checkedBy: manual

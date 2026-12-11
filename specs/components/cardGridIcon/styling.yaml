@@ -1,0 +1,50 @@
+cardGridIcon:
+  variables:
+    - name: Color/Background/Default/Default
+      type: color
+      appliedAs: backgroundColor
+      appliedTo:
+        root: 1
+    - name: Responsive/Device Width
+      type: dimension
+      appliedAs: width
+      appliedTo:
+        root: 1
+    - name: Size/Space/1200
+      type: dimension
+      appliedAs: itemSpacing
+      appliedTo:
+        root: 1
+    - name: Size/Space/1600
+      type: dimension
+      appliedAs: itemSpacing.horizontal
+      appliedTo:
+        cards: 1
+    - name: Size/Space/1600
+      type: dimension
+      appliedAs: itemSpacing.vertical
+      appliedTo:
+        cards: 1
+    - name: Size/Space/1600
+      type: dimension
+      appliedAs: padding
+      appliedTo:
+        root: 1
+    - name: Size/Space/600
+      type: dimension
+      appliedAs: itemSpacing.horizontal
+      appliedTo:
+        cards: 1
+    - name: Size/Space/600
+      type: dimension
+      appliedAs: itemSpacing.vertical
+      appliedTo:
+        cards: 1
+    - name: Size/Space/600
+      type: dimension
+      appliedAs: padding
+      appliedTo:
+        root: 1
+  colorStyles: []
+  textStyles: []
+  effectStyles: []

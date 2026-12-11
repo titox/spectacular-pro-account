@@ -1,0 +1,22 @@
+meta:
+  concern: calendar
+  status: proposed
+  author: Claude, from the spec and the hand-written overrides
+  updated: "2026-12-11"
+  sources:
+    - specs/components/calendar/api.yaml
+    - specs/analysis/dependencies.byComponent.yaml
+    - react/src/components/Calendar/component.tsx
+
+behavior:
+  - statement: "Build the month and year choice from `calendarSelectGroup` and each day from `calendarButton`."
+    level: should
+  - statement: "Draw day cells outside `calendarButton`."
+    level: should-not
+    alternatives:
+      - to: calendarButton
+  - statement: "Use the calendar on its own where the user types a date in a field."
+    level: should-not
+    alternatives:
+      - to: datePickerField
+      - to: dateInputField

@@ -1,0 +1,30 @@
+textContentHeading:
+  variables:
+    - name: Color/Text/Default/Default
+      type: color
+      appliedAs: textColor
+      appliedTo:
+        heading: 1
+    - name: Color/Text/Default/Secondary
+      type: color
+      appliedAs: textColor
+      appliedTo:
+        subheading: 1
+    - name: Size/Space/200
+      type: dimension
+      appliedAs: itemSpacing
+      appliedTo:
+        root: 1
+  colorStyles: []
+  textStyles:
+    - name: Heading
+      type: typography
+      appliedAs: typography
+      appliedTo:
+        heading: 1
+    - name: Subheading
+      type: typography
+      appliedAs: typography
+      appliedTo:
+        subheading: 1
+  effectStyles: []

@@ -1,0 +1,28 @@
+meta:
+  concern: navigationButton
+  status: proposed
+  author: Claude, from the spec and the hand-written overrides
+  updated: "2026-12-11"
+  sources:
+    - specs/components/navigationButton/api.yaml
+    - react/src/components/NavigationButton/overrides.css
+
+props:
+  - statement: "Use `state: Active` for the current destination only."
+    level: should
+  - statement: "Set `state` to `Hover` yourself."
+    level: must-not
+    instead: "Set only `Default` or `Active`; pointer interaction produces hover."
+  - statement: "Use `direction: Column` for an icon above a label and `direction: Row` for an icon beside it."
+    level: may
+  - statement: "Hide the `label` (`hasLabel` off) and show an icon only."
+    level: should-not
+    instead: "Keep the label so the destination has a name."
+
+behavior:
+  - statement: "Group several Navigation Buttons in `navigationButtonList`."
+    level: should
+  - statement: "Use Navigation Button for an action that changes data or opens a dialog."
+    level: must-not
+    alternatives:
+      - to: button

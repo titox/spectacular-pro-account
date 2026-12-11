@@ -1,0 +1,18 @@
+meta:
+  concern: tooltip
+  status: proposed
+  author: Claude, from the spec and the hand-written overrides
+  updated: "2026-12-11"
+  sources:
+    - specs/components/tooltip/api.yaml
+    - react/src/components/Tooltip/component.tsx
+    - react/src/components/Tooltip/overrides.css
+    - webcomponents/src/components/Tooltip/overrides.css
+
+layout:
+  - intent: "The tooltip is as wide as its text and does not wrap at the width of its slot."
+    schemaGap:
+      path: specs/components/tooltip/styling.yaml
+      need: "a width that hugs the content cannot be declared; the generated code let the tooltip wrap"
+    platforms: [react, webcomponents]
+    checkedBy: manual

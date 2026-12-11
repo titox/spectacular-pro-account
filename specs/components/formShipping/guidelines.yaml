@@ -1,0 +1,19 @@
+meta:
+  concern: formShipping
+  status: proposed
+  author: Claude, from the spec
+  updated: "2026-12-11"
+  sources:
+    - specs/components/formShipping/api.yaml
+    - specs/components/formShipping/variants.yaml
+    - specs/analysis/dependencies.byComponent.yaml
+
+behavior:
+  - statement: "Keep the `legend` text filled, so the fields read as one group."
+    level: should
+  - statement: "Use `selectField` when the answer comes from a fixed list of options and `inputField` or `textareaField` for typed answers."
+    level: should
+  - statement: "Add fields this form does not hold."
+    level: should-not
+    alternatives:
+      - to: formSlot

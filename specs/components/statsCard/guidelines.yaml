@@ -1,0 +1,21 @@
+meta:
+  concern: statsCard
+  status: proposed
+  author: Claude, from the spec and the hand-written overrides
+  updated: "2026-12-11"
+  sources:
+    - specs/components/statsCard/api.yaml
+    - react/src/components/StatsCard/component.tsx
+    - react/src/components/StatsCard/overrides.css
+
+props:
+  - statement: "Set `icon` to a glyph that identifies the statistic."
+    level: should
+
+behavior:
+  - statement: "Keep the content to one `textHeading` and one `text`, as the card holds."
+    level: should
+  - statement: "Put actions or forms inside the card."
+    level: should-not
+    alternatives:
+      - to: card

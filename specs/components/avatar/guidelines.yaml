@@ -1,0 +1,20 @@
+meta:
+  concern: avatar
+  status: proposed
+  author: "Claude, from the Figma component description"
+  updated: "2026-12-11"
+  sources:
+    - "Figma component Avatar (9762:1103), description sections PURPOSE and USAGE"
+    - "specs/components/avatar/api.yaml"
+
+props:
+  - statement: "Use `type: Image` when there is a picture of the person."
+    level: should
+  - statement: "Use `type: Initial` when there is no picture."
+    level: should
+  - statement: "Put more than one letter in `initials` (AA, BB)."
+    level: should-not
+    instead: "Use a single letter (A, B, C)."
+  - statement: "Mix `shape: Circle` and `shape: Square` in one list."
+    level: should-not
+    instead: "Use the same `shape` for every avatar in the list."

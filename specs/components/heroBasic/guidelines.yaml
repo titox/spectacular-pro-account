@@ -1,0 +1,21 @@
+meta:
+  concern: heroBasic
+  status: proposed
+  author: Claude, from the spec
+  updated: "2026-12-11"
+  sources:
+    - specs/components/heroBasic/api.yaml
+    - specs/components/heroBasic/variants.yaml
+    - specs/analysis/dependencies.byComponent.yaml
+
+props:
+  - statement: "Set `platform: Mobile` for a small-screen layout and `platform: Desktop` otherwise."
+    level: should
+
+slotComposition:
+  - statement: "Use Hero Basic for a hero that holds only a title and supporting text."
+    level: should
+  - statement: "Add a call to action to Hero Basic."
+    level: should-not
+    alternatives:
+      - to: heroActions

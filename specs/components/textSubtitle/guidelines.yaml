@@ -1,0 +1,17 @@
+meta:
+  concern: textSubtitle
+  status: proposed
+  author: Claude, from the spec
+  updated: "2026-12-11"
+  sources:
+    - specs/components/textSubtitle/api.yaml
+    - specs/components/textSubtitle/variants.yaml
+    - specs/analysis/dependencies.byComponent.yaml
+
+props:
+  - statement: "Use `textSubtitle` for a supporting line under a title."
+    level: should
+  - statement: "Use `textSubtitle` for a heading below a section heading."
+    level: should-not
+    alternatives:
+      - to: textSubheading

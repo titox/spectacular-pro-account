@@ -1,0 +1,24 @@
+meta:
+  concern: pageProductResults
+  status: proposed
+  author: Claude, from the spec
+  updated: "2026-12-11"
+  sources:
+    - specs/components/pageProductResults/api.yaml
+    - specs/components/pageProductResults/variants.yaml
+    - specs/analysis/dependencies.byComponent.yaml
+
+props:
+  - statement: "Set `platform: Mobile` for a small-screen layout and `platform: Desktop` otherwise."
+    level: should
+
+slotComposition:
+  - statement: "Fill `cardGrid` with the product cards of the results."
+    level: should
+  - statement: "Fill `slot` with the filter options shown in the filter menu."
+    level: should
+  - statement: "Build a second search or tag filter beside the ones this page holds."
+    level: should-not
+    alternatives:
+      - to: search
+      - to: tagToggleGroup

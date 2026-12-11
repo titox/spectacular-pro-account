@@ -1,0 +1,75 @@
+avatar:
+  variables:
+    - name: Color/Background/Brand/Default
+      type: color
+      appliedAs: backgroundColor
+      appliedTo:
+        root: 1
+    - name: Color/Text/Brand/On Brand
+      type: color
+      appliedAs: textColor
+      appliedTo:
+        initials: 1
+    - name: Size/Icon/Large
+      type: dimension
+      appliedAs: height
+      appliedTo:
+        root: 1
+    - name: Size/Icon/Large
+      type: dimension
+      appliedAs: width
+      appliedTo:
+        root: 1
+    - name: Size/Icon/Medium
+      type: dimension
+      appliedAs: height
+      appliedTo:
+        root: 1
+    - name: Size/Icon/Medium
+      type: dimension
+      appliedAs: width
+      appliedTo:
+        root: 1
+    - name: Size/Icon/Small
+      type: dimension
+      appliedAs: height
+      appliedTo:
+        root: 1
+    - name: Size/Icon/Small
+      type: dimension
+      appliedAs: width
+      appliedTo:
+        root: 1
+    - name: Size/Radius/100
+      type: dimension
+      appliedAs: cornerRadius
+      appliedTo:
+        root: 1
+    - name: Size/Radius/200
+      type: dimension
+      appliedAs: cornerRadius
+      appliedTo:
+        root: 1
+    - name: Size/Radius/Full
+      type: dimension
+      appliedAs: cornerRadius
+      appliedTo:
+        root: 1
+  colorStyles: []
+  textStyles:
+    - name: Body Base
+      type: typography
+      appliedAs: typography
+      appliedTo:
+        initials: 1
+    - name: Body Small
+      type: typography
+      appliedAs: typography
+      appliedTo:
+        initials: 1
+    - name: Subheading
+      type: typography
+      appliedAs: typography
+      appliedTo:
+        initials: 1
+  effectStyles: []

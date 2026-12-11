@@ -1,0 +1,55 @@
+navigationButton:
+  variables:
+    - name: Color/Background/Default/Default Hover
+      type: color
+      appliedAs: backgroundColor
+      appliedTo:
+        root: 1
+    - name: Color/Icon/Brand/Default
+      type: color
+      appliedAs: fillColor
+      appliedTo:
+        star: 1
+    - name: Color/Icon/Default/Secondary
+      type: color
+      appliedAs: fillColor
+      appliedTo:
+        star: 1
+    - name: Color/Text/Brand/Default
+      type: color
+      appliedAs: textColor
+      appliedTo:
+        label: 1
+    - name: Color/Text/Default/Secondary
+      type: color
+      appliedAs: textColor
+      appliedTo:
+        label: 1
+    - name: Size/Space/150
+      type: dimension
+      appliedAs: itemSpacing
+      appliedTo:
+        root: 1
+    - name: Size/Space/200
+      type: dimension
+      appliedAs: itemSpacing
+      appliedTo:
+        root: 1
+    - name: Size/Space/200
+      type: dimension
+      appliedAs: padding
+      appliedTo:
+        root: 1
+  colorStyles: []
+  textStyles:
+    - name: Single Line/Body Base
+      type: typography
+      appliedAs: typography
+      appliedTo:
+        label: 1
+    - name: Single Line/Body Small Strong
+      type: typography
+      appliedAs: typography
+      appliedTo:
+        label: 1
+  effectStyles: []

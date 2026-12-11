@@ -1,0 +1,32 @@
+meta:
+  concern: navigationPill
+  status: proposed
+  author: Claude, from the Figma component description
+  updated: "2026-12-11"
+  sources:
+    - Figma component Navigation Pill (7768:19970), description sections PURPOSE, BEHAVIOUR and USAGE
+    - specs/components/navigationPill/api.yaml
+
+props:
+  - statement: "Use `state: Active` for the current page only, one pill at a time in a group."
+    level: should
+  - statement: "Set `state` to `Hover` or `Focus` yourself."
+    level: must-not
+    instead: "Set only `Default`, `Active` or `Disabled`; pointer and keyboard interaction produce hover and focus."
+  - statement: "Keep `label` to one line, short enough to fit."
+    level: should
+
+behavior:
+  - statement: "Use Navigation Pill for one destination in a horizontal or vertical navigation group."
+    level: should
+  - statement: "Use Navigation Pill for an action that changes data or opens a dialog."
+    level: must-not
+    alternatives:
+      - to: button
+  - statement: "Use Navigation Pill to switch panels within one page."
+    level: must-not
+    alternatives:
+      - to: tab
+  - statement: "Show the current page by colour alone."
+    level: must-not
+    instead: "Mark the current page with `aria-current=\"page\"` as well as `state: Active`."

@@ -1,0 +1,18 @@
+meta:
+  concern: tagToggleGroup
+  status: proposed
+  author: "Claude, from the spec and the hand-written overrides"
+  updated: "2026-12-11"
+  sources:
+    - "Figma component Tag Toggle Group (157:10352), description (keywords only)"
+    - "specs/components/tagToggleGroup/api.yaml"
+    - "specs/components/tagToggleGroup/examples.yaml"
+
+slotComposition:
+  - statement: "Fill `slot` with `tagToggle` instances."
+    level: should
+  - statement: "Put unrelated components in `slot`."
+    level: should-not
+    instead: "Use `tagToggle` for each filter."
+    alternatives:
+      - to: tagToggle

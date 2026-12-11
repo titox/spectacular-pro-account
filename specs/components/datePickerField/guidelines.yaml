@@ -1,0 +1,26 @@
+meta:
+  concern: datePickerField
+  status: proposed
+  author: Claude, from the Figma component description
+  updated: "2026-12-11"
+  sources:
+    - Figma component set Date Picker Field (4300:6892), description sections PURPOSE, BEHAVIOUR, COMPOSITION, USAGE and CODE GENERATION NOTES
+
+props:
+  - statement: "Use `datePickerField` for a single date entry in a form."
+    level: should
+  - statement: "Turn off `label` only when an external label or table header already names the field."
+    level: should
+  - statement: "Use `description` for format hints and `error` for validation messages."
+    level: should
+  - statement: "Set `state` to `Hover` or `Focus` yourself."
+    level: must-not
+    instead: "Set only `Default`, `Error` or `Disabled`; pointer and keyboard interaction produce hover and focus."
+  - statement: "Use `datePickerField` for free text that is not a date."
+    level: must-not
+    alternatives:
+      - to: inputField
+
+slotComposition:
+  - statement: "Pair the field with `calendar` for the date overlay; the field holds only the trigger icon."
+    level: should

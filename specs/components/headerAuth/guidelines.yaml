@@ -1,0 +1,15 @@
+meta:
+  concern: headerAuth
+  status: proposed
+  author: Claude, from the spec and the hand-written overrides
+  updated: "2026-12-11"
+  sources:
+    - specs/components/headerAuth/api.yaml
+    - react/src/components/HeaderAuth/component.tsx
+
+props:
+  - statement: "Use `state: Logged Out` to show Sign in and Register, and `Logged In` to show the avatar."
+    level: should
+  - statement: "Set `state` to `Logged In - Hover` yourself."
+    level: must-not
+    instead: "Set only `Logged In` or `Logged Out`; pointer interaction produces hover."

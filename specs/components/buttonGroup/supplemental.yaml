@@ -1,0 +1,43 @@
+meta:
+  concern: buttonGroup
+  status: proposed
+  author: Claude, from the spec and the hand-written overrides
+  updated: "2026-12-11"
+  sources:
+    - "Figma component set Button Group (2072:9432), description sections PURPOSE, BEHAVIOUR, USAGE and CODE GENERATION NOTES"
+    - react/src/components/ButtonGroup/component.tsx
+    - react/src/components/ButtonGroup/overrides.css
+
+behavior:
+  - intent: "The start button is plain text by default (`subtle`), bordered (`neutral`) inside dialogs, and the end button is `primary`."
+    schemaGap:
+      path: specs/components/buttonGroup/api.yaml
+      need: "`anatomy` holds a single nested `button`, so the emphasis of the two buttons and their labels cannot be declared; the generated group drew the end button twice with the label `Button`"
+    platforms: [react, webcomponents]
+    checkedBy: manual
+  - intent: "A button switched off with `buttonStart` or `buttonEnd` is removed from the DOM, not hidden visually."
+    schemaGap:
+      path: specs/components/buttonGroup/api.yaml
+      need: "a boolean prop cannot declare that it removes the element rather than hides it"
+    platforms: [react, webcomponents]
+    checkedBy: manual
+  - intent: "The DOM order is fixed across every `align` value and CSS does the alignment, so the tab order never changes."
+    schemaGap:
+      path: specs/components/buttonGroup/variants.yaml
+      need: "variants cannot declare that visual reordering must not change the DOM order"
+    platforms: [react, webcomponents]
+    checkedBy: manual
+
+layout:
+  - intent: "With `align: Stack` the buttons fill the width; with `Start`, `End` and `Center` they hug their text."
+    schemaGap:
+      path: specs/components/buttonGroup/styling.yaml
+      need: "the exported styles leave the buttons growing in the Start, End and Center layouts and do not stretch them in Stack"
+    platforms: [react]
+    checkedBy: manual
+  - intent: "The gap between the buttons comes from the `Space/200`, `Space/300` and `Space/400` tokens, not literals."
+    schemaGap:
+      path: specs/components/buttonGroup/styling.yaml
+      need: "one `align` value cannot be mapped to several gap tokens by breakpoint"
+    platforms: [react, webcomponents]
+    checkedBy: manual

@@ -1,0 +1,16 @@
+meta:
+  concern: dialogUpgradeDesktopDark
+  status: proposed
+  author: "Claude, from the spec and the hand-written overrides"
+  updated: "2026-12-11"
+  sources:
+    - "react/src/compositions/DialogUpgradeDesktopDark/component.tsx"
+    - "webcomponents/src/compositions/DialogUpgradeDesktopDark/component.ts"
+
+slotComposition:
+  - intent: "The dialog heading, text and button labels are passed into the dialog body's slots."
+    schemaGap:
+      path: "specs/compositions/dialogUpgradeDesktopDark/examples.yaml"
+      need: "the example slot content for the dialog body is dropped by the generator, so the composition shows an empty dialog unless the content is passed in code"
+    platforms: [react, webcomponents]
+    checkedBy: manual

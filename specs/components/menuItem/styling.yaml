@@ -1,0 +1,98 @@
+menuItem:
+  variables:
+    - name: "[collection-name-unresolved]/Unavailable variable"
+      type: dimension
+      appliedAs: cornerRadius
+      appliedTo:
+        root: 1
+      rawValue: 8
+    - name: Color/Background/Brand/Default
+      type: color
+      appliedAs: backgroundColor
+      appliedTo:
+        root: 1
+    - name: Color/Icon/Brand/On Brand
+      type: color
+      appliedAs: fillColor
+      appliedTo:
+        star: 1
+    - name: Color/Icon/Default/Default
+      type: color
+      appliedAs: fillColor
+      appliedTo:
+        star: 1
+    - name: Color/Icon/Disabled/Default
+      type: color
+      appliedAs: fillColor
+      appliedTo:
+        star: 1
+    - name: Color/Text/Brand/On Brand
+      type: color
+      appliedAs: textColor
+      appliedTo:
+        description: 1
+        label: 1
+    - name: Color/Text/Default/Default
+      type: color
+      appliedAs: textColor
+      appliedTo:
+        label: 1
+    - name: Color/Text/Default/Secondary
+      type: color
+      appliedAs: textColor
+      appliedTo:
+        description: 1
+    - name: Color/Text/Disabled/Default
+      type: color
+      appliedAs: textColor
+      appliedTo:
+        description: 1
+        label: 1
+    - name: Size/Radius/200
+      type: dimension
+      appliedAs: cornerRadius
+      appliedTo:
+        root: 1
+    - name: Size/Space/100
+      type: dimension
+      appliedAs: itemSpacing
+      appliedTo:
+        body: 1
+    - name: Size/Space/300
+      type: dimension
+      appliedAs: itemSpacing
+      appliedTo:
+        root: 1
+    - name: Size/Space/300
+      type: dimension
+      appliedAs: padding.bottom
+      appliedTo:
+        root: 1
+    - name: Size/Space/300
+      type: dimension
+      appliedAs: padding.top
+      appliedTo:
+        root: 1
+    - name: Size/Space/400
+      type: dimension
+      appliedAs: padding.end
+      appliedTo:
+        root: 1
+    - name: Size/Space/400
+      type: dimension
+      appliedAs: padding.start
+      appliedTo:
+        root: 1
+  colorStyles: []
+  textStyles:
+    - name: Body Base
+      type: typography
+      appliedAs: typography
+      appliedTo:
+        label: 1
+    - name: Body Small
+      type: typography
+      appliedAs: typography
+      appliedTo:
+        description: 1
+  effectStyles: []

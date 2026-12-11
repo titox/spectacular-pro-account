@@ -1,0 +1,22 @@
+meta:
+  concern: textareaField
+  status: proposed
+  author: Claude, from the spec
+  updated: "2026-12-11"
+  sources:
+    - specs/components/textareaField/api.yaml
+    - specs/components/textareaField/variants.yaml
+    - specs/analysis/dependencies.byComponent.yaml
+
+props:
+  - statement: "Set `state` to `Hover` or `Focus` yourself."
+    level: must-not
+    instead: "Set only `Default`, `Error` or `Disabled`; pointer and keyboard interaction produce hover and focus."
+  - statement: "Set `error` when `state: Error` is used, so the field says what is wrong."
+    level: should
+  - statement: "Use `description` for a hint about the expected input, and `label` to name the field."
+    level: should
+  - statement: "Use `textareaField` for a single line of input."
+    level: should-not
+    alternatives:
+      - to: inputField

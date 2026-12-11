@@ -1,0 +1,17 @@
+meta:
+  concern: panelImage
+  status: proposed
+  author: Claude, from the spec
+  updated: "2026-12-11"
+  sources:
+    - specs/components/panelImage/api.yaml
+    - specs/components/panelImage/variants.yaml
+    - specs/analysis/dependencies.byComponent.yaml
+
+props:
+  - statement: "Set `platform` to `Desktop` or `Mobile` to match the layout it sits in."
+    level: should
+  - statement: "Add text content inside this panel."
+    level: should-not
+    alternatives:
+      - to: panelImageContent

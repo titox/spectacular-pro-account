@@ -1,11 +1,15 @@
 summary:
-  components: 27
-  externals: 6
+  components: 114
+  externals: 1
   edges:
-    instance: 25
+    instance: 93
     slot: 0
-    example: 10
+    example: 52
   roots:
+    - aiChatbot
+    - calendar
+    - cardGridIcon
+    - cardGridPricing
     - dialogCookiesDesktop
     - dialogCookiesMobileDark
     - dialogCookiesMobileLight
@@ -13,38 +17,90 @@ summary:
     - dialogUpgradeDesktopLight
     - dialogUpgradeMobileDark
     - dialogUpgradeMobileOverride
+    - footer
+    - formForgotPassword
+    - formLogIn
+    - formRegister
+    - formShipping
+    - header
+    - heroActions
+    - heroBasic
+    - heroImage
+    - heroNewsletter
+    - menu
+    - menuHeader
+    - menuHeading
+    - navigationButtonList
+    - notification
+    - pageAccordion
+    - pageProduct
+    - pagination
+    - panelImageContent
+    - panelImageContentReverse
+    - radioGroup
+    - reviewCard
+    - statsCard
+    - tabs
+    - testimonialCard
   leaves:
+    - accordionItem
+    - aiChatChatResponse
+    - aiChatCodeBlock
+    - aiChatUserMessage
+    - avatar
     - button
+    - buttonDanger
+    - calendarButton
+    - calendarMonthField
+    - calendarYearField
     - checkboxField
     - iconButton
     - inputField
+    - menuSeparator
+    - menuShortcut
+    - navigationButton
+    - navigationPill
+    - paginationGap
+    - paginationNext
+    - paginationPage
+    - paginationPrevious
+    - radioField
     - search
+    - selectField
+    - sliderField
+    - tab
     - tag
     - tagToggle
+    - text
     - textareaField
+    - textContentHeading
     - textContentTitle
+    - textHeading
+    - textLink
+    - textLinkListItem
+    - textListItem
+    - textPrice
+    - textSmall
+    - textStrong
   isolated:
+    - cardSlot
     - dateInputField
     - datePickerField
-    - radioField
+    - formSlot
+    - heroSlot
+    - panelImage
+    - panelImageDouble
     - switchField
+    - textCode
+    - textEmphasis
+    - textSubheading
+    - textSubtitle
+    - textTitleHero
+    - textTitlePage
+    - tooltip
   cycles: []
 nodes:
-  button:
-    external: false
-    dependsOn: 0
-    dependedOnBy: 1
-    byKind:
-      instance:
-        dependsOn: 0
-        dependedOnBy: 1
-      slot:
-        dependsOn: 0
-        dependedOnBy: 0
-      example:
-        dependsOn: 0
-        dependedOnBy: 0
-  buttonGroup:
+  accordion:
     external: false
     dependsOn: 1
     dependedOnBy: 2
@@ -56,9 +112,163 @@ nodes:
         dependsOn: 0
         dependedOnBy: 0
       example:
+        dependsOn: 1
+        dependedOnBy: 1
+  accordionItem:
+    external: false
+    dependsOn: 0
+    dependedOnBy: 2
+    byKind:
+      instance:
         dependsOn: 0
         dependedOnBy: 1
-  checkboxField:
+      slot:
+        dependsOn: 0
+        dependedOnBy: 0
+      example:
+        dependsOn: 0
+        dependedOnBy: 2
+  aiChatbot:
+    external: false
+    dependsOn: 6
+    dependedOnBy: 0
+    byKind:
+      instance:
+        dependsOn: 3
+        dependedOnBy: 0
+      slot:
+        dependsOn: 0
+        dependedOnBy: 0
+      example:
+        dependsOn: 3
+        dependedOnBy: 0
+  aiChatBox:
+    external: false
+    dependsOn: 1
+    dependedOnBy: 1
+    byKind:
+      instance:
+        dependsOn: 1
+        dependedOnBy: 1
+      slot:
+        dependsOn: 0
+        dependedOnBy: 0
+      example:
+        dependsOn: 0
+        dependedOnBy: 0
+  aiChatChatResponse:
+    external: false
+    dependsOn: 0
+    dependedOnBy: 2
+    byKind:
+      instance:
+        dependsOn: 0
+        dependedOnBy: 0
+      slot:
+        dependsOn: 0
+        dependedOnBy: 0
+      example:
+        dependsOn: 0
+        dependedOnBy: 2
+  aiChatCodeBlock:
+    external: false
+    dependsOn: 0
+    dependedOnBy: 2
+    byKind:
+      instance:
+        dependsOn: 0
+        dependedOnBy: 0
+      slot:
+        dependsOn: 0
+        dependedOnBy: 0
+      example:
+        dependsOn: 0
+        dependedOnBy: 2
+  aiChatUserMessage:
+    external: false
+    dependsOn: 0
+    dependedOnBy: 2
+    byKind:
+      instance:
+        dependsOn: 0
+        dependedOnBy: 0
+      slot:
+        dependsOn: 0
+        dependedOnBy: 0
+      example:
+        dependsOn: 0
+        dependedOnBy: 2
+  aiConversation:
+    external: false
+    dependsOn: 3
+    dependedOnBy: 1
+    byKind:
+      instance:
+        dependsOn: 0
+        dependedOnBy: 1
+      slot:
+        dependsOn: 0
+        dependedOnBy: 0
+      example:
+        dependsOn: 3
+        dependedOnBy: 0
+  aiSidebar:
+    external: false
+    dependsOn: 2
+    dependedOnBy: 1
+    byKind:
+      instance:
+        dependsOn: 2
+        dependedOnBy: 1
+      slot:
+        dependsOn: 0
+        dependedOnBy: 0
+      example:
+        dependsOn: 0
+        dependedOnBy: 0
+  avatar:
+    external: false
+    dependsOn: 0
+    dependedOnBy: 3
+    byKind:
+      instance:
+        dependsOn: 0
+        dependedOnBy: 3
+      slot:
+        dependsOn: 0
+        dependedOnBy: 0
+      example:
+        dependsOn: 0
+        dependedOnBy: 0
+  avatarBlock:
+    external: false
+    dependsOn: 1
+    dependedOnBy: 2
+    byKind:
+      instance:
+        dependsOn: 1
+        dependedOnBy: 2
+      slot:
+        dependsOn: 0
+        dependedOnBy: 0
+      example:
+        dependsOn: 0
+        dependedOnBy: 0
+  button:
+    external: false
+    dependsOn: 0
+    dependedOnBy: 6
+    byKind:
+      instance:
+        dependsOn: 0
+        dependedOnBy: 4
+      slot:
+        dependsOn: 0
+        dependedOnBy: 0
+      example:
+        dependsOn: 0
+        dependedOnBy: 2
+  buttonDanger:
     external: false
     dependsOn: 0
     dependedOnBy: 1
@@ -72,13 +282,167 @@ nodes:
       example:
         dependsOn: 0
         dependedOnBy: 1
-  checkboxGroup:
-    external: true
+  buttonGroup:
+    external: false
+    dependsOn: 1
+    dependedOnBy: 10
+    byKind:
+      instance:
+        dependsOn: 1
+        dependedOnBy: 7
+      slot:
+        dependsOn: 0
+        dependedOnBy: 0
+      example:
+        dependsOn: 0
+        dependedOnBy: 3
+  calendar:
+    external: false
+    dependsOn: 3
+    dependedOnBy: 0
+    byKind:
+      instance:
+        dependsOn: 3
+        dependedOnBy: 0
+      slot:
+        dependsOn: 0
+        dependedOnBy: 0
+      example:
+        dependsOn: 0
+        dependedOnBy: 0
+  calendarButton:
+    external: false
     dependsOn: 0
     dependedOnBy: 1
     byKind:
       instance:
         dependsOn: 0
+        dependedOnBy: 1
+      slot:
+        dependsOn: 0
+        dependedOnBy: 0
+      example:
+        dependsOn: 0
+        dependedOnBy: 0
+  calendarMonthField:
+    external: false
+    dependsOn: 0
+    dependedOnBy: 1
+    byKind:
+      instance:
+        dependsOn: 0
+        dependedOnBy: 1
+      slot:
+        dependsOn: 0
+        dependedOnBy: 0
+      example:
+        dependsOn: 0
+        dependedOnBy: 0
+  calendarSelectGroup:
+    external: false
+    dependsOn: 2
+    dependedOnBy: 1
+    byKind:
+      instance:
+        dependsOn: 2
+        dependedOnBy: 1
+      slot:
+        dependsOn: 0
+        dependedOnBy: 0
+      example:
+        dependsOn: 0
+        dependedOnBy: 0
+  calendarYearField:
+    external: false
+    dependsOn: 0
+    dependedOnBy: 1
+    byKind:
+      instance:
+        dependsOn: 0
+        dependedOnBy: 1
+      slot:
+        dependsOn: 0
+        dependedOnBy: 0
+      example:
+        dependsOn: 0
+        dependedOnBy: 0
+  card:
+    external: false
+    dependsOn: 1
+    dependedOnBy: 1
+    byKind:
+      instance:
+        dependsOn: 0
+        dependedOnBy: 0
+      slot:
+        dependsOn: 0
+        dependedOnBy: 0
+      example:
+        dependsOn: 1
+        dependedOnBy: 1
+  cardGridIcon:
+    external: false
+    dependsOn: 3
+    dependedOnBy: 0
+    byKind:
+      instance:
+        dependsOn: 1
+        dependedOnBy: 0
+      slot:
+        dependsOn: 0
+        dependedOnBy: 0
+      example:
+        dependsOn: 2
+        dependedOnBy: 0
+  cardGridPricing:
+    external: false
+    dependsOn: 3
+    dependedOnBy: 0
+    byKind:
+      instance:
+        dependsOn: 1
+        dependedOnBy: 0
+      slot:
+        dependsOn: 0
+        dependedOnBy: 0
+      example:
+        dependsOn: 2
+        dependedOnBy: 0
+  cardSlot:
+    external: false
+    dependsOn: 0
+    dependedOnBy: 0
+    byKind:
+      instance:
+        dependsOn: 0
+        dependedOnBy: 0
+      slot:
+        dependsOn: 0
+        dependedOnBy: 0
+      example:
+        dependsOn: 0
+        dependedOnBy: 0
+  checkboxField:
+    external: false
+    dependsOn: 0
+    dependedOnBy: 4
+    byKind:
+      instance:
+        dependsOn: 0
+        dependedOnBy: 3
+      slot:
+        dependsOn: 0
+        dependedOnBy: 0
+      example:
+        dependsOn: 0
+        dependedOnBy: 1
+  checkboxGroup:
+    external: false
+    dependsOn: 1
+    dependedOnBy: 1
+    byKind:
+      instance:
+        dependsOn: 1
         dependedOnBy: 0
       slot:
         dependsOn: 0
@@ -240,6 +604,20 @@ nodes:
       example:
         dependsOn: 0
         dependedOnBy: 0
+  footer:
+    external: false
+    dependsOn: 2
+    dependedOnBy: 0
+    byKind:
+      instance:
+        dependsOn: 0
+        dependedOnBy: 0
+      slot:
+        dependsOn: 0
+        dependedOnBy: 0
+      example:
+        dependsOn: 2
+        dependedOnBy: 0
   formContact:
     external: false
     dependsOn: 3
@@ -248,6 +626,146 @@ nodes:
       instance:
         dependsOn: 3
         dependedOnBy: 1
+      slot:
+        dependsOn: 0
+        dependedOnBy: 0
+      example:
+        dependsOn: 0
+        dependedOnBy: 0
+  formForgotPassword:
+    external: false
+    dependsOn: 2
+    dependedOnBy: 0
+    byKind:
+      instance:
+        dependsOn: 2
+        dependedOnBy: 0
+      slot:
+        dependsOn: 0
+        dependedOnBy: 0
+      example:
+        dependsOn: 0
+        dependedOnBy: 0
+  formLogIn:
+    external: false
+    dependsOn: 3
+    dependedOnBy: 0
+    byKind:
+      instance:
+        dependsOn: 3
+        dependedOnBy: 0
+      slot:
+        dependsOn: 0
+        dependedOnBy: 0
+      example:
+        dependsOn: 0
+        dependedOnBy: 0
+  formNewsletter:
+    external: false
+    dependsOn: 2
+    dependedOnBy: 1
+    byKind:
+      instance:
+        dependsOn: 2
+        dependedOnBy: 1
+      slot:
+        dependsOn: 0
+        dependedOnBy: 0
+      example:
+        dependsOn: 0
+        dependedOnBy: 0
+  formRegister:
+    external: false
+    dependsOn: 3
+    dependedOnBy: 0
+    byKind:
+      instance:
+        dependsOn: 3
+        dependedOnBy: 0
+      slot:
+        dependsOn: 0
+        dependedOnBy: 0
+      example:
+        dependsOn: 0
+        dependedOnBy: 0
+  formShipping:
+    external: false
+    dependsOn: 6
+    dependedOnBy: 0
+    byKind:
+      instance:
+        dependsOn: 6
+        dependedOnBy: 0
+      slot:
+        dependsOn: 0
+        dependedOnBy: 0
+      example:
+        dependsOn: 0
+        dependedOnBy: 0
+  formSlot:
+    external: false
+    dependsOn: 0
+    dependedOnBy: 0
+    byKind:
+      instance:
+        dependsOn: 0
+        dependedOnBy: 0
+      slot:
+        dependsOn: 0
+        dependedOnBy: 0
+      example:
+        dependsOn: 0
+        dependedOnBy: 0
+  header:
+    external: false
+    dependsOn: 3
+    dependedOnBy: 0
+    byKind:
+      instance:
+        dependsOn: 3
+        dependedOnBy: 0
+      slot:
+        dependsOn: 0
+        dependedOnBy: 0
+      example:
+        dependsOn: 0
+        dependedOnBy: 0
+  headerAuth:
+    external: false
+    dependsOn: 2
+    dependedOnBy: 1
+    byKind:
+      instance:
+        dependsOn: 2
+        dependedOnBy: 1
+      slot:
+        dependsOn: 0
+        dependedOnBy: 0
+      example:
+        dependsOn: 0
+        dependedOnBy: 0
+  heroActions:
+    external: false
+    dependsOn: 2
+    dependedOnBy: 0
+    byKind:
+      instance:
+        dependsOn: 2
+        dependedOnBy: 0
+      slot:
+        dependsOn: 0
+        dependedOnBy: 0
+      example:
+        dependsOn: 0
+        dependedOnBy: 0
+  heroBasic:
+    external: false
+    dependsOn: 1
+    dependedOnBy: 0
+    byKind:
+      instance:
+        dependsOn: 1
+        dependedOnBy: 0
       slot:
         dependsOn: 0
         dependedOnBy: 0
@@ -268,21 +786,161 @@ nodes:
       example:
         dependsOn: 0
         dependedOnBy: 0
-  iconButton:
+  heroImage:
     external: false
-    dependsOn: 0
-    dependedOnBy: 2
+    dependsOn: 2
+    dependedOnBy: 0
     byKind:
       instance:
-        dependsOn: 0
-        dependedOnBy: 2
+        dependsOn: 2
+        dependedOnBy: 0
       slot:
         dependsOn: 0
         dependedOnBy: 0
       example:
         dependsOn: 0
         dependedOnBy: 0
+  heroNewsletter:
+    external: false
+    dependsOn: 2
+    dependedOnBy: 0
+    byKind:
+      instance:
+        dependsOn: 2
+        dependedOnBy: 0
+      slot:
+        dependsOn: 0
+        dependedOnBy: 0
+      example:
+        dependsOn: 0
+        dependedOnBy: 0
+  heroSlot:
+    external: false
+    dependsOn: 0
+    dependedOnBy: 0
+    byKind:
+      instance:
+        dependsOn: 0
+        dependedOnBy: 0
+      slot:
+        dependsOn: 0
+        dependedOnBy: 0
+      example:
+        dependsOn: 0
+        dependedOnBy: 0
+  iconButton:
+    external: false
+    dependsOn: 0
+    dependedOnBy: 7
+    byKind:
+      instance:
+        dependsOn: 0
+        dependedOnBy: 6
+      slot:
+        dependsOn: 0
+        dependedOnBy: 0
+      example:
+        dependsOn: 0
+        dependedOnBy: 1
+  iconButtonDanger:
+    external: true
+    dependsOn: 0
+    dependedOnBy: 1
+    byKind:
+      instance:
+        dependsOn: 0
+        dependedOnBy: 0
+      slot:
+        dependsOn: 0
+        dependedOnBy: 0
+      example:
+        dependsOn: 0
+        dependedOnBy: 1
   inputField:
+    external: false
+    dependsOn: 0
+    dependedOnBy: 6
+    byKind:
+      instance:
+        dependsOn: 0
+        dependedOnBy: 6
+      slot:
+        dependsOn: 0
+        dependedOnBy: 0
+      example:
+        dependsOn: 0
+        dependedOnBy: 0
+  menu:
+    external: false
+    dependsOn: 2
+    dependedOnBy: 0
+    byKind:
+      instance:
+        dependsOn: 0
+        dependedOnBy: 0
+      slot:
+        dependsOn: 0
+        dependedOnBy: 0
+      example:
+        dependsOn: 2
+        dependedOnBy: 0
+  menuHeader:
+    external: false
+    dependsOn: 2
+    dependedOnBy: 0
+    byKind:
+      instance:
+        dependsOn: 2
+        dependedOnBy: 0
+      slot:
+        dependsOn: 0
+        dependedOnBy: 0
+      example:
+        dependsOn: 0
+        dependedOnBy: 0
+  menuHeading:
+    external: false
+    dependsOn: 1
+    dependedOnBy: 0
+    byKind:
+      instance:
+        dependsOn: 1
+        dependedOnBy: 0
+      slot:
+        dependsOn: 0
+        dependedOnBy: 0
+      example:
+        dependsOn: 0
+        dependedOnBy: 0
+  menuItem:
+    external: false
+    dependsOn: 1
+    dependedOnBy: 1
+    byKind:
+      instance:
+        dependsOn: 1
+        dependedOnBy: 0
+      slot:
+        dependsOn: 0
+        dependedOnBy: 0
+      example:
+        dependsOn: 0
+        dependedOnBy: 1
+  menuSeparator:
+    external: false
+    dependsOn: 0
+    dependedOnBy: 1
+    byKind:
+      instance:
+        dependsOn: 0
+        dependedOnBy: 0
+      slot:
+        dependsOn: 0
+        dependedOnBy: 0
+      example:
+        dependsOn: 0
+        dependedOnBy: 1
+  menuShortcut:
     external: false
     dependsOn: 0
     dependedOnBy: 1
@@ -295,6 +953,104 @@ nodes:
         dependedOnBy: 0
       example:
         dependsOn: 0
+        dependedOnBy: 0
+  navigationButton:
+    external: false
+    dependsOn: 0
+    dependedOnBy: 1
+    byKind:
+      instance:
+        dependsOn: 0
+        dependedOnBy: 0
+      slot:
+        dependsOn: 0
+        dependedOnBy: 0
+      example:
+        dependsOn: 0
+        dependedOnBy: 1
+  navigationButtonList:
+    external: false
+    dependsOn: 1
+    dependedOnBy: 0
+    byKind:
+      instance:
+        dependsOn: 0
+        dependedOnBy: 0
+      slot:
+        dependsOn: 0
+        dependedOnBy: 0
+      example:
+        dependsOn: 1
+        dependedOnBy: 0
+  navigationPill:
+    external: false
+    dependsOn: 0
+    dependedOnBy: 1
+    byKind:
+      instance:
+        dependsOn: 0
+        dependedOnBy: 0
+      slot:
+        dependsOn: 0
+        dependedOnBy: 0
+      example:
+        dependsOn: 0
+        dependedOnBy: 1
+  navigationPillList:
+    external: false
+    dependsOn: 1
+    dependedOnBy: 2
+    byKind:
+      instance:
+        dependsOn: 0
+        dependedOnBy: 2
+      slot:
+        dependsOn: 0
+        dependedOnBy: 0
+      example:
+        dependsOn: 1
+        dependedOnBy: 0
+  notification:
+    external: false
+    dependsOn: 4
+    dependedOnBy: 0
+    byKind:
+      instance:
+        dependsOn: 0
+        dependedOnBy: 0
+      slot:
+        dependsOn: 0
+        dependedOnBy: 0
+      example:
+        dependsOn: 4
+        dependedOnBy: 0
+  pageAccordion:
+    external: false
+    dependsOn: 2
+    dependedOnBy: 0
+    byKind:
+      instance:
+        dependsOn: 2
+        dependedOnBy: 0
+      slot:
+        dependsOn: 0
+        dependedOnBy: 0
+      example:
+        dependsOn: 0
+        dependedOnBy: 0
+  pageProduct:
+    external: false
+    dependsOn: 9
+    dependedOnBy: 0
+    byKind:
+      instance:
+        dependsOn: 1
+        dependedOnBy: 0
+      slot:
+        dependsOn: 0
+        dependedOnBy: 0
+      example:
+        dependsOn: 8
         dependedOnBy: 0
   pageProductResults:
     external: false
@@ -310,8 +1066,22 @@ nodes:
       example:
         dependsOn: 8
         dependedOnBy: 0
-  productInfoCard:
-    external: true
+  pagination:
+    external: false
+    dependsOn: 3
+    dependedOnBy: 0
+    byKind:
+      instance:
+        dependsOn: 3
+        dependedOnBy: 0
+      slot:
+        dependsOn: 0
+        dependedOnBy: 0
+      example:
+        dependsOn: 0
+        dependedOnBy: 0
+  paginationGap:
+    external: false
     dependsOn: 0
     dependedOnBy: 1
     byKind:
@@ -324,7 +1094,63 @@ nodes:
       example:
         dependsOn: 0
         dependedOnBy: 1
-  radioField:
+  paginationList:
+    external: false
+    dependsOn: 2
+    dependedOnBy: 1
+    byKind:
+      instance:
+        dependsOn: 0
+        dependedOnBy: 1
+      slot:
+        dependsOn: 0
+        dependedOnBy: 0
+      example:
+        dependsOn: 2
+        dependedOnBy: 0
+  paginationNext:
+    external: false
+    dependsOn: 0
+    dependedOnBy: 1
+    byKind:
+      instance:
+        dependsOn: 0
+        dependedOnBy: 1
+      slot:
+        dependsOn: 0
+        dependedOnBy: 0
+      example:
+        dependsOn: 0
+        dependedOnBy: 0
+  paginationPage:
+    external: false
+    dependsOn: 0
+    dependedOnBy: 1
+    byKind:
+      instance:
+        dependsOn: 0
+        dependedOnBy: 0
+      slot:
+        dependsOn: 0
+        dependedOnBy: 0
+      example:
+        dependsOn: 0
+        dependedOnBy: 1
+  paginationPrevious:
+    external: false
+    dependsOn: 0
+    dependedOnBy: 1
+    byKind:
+      instance:
+        dependsOn: 0
+        dependedOnBy: 1
+      slot:
+        dependsOn: 0
+        dependedOnBy: 0
+      example:
+        dependsOn: 0
+        dependedOnBy: 0
+  panelImage:
     external: false
     dependsOn: 0
     dependedOnBy: 0
@@ -338,7 +1164,77 @@ nodes:
       example:
         dependsOn: 0
         dependedOnBy: 0
-  search:
+  panelImageContent:
+    external: false
+    dependsOn: 2
+    dependedOnBy: 0
+    byKind:
+      instance:
+        dependsOn: 0
+        dependedOnBy: 0
+      slot:
+        dependsOn: 0
+        dependedOnBy: 0
+      example:
+        dependsOn: 2
+        dependedOnBy: 0
+  panelImageContentReverse:
+    external: false
+    dependsOn: 2
+    dependedOnBy: 0
+    byKind:
+      instance:
+        dependsOn: 0
+        dependedOnBy: 0
+      slot:
+        dependsOn: 0
+        dependedOnBy: 0
+      example:
+        dependsOn: 2
+        dependedOnBy: 0
+  panelImageDouble:
+    external: false
+    dependsOn: 0
+    dependedOnBy: 0
+    byKind:
+      instance:
+        dependsOn: 0
+        dependedOnBy: 0
+      slot:
+        dependsOn: 0
+        dependedOnBy: 0
+      example:
+        dependsOn: 0
+        dependedOnBy: 0
+  pricingCard:
+    external: false
+    dependsOn: 4
+    dependedOnBy: 1
+    byKind:
+      instance:
+        dependsOn: 4
+        dependedOnBy: 0
+      slot:
+        dependsOn: 0
+        dependedOnBy: 0
+      example:
+        dependsOn: 0
+        dependedOnBy: 1
+  productInfoCard:
+    external: false
+    dependsOn: 3
+    dependedOnBy: 1
+    byKind:
+      instance:
+        dependsOn: 0
+        dependedOnBy: 0
+      slot:
+        dependsOn: 0
+        dependedOnBy: 0
+      example:
+        dependsOn: 3
+        dependedOnBy: 1
+  radioField:
     external: false
     dependsOn: 0
     dependedOnBy: 1
@@ -352,8 +1248,64 @@ nodes:
       example:
         dependsOn: 0
         dependedOnBy: 0
+  radioGroup:
+    external: false
+    dependsOn: 1
+    dependedOnBy: 0
+    byKind:
+      instance:
+        dependsOn: 1
+        dependedOnBy: 0
+      slot:
+        dependsOn: 0
+        dependedOnBy: 0
+      example:
+        dependsOn: 0
+        dependedOnBy: 0
+  reviewCard:
+    external: false
+    dependsOn: 3
+    dependedOnBy: 0
+    byKind:
+      instance:
+        dependsOn: 3
+        dependedOnBy: 0
+      slot:
+        dependsOn: 0
+        dependedOnBy: 0
+      example:
+        dependsOn: 0
+        dependedOnBy: 0
+  search:
+    external: false
+    dependsOn: 0
+    dependedOnBy: 2
+    byKind:
+      instance:
+        dependsOn: 0
+        dependedOnBy: 2
+      slot:
+        dependsOn: 0
+        dependedOnBy: 0
+      example:
+        dependsOn: 0
+        dependedOnBy: 0
+  selectField:
+    external: false
+    dependsOn: 0
+    dependedOnBy: 2
+    byKind:
+      instance:
+        dependsOn: 0
+        dependedOnBy: 1
+      slot:
+        dependsOn: 0
+        dependedOnBy: 0
+      example:
+        dependsOn: 0
+        dependedOnBy: 1
   sliderField:
-    external: true
+    external: false
     dependsOn: 0
     dependedOnBy: 1
     byKind:
@@ -366,6 +1318,20 @@ nodes:
       example:
         dependsOn: 0
         dependedOnBy: 1
+  statsCard:
+    external: false
+    dependsOn: 2
+    dependedOnBy: 0
+    byKind:
+      instance:
+        dependsOn: 2
+        dependedOnBy: 0
+      slot:
+        dependsOn: 0
+        dependedOnBy: 0
+      example:
+        dependsOn: 0
+        dependedOnBy: 0
   switchField:
     external: false
     dependsOn: 0
@@ -380,7 +1346,7 @@ nodes:
       example:
         dependsOn: 0
         dependedOnBy: 0
-  tag:
+  tab:
     external: false
     dependsOn: 0
     dependedOnBy: 1
@@ -394,6 +1360,34 @@ nodes:
       example:
         dependsOn: 0
         dependedOnBy: 1
+  tabs:
+    external: false
+    dependsOn: 1
+    dependedOnBy: 0
+    byKind:
+      instance:
+        dependsOn: 0
+        dependedOnBy: 0
+      slot:
+        dependsOn: 0
+        dependedOnBy: 0
+      example:
+        dependsOn: 1
+        dependedOnBy: 0
+  tag:
+    external: false
+    dependsOn: 0
+    dependedOnBy: 2
+    byKind:
+      instance:
+        dependsOn: 0
+        dependedOnBy: 0
+      slot:
+        dependsOn: 0
+        dependedOnBy: 0
+      example:
+        dependsOn: 0
+        dependedOnBy: 2
   tagToggle:
     external: false
     dependsOn: 0
@@ -422,35 +1416,119 @@ nodes:
       example:
         dependsOn: 1
         dependedOnBy: 0
-  text:
-    external: true
-    dependsOn: 0
-    dependedOnBy: 1
+  testimonialCard:
+    external: false
+    dependsOn: 2
+    dependedOnBy: 0
     byKind:
       instance:
-        dependsOn: 0
+        dependsOn: 2
         dependedOnBy: 0
       slot:
         dependsOn: 0
         dependedOnBy: 0
       example:
         dependsOn: 0
-        dependedOnBy: 1
+        dependedOnBy: 0
+  text:
+    external: false
+    dependsOn: 0
+    dependedOnBy: 8
+    byKind:
+      instance:
+        dependsOn: 0
+        dependedOnBy: 3
+      slot:
+        dependsOn: 0
+        dependedOnBy: 0
+      example:
+        dependsOn: 0
+        dependedOnBy: 5
   textareaField:
     external: false
     dependsOn: 0
-    dependedOnBy: 1
+    dependedOnBy: 2
     byKind:
       instance:
         dependsOn: 0
-        dependedOnBy: 1
+        dependedOnBy: 2
       slot:
         dependsOn: 0
         dependedOnBy: 0
       example:
         dependsOn: 0
         dependedOnBy: 0
+  textCode:
+    external: false
+    dependsOn: 0
+    dependedOnBy: 0
+    byKind:
+      instance:
+        dependsOn: 0
+        dependedOnBy: 0
+      slot:
+        dependsOn: 0
+        dependedOnBy: 0
+      example:
+        dependsOn: 0
+        dependedOnBy: 0
+  textContentHeading:
+    external: false
+    dependsOn: 0
+    dependedOnBy: 4
+    byKind:
+      instance:
+        dependsOn: 0
+        dependedOnBy: 2
+      slot:
+        dependsOn: 0
+        dependedOnBy: 0
+      example:
+        dependsOn: 0
+        dependedOnBy: 2
   textContentTitle:
+    external: false
+    dependsOn: 0
+    dependedOnBy: 5
+    byKind:
+      instance:
+        dependsOn: 0
+        dependedOnBy: 5
+      slot:
+        dependsOn: 0
+        dependedOnBy: 0
+      example:
+        dependsOn: 0
+        dependedOnBy: 0
+  textEmphasis:
+    external: false
+    dependsOn: 0
+    dependedOnBy: 0
+    byKind:
+      instance:
+        dependsOn: 0
+        dependedOnBy: 0
+      slot:
+        dependsOn: 0
+        dependedOnBy: 0
+      example:
+        dependsOn: 0
+        dependedOnBy: 0
+  textHeading:
+    external: false
+    dependsOn: 0
+    dependedOnBy: 5
+    byKind:
+      instance:
+        dependsOn: 0
+        dependedOnBy: 4
+      slot:
+        dependsOn: 0
+        dependedOnBy: 0
+      example:
+        dependsOn: 0
+        dependedOnBy: 1
+  textLink:
     external: false
     dependsOn: 0
     dependedOnBy: 1
@@ -464,24 +1542,108 @@ nodes:
       example:
         dependsOn: 0
         dependedOnBy: 0
+  textLinkList:
+    external: false
+    dependsOn: 2
+    dependedOnBy: 1
+    byKind:
+      instance:
+        dependsOn: 1
+        dependedOnBy: 0
+      slot:
+        dependsOn: 0
+        dependedOnBy: 0
+      example:
+        dependsOn: 1
+        dependedOnBy: 1
+  textLinkListItem:
+    external: false
+    dependsOn: 0
+    dependedOnBy: 2
+    byKind:
+      instance:
+        dependsOn: 0
+        dependedOnBy: 0
+      slot:
+        dependsOn: 0
+        dependedOnBy: 0
+      example:
+        dependsOn: 0
+        dependedOnBy: 2
+  textList:
+    external: false
+    dependsOn: 2
+    dependedOnBy: 1
+    byKind:
+      instance:
+        dependsOn: 1
+        dependedOnBy: 1
+      slot:
+        dependsOn: 0
+        dependedOnBy: 0
+      example:
+        dependsOn: 1
+        dependedOnBy: 0
+  textListItem:
+    external: false
+    dependsOn: 0
+    dependedOnBy: 2
+    byKind:
+      instance:
+        dependsOn: 0
+        dependedOnBy: 0
+      slot:
+        dependsOn: 0
+        dependedOnBy: 0
+      example:
+        dependsOn: 0
+        dependedOnBy: 2
+  textPrice:
+    external: false
+    dependsOn: 0
+    dependedOnBy: 2
+    byKind:
+      instance:
+        dependsOn: 0
+        dependedOnBy: 1
+      slot:
+        dependsOn: 0
+        dependedOnBy: 0
+      example:
+        dependsOn: 0
+        dependedOnBy: 1
   textSmall:
-    external: true
+    external: false
     dependsOn: 0
-    dependedOnBy: 1
+    dependedOnBy: 3
     byKind:
       instance:
         dependsOn: 0
-        dependedOnBy: 0
+        dependedOnBy: 1
       slot:
         dependsOn: 0
         dependedOnBy: 0
       example:
         dependsOn: 0
-        dependedOnBy: 1
+        dependedOnBy: 2
   textStrong:
-    external: true
+    external: false
     dependsOn: 0
-    dependedOnBy: 1
+    dependedOnBy: 6
+    byKind:
+      instance:
+        dependsOn: 0
+        dependedOnBy: 4
+      slot:
+        dependsOn: 0
+        dependedOnBy: 0
+      example:
+        dependsOn: 0
+        dependedOnBy: 2
+  textSubheading:
+    external: false
+    dependsOn: 0
+    dependedOnBy: 0
     byKind:
       instance:
         dependsOn: 0
@@ -491,13 +1653,241 @@ nodes:
         dependedOnBy: 0
       example:
         dependsOn: 0
-        dependedOnBy: 1
+        dependedOnBy: 0
+  textSubtitle:
+    external: false
+    dependsOn: 0
+    dependedOnBy: 0
+    byKind:
+      instance:
+        dependsOn: 0
+        dependedOnBy: 0
+      slot:
+        dependsOn: 0
+        dependedOnBy: 0
+      example:
+        dependsOn: 0
+        dependedOnBy: 0
+  textTitleHero:
+    external: false
+    dependsOn: 0
+    dependedOnBy: 0
+    byKind:
+      instance:
+        dependsOn: 0
+        dependedOnBy: 0
+      slot:
+        dependsOn: 0
+        dependedOnBy: 0
+      example:
+        dependsOn: 0
+        dependedOnBy: 0
+  textTitlePage:
+    external: false
+    dependsOn: 0
+    dependedOnBy: 0
+    byKind:
+      instance:
+        dependsOn: 0
+        dependedOnBy: 0
+      slot:
+        dependsOn: 0
+        dependedOnBy: 0
+      example:
+        dependsOn: 0
+        dependedOnBy: 0
+  tooltip:
+    external: false
+    dependsOn: 0
+    dependedOnBy: 0
+    byKind:
+      instance:
+        dependsOn: 0
+        dependedOnBy: 0
+      slot:
+        dependsOn: 0
+        dependedOnBy: 0
+      example:
+        dependsOn: 0
+        dependedOnBy: 0
 edges:
+  - from: accordion
+    to: accordionItem
+    kind: example
+    examples:
+      - accordion__items__default
+    count: 1
+  - from: accordion
+    to: accordionItem
+    kind: instance
+    elements:
+      - accordionItem
+    count: 1
+  - from: aiChatbot
+    to: aiChatBox
+    kind: instance
+    elements:
+      - aiChatBox
+    count: 1
+  - from: aiChatbot
+    to: aiChatChatResponse
+    kind: example
+    examples:
+      - aiConversation__content__default
+      - aiConversation__content__mobile
+    count: 2
+  - from: aiChatbot
+    to: aiChatCodeBlock
+    kind: example
+    examples:
+      - aiConversation__content__default
+      - aiConversation__content__mobile
+    count: 2
+  - from: aiChatbot
+    to: aiChatUserMessage
+    kind: example
+    examples:
+      - aiConversation__content__default
+      - aiConversation__content__mobile
+    count: 2
+  - from: aiChatbot
+    to: aiConversation
+    kind: instance
+    elements:
+      - conversation
+    count: 1
+  - from: aiChatbot
+    to: aiSidebar
+    kind: instance
+    elements:
+      - sidebar
+    count: 1
+  - from: aiChatBox
+    to: iconButton
+    kind: instance
+    elements:
+      - iconButton
+    count: 1
+  - from: aiConversation
+    to: aiChatChatResponse
+    kind: example
+    examples:
+      - aiConversation__content__default
+    count: 1
+  - from: aiConversation
+    to: aiChatCodeBlock
+    kind: example
+    examples:
+      - aiConversation__content__default
+    count: 1
+  - from: aiConversation
+    to: aiChatUserMessage
+    kind: example
+    examples:
+      - aiConversation__content__default
+    count: 1
+  - from: aiSidebar
+    to: avatar
+    kind: instance
+    elements:
+      - avatar
+    count: 1
+  - from: aiSidebar
+    to: search
+    kind: instance
+    elements:
+      - search
+    count: 1
+  - from: avatarBlock
+    to: avatar
+    kind: instance
+    elements:
+      - avatar
+    count: 1
   - from: buttonGroup
     to: button
     kind: instance
     elements:
       - button
+    count: 1
+  - from: calendar
+    to: calendarButton
+    kind: instance
+    elements:
+      - calendarButton
+    count: 1
+  - from: calendar
+    to: calendarSelectGroup
+    kind: instance
+    elements:
+      - calendarSelectGroup
+    count: 1
+  - from: calendar
+    to: iconButton
+    kind: instance
+    elements:
+      - iconButton
+    count: 1
+  - from: calendarSelectGroup
+    to: calendarMonthField
+    kind: instance
+    elements:
+      - calendarMonthField
+    count: 1
+  - from: calendarSelectGroup
+    to: calendarYearField
+    kind: instance
+    elements:
+      - calendarYearField
+    count: 1
+  - from: card
+    to: buttonGroup
+    kind: example
+    examples:
+      - card__body2__default
+    count: 1
+  - from: cardGridIcon
+    to: buttonGroup
+    kind: example
+    examples:
+      - card__body2__default
+    count: 1
+  - from: cardGridIcon
+    to: card
+    kind: example
+    examples:
+      - cardGridIcon__cards__default
+    count: 1
+  - from: cardGridIcon
+    to: textContentHeading
+    kind: instance
+    elements:
+      - textContentHeading
+    count: 1
+  - from: cardGridPricing
+    to: navigationPillList
+    kind: instance
+    elements:
+      - navigationPillList
+    count: 1
+  - from: cardGridPricing
+    to: pricingCard
+    kind: example
+    examples:
+      - cardGridPricing__cardGrid__default
+      - cardGridPricing__cardGrid__mobile
+    count: 2
+  - from: cardGridPricing
+    to: textListItem
+    kind: example
+    examples:
+      - textList__slot__default
+    count: 1
+  - from: checkboxGroup
+    to: checkboxField
+    kind: instance
+    elements:
+      - checkboxField
     count: 1
   - from: dialog
     to: dialogBody
@@ -602,6 +1992,21 @@ edges:
     elements:
       - heroForm
     count: 1
+  - from: footer
+    to: textLinkList
+    kind: example
+    examples:
+      - footer__slot__default
+      - footer__slot__mobile
+    count: 2
+  - from: footer
+    to: textLinkListItem
+    kind: example
+    examples:
+      - textLinkList__slot__default
+      - textLinkList__slot__default__2
+      - textLinkList__slot__default__3
+    count: 3
   - from: formContact
     to: buttonGroup
     kind: instance
@@ -620,6 +2025,150 @@ edges:
     elements:
       - textareaField
     count: 1
+  - from: formForgotPassword
+    to: buttonGroup
+    kind: instance
+    elements:
+      - buttonGroup
+    count: 1
+  - from: formForgotPassword
+    to: inputField
+    kind: instance
+    elements:
+      - inputField
+    count: 1
+  - from: formLogIn
+    to: buttonGroup
+    kind: instance
+    elements:
+      - buttonGroup
+    count: 1
+  - from: formLogIn
+    to: inputField
+    kind: instance
+    elements:
+      - inputField
+    count: 1
+  - from: formLogIn
+    to: textLink
+    kind: instance
+    elements:
+      - textLink
+    count: 1
+  - from: formNewsletter
+    to: button
+    kind: instance
+    elements:
+      - button
+    count: 1
+  - from: formNewsletter
+    to: inputField
+    kind: instance
+    elements:
+      - inputField
+    count: 1
+  - from: formRegister
+    to: buttonGroup
+    kind: instance
+    elements:
+      - buttonGroup
+    count: 1
+  - from: formRegister
+    to: checkboxField
+    kind: instance
+    elements:
+      - checkboxField
+    count: 1
+  - from: formRegister
+    to: inputField
+    kind: instance
+    elements:
+      - inputField
+    count: 1
+  - from: formShipping
+    to: buttonGroup
+    kind: instance
+    elements:
+      - buttonGroup
+    count: 1
+  - from: formShipping
+    to: checkboxField
+    kind: instance
+    elements:
+      - checkboxField
+    count: 1
+  - from: formShipping
+    to: inputField
+    kind: instance
+    elements:
+      - inputField
+    count: 1
+  - from: formShipping
+    to: selectField
+    kind: instance
+    elements:
+      - selectField
+    count: 1
+  - from: formShipping
+    to: text
+    kind: instance
+    elements:
+      - text
+    count: 1
+  - from: formShipping
+    to: textareaField
+    kind: instance
+    elements:
+      - textareaField
+    count: 1
+  - from: header
+    to: headerAuth
+    kind: instance
+    elements:
+      - headerAuth
+    count: 1
+  - from: header
+    to: iconButton
+    kind: instance
+    elements:
+      - iconButton
+    count: 1
+  - from: header
+    to: navigationPillList
+    kind: instance
+    elements:
+      - navigationPillList
+    count: 1
+  - from: headerAuth
+    to: avatar
+    kind: instance
+    elements:
+      - avatar
+    count: 1
+  - from: headerAuth
+    to: button
+    kind: instance
+    elements:
+      - button
+    count: 1
+  - from: heroActions
+    to: buttonGroup
+    kind: instance
+    elements:
+      - buttonGroup
+    count: 1
+  - from: heroActions
+    to: textContentTitle
+    kind: instance
+    elements:
+      - textContentTitle
+    count: 1
+  - from: heroBasic
+    to: textContentTitle
+    kind: instance
+    elements:
+      - textContentTitle
+    count: 1
   - from: heroForm
     to: formContact
     kind: instance
@@ -632,6 +2181,177 @@ edges:
     elements:
       - textContentTitle
     count: 1
+  - from: heroImage
+    to: buttonGroup
+    kind: instance
+    elements:
+      - buttonGroup
+    count: 1
+  - from: heroImage
+    to: textContentTitle
+    kind: instance
+    elements:
+      - textContentTitle
+    count: 1
+  - from: heroNewsletter
+    to: formNewsletter
+    kind: instance
+    elements:
+      - formNewsletter
+    count: 1
+  - from: heroNewsletter
+    to: textContentTitle
+    kind: instance
+    elements:
+      - textContentTitle
+    count: 1
+  - from: menu
+    to: menuItem
+    kind: example
+    examples:
+      - menu__slot__default
+    count: 1
+  - from: menu
+    to: menuSeparator
+    kind: example
+    examples:
+      - menu__slot__default
+    count: 1
+  - from: menuHeader
+    to: textSmall
+    kind: instance
+    elements:
+      - textSmall
+    count: 1
+  - from: menuHeader
+    to: textStrong
+    kind: instance
+    elements:
+      - textStrong
+    count: 1
+  - from: menuHeading
+    to: textStrong
+    kind: instance
+    elements:
+      - textStrong
+    count: 1
+  - from: menuItem
+    to: menuShortcut
+    kind: instance
+    elements:
+      - menuShortcut
+    count: 1
+  - from: navigationButtonList
+    to: navigationButton
+    kind: example
+    examples:
+      - navigationButtonList__slot__column
+      - navigationButtonList__slot__default
+    count: 2
+  - from: navigationPillList
+    to: navigationPill
+    kind: example
+    examples:
+      - navigationPillList__slot__default
+      - navigationPillList__slot2__column
+    count: 2
+  - from: notification
+    to: button
+    kind: example
+    examples:
+      - notification__title2__default
+    count: 1
+  - from: notification
+    to: buttonDanger
+    kind: example
+    examples:
+      - notification__title2__alert
+    count: 1
+  - from: notification
+    to: iconButton
+    kind: example
+    examples:
+      - notification__title2__default
+    count: 1
+  - from: notification
+    to: iconButtonDanger
+    kind: example
+    examples:
+      - notification__title2__alert
+    count: 1
+  - from: pageAccordion
+    to: accordion
+    kind: instance
+    elements:
+      - accordion
+    count: 1
+  - from: pageAccordion
+    to: textContentHeading
+    kind: instance
+    elements:
+      - textContentHeading
+    count: 1
+  - from: pageProduct
+    to: accordion
+    kind: example
+    examples:
+      - pageProduct__column__default
+      - pageProduct__column__mobile
+    count: 2
+  - from: pageProduct
+    to: accordionItem
+    kind: example
+    examples:
+      - accordion__items__default
+    count: 1
+  - from: pageProduct
+    to: button
+    kind: example
+    examples:
+      - pageProduct__column__default
+      - pageProduct__column__mobile
+    count: 2
+  - from: pageProduct
+    to: iconButton
+    kind: instance
+    elements:
+      - iconButton
+    count: 1
+  - from: pageProduct
+    to: selectField
+    kind: example
+    examples:
+      - pageProduct__column__default
+      - pageProduct__column__mobile
+    count: 2
+  - from: pageProduct
+    to: tag
+    kind: example
+    examples:
+      - pageProduct__column__default
+      - pageProduct__column__mobile
+    count: 2
+  - from: pageProduct
+    to: text
+    kind: example
+    examples:
+      - pageProduct__column__default
+      - pageProduct__column__mobile
+    count: 2
+  - from: pageProduct
+    to: textHeading
+    kind: example
+    examples:
+      - pageProduct__column__default
+      - pageProduct__column__mobile
+    count: 2
+  - from: pageProduct
+    to: textPrice
+    kind: example
+    examples:
+      - pageProduct__column__default
+      - pageProduct__column__mobile
+    count: 2
   - from: pageProductResults
     to: checkboxField
     kind: example
@@ -702,9 +2422,183 @@ edges:
     examples:
       - productInfoCard__body__default
     count: 1
+  - from: pagination
+    to: paginationList
+    kind: instance
+    elements:
+      - paginationList
+    count: 1
+  - from: pagination
+    to: paginationNext
+    kind: instance
+    elements:
+      - paginationNext
+    count: 1
+  - from: pagination
+    to: paginationPrevious
+    kind: instance
+    elements:
+      - paginationPrevious
+    count: 1
+  - from: paginationList
+    to: paginationGap
+    kind: example
+    examples:
+      - paginationList__slot__default
+    count: 1
+  - from: paginationList
+    to: paginationPage
+    kind: example
+    examples:
+      - paginationList__slot__default
+    count: 1
+  - from: panelImageContent
+    to: text
+    kind: example
+    examples:
+      - panelImageContent__textContentFlow__default
+    count: 1
+  - from: panelImageContent
+    to: textContentHeading
+    kind: example
+    examples:
+      - panelImageContent__textContentFlow__default
+    count: 1
+  - from: panelImageContentReverse
+    to: text
+    kind: example
+    examples:
+      - panelImageContentReverse__textContentFlow__default
+    count: 1
+  - from: panelImageContentReverse
+    to: textContentHeading
+    kind: example
+    examples:
+      - panelImageContentReverse__textContentFlow__default
+    count: 1
+  - from: pricingCard
+    to: button
+    kind: instance
+    elements:
+      - button
+    count: 1
+  - from: pricingCard
+    to: textHeading
+    kind: instance
+    elements:
+      - textHeading
+    count: 1
+  - from: pricingCard
+    to: textList
+    kind: instance
+    elements:
+      - textList
+    count: 1
+  - from: pricingCard
+    to: textPrice
+    kind: instance
+    elements:
+      - textPrice
+    count: 1
+  - from: productInfoCard
+    to: text
+    kind: example
+    examples:
+      - productInfoCard__body__default
+    count: 1
+  - from: productInfoCard
+    to: textSmall
+    kind: example
+    examples:
+      - productInfoCard__body__default
+    count: 1
+  - from: productInfoCard
+    to: textStrong
+    kind: example
+    examples:
+      - productInfoCard__body__default
+    count: 1
+  - from: radioGroup
+    to: radioField
+    kind: instance
+    elements:
+      - radioField
+    count: 1
+  - from: reviewCard
+    to: avatarBlock
+    kind: instance
+    elements:
+      - avatarBlock
+    count: 1
+  - from: reviewCard
+    to: text
+    kind: instance
+    elements:
+      - text
+    count: 1
+  - from: reviewCard
+    to: textHeading
+    kind: instance
+    elements:
+      - textHeading
+    count: 1
+  - from: statsCard
+    to: text
+    kind: instance
+    elements:
+      - text
+    count: 1
+  - from: statsCard
+    to: textHeading
+    kind: instance
+    elements:
+      - textHeading
+    count: 1
+  - from: tabs
+    to: tab
+    kind: example
+    examples:
+      - tabs__slot__default
+    count: 1
   - from: tagToggleGroup
     to: tagToggle
     kind: example
     examples:
       - tagToggleGroup__slot__default
+    count: 1
+  - from: testimonialCard
+    to: avatarBlock
+    kind: instance
+    elements:
+      - avatarBlock
+    count: 1
+  - from: testimonialCard
+    to: textHeading
+    kind: instance
+    elements:
+      - textHeading
+    count: 1
+  - from: textLinkList
+    to: textLinkListItem
+    kind: example
+    examples:
+      - textLinkList__slot__default
+    count: 1
+  - from: textLinkList
+    to: textStrong
+    kind: instance
+    elements:
+      - textStrong
+    count: 1
+  - from: textList
+    to: textListItem
+    kind: example
+    examples:
+      - textList__slot__default
+    count: 1
+  - from: textList
+    to: textStrong
+    kind: instance
+    elements:
+      - textStrong
     count: 1

@@ -1,0 +1,16 @@
+meta:
+  concern: calendarYearField
+  status: proposed
+  author: Claude, from the spec and the hand-written overrides
+  updated: "2026-12-11"
+  sources:
+    - specs/components/calendarYearField/api.yaml
+    - react/src/components/CalendarYearField/component.tsx
+    - react/src/components/CalendarYearField/overrides.css
+    - testing/visual/visual-ignore.yaml
+
+props:
+  - statement: "Use `calendarYearField` inside `calendarSelectGroup`, which sets it beside the month field."
+    level: should
+  - statement: "Set `value` to the current choice and `open` to show the options list."
+    level: should

@@ -1,0 +1,23 @@
+meta:
+  concern: checkboxGroup
+  status: proposed
+  author: Claude, from the spec and the hand-written overrides
+  updated: "2026-12-11"
+  sources:
+    - specs/components/checkboxGroup/api.yaml
+    - react/src/components/CheckboxGroup/overrides.css
+    - webcomponents/src/components/CheckboxGroup/overrides.css
+
+styles:
+  - intent: "The label and description text of the fields inside the group use a line height of 22px, not the fractional value computed from the token."
+    schemaGap:
+      path: specs/components/checkboxGroup/styles.yaml
+      need: "Figma rounds each line height of the fields to a whole pixel, and the fractional values add up over the rows; a style cannot say that a rounding applies to nested instances"
+    platforms: [react, webcomponents]
+    checkedBy: manual
+  - intent: "The web component redefines the `--body-base` font token on each nested checkbox field host, because the fields keep their text in their own shadow roots."
+    schemaGap:
+      path: specs/components/checkboxGroup/styles.yaml
+      need: "the line-height rounding has to reach text inside a nested component's shadow root; the schema has no way to express a token redefinition across a shadow boundary"
+    platforms: [webcomponents]
+    checkedBy: manual

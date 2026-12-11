@@ -1,0 +1,16 @@
+meta:
+  concern: reviewCard
+  status: proposed
+  author: Claude, from the spec
+  updated: "2026-12-11"
+  sources:
+    - specs/components/reviewCard/api.yaml
+    - specs/components/reviewCard/variants.yaml
+    - specs/analysis/dependencies.byComponent.yaml
+
+slotComposition:
+  - statement: "Build a review from the card's own rating, `textHeading`, `text` and `avatarBlock` through this component."
+    level: should
+  - statement: "Rearrange loose heading, text and avatar parts into a review layout."
+    level: should-not
+    instead: "Use `reviewCard`, which already composes them."

@@ -1,0 +1,34 @@
+menuSeparator:
+  variables:
+    - name: "[collection-name-unresolved]/Unavailable variable"
+      type: dimension
+      appliedAs: padding.bottom
+      appliedTo:
+        root: 1
+      rawValue: 8
+    - name: "[collection-name-unresolved]/Unavailable variable"
+      type: dimension
+      appliedAs: padding.end
+      appliedTo:
+        root: 1
+      rawValue: 16
+    - name: "[collection-name-unresolved]/Unavailable variable"
+      type: dimension
+      appliedAs: padding.start
+      appliedTo:
+        root: 1
+      rawValue: 16
+    - name: "[collection-name-unresolved]/Unavailable variable"
+      type: dimension
+      appliedAs: padding.top
+      appliedTo:
+        root: 1
+      rawValue: 8
+    - name: Color/Border/Default/Default
+      type: color
+      appliedAs: backgroundColor
+      appliedTo:
+        rule: 1
+  colorStyles: []
+  textStyles: []
+  effectStyles: []

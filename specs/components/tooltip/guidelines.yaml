@@ -1,0 +1,20 @@
+meta:
+  concern: tooltip
+  status: proposed
+  author: Claude, from the spec and the hand-written overrides
+  updated: "2026-12-11"
+  sources:
+    - specs/components/tooltip/api.yaml
+    - react/src/components/Tooltip/component.tsx
+    - react/src/components/Tooltip/overrides.css
+    - webcomponents/src/components/Tooltip/overrides.css
+
+props:
+  - statement: "Set `placement` to the side where the `beak` points at the element described."
+    level: should
+  - statement: "Set `hasBody` to false to show the `title` alone."
+    level: may
+
+slotComposition:
+  - statement: "Fill `slot` when the tooltip needs more than the `title` and `body` text."
+    level: may

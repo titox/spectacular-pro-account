@@ -1,0 +1,17 @@
+meta:
+  concern: textListItem
+  status: proposed
+  author: Claude, from the spec
+  updated: "2026-12-11"
+  sources:
+    - specs/components/textListItem/api.yaml
+    - specs/components/textListItem/variants.yaml
+    - specs/analysis/dependencies.byComponent.yaml
+
+props:
+  - statement: "Place `textListItem` inside the `slot` of a `textList`."
+    level: should
+  - statement: "Use `textListItem` for a link item."
+    level: should-not
+    alternatives:
+      - to: textLinkListItem

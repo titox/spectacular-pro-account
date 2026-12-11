@@ -1,0 +1,20 @@
+meta:
+  concern: menuShortcut
+  status: proposed
+  author: Claude, from the Figma component description
+  updated: "2026-12-11"
+  sources:
+    - Figma component Menu Shortcut (9762:739), description
+    - specs/components/menuShortcut/api.yaml
+
+props:
+  - statement: "Write `shortcut` with modifier characters such as ⌘, ⇧, ⌥ and ⌃ followed by the key."
+    level: should
+
+behavior:
+  - statement: "Use Menu Shortcut inside a `menuItem` to show its keyboard shortcut."
+    level: should
+  - statement: "Use Menu Shortcut for text that is not a keyboard shortcut."
+    level: should-not
+    alternatives:
+      - to: textSmall

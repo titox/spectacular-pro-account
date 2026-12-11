@@ -1,0 +1,22 @@
+meta:
+  concern: selectField
+  status: proposed
+  author: Claude, from the spec
+  updated: "2026-12-11"
+  sources:
+    - specs/components/selectField/api.yaml
+    - specs/components/selectField/variants.yaml
+    - specs/analysis/dependencies.byComponent.yaml
+
+props:
+  - statement: "Set `state` to `Hover` or `Focus` yourself."
+    level: should-not
+    instead: "Set only `Default`, `Error` or `Disabled`; pointer and keyboard interaction produce hover and focus."
+  - statement: "Set `error` when `state: Error` is used, so the field says what is wrong."
+    level: should
+  - statement: "Use `label` to name the field and `description` for a hint."
+    level: should
+  - statement: "Use `selectField` for free text entry."
+    level: should-not
+    alternatives:
+      - to: inputField

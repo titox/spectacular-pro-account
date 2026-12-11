@@ -1,0 +1,42 @@
+meta:
+  concern: radioField
+  status: proposed
+  author: "Claude, from the Figma component description"
+  updated: "2026-12-11"
+  sources:
+    - "Figma component Radio Field (9762:1412), description section CODE GENERATION NOTES"
+    - "react/src/components/RadioField/scaffold.tsx"
+
+accessibility:
+  - intent: "The field renders a native `input` of type radio with a shared `name` per group, and the label is bound with a `for` attribute or a wrapping label."
+    schemaGap:
+      path: "component.schema.json#/definitions/EnumProp"
+      need: "the spec has no way to declare the native element behind a component or how its label is bound"
+    platforms: [web]
+    checkedBy: manual
+  - intent: "The description is attached with `aria-describedby`."
+    schemaGap:
+      path: "specs/components/radioField/api.yaml"
+      need: "the `description` anatomy element has the role `description`, but the spec cannot declare the ARIA link to the control"
+    platforms: [web]
+    checkedBy: manual
+  - intent: "With `state: Disabled` the native `disabled` attribute is set, not only the disabled colours."
+    schemaGap:
+      path: "component.schema.json#/definitions/EnumProp"
+      need: "an enum value cannot declare which native attribute it maps to"
+    platforms: [web]
+    checkedBy: manual
+  - intent: "With `state: Error` the control sets `aria-invalid` and the error text shows."
+    schemaGap:
+      path: "component.schema.json#/definitions/EnumProp"
+      need: "an enum value cannot declare an ARIA state or reveal an element"
+    platforms: [web]
+    checkedBy: manual
+
+behavior:
+  - intent: "Hover comes from `:hover` and the focus ring from `:focus-visible`, so the ring shows for keyboard users only."
+    schemaGap:
+      path: "component.schema.json#/definitions/EnumProp"
+      need: "the `Hover` and `Focus` values of `state` are visual states; an enum value cannot declare that they come from interaction pseudo-classes"
+    platforms: [web]
+    checkedBy: manual

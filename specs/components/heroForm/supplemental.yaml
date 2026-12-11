@@ -1,0 +1,31 @@
+meta:
+  concern: heroForm
+  status: proposed
+  author: Claude, from the spec and the hand-written overrides
+  updated: "2026-12-11"
+  sources:
+    - specs/components/heroForm/api.yaml
+    - react/src/components/HeroForm/overrides.css
+    - webcomponents/src/components/HeroForm/overrides.css
+
+styles:
+  - intent: "The nested Text Content Title subtitle uses `Text/Default/Default` instead of the secondary text colour."
+    schemaGap:
+      path: specs/components/heroForm/api.yaml
+      need: "the nested `textContentTitle` instance carries a colour override on its subtitle; an anatomy instance cannot record overrides on the elements inside it"
+    platforms: [react, webcomponents]
+    checkedBy: manual
+  - intent: "With `platform: Mobile` the nested Text Content Title title uses the Title Page style instead of Title Hero."
+    schemaGap:
+      path: specs/components/heroForm/api.yaml
+      need: "the nested `textContentTitle` instance carries a type-style override on its title for the Mobile variant; an anatomy instance cannot record overrides on the elements inside it"
+    platforms: [react, webcomponents]
+    checkedBy: manual
+
+layout:
+  - intent: "With `platform: Mobile` the web component takes a responsive device width of 375 px itself, because it does not receive the mobile responsive theme from an ancestor."
+    schemaGap:
+      path: specs/components/heroForm/themes.yaml
+      need: "the Mobile variant is a fixed-width frame in Figma; the schema cannot say that a component supplies its own theme width when no ancestor does"
+    platforms: [webcomponents]
+    checkedBy: manual

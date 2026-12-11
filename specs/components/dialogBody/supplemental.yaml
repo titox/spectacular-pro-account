@@ -1,0 +1,22 @@
+meta:
+  concern: dialogBody
+  status: proposed
+  author: "Claude, from the spec and the hand-written overrides"
+  updated: "2026-12-11"
+  sources:
+    - "react/src/components/DialogBody/component.tsx"
+    - "webcomponents/src/components/DialogBody/overrides.css"
+
+slotComposition:
+  - intent: "`heading` and `body` render as text at the top of the slot the `type` shows: `slot` for `Card`, `layer` for `Sheet`."
+    schemaGap:
+      path: "specs/components/dialogBody/api.yaml"
+      need: "`heading` and `body` are string props with no declared place in the anatomy, so the spec does not say where they draw"
+    platforms: [react, webcomponents]
+    checkedBy: manual
+  - intent: "Actions render under the text. When `slot` or `layer` is given without actions, a default action row shows: a bordered button and a primary button, aligned to the end."
+    schemaGap:
+      path: "specs/components/dialogBody/api.yaml"
+      need: "the spec has no prop or slot for action content and cannot declare a default for it"
+    platforms: [react, webcomponents]
+    checkedBy: manual

@@ -1,0 +1,54 @@
+textPrice:
+  variables:
+    - name: Color/Text/Default/Default
+      type: color
+      appliedAs: textColor
+      appliedTo:
+        "50": 1
+        "": 1
+        mo: 1
+    - name: Typography/Body/Font Family
+      type: string
+      appliedAs: typography.fontFamily
+      appliedTo:
+        "": 1
+        mo: 2
+    - name: Typography/Body/Size Medium
+      type: dimension
+      appliedAs: typography.fontSize
+      appliedTo:
+        "": 1
+    - name: Typography/Body/Size Small
+      type: dimension
+      appliedAs: typography.fontSize
+      appliedTo:
+        mo: 2
+    - name: Typography/Heading/Font Family
+      type: string
+      appliedAs: typography.fontFamily
+      appliedTo:
+        "50": 1
+    - name: Typography/Heading/Size Base
+      type: dimension
+      appliedAs: typography.fontSize
+      appliedTo:
+        "50": 1
+    - name: Typography/Subtitle/Size Small
+      type: dimension
+      appliedAs: typography.fontSize
+      appliedTo:
+        "": 1
+    - name: Typography/Title Page/Font Family
+      type: string
+      appliedAs: typography.fontFamily
+      appliedTo:
+        "50": 1
+        "": 1
+    - name: Typography/Title Page/Size Base
+      type: dimension
+      appliedAs: typography.fontSize
+      appliedTo:
+        "50": 1
+  colorStyles: []
+  textStyles: []
+  effectStyles: []

@@ -1,0 +1,18 @@
+meta:
+  concern: textPrice
+  status: proposed
+  author: Claude, from the spec
+  updated: "2026-12-11"
+  sources:
+    - specs/components/textPrice/api.yaml
+    - specs/components/textPrice/variants.yaml
+    - specs/analysis/dependencies.byComponent.yaml
+
+props:
+  - statement: "Set `price`, `currency` and, where a billing period applies, `label`."
+    level: should
+  - statement: "Use `size: Large` for the featured price and `size: Small` for a supporting one."
+    level: should
+  - statement: "Write the currency and period into `price` as one string."
+    level: should-not
+    instead: "Keep `currency` and `label` as their own props so each keeps its own style."

@@ -1,0 +1,18 @@
+meta:
+  concern: navigationButtonList
+  status: proposed
+  author: Claude, from the spec and the hand-written overrides
+  updated: "2026-12-11"
+  sources:
+    - specs/components/navigationButtonList/api.yaml
+    - react/src/components/NavigationButtonList/component.tsx
+    - react/src/components/NavigationButtonList/overrides.css
+    - webcomponents/src/components/NavigationButtonList/overrides.css
+
+layout:
+  - intent: "With `direction: Column` the buttons are centred across the list."
+    schemaGap:
+      path: component.schema.json#/definitions/EnumProp
+      need: "an enum value cannot declare cross-axis alignment of the children"
+    platforms: [react, webcomponents]
+    checkedBy: manual

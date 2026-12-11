@@ -1,0 +1,16 @@
+meta:
+  concern: pagination
+  status: proposed
+  author: Claude, from the spec
+  updated: "2026-12-11"
+  sources:
+    - specs/components/pagination/api.yaml
+    - specs/components/pagination/variants.yaml
+    - specs/analysis/dependencies.byComponent.yaml
+
+slotComposition:
+  - statement: "Build pagination from `paginationPrevious`, `paginationList` and `paginationNext` through this component."
+    level: should
+  - statement: "Assemble loose previous, list and next parts by hand."
+    level: should-not
+    instead: "Use `pagination`, which already composes them."

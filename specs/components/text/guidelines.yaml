@@ -1,0 +1,21 @@
+meta:
+  concern: text
+  status: proposed
+  author: Claude, from the spec
+  updated: "2026-12-11"
+  sources:
+    - specs/components/text/api.yaml
+    - specs/components/text/variants.yaml
+    - specs/analysis/dependencies.byComponent.yaml
+
+props:
+  - statement: "Use `text` for plain text that has no role of its own."
+    level: should
+  - statement: "Use `text` for a heading."
+    level: should-not
+    alternatives:
+      - to: textHeading
+  - statement: "Use `text` for a link."
+    level: should-not
+    alternatives:
+      - to: textLink

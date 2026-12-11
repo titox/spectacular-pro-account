@@ -1,0 +1,68 @@
+aiSidebar:
+  variables:
+    - name: Color/Background/Default/Secondary
+      type: color
+      appliedAs: backgroundColor
+      appliedTo:
+        root: 1
+    - name: Color/Border/Default/Default
+      type: color
+      appliedAs: strokes
+      appliedTo:
+        root: 1
+    - name: Color/Icon/Default/Default
+      type: color
+      appliedAs: fillColor
+      appliedTo:
+        menu: 1
+        messageCircle: 1
+        plusCircle: 1
+    - name: Color/Text/Default/Default
+      type: color
+      appliedAs: textColor
+      appliedTo:
+        flippyChats: 1
+        flippyFigmaCom: 1
+    - name: Color/Text/Default/Secondary
+      type: color
+      appliedAs: textColor
+      appliedTo:
+        chats: 1
+    - name: Size/Icon/Small
+      type: dimension
+      appliedAs: height
+      appliedTo:
+        avatar: 1
+    - name: Size/Icon/Small
+      type: dimension
+      appliedAs: width
+      appliedTo:
+        avatar: 1
+    - name: Size/Space/400
+      type: dimension
+      appliedAs: itemSpacing
+      appliedTo:
+        block: 1
+    - name: Size/Space/400
+      type: dimension
+      appliedAs: padding
+      appliedTo:
+        root: 1
+  colorStyles: []
+  textStyles:
+    - name: Body Base
+      type: typography
+      appliedAs: typography
+      appliedTo:
+        flippyFigmaCom: 1
+    - name: Body Small Strong
+      type: typography
+      appliedAs: typography
+      appliedTo:
+        chats: 1
+    - name: Body Strong
+      type: typography
+      appliedAs: typography
+      appliedTo:
+        flippyChats: 1
+  effectStyles: []

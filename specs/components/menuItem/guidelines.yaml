@@ -1,0 +1,28 @@
+meta:
+  concern: menuItem
+  status: proposed
+  author: Claude, from the Figma component description
+  updated: "2026-12-11"
+  sources:
+    - Figma component Menu Item (9762:743), description keywords
+    - specs/components/menuItem/api.yaml
+
+props:
+  - statement: "Add `icon` only when it helps people recognise the item."
+    level: should
+  - statement: "Add `description` only when the label alone is not clear."
+    level: should
+  - statement: "Set `state` to `Hover` yourself."
+    level: must-not
+    instead: "Set only `Default` or `Disabled`; pointer interaction produces hover."
+  - statement: "Show `menuShortcut` (`hasShortcut`) for an item that has no keyboard shortcut."
+    level: should-not
+    instead: "Set `hasShortcut` to false when there is no shortcut."
+
+behavior:
+  - statement: "Use Menu Item for a single choice inside a menu or popover."
+    level: should
+  - statement: "Use Menu Item for a link that takes people to another page."
+    level: should-not
+    alternatives:
+      - to: textLink

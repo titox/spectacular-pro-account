@@ -1,0 +1,30 @@
+meta:
+  concern: radioField
+  status: proposed
+  author: "Claude, from the Figma component description"
+  updated: "2026-12-11"
+  sources:
+    - "Figma component Radio Field (9762:1412), description sections PURPOSE, BEHAVIOUR and USAGE"
+    - "specs/components/radioField/api.yaml"
+
+props:
+  - statement: "Use Radio Field for one-of-many selection where every option stays visible."
+    level: should
+  - statement: "Turn `hasDescription` off when the label is clear on its own, so the spacer row does not leave dead space."
+    level: should
+  - statement: "Set `state` to `Hover` or `Focus` yourself."
+    level: should-not
+    instead: "Leave `state` at `Default`, `Disabled` or `Error`; pointer and keyboard interaction produce hover and focus."
+  - statement: "Set `valueType` to choose which option is selected."
+    level: should-not
+    instead: "Derive checked from the value of the group; the component does not toggle its own selection."
+
+behavior:
+  - statement: "Use Radio Field when more than one answer can be picked."
+    level: should-not
+    alternatives:
+      - to: checkboxField
+  - statement: "Use Radio Field when the list runs long."
+    level: should-not
+    alternatives:
+      - to: selectField

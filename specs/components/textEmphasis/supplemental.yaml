@@ -1,0 +1,9 @@
+meta:
+  concern: textEmphasis
+  status: proposed
+  author: Claude, from the spec
+  updated: "2026-12-11"
+  sources:
+    - specs/components/textEmphasis/api.yaml
+    - specs/components/textEmphasis/variants.yaml
+    - specs/analysis/dependencies.byComponent.yaml

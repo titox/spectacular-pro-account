@@ -1,0 +1,20 @@
+meta:
+  concern: aiChatbot
+  status: proposed
+  author: Claude, from the spec
+  updated: "2026-12-11"
+  sources:
+    - specs/components/aiChatbot/api.yaml
+    - specs/components/aiChatbot/api.yaml
+
+props:
+  - statement: "Set `device` to `Mobile` for narrow screens and `Desktop` for wide ones."
+    level: should
+
+behavior:
+  - statement: "Build the chat page from `aiSidebar`, `aiConversation` and `aiChatBox`."
+    level: should
+  - statement: "Replace the sidebar, the conversation or the box with new components."
+    level: should-not
+    alternatives:
+      - to: aiConversation

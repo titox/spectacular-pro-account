@@ -1,0 +1,20 @@
+meta:
+  concern: pageAccordion
+  status: proposed
+  author: Claude, from the spec
+  updated: "2026-12-11"
+  sources:
+    - specs/components/pageAccordion/api.yaml
+    - specs/components/pageAccordion/variants.yaml
+    - specs/analysis/dependencies.byComponent.yaml
+
+props:
+  - statement: "Set `platform: Mobile` for a small-screen layout and `platform: Desktop` otherwise."
+    level: should
+
+slotComposition:
+  - statement: "Use Page Accordion for a page section that pairs a heading (`textContentHeading`) with an `accordion`."
+    level: should
+  - statement: "Build the section from a loose heading and accordion."
+    level: should-not
+    instead: "Use `pageAccordion`, which already composes them."

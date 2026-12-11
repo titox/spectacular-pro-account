@@ -1,0 +1,14 @@
+meta:
+  concern: menuSeparator
+  status: proposed
+  author: Claude, from the spec
+  updated: "2026-12-11"
+  sources:
+    - specs/components/menuSeparator/api.yaml
+
+behavior:
+  - statement: "Place Menu Separator between groups of items in a menu."
+    level: may
+  - statement: "Use Menu Separator as spacing between related items."
+    level: should-not
+    instead: "Keep related items together and use a separator only between groups."

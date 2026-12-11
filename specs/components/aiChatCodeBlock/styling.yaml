@@ -1,0 +1,72 @@
+aiChatCodeBlock:
+  variables:
+    - name: Color/Background/Default/Default
+      type: color
+      appliedAs: backgroundColor
+      appliedTo:
+        lineNumber: 1
+    - name: Color/Background/Default/Secondary
+      type: color
+      appliedAs: backgroundColor
+      appliedTo:
+        code: 1
+    - name: Color/Border/Default/Default
+      type: color
+      appliedAs: strokes
+      appliedTo:
+        code: 1
+        lineNumber: 1
+        root: 1
+    - name: Color/Text/Default/Tertiary
+      type: color
+      appliedAs: textColor
+      appliedTo:
+        "12345678910111213141516171819202122232425262728293031": 1
+    - name: Size/Radius/400
+      type: dimension
+      appliedAs: cornerRadius
+      appliedTo:
+        root: 1
+    - name: Size/Space/200
+      type: dimension
+      appliedAs: padding.end
+      appliedTo:
+        code: 1
+        lineNumber: 1
+    - name: Size/Space/200
+      type: dimension
+      appliedAs: padding.start
+      appliedTo:
+        code: 1
+        lineNumber: 1
+    - name: Size/Space/400
+      type: dimension
+      appliedAs: padding.bottom
+      appliedTo:
+        code: 1
+        lineNumber: 1
+    - name: Size/Space/400
+      type: dimension
+      appliedAs: padding.top
+      appliedTo:
+        code: 1
+        lineNumber: 1
+    - name: Size/Stroke/Border
+      type: dimension
+      appliedAs: strokeWeight
+      appliedTo:
+        root: 1
+    - name: Size/Stroke/Border
+      type: dimension
+      appliedAs: strokeWeight.end
+      appliedTo:
+        code: 1
+        lineNumber: 1
+  colorStyles: []
+  textStyles:
+    - name: Body Code
+      type: typography
+      appliedAs: typography
+      appliedTo:
+        "12345678910111213141516171819202122232425262728293031": 1
+  effectStyles: []

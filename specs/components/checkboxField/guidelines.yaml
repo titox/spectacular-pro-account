@@ -1,0 +1,29 @@
+meta:
+  concern: checkboxField
+  status: proposed
+  author: Claude, from the Figma component description
+  updated: "2026-12-11"
+  sources:
+    - Figma component set Checkbox Field (9762:1441), description sections PURPOSE, BEHAVIOUR, USAGE and CODE GENERATION NOTES
+    - specs/components/checkboxField/api.yaml
+
+props:
+  - statement: "Use Checkbox Field for an independent on or off choice, and for a parent row in a nested list where `valueType: Indeterminate` shows that only some children are selected."
+    level: should
+  - statement: "Turn `hasDescription` off when the label stands on its own."
+    level: should
+  - statement: "Set `hasError` on together with `state: Error`, so the problem is not shown by colour alone."
+    level: should
+  - statement: "Set `state` to `Hover` or `Focus` yourself."
+    level: must-not
+    instead: "Set `Default`, `Disabled` or `Error`; pointer and keyboard interaction produce hover and focus."
+
+behavior:
+  - statement: "Use a Checkbox Field for mutually exclusive options."
+    level: must-not
+    alternatives:
+      - to: radioGroup
+  - statement: "Use a Checkbox Field for a setting that takes effect immediately."
+    level: should-not
+    alternatives:
+      - to: switchField

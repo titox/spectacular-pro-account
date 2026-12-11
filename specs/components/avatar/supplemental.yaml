@@ -1,0 +1,22 @@
+meta:
+  concern: avatar
+  status: proposed
+  author: "Claude, from the spec and the hand-written overrides"
+  updated: "2026-12-11"
+  sources:
+    - "Figma component Avatar (9762:1103), description section CODE GENERATION NOTES"
+    - "react/src/components/Avatar/overrides.css"
+
+layout:
+  - intent: "The initial is centred horizontally and vertically in the root at every `size`, because the variants have no auto layout."
+    schemaGap:
+      path: "specs/components/avatar/styling.yaml"
+      need: "the Figma variants position the initial without auto layout, so the spec carries no centring rule"
+    platforms: [react, webcomponents]
+    checkedBy: manual
+  - intent: "With `type: Image` the picture fills the root edge to edge, cropped to cover."
+    schemaGap:
+      path: "specs/components/avatar/styling.yaml"
+      need: "the generator drops the image fill of the `shape` layer, so the picture is supplied in code"
+    platforms: [react, webcomponents]
+    checkedBy: manual
