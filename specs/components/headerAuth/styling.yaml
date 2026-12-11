@@ -1,0 +1,60 @@
+headerAuth:
+  variables:
+    - name: Color/Background/Default/Default Hover
+      type: color
+      appliedAs: backgroundColor
+      appliedTo:
+        root: 1
+    - name: Color/Icon/Default/Default
+      type: color
+      appliedAs: fillColor
+      appliedTo:
+        chevronDown: 1
+    - name: Size/Icon/Large
+      type: dimension
+      appliedAs: height
+      appliedTo:
+        avatar: 1
+    - name: Size/Icon/Large
+      type: dimension
+      appliedAs: width
+      appliedTo:
+        avatar: 1
+    - name: Size/Radius/200
+      type: dimension
+      appliedAs: cornerRadius
+      appliedTo:
+        root: 2
+    - name: Size/Space/200
+      type: dimension
+      appliedAs: itemSpacing
+      appliedTo:
+        root: 2
+    - name: Size/Space/200
+      type: dimension
+      appliedAs: padding.bottom
+      appliedTo:
+        root: 2
+    - name: Size/Space/200
+      type: dimension
+      appliedAs: padding.top
+      appliedTo:
+        root: 2
+    - name: Size/Space/300
+      type: dimension
+      appliedAs: itemSpacing
+      appliedTo:
+        root: 1
+    - name: Size/Space/300
+      type: dimension
+      appliedAs: padding.end
+      appliedTo:
+        root: 2
+    - name: Size/Space/300
+      type: dimension
+      appliedAs: padding.start
+      appliedTo:
+        root: 2
+  colorStyles: []
+  textStyles: []
+  effectStyles: []

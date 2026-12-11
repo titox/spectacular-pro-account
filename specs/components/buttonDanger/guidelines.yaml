@@ -1,0 +1,32 @@
+meta:
+  concern: buttonDanger
+  status: proposed
+  author: Claude, from the Figma component description
+  updated: "2026-12-11"
+  sources:
+    - "Figma component set Button Danger (185:852), description sections PURPOSE, BEHAVIOUR, USAGE and CODE GENERATION NOTES"
+
+props:
+  - statement: "Give the main destructive action `variant: Primary` and the same action in denser or secondary positions `variant: Subtle`."
+    level: should
+  - statement: "Place two `variant: Primary` danger buttons side by side."
+    level: should-not
+    instead: "Keep one `Primary` and give the other action `Subtle` or a neutral `button`."
+  - statement: "Set `state` to `Hover` or `Focus` yourself."
+    level: must-not
+    instead: "Set only `Default` or `Disabled`; pointer and keyboard interaction produce hover and focus."
+  - statement: "Add `iconStart` or `iconEnd` and leave the slot empty."
+    level: should-not
+    instead: "Hide the slot with `Has Icon Start` or `Has Icon End` set to false."
+
+behavior:
+  - statement: "Use this button for an action that is not destructive or irreversible, such as confirming a normal action."
+    level: must-not
+    alternatives:
+      - to: button
+  - statement: "Use this button to cancel or dismiss."
+    level: must-not
+    alternatives:
+      - to: button
+  - statement: "Pair a `variant: Primary` danger button with a `Subtle` or neutral cancel `button` in a confirmation dialog."
+    level: should

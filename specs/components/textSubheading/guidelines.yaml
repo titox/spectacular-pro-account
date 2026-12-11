@@ -1,0 +1,17 @@
+meta:
+  concern: textSubheading
+  status: proposed
+  author: Claude, from the spec
+  updated: "2026-12-11"
+  sources:
+    - specs/components/textSubheading/api.yaml
+    - specs/components/textSubheading/variants.yaml
+    - specs/analysis/dependencies.byComponent.yaml
+
+props:
+  - statement: "Use `textSubheading` for a heading that sits below a `textHeading`."
+    level: should
+  - statement: "Use `textSubheading` for a supporting line under a title."
+    level: should-not
+    alternatives:
+      - to: textSubtitle

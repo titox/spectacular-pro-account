@@ -1,0 +1,21 @@
+meta:
+  concern: heroImage
+  status: proposed
+  author: Claude, from the spec
+  updated: "2026-12-11"
+  sources:
+    - specs/components/heroImage/api.yaml
+    - specs/components/heroImage/variants.yaml
+    - specs/analysis/dependencies.byComponent.yaml
+
+props:
+  - statement: "Set `platform: Mobile` for a small-screen layout and `platform: Desktop` otherwise."
+    level: should
+
+slotComposition:
+  - statement: "Use Hero Image for a hero that pairs the title block with a `buttonGroup` of actions."
+    level: should
+  - statement: "Add a form to Hero Image."
+    level: should-not
+    alternatives:
+      - to: heroForm

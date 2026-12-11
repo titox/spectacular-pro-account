@@ -1,0 +1,24 @@
+meta:
+  concern: tag
+  status: proposed
+  author: "Claude, from the spec"
+  updated: "2026-12-11"
+  sources:
+    - "Figma component Tag (56:8830), description (keywords only)"
+    - "specs/components/tag/api.yaml"
+    - "specs/components/tagToggle/api.yaml"
+
+props:
+  - statement: "Choose `scheme` from `Brand`, `Neutral`, `Positive`, `Danger` or `Warning` and use `variant: Primary` or `Secondary` for emphasis."
+    level: may
+  - statement: "Set `state` to `Hover` yourself."
+    level: should-not
+    instead: "Leave `state` at `Default`; pointer interaction produces hover."
+  - statement: "Set `removable` off when the tag only labels something."
+    level: may
+
+behavior:
+  - statement: "Use Tag as a filter that the person switches on and off."
+    level: should-not
+    alternatives:
+      - to: tagToggle

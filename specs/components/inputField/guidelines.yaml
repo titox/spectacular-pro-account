@@ -1,0 +1,39 @@
+meta:
+  concern: inputField
+  status: proposed
+  author: Claude, from the Figma component description
+  updated: "2026-12-11"
+  sources:
+    - Figma component Input Field (2136:2263), description sections PURPOSE, BEHAVIOUR, COMPOSITION and USAGE
+    - specs/components/inputField/api.yaml
+
+props:
+  - statement: "Keep a visible `label` (`hasLabel` on)."
+    level: should
+  - statement: "Use `valueType: Placeholder` instead of a label."
+    level: must-not
+    instead: "Keep the visible label; a placeholder alone is not a label."
+  - statement: "Use `description` for extra help and `error` to say what to fix."
+    level: should
+  - statement: "Set `state` to `Hover` or `Focus` yourself."
+    level: must-not
+    instead: "Set only `Default`, `Error` or `Disabled`; pointer and keyboard interaction produce hover and focus."
+  - statement: "Show `error` while `state` is not `Error`."
+    level: should-not
+    instead: "Set `state: Error` and show the message together."
+
+behavior:
+  - statement: "Use Input Field for one line of free text, such as a name, an email address or a postcode."
+    level: should
+  - statement: "Use Input Field for several lines of text."
+    level: must-not
+    alternatives:
+      - to: textareaField
+  - statement: "Use Input Field to pick from a fixed list of options."
+    level: must-not
+    alternatives:
+      - to: selectField
+  - statement: "Use Input Field for a search query."
+    level: must-not
+    alternatives:
+      - to: search

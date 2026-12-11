@@ -1,0 +1,19 @@
+meta:
+  concern: pageProduct
+  status: proposed
+  author: Claude, from the spec
+  updated: "2026-12-11"
+  sources:
+    - specs/components/pageProduct/api.yaml
+    - specs/components/pageProduct/variants.yaml
+    - specs/analysis/dependencies.byComponent.yaml
+
+props:
+  - statement: "Set `platform: Mobile` for a small-screen layout and `platform: Desktop` otherwise."
+    level: should
+
+slotComposition:
+  - statement: "Fill `column` with the product details, using `accordion`, `button`, `selectField` and `tag`, the components the spec records for it."
+    level: should
+  - statement: "Use `iconButton` for actions in the page that carry no label."
+    level: may

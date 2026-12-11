@@ -1,0 +1,16 @@
+meta:
+  concern: menuHeading
+  status: proposed
+  author: Claude, from the spec and the hand-written overrides
+  updated: "2026-12-11"
+  sources:
+    - specs/components/menuHeading/api.yaml
+    - react/src/components/MenuHeading/overrides.css
+
+behavior:
+  - statement: "Use Menu Heading to label a group of items inside a menu."
+    level: should
+  - statement: "Make a Menu Heading act as a choice."
+    level: should-not
+    alternatives:
+      - to: menuItem

@@ -1,0 +1,24 @@
+meta:
+  concern: productInfoCard
+  status: proposed
+  author: Claude, from the spec and the hand-written overrides
+  updated: "2026-12-11"
+  sources:
+    - specs/components/productInfoCard/api.yaml
+    - specs/components/productInfoCard/examples.yaml
+    - react/src/components/ProductInfoCard/component.tsx
+    - react/src/components/ProductInfoCard/overrides.css
+
+styles:
+  - intent: "The image area is a light grey fill with the placeholder icon centred at reduced opacity."
+    schemaGap:
+      path: specs/components/productInfoCard/api.yaml
+      need: "the `image` container has no image data or fill declared, and the generated code dropped the grey fill and the icon"
+    platforms: [react, webcomponents]
+    checkedBy: manual
+  - intent: "The `textSmall` inside the body uses the secondary text colour `Text/Default/Secondary`."
+    schemaGap:
+      path: specs/components/productInfoCard/examples.yaml
+      need: "the slot content example cannot override the colour of a nested component's text"
+    platforms: [react, webcomponents]
+    checkedBy: manual

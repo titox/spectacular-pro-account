@@ -1,0 +1,10 @@
+pagination:
+  variables:
+    - name: Size/Space/200
+      type: dimension
+      appliedAs: itemSpacing
+      appliedTo:
+        root: 1
+  colorStyles: []
+  textStyles: []
+  effectStyles: []

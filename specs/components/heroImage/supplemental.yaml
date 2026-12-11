@@ -1,0 +1,9 @@
+meta:
+  concern: heroImage
+  status: proposed
+  author: Claude, from the spec
+  updated: "2026-12-11"
+  sources:
+    - specs/components/heroImage/api.yaml
+    - specs/components/heroImage/variants.yaml
+    - specs/analysis/dependencies.byComponent.yaml

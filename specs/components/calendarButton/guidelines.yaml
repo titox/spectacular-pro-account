@@ -1,0 +1,20 @@
+meta:
+  concern: calendarButton
+  status: proposed
+  author: Claude, from the spec and the hand-written overrides
+  updated: "2026-12-11"
+  sources:
+    - specs/components/calendarButton/api.yaml
+    - react/src/components/CalendarButton/component.tsx
+    - react/src/components/CalendarButton/overrides.css
+
+props:
+  - statement: "Use `state: Active` for a selected day, including both ends of a selected range."
+    level: should
+  - statement: "Use `state: Range` for the days between the two ends of a selected range, and `Range Disabled` for such a day that cannot be chosen."
+    level: should
+  - statement: "Use `state: Disabled` for a day that cannot be chosen, and `state: Hidden` for an empty cell that keeps the grid aligned."
+    level: should
+  - statement: "Set `state` to `Hover` yourself."
+    level: should-not
+    instead: "Leave it to the pointer; set only `Default`, `Active`, `Range`, `Disabled`, `Range Disabled` or `Hidden`."

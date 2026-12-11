@@ -1,0 +1,21 @@
+meta:
+  concern: dialogBody
+  status: proposed
+  author: "Claude, from the Figma component description"
+  updated: "2026-12-11"
+  sources:
+    - "Figma component Dialog Body (9762:696), description"
+    - "specs/components/dialogBody/api.yaml"
+
+layout:
+  - statement: "Let an overlay grow wider than `600px`."
+    level: should-not
+    instead: "Cap the width at `600px` to prevent long lines of text."
+  - statement: "Add horizontal padding around the dialog on smaller screens so that it is not full bleed."
+    level: should
+  - statement: "Give a body with `type: Sheet` a minimum height of `160px`, so that by default it covers a large portion of a small device's height."
+    level: should
+
+props:
+  - statement: "Use `type: Sheet` for a bottom sheet and anchor the surrounding `dialog` to the bottom by overriding its auto layout."
+    level: should

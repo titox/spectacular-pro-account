@@ -1,0 +1,17 @@
+meta:
+  concern: textTitlePage
+  status: proposed
+  author: Claude, from the spec
+  updated: "2026-12-11"
+  sources:
+    - specs/components/textTitlePage/api.yaml
+    - specs/components/textTitlePage/variants.yaml
+    - specs/analysis/dependencies.byComponent.yaml
+
+props:
+  - statement: "Use `textTitlePage` for the title of a page."
+    level: should
+  - statement: "Use `textTitlePage` for a hero title."
+    level: should-not
+    alternatives:
+      - to: textTitleHero

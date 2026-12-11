@@ -1,0 +1,16 @@
+meta:
+  concern: paginationPrevious
+  status: proposed
+  author: Claude, from the spec
+  updated: "2026-12-11"
+  sources:
+    - specs/components/paginationPrevious/api.yaml
+    - specs/components/paginationPrevious/variants.yaml
+    - specs/analysis/dependencies.byComponent.yaml
+
+props:
+  - statement: "Set `state: Disabled` when the current page is the first page."
+    level: should
+  - statement: "Set `state: Hover` yourself."
+    level: should-not
+    instead: "Set `Default` or `Disabled`; pointer interaction produces hover."

@@ -1,0 +1,9 @@
+meta:
+  concern: textList
+  status: proposed
+  author: Claude, from the spec
+  updated: "2026-12-11"
+  sources:
+    - specs/components/textList/api.yaml
+    - specs/components/textList/variants.yaml
+    - specs/analysis/dependencies.byComponent.yaml

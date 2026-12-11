@@ -1,0 +1,31 @@
+meta:
+  concern: iconButton
+  status: proposed
+  author: Claude, from the Figma component description and the generated code
+  updated: "2026-12-11"
+  sources:
+    - Figma component set Icon Button (11:11508), description sections PURPOSE, BEHAVIOUR, USAGE and CODE GENERATION NOTES
+    - specs/components/iconButton/api.yaml
+    - react/src/components/IconButton/scaffold.tsx
+
+accessibility:
+  - intent: "The component takes an accessible name (`aria-label` or equivalent) and the element is a real `button`."
+    schemaGap:
+      path: component.schema.json#/definitions/Anatomy
+      need: "the anatomy has no text element and cannot declare an accessible-name requirement or the native element to render; the generated code renders a `div` with `aria-hidden` glyph"
+    platforms: [react, webcomponents]
+    checkedBy: manual
+  - intent: "With `state: Disabled` the button sets the `disabled` attribute and stays focusable if the reason needs explaining."
+    schemaGap:
+      path: component.schema.json#/definitions/EnumProp
+      need: "an enum value cannot declare which native attribute it maps to or that the element stays focusable"
+    platforms: [react, webcomponents]
+    checkedBy: manual
+
+behavior:
+  - intent: "Hover and focus appearance come from `:hover` and `:focus-visible`, not from props."
+    schemaGap:
+      path: component.schema.json#/definitions/EnumProp
+      need: "the `Hover` and `Focus` values of `state` are visual states in Figma; an enum value cannot declare that an interaction pseudo-class drives them"
+    platforms: [react, webcomponents]
+    checkedBy: manual

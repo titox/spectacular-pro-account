@@ -1,0 +1,17 @@
+meta:
+  concern: card
+  status: proposed
+  author: "Claude, from the Figma component description"
+  updated: "2026-12-11"
+  sources:
+    - "Figma component Card (2142:11380), description"
+    - "specs/components/card/api.yaml"
+
+layout:
+  - statement: "Keep the fixed width the component set uses when placing a card in a design."
+    level: should-not
+    instead: "Let the parent define the width and use `fill` as the auto layout property so the content flows."
+
+slotComposition:
+  - statement: "Add extra content to the card through the `body2` slot."
+    level: may

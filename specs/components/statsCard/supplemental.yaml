@@ -1,0 +1,17 @@
+meta:
+  concern: statsCard
+  status: proposed
+  author: Claude, from the spec and the hand-written overrides
+  updated: "2026-12-11"
+  sources:
+    - specs/components/statsCard/api.yaml
+    - react/src/components/StatsCard/component.tsx
+    - react/src/components/StatsCard/overrides.css
+
+typography:
+  - intent: "The heading and the body text are centred."
+    schemaGap:
+      path: specs/components/statsCard/styling.yaml
+      need: "the exported styles leave the nested text start-aligned and cannot set the alignment of an instance's text"
+    platforms: [react, webcomponents]
+    checkedBy: manual

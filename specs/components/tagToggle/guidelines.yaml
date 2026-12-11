@@ -1,0 +1,22 @@
+meta:
+  concern: tagToggle
+  status: proposed
+  author: "Claude, from the spec and the hand-written overrides"
+  updated: "2026-12-11"
+  sources:
+    - "Figma component Tag Toggle (157:10316), description (keywords only)"
+    - "specs/components/tagToggle/api.yaml"
+
+props:
+  - statement: "Use `state: On` or `Off` to show whether the filter is active."
+    level: should
+
+slotComposition:
+  - statement: "Place tag toggles that filter the same content together in `tagToggleGroup`."
+    level: should
+
+behavior:
+  - statement: "Use Tag Toggle as a read-only label."
+    level: should-not
+    alternatives:
+      - to: tag

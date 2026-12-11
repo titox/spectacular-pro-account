@@ -1,0 +1,36 @@
+meta:
+  concern: button
+  status: proposed
+  author: Claude, from the Figma component description and the hand-written overrides
+  updated: "2026-12-11"
+  sources:
+    - Figma component set Button (4185:3778), description sections BEHAVIOUR and CODE GENERATION NOTES
+    - react/src/components/Button/component.tsx
+
+accessibility:
+  - intent: "With `state: Disabled` the button sets the native `disabled` attribute and `aria-disabled=\"true\"`, and neither a pointer click nor Enter or Space activates it."
+    schemaGap:
+      path: component.schema.json#/definitions/EnumProp
+      need: "an enum value cannot declare which native attribute it maps to or that it blocks activation"
+    platforms: [web]
+    checkedBy: manual
+  - intent: "With `state: Loading` the button sets `aria-busy=\"true\"` and does not activate."
+    schemaGap:
+      path: component.schema.json#/definitions/EnumProp
+      need: "an enum value cannot declare an ARIA state or that it blocks activation"
+    platforms: [web]
+    checkedBy: manual
+
+behavior:
+  - intent: "The hover appearance comes from `:hover` and the focus ring from `:focus-visible`, so the focus ring shows for keyboard users only."
+    schemaGap:
+      path: component.schema.json#/definitions/EnumProp
+      need: "the `Hover` and `Focus` values of `state` are visual states in Figma; an enum value cannot declare that it is driven by an interaction pseudo-class instead of a prop"
+    platforms: [web]
+    checkedBy: manual
+  - intent: "With `state: Loading` the loader glyph shows before the label and neither icon slot shows."
+    schemaGap:
+      path: specs/components/button/variants.yaml
+      need: "the Figma Loading variants use the `x` glyph in the icon slot, so the spec records `x`; the loader glyph is applied in code"
+    platforms: [react, webcomponents]
+    checkedBy: manual

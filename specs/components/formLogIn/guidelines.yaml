@@ -1,0 +1,19 @@
+meta:
+  concern: formLogIn
+  status: proposed
+  author: Claude, from the spec
+  updated: "2026-12-11"
+  sources:
+    - specs/components/formLogIn/api.yaml
+    - specs/components/formLogIn/variants.yaml
+    - specs/analysis/dependencies.byComponent.yaml
+
+behavior:
+  - statement: "Build the fields from `inputField` and the actions from `buttonGroup`, as this form does."
+    level: should
+  - statement: "Put navigation to another page in the `textLink`."
+    level: should
+  - statement: "Add fields this form does not hold."
+    level: should-not
+    alternatives:
+      - to: formSlot

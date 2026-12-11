@@ -1,0 +1,17 @@
+meta:
+  concern: pagination
+  status: proposed
+  author: Claude, from the spec and the hand-written overrides
+  updated: "2026-12-11"
+  sources:
+    - specs/components/pagination/api.yaml
+    - react/src/components/Pagination/component.tsx
+    - webcomponents/src/components/Pagination/component.ts
+
+slotComposition:
+  - intent: "The page list shows pages 1, 2 and 3, a gap, then 67 and 68, with page 1 as the current page and Previous disabled."
+    schemaGap:
+      path: specs/components/pagination/api.yaml
+      need: "the anatomy records the list as an instance whose `slot` is empty; the default page items are not carried by the spec, so the hand-written component supplies them to match Figma"
+    platforms: [react, webcomponents]
+    checkedBy: manual

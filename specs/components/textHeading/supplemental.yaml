@@ -1,0 +1,9 @@
+meta:
+  concern: textHeading
+  status: proposed
+  author: Claude, from the spec
+  updated: "2026-12-11"
+  sources:
+    - specs/components/textHeading/api.yaml
+    - specs/components/textHeading/variants.yaml
+    - specs/analysis/dependencies.byComponent.yaml

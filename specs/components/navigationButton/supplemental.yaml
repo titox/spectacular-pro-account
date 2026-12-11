@@ -1,0 +1,18 @@
+meta:
+  concern: navigationButton
+  status: proposed
+  author: Claude, from the spec and the hand-written overrides
+  updated: "2026-12-11"
+  sources:
+    - specs/components/navigationButton/api.yaml
+    - react/src/components/NavigationButton/component.tsx
+    - react/src/components/NavigationButton/overrides.css
+    - webcomponents/src/components/NavigationButton/overrides.css
+
+styles:
+  - intent: "With `state: Active` the icon uses `--color-icon-brand-default` and the label uses `--color-text-brand-default`."
+    schemaGap:
+      path: component.schema.json#/definitions/EnumProp
+      need: "an enum value cannot carry colour changes for individual anatomy elements"
+    platforms: [react, webcomponents]
+    checkedBy: manual

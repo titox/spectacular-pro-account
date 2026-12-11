@@ -1,0 +1,16 @@
+meta:
+  concern: tagToggle
+  status: proposed
+  author: "Claude, from the spec and the hand-written overrides"
+  updated: "2026-12-11"
+  sources:
+    - "react/src/components/TagToggle/component.tsx"
+    - "react/src/components/TagToggle/overrides.css"
+
+behavior:
+  - intent: "With `state: Off` the toggle shows a light neutral background and a muted title, and the check glyph does not show; with `state: On` the check shows."
+    schemaGap:
+      path: "component.schema.json#/definitions/EnumProp"
+      need: "an enum value cannot declare that a glyph in the anatomy is shown only for one value of the prop, and the off colours are fixed values in overrides.css rather than tokens"
+    platforms: [react, webcomponents]
+    checkedBy: manual

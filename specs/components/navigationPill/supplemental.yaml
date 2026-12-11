@@ -1,0 +1,30 @@
+meta:
+  concern: navigationPill
+  status: proposed
+  author: Claude, from the Figma component description
+  updated: "2026-12-11"
+  sources:
+    - Figma component Navigation Pill (7768:19970), description section CODE GENERATION NOTES
+    - specs/components/navigationPill/api.yaml
+
+accessibility:
+  - intent: "The pill renders as an anchor inside a nav landmark, with `aria-current=\"page\"` when `state: Active`."
+    schemaGap:
+      path: component.schema.json#/definitions/EnumProp
+      need: "an enum value cannot declare an ARIA attribute or the element it renders as"
+    platforms: [web]
+    checkedBy: manual
+  - intent: "With `state: Disabled` the pill sets `aria-disabled=\"true\"` and leaves the tab order."
+    schemaGap:
+      path: component.schema.json#/definitions/EnumProp
+      need: "an enum value cannot declare an ARIA state or removal from the tab order"
+    platforms: [web]
+    checkedBy: manual
+
+behavior:
+  - intent: "Hover and focus come from `:hover` and `:focus-visible` on one element, so the focus ring shows for keyboard users only."
+    schemaGap:
+      path: component.schema.json#/definitions/EnumProp
+      need: "the `Hover` and `Focus` values of `state` are visual states in Figma; an enum value cannot declare that they are driven by interaction pseudo-classes"
+    platforms: [web]
+    checkedBy: manual

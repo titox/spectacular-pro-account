@@ -1,0 +1,21 @@
+meta:
+  concern: checkboxGroup
+  status: proposed
+  author: Claude, from the spec
+  updated: "2026-12-11"
+  sources:
+    - specs/components/checkboxGroup/api.yaml
+    - specs/components/checkboxGroup/variants.yaml
+    - specs/analysis/dependencies.byComponent.yaml
+
+props:
+  - statement: "Set `orientation` to `horizontal` or `vertical` to lay the checkbox fields out in a row or in a column."
+    level: may
+
+slotComposition:
+  - statement: "Fill the group with `checkboxField` components."
+    level: should
+  - statement: "Use a Checkbox Group for options of which only one can be chosen."
+    level: should-not
+    alternatives:
+      - to: radioGroup

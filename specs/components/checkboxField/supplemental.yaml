@@ -1,0 +1,43 @@
+meta:
+  concern: checkboxField
+  status: proposed
+  author: Claude, from the Figma component description and the generated code
+  updated: "2026-12-11"
+  sources:
+    - Figma component set Checkbox Field (9762:1441), description sections PURPOSE, BEHAVIOUR, USAGE and CODE GENERATION NOTES
+    - specs/components/checkboxField/api.yaml
+    - react/src/components/CheckboxField/scaffold.tsx
+    - webcomponents/src/components/CheckboxField/scaffold.ts
+
+accessibility:
+  - intent: "`valueType: Indeterminate` is applied as the DOM `indeterminate` property in script, because markup cannot set it."
+    schemaGap:
+      path: component.schema.json#/definitions/EnumProp
+      need: "an enum value cannot declare that it maps to a DOM property rather than an attribute"
+    platforms: [react, webcomponents]
+    checkedBy: manual
+  - intent: "With `state: Error` the input is marked invalid and the error message is tied to it through `aria-describedby`."
+    schemaGap:
+      path: component.schema.json#/definitions/EnumProp
+      need: "an enum value cannot declare an ARIA state or a relationship to another element"
+    platforms: [react, webcomponents]
+    checkedBy: manual
+  - intent: "With `state: Disabled` the input has the `disabled` attribute set, and the whole row including the label is clickable."
+    schemaGap:
+      path: component.schema.json#/definitions/EnumProp
+      need: "an enum value cannot declare which native attribute it maps to or the size of the click target"
+    platforms: [react, webcomponents]
+    checkedBy: manual
+
+behavior:
+  - intent: "Hover and focus appearance come from `:hover` and `:focus-visible`, not from props."
+    schemaGap:
+      path: component.schema.json#/definitions/EnumProp
+      need: "the `Hover` and `Focus` values of `state` are visual states in Figma; an enum value cannot declare that an interaction pseudo-class drives them"
+    platforms: [react, webcomponents]
+    checkedBy: manual
+  - intent: "The `Check` and `Minus` glyphs reuse existing icon components in the codebase where they exist, rather than new ones."
+    schemaGap:
+      path: specs/components/checkboxField/api.yaml
+      need: "the anatomy lists `check` and `minus` as glyphs; it cannot say to prefer an existing component over a new one"
+    checkedBy: manual

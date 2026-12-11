@@ -1,0 +1,17 @@
+meta:
+  concern: navigationButtonList
+  status: proposed
+  author: Claude, from the spec and the hand-written overrides
+  updated: "2026-12-11"
+  sources:
+    - specs/components/navigationButtonList/api.yaml
+    - react/src/components/NavigationButtonList/overrides.css
+
+props:
+  - statement: "Fill the `slot` with `navigationButton` components."
+    level: should
+  - statement: "Use `direction: Row` for a horizontal bar and `direction: Column` for a vertical one."
+    level: may
+  - statement: "Mark more than one button `state: Active` in the same list."
+    level: should-not
+    instead: "Mark only the current destination as `Active`."

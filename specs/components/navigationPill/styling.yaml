@@ -1,0 +1,55 @@
+navigationPill:
+  variables:
+    - name: Color/Background/Brand/Tertiary
+      type: color
+      appliedAs: backgroundColor
+      appliedTo:
+        root: 1
+    - name: Color/Background/Default/Default Hover
+      type: color
+      appliedAs: backgroundColor
+      appliedTo:
+        root: 1
+    - name: Color/Border/Focus/Default
+      type: color
+      appliedAs: strokes
+      appliedTo:
+        root: 1
+    - name: Color/Text/Brand/On Brand Secondary
+      type: color
+      appliedAs: textColor
+      appliedTo:
+        title: 1
+    - name: Color/Text/Default/Default
+      type: color
+      appliedAs: textColor
+      appliedTo:
+        title: 1
+    - name: Size/Radius/200
+      type: dimension
+      appliedAs: cornerRadius
+      appliedTo:
+        root: 1
+    - name: Size/Space/200
+      type: dimension
+      appliedAs: itemSpacing
+      appliedTo:
+        root: 1
+    - name: Size/Space/200
+      type: dimension
+      appliedAs: padding
+      appliedTo:
+        root: 1
+    - name: Size/Stroke/Focus Ring
+      type: dimension
+      appliedAs: strokeWeight
+      appliedTo:
+        root: 1
+  colorStyles: []
+  textStyles:
+    - name: Single Line/Body Base
+      type: typography
+      appliedAs: typography
+      appliedTo:
+        title: 1
+  effectStyles: []

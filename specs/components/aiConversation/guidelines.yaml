@@ -1,0 +1,12 @@
+meta:
+  concern: aiConversation
+  status: proposed
+  author: Claude, from the spec and the hand-written overrides
+  updated: "2026-12-11"
+  sources:
+    - specs/components/aiConversation/api.yaml
+    - react/src/components/AiConversation/overrides.css
+
+props:
+  - statement: "Fill the `content` slot with `aiChatUserMessage`, `aiChatChatResponse` and `aiChatCodeBlock` components."
+    level: should

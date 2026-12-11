@@ -1,0 +1,26 @@
+meta:
+  concern: tab
+  status: proposed
+  author: Claude, from the spec and the hand-written overrides
+  updated: "2026-12-11"
+  sources:
+    - specs/components/tab/api.yaml
+    - react/src/components/Tab/component.tsx
+    - react/src/components/Tab/overrides.css
+    - webcomponents/src/components/Tab/overrides.css
+
+styles:
+  - intent: "The active tab is drawn as a darker underline using `--color-border-neutral-default`, not as an outline."
+    schemaGap:
+      path: component.schema.json#/definitions/EnumProp
+      need: "an enum value cannot declare that a state changes a stroke into an inset underline"
+    platforms: [react, webcomponents]
+    checkedBy: manual
+
+layout:
+  - intent: "The underline sits inside the `30px` height and takes no extra space."
+    schemaGap:
+      path: specs/components/tab/styling.yaml
+      need: "the schema cannot declare whether a stroke adds to or sits inside the box"
+    platforms: [react, webcomponents]
+    checkedBy: manual

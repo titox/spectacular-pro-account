@@ -1,0 +1,21 @@
+meta:
+  concern: panelImageContent
+  status: proposed
+  author: Claude, from the spec
+  updated: "2026-12-11"
+  sources:
+    - specs/components/panelImageContent/api.yaml
+    - specs/components/panelImageContent/variants.yaml
+    - specs/analysis/dependencies.byComponent.yaml
+
+props:
+  - statement: "Set `platform` to `Desktop` or `Mobile` to match the layout it sits in."
+    level: should
+
+slotComposition:
+  - statement: "Fill `textContentFlow` with `textContentHeading` and `text`."
+    level: should
+  - statement: "Use this panel when the text should come before the image."
+    level: should-not
+    alternatives:
+      - to: panelImageContentReverse

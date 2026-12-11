@@ -1,0 +1,38 @@
+meta:
+  concern: search
+  status: proposed
+  author: Claude, from the Figma component description
+  updated: "2026-12-11"
+  sources:
+    - Figma component Search (2236:14989), description section CODE GENERATION NOTES
+    - specs/components/search/api.yaml
+    - react/src/components/Search/overrides.css
+    - testing/visual/visual-ignore.yaml
+
+accessibility:
+  - intent: "The field renders as `input[type=search]` with an accessible name, since there is no visible label."
+    schemaGap:
+      path: specs/components/search/api.yaml
+      need: "the `searchbox` role is recorded on the input container; the schema cannot require an accessible name when no label exists"
+    platforms: [web]
+    checkedBy: manual
+
+behavior:
+  - intent: "Hover and focus come from `:hover` and `:focus-visible` on one element; the focus ring sits outside the border."
+    schemaGap:
+      path: component.schema.json#/definitions/EnumProp
+      need: "the `Hover` and `Focus` values of `state` are visual states in Figma; an enum value cannot declare that pseudo-classes drive them"
+    platforms: [web]
+    checkedBy: manual
+  - intent: "With `valueType: Filled` the clear button shows and the search icon hides."
+    schemaGap:
+      path: specs/components/search/api.yaml
+      need: "the `clear` element is detected only in one variant; the schema cannot tie an element's visibility to an enum value"
+    platforms: [react, webcomponents]
+    checkedBy: manual
+  - intent: "Pressing Enter submits the query, and input is debounced before it fires."
+    schemaGap:
+      path: component.schema.json#/definitions/Component
+      need: "the schema has no way to declare events or timing"
+    platforms: [web]
+    checkedBy: manual

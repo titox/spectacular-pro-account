@@ -1,0 +1,17 @@
+meta:
+  concern: navigationPillList
+  status: proposed
+  author: Claude, from the spec
+  updated: "2026-12-11"
+  sources:
+    - specs/components/navigationPillList/api.yaml
+    - specs/components/navigationPill/api.yaml
+
+props:
+  - statement: "Fill the `slot` with `navigationPill` components."
+    level: should
+  - statement: "Use `direction: Row` for a horizontal group and `direction: Column` for a vertical one."
+    level: may
+  - statement: "Mark more than one pill `state: Active` in the same list."
+    level: should-not
+    instead: "Mark only the current destination as `Active`."

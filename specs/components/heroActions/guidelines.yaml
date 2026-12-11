@@ -1,0 +1,22 @@
+meta:
+  concern: heroActions
+  status: proposed
+  author: Claude, from the spec
+  updated: "2026-12-11"
+  sources:
+    - specs/components/heroActions/api.yaml
+    - specs/components/heroActions/variants.yaml
+    - specs/analysis/dependencies.byComponent.yaml
+
+props:
+  - statement: "Set `platform: Mobile` for a small-screen layout and `platform: Desktop` otherwise."
+    level: should
+
+slotComposition:
+  - statement: "Use Hero Actions for a hero that pairs the title block with a `buttonGroup` of actions."
+    level: should
+  - statement: "Put a form in Hero Actions."
+    level: should-not
+    alternatives:
+      - to: heroForm
+      - to: heroNewsletter

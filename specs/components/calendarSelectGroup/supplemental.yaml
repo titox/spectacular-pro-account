@@ -1,0 +1,16 @@
+meta:
+  concern: calendarSelectGroup
+  status: proposed
+  author: Claude, from the spec and the hand-written overrides
+  updated: "2026-12-11"
+  sources:
+    - specs/components/calendarSelectGroup/api.yaml
+    - react/src/components/CalendarSelectGroup/component.tsx
+
+anatomy:
+  - intent: "The group uses the hand-written month and year fields, so the month and year shown follow their `value` props."
+    schemaGap:
+      path: specs/components/calendarSelectGroup/api.yaml
+      need: "`anatomy` lists the two instances but cannot pass them a `value`; the generated group drew fixed text"
+    platforms: [react, webcomponents]
+    checkedBy: manual

@@ -1,0 +1,24 @@
+meta:
+  concern: notification
+  status: proposed
+  author: Claude, from the Figma component description and the hand-written overrides
+  updated: "2026-12-11"
+  sources:
+    - Figma component set Notification (124:8256), description sections PURPOSE, BEHAVIOUR, COMPOSITION, USAGE and CODE GENERATION NOTES
+    - react/src/components/Notification/component.tsx
+    - react/src/components/Notification/overrides.css
+    - webcomponents/src/components/Notification/overrides.css
+
+slotComposition:
+  - intent: "With `variant: Alert` and `dismissible: true` the close button is an `iconButton` with the `x` glyph, placed absolutely 8px outside the top-right corner of the notification."
+    schemaGap:
+      path: specs/components/notification/api.yaml
+      need: "the close button is an instance inside the `title2` slot that the Figma manifest does not record, so it is drawn in code"
+    platforms: [react]
+    checkedBy: manual
+  - intent: "The root is a positioning context so the close button can sit at its top-right corner."
+    schemaGap:
+      path: react/src/components/Notification/overrides.css
+      need: "the spec cannot declare an absolutely placed child or the positioning context it needs"
+    platforms: [react, webcomponents]
+    checkedBy: manual

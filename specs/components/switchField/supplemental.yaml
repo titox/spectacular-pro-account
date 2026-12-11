@@ -1,0 +1,46 @@
+meta:
+  concern: switchField
+  status: proposed
+  author: Claude, from the Figma component description and the hand-written overrides
+  updated: "2026-12-11"
+  sources:
+    - Figma component set Switch Field (9762:1902), description sections PURPOSE, BEHAVIOUR, USAGE and CODE GENERATION NOTES
+    - specs/components/switchField/api.yaml
+    - react/src/components/SwitchField/overrides.css
+    - webcomponents/src/components/SwitchField/overrides.css
+
+accessibility:
+  - intent: "The control is an `input` of type checkbox with `role=\"switch\"`, tied to its label with a `for` and `id` pair and to the description through `aria-describedby`."
+    schemaGap:
+      path: component.schema.json#/definitions/EnumProp
+      need: "an enum value or anatomy role cannot declare the native element, its ARIA role or its label and description relationships"
+    platforms: [react, webcomponents]
+    checkedBy: manual
+  - intent: "The switch is reachable by keyboard and toggles with Space, and with `state: Disabled` the `disabled` attribute is set."
+    schemaGap:
+      path: component.schema.json#/definitions/EnumProp
+      need: "an enum value cannot declare which native attribute it maps to or the keyboard behaviour"
+    platforms: [react, webcomponents]
+    checkedBy: manual
+
+behavior:
+  - intent: "Hover and focus appearance come from CSS states, not props; only `state: Disabled` and the checked value are real props."
+    schemaGap:
+      path: component.schema.json#/definitions/EnumProp
+      need: "the `Hover` and `Focus` values of `state` are visual states in Figma; an enum value cannot declare that CSS states drive them"
+    platforms: [react, webcomponents]
+    checkedBy: manual
+
+styles:
+  - intent: "The knob is drawn as a circle filled with a colour, not as an icon glyph: `--color-icon-brand-on-brand` when checked, `--color-icon-brand-tertiary` when unchecked and `--color-icon-disabled-default` when disabled."
+    schemaGap:
+      path: specs/components/switchField/api.yaml
+      need: "the knob is a plain `vector` in Figma, which the generator emits as a masked glyph; the schema cannot say that a vector is drawn as a shape"
+    platforms: [react, webcomponents]
+    checkedBy: manual
+  - intent: "The Unchecked value has its own track: `--color-background-default-default` with a `--color-border-brand-tertiary` outline, or `--color-background-disabled-default` with a `--color-border-disabled-default` outline when disabled."
+    schemaGap:
+      path: specs/components/switchField/variants.yaml
+      need: "the generated styles leave out the Unchecked variants, so they are restated in overrides.css, keyed off the real input so they follow clicks"
+    platforms: [react, webcomponents]
+    checkedBy: manual

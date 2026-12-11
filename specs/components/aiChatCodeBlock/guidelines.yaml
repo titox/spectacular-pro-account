@@ -1,0 +1,20 @@
+meta:
+  concern: aiChatCodeBlock
+  status: proposed
+  author: Claude, from the spec and the hand-written overrides
+  updated: "2026-12-11"
+  sources:
+    - specs/components/aiChatCodeBlock/api.yaml
+    - react/src/components/AiChatCodeBlock/component.tsx
+
+props:
+  - statement: "Pass the code to the `code` slot as text that keeps its line breaks and spaces."
+    level: should
+
+behavior:
+  - statement: "Use AI Chat Code Block to show code inside a conversation."
+    level: should
+  - statement: "Use AI Chat Code Block for ordinary prose or a short inline term."
+    level: should-not
+    alternatives:
+      - to: textCode

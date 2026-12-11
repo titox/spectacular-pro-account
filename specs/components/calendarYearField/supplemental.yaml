@@ -1,0 +1,31 @@
+meta:
+  concern: calendarYearField
+  status: proposed
+  author: Claude, from the spec and the hand-written overrides
+  updated: "2026-12-11"
+  sources:
+    - specs/components/calendarYearField/api.yaml
+    - react/src/components/CalendarYearField/component.tsx
+    - react/src/components/CalendarYearField/overrides.css
+
+props:
+  - intent: "The select shows the `value` prop; the text `2025` is only its default."
+    schemaGap:
+      path: specs/components/calendarYearField/api.yaml
+      need: "the year texts in `anatomy` are named after their sample content, so the spec reads as fixed text rather than a bound `value`"
+    platforms: [react, webcomponents]
+    checkedBy: manual
+
+layout:
+  - intent: "The value text is regular weight, fills the row so the chevron sits at the right edge, and uses a 16px line height."
+    schemaGap:
+      path: specs/components/calendarYearField/styling.yaml
+      need: "the weight, grow behaviour and line height of the text are not carried by the exported styles"
+    platforms: [react, webcomponents]
+    checkedBy: manual
+  - intent: "The field may shrink to fit inside `calendarSelectGroup` instead of keeping its own width."
+    schemaGap:
+      path: specs/components/calendarYearField/styling.yaml
+      need: "a minimum width that allows shrinking cannot be declared on the root"
+    platforms: [react, webcomponents]
+    checkedBy: manual

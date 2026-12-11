@@ -1,0 +1,9 @@
+meta:
+  concern: textContentTitle
+  status: proposed
+  author: Claude, from the spec
+  updated: "2026-12-11"
+  sources:
+    - specs/components/textContentTitle/api.yaml
+    - specs/components/textContentTitle/variants.yaml
+    - specs/analysis/dependencies.byComponent.yaml

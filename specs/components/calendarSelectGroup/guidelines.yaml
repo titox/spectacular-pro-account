@@ -1,0 +1,18 @@
+meta:
+  concern: calendarSelectGroup
+  status: proposed
+  author: Claude, from the spec and the hand-written overrides
+  updated: "2026-12-11"
+  sources:
+    - specs/components/calendarSelectGroup/api.yaml
+    - react/src/components/CalendarSelectGroup/component.tsx
+    - specs/analysis/dependencies.byComponent.yaml
+
+behavior:
+  - statement: "Hold one `calendarMonthField` and one `calendarYearField`, side by side."
+    level: should
+  - statement: "Build the month or year choice from other selects inside this group."
+    level: should-not
+    alternatives:
+      - to: calendarMonthField
+      - to: calendarYearField

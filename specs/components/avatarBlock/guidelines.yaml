@@ -1,0 +1,23 @@
+meta:
+  concern: avatarBlock
+  status: proposed
+  author: "Claude, from the Figma component description"
+  updated: "2026-12-11"
+  sources:
+    - "Figma component Avatar Block (2010:15581), description sections PURPOSE, COMPOSITION and USAGE"
+    - "specs/components/avatarBlock/api.yaml"
+
+props:
+  - statement: "Put the person's name in `title`."
+    level: should
+  - statement: "Put one short line about the person in `description`, such as their role."
+    level: should
+  - statement: "Use the same order of name and detail in every block of a list."
+    level: should
+
+slotComposition:
+  - statement: "Rebuild the avatar inside the block."
+    level: should-not
+    instead: "Reuse the `avatar` instance (`Image`, `Large`, `Circle`)."
+    alternatives:
+      - to: avatar

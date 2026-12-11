@@ -1,0 +1,21 @@
+meta:
+  concern: textLinkList
+  status: proposed
+  author: Claude, from the spec
+  updated: "2026-12-11"
+  sources:
+    - specs/components/textLinkList/api.yaml
+    - specs/components/textLinkList/variants.yaml
+    - specs/analysis/dependencies.byComponent.yaml
+
+props:
+  - statement: "Fill `slot` with `textLinkListItem` components."
+    level: should
+  - statement: "Set `hasTitle: true` when the list needs a heading; the title is a `textStrong`."
+    level: may
+  - statement: "Set `density: Tight` where the list sits in a compact area; otherwise keep `Default`."
+    level: may
+  - statement: "Use `textLinkList` for a list of plain, non-link items."
+    level: should-not
+    alternatives:
+      - to: textList

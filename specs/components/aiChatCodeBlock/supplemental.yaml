@@ -1,0 +1,32 @@
+meta:
+  concern: aiChatCodeBlock
+  status: proposed
+  author: Claude, from the spec and the hand-written overrides
+  updated: "2026-12-11"
+  sources:
+    - specs/components/aiChatCodeBlock/api.yaml
+    - react/src/components/AiChatCodeBlock/component.tsx
+    - react/src/components/AiChatCodeBlock/overrides.css
+    - webcomponents/src/components/AiChatCodeBlock/overrides.css
+
+styles:
+  - intent: "Code keeps its line breaks and spaces, wraps at the slot width, and each line is `21px` tall."
+    schemaGap:
+      path: specs/components/aiChatCodeBlock/styling.yaml
+      need: "the schema cannot declare white-space handling or a rounded line height"
+    platforms: [react, webcomponents]
+    checkedBy: manual
+  - intent: "Syntax colours come from the code itself; the sample code from the Figma component renders as coloured runs."
+    schemaGap:
+      path: component.schema.json#/definitions/SlotProp
+      need: "a slot cannot declare that its text is syntax highlighted or where the colours come from"
+    platforms: [react, webcomponents]
+    checkedBy: manual
+
+layout:
+  - intent: "The line numbers are one string with one number per line, aligned with the code lines."
+    schemaGap:
+      path: specs/components/aiChatCodeBlock/api.yaml
+      need: "the spec records the line numbers as one text layer; the schema cannot declare that it must stay in step with the lines of the `code` slot"
+    platforms: [react, webcomponents]
+    checkedBy: manual

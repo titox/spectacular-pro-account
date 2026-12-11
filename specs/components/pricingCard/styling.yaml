@@ -1,0 +1,55 @@
+pricingCard:
+  variables:
+    - name: Color/Background/Brand/Default
+      type: color
+      appliedAs: backgroundColor
+      appliedTo:
+        root: 1
+    - name: Color/Background/Default/Default
+      type: color
+      appliedAs: backgroundColor
+      appliedTo:
+        root: 1
+    - name: Color/Border/Brand/Default
+      type: color
+      appliedAs: strokes
+      appliedTo:
+        root: 1
+    - name: Color/Border/Default/Default
+      type: color
+      appliedAs: strokes
+      appliedTo:
+        root: 1
+    - name: Size/Radius/200
+      type: dimension
+      appliedAs: cornerRadius
+      appliedTo:
+        root: 1
+    - name: Size/Space/400
+      type: dimension
+      appliedAs: itemSpacing
+      appliedTo:
+        top: 1
+    - name: Size/Space/600
+      type: dimension
+      appliedAs: itemSpacing
+      appliedTo:
+        root: 1
+    - name: Size/Space/600
+      type: dimension
+      appliedAs: padding
+      appliedTo:
+        root: 1
+    - name: Size/Space/800
+      type: dimension
+      appliedAs: padding
+      appliedTo:
+        root: 1
+    - name: Size/Stroke/Border
+      type: dimension
+      appliedAs: strokeWeight
+      appliedTo:
+        root: 1
+  colorStyles: []
+  textStyles: []
+  effectStyles: []

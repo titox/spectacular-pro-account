@@ -1,0 +1,21 @@
+meta:
+  concern: footer
+  status: proposed
+  author: Claude, from the spec
+  updated: "2026-12-11"
+  sources:
+    - specs/components/footer/api.yaml
+    - specs/components/footer/variants.yaml
+    - specs/analysis/dependencies.byComponent.yaml
+
+props:
+  - statement: "Set `platform` to `Desktop` or `Mobile` to match the layout it sits in."
+    level: should
+
+slotComposition:
+  - statement: "Fill `title` and `slot` with the footer content; the slot examples hold icons, button lists and logos."
+    level: may
+  - statement: "Add a second footer or a header into `slot`."
+    level: should-not
+    alternatives:
+      - to: header

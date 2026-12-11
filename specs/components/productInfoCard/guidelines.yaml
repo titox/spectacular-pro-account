@@ -1,0 +1,22 @@
+meta:
+  concern: productInfoCard
+  status: proposed
+  author: Claude, from the spec and the hand-written overrides
+  updated: "2026-12-11"
+  sources:
+    - specs/components/productInfoCard/api.yaml
+    - specs/components/productInfoCard/examples.yaml
+    - react/src/components/ProductInfoCard/component.tsx
+    - react/src/components/ProductInfoCard/overrides.css
+
+props:
+  - statement: "Set `showDescription` to false to hide the description."
+    level: may
+
+slotComposition:
+  - statement: "Fill `body` with `text`, `textStrong` and `textSmall`."
+    level: should
+  - statement: "Put calls to action or forms in `body`."
+    level: should-not
+    alternatives:
+      - to: card

@@ -1,0 +1,22 @@
+meta:
+  concern: avatarBlock
+  status: proposed
+  author: "Claude, from the spec and the hand-written overrides"
+  updated: "2026-12-11"
+  sources:
+    - "Figma component Avatar Block (2010:15581), description section CODE GENERATION NOTES"
+    - "react/src/components/AvatarBlock/overrides.css"
+
+layout:
+  - intent: "The block takes the width of its text, and `title` and `description` each stay on one line."
+    schemaGap:
+      path: "specs/components/avatarBlock/styling.yaml"
+      need: "the spec cannot declare that text layers stay on a single line or that the root hugs its text"
+    platforms: [react, webcomponents]
+    checkedBy: manual
+  - intent: "`title` and `description` use a line height of `22px`, the value Figma rounds the computed line height to."
+    schemaGap:
+      path: "specs/components/avatarBlock/styling.yaml"
+      need: "the Figma text styles give a fractional line height that Figma rounds per text node"
+    platforms: [react, webcomponents]
+    checkedBy: manual

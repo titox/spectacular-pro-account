@@ -1,47 +1,147 @@
 summary:
-  totalProps: 83
-  totalComponents: 18
-  uniquePropNames: 32
+  totalProps: 243
+  totalComponents: 89
+  uniquePropNames: 74
   typeDistribution:
-    enum: 31
-    string: 38
-    boolean: 9
-    slot: 5
+    slot: 31
+    enum: 86
+    string: 93
+    boolean: 33
 propNameFrequency:
   - name: state
-    occurrences: 12
+    occurrences: 27
     components:
+      - accordionItem
+      - aiChatBox
       - button
+      - buttonDanger
+      - calendarButton
       - checkboxField
       - dateInputField
       - datePickerField
+      - header
+      - headerAuth
       - iconButton
       - inputField
+      - menuItem
+      - navigationButton
+      - navigationPill
+      - paginationNext
+      - paginationPage
+      - paginationPrevious
       - radioField
       - search
+      - selectField
+      - sliderField
       - switchField
+      - tab
       - tag
       - tagToggle
       - textareaField
     types:
       - string
   - name: label
-    occurrences: 10
+    occurrences: 19
     components:
       - button
+      - buttonDanger
+      - calendarMonthField
       - checkboxField
       - dateInputField
       - datePickerField
       - inputField
+      - menuItem
+      - navigationButton
+      - navigationPill
       - radioField
+      - selectField
+      - sliderField
       - switchField
+      - tab
       - tag
       - tagToggle
+      - textPrice
+      - textareaField
+    types:
+      - string
+  - name: platform
+    occurrences: 17
+    components:
+      - cardGridIcon
+      - cardGridPricing
+      - footer
+      - header
+      - heroActions
+      - heroBasic
+      - heroForm
+      - heroImage
+      - heroNewsletter
+      - heroSlot
+      - pageAccordion
+      - pageProduct
+      - pageProductResults
+      - panelImage
+      - panelImageContent
+      - panelImageContentReverse
+      - panelImageDouble
+    types:
+      - string
+  - name: slot
+    occurrences: 15
+    components:
+      - cardSlot
+      - dialogBody
+      - footer
+      - formSlot
+      - heroSlot
+      - menu
+      - navigationButtonList
+      - navigationPillList
+      - pageProductResults
+      - paginationList
+      - tabs
+      - tagToggleGroup
+      - textLinkList
+      - textList
+      - tooltip
+    types:
+      - slot
+  - name: text
+    occurrences: 13
+    components:
+      - text
+      - textCode
+      - textEmphasis
+      - textHeading
+      - textLink
+      - textLinkListItem
+      - textListItem
+      - textSmall
+      - textStrong
+      - textSubheading
+      - textSubtitle
+      - textTitleHero
+      - textTitlePage
+    types:
+      - string
+  - name: description
+    occurrences: 11
+    components:
+      - avatarBlock
+      - checkboxField
+      - dateInputField
+      - datePickerField
+      - inputField
+      - menuItem
+      - radioField
+      - selectField
+      - sliderField
+      - switchField
       - textareaField
     types:
       - string
   - name: valueType
-    occurrences: 8
+    occurrences: 9
     components:
       - checkboxField
       - dateInputField
@@ -49,11 +149,48 @@ propNameFrequency:
       - inputField
       - radioField
       - search
+      - selectField
       - switchField
       - textareaField
     types:
       - string
-  - name: description
+  - name: variant
+    occurrences: 7
+    components:
+      - button
+      - buttonDanger
+      - card
+      - iconButton
+      - notification
+      - pricingCard
+      - tag
+    types:
+      - string
+  - name: value
+    occurrences: 7
+    components:
+      - calendarMonthField
+      - calendarYearField
+      - datePickerField
+      - inputField
+      - search
+      - selectField
+      - textareaField
+    types:
+      - string
+  - name: icon
+    occurrences: 7
+    components:
+      - card
+      - iconButton
+      - menuItem
+      - navigationButton
+      - notification
+      - statsCard
+      - tagToggle
+    types:
+      - string
+  - name: error
     occurrences: 7
     components:
       - checkboxField
@@ -61,60 +198,129 @@ propNameFrequency:
       - datePickerField
       - inputField
       - radioField
-      - switchField
+      - selectField
       - textareaField
     types:
       - string
-  - name: error
+  - name: title
     occurrences: 6
     components:
-      - checkboxField
-      - dateInputField
-      - datePickerField
-      - inputField
-      - radioField
-      - textareaField
+      - accordionItem
+      - avatarBlock
+      - footer
+      - notification
+      - textContentTitle
+      - tooltip
     types:
       - string
-  - name: value
+      - slot
+    typeConflict: true
+  - name: size
+    occurrences: 5
+    components:
+      - avatar
+      - button
+      - buttonDanger
+      - iconButton
+      - textPrice
+    types:
+      - string
+  - name: body
+    occurrences: 5
+    components:
+      - card
+      - dialogBody
+      - notification
+      - productInfoCard
+      - tooltip
+    types:
+      - string
+      - slot
+    typeConflict: true
+  - name: direction
     occurrences: 4
     components:
-      - datePickerField
-      - inputField
-      - search
-      - textareaField
+      - card
+      - navigationButton
+      - navigationButtonList
+      - navigationPillList
     types:
       - string
-  - name: variant
+  - name: type
     occurrences: 3
     components:
-      - button
-      - iconButton
-      - tag
-    types:
-      - string
-  - name: slot
-    occurrences: 3
-    components:
+      - avatar
       - dialogBody
-      - pageProductResults
-      - tagToggleGroup
-    types:
-      - slot
-  - name: size
-    occurrences: 2
-    components:
-      - button
-      - iconButton
+      - navigationButton
     types:
       - string
   - name: align
-    occurrences: 2
+    occurrences: 3
     components:
       - buttonGroup
+      - textContentHeading
       - textContentTitle
     types:
       - string
+  - name: heading
+    occurrences: 3
+    components:
+      - card
+      - dialogBody
+      - textContentHeading
+    types:
+      - string
+  - name: content
+    occurrences: 2
+    components:
+      - accordionItem
+      - aiConversation
+    types:
+      - string
+      - slot
+    typeConflict: true
+  - name: device
+    occurrences: 2
+    components:
+      - aiChatbot
+      - pricingCard
+    types:
+      - string
+  - name: iconEnd
+    occurrences: 2
+    components:
+      - button
+      - buttonDanger
+    types:
+      - string
+  - name: iconStart
+    occurrences: 2
+    components:
+      - button
+      - buttonDanger
+    types:
+      - string
+  - name: number
+    occurrences: 2
+    components:
+      - calendarButton
+      - paginationPage
+    types:
+      - string
+  - name: open
+    occurrences: 2
+    components:
+      - calendarMonthField
+      - selectField
+    types:
+      - boolean
+  - name: cardGrid
+    occurrences: 2
+    components:
+      - cardGridPricing
+      - pageProductResults
+    types:
+      - slot
   - name: hasDescription
     occurrences: 2
     components:
@@ -129,30 +335,104 @@ propNameFrequency:
       - radioField
     types:
       - boolean
-  - name: platform
+  - name: orientation
     occurrences: 2
     components:
-      - heroForm
-      - pageProductResults
+      - checkboxGroup
+      - radioGroup
     types:
       - string
-  - name: icon
+  - name: dismissible
     occurrences: 2
     components:
-      - iconButton
-      - tagToggle
+      - dialogBody
+      - notification
+    types:
+      - boolean
+  - name: link2
+    occurrences: 2
+    components:
+      - navigationButtonList
+      - navigationPillList
+    types:
+      - boolean
+  - name: link5
+    occurrences: 2
+    components:
+      - navigationButtonList
+      - navigationPillList
+    types:
+      - boolean
+  - name: link4
+    occurrences: 2
+    components:
+      - navigationButtonList
+      - navigationPillList
+    types:
+      - boolean
+  - name: link3
+    occurrences: 2
+    components:
+      - navigationButtonList
+      - navigationPillList
+    types:
+      - boolean
+  - name: link1
+    occurrences: 2
+    components:
+      - navigationButtonList
+      - navigationPillList
+    types:
+      - boolean
+  - name: textContentFlow
+    occurrences: 2
+    components:
+      - panelImageContent
+      - panelImageContentReverse
+    types:
+      - slot
+  - name: density
+    occurrences: 2
+    components:
+      - textLinkList
+      - textList
     types:
       - string
-  - name: iconEnd
+  - name: hasTitle
+    occurrences: 2
+    components:
+      - textLinkList
+      - textList
+    types:
+      - boolean
+  - name: items
     occurrences: 1
     components:
-      - button
+      - accordion
+    types:
+      - slot
+  - name: code
+    occurrences: 1
+    components:
+      - aiChatCodeBlock
+    types:
+      - slot
+  - name: block
+    occurrences: 1
+    components:
+      - aiSidebar
+    types:
+      - slot
+  - name: shape
+    occurrences: 1
+    components:
+      - avatar
     types:
       - string
-  - name: iconStart
+  - name: initials
     occurrences: 1
     components:
-      - button
+      - avatar
     types:
       - string
   - name: buttonStart
@@ -167,6 +447,30 @@ propNameFrequency:
       - buttonGroup
     types:
       - boolean
+  - name: assetType
+    occurrences: 1
+    components:
+      - card
+    types:
+      - string
+  - name: button
+    occurrences: 1
+    components:
+      - card
+    types:
+      - boolean
+  - name: body2
+    occurrences: 1
+    components:
+      - card
+    types:
+      - slot
+  - name: cards
+    occurrences: 1
+    components:
+      - cardGridIcon
+    types:
+      - slot
   - name: required
     occurrences: 1
     components:
@@ -191,42 +495,90 @@ propNameFrequency:
       - dateInputField
     types:
       - string
-  - name: type
-    occurrences: 1
-    components:
-      - dialogBody
-    types:
-      - string
-  - name: dismissible
-    occurrences: 1
-    components:
-      - dialogBody
-    types:
-      - boolean
-  - name: body
-    occurrences: 1
-    components:
-      - dialogBody
-    types:
-      - string
-  - name: heading
-    occurrences: 1
-    components:
-      - dialogBody
-    types:
-      - string
   - name: layer
     occurrences: 1
     components:
       - dialogBody
     types:
       - slot
-  - name: cardGrid
+  - name: hasShortcut
     occurrences: 1
     components:
-      - pageProductResults
+      - menuItem
+    types:
+      - boolean
+  - name: shortcut
+    occurrences: 1
+    components:
+      - menuShortcut
+    types:
+      - string
+  - name: link6
+    occurrences: 1
+    components:
+      - navigationPillList
+    types:
+      - boolean
+  - name: link7
+    occurrences: 1
+    components:
+      - navigationPillList
+    types:
+      - boolean
+  - name: slot2
+    occurrences: 1
+    components:
+      - navigationPillList
     types:
       - slot
+  - name: hasIcon
+    occurrences: 1
+    components:
+      - notification
+    types:
+      - boolean
+  - name: hasButton
+    occurrences: 1
+    components:
+      - notification
+    types:
+      - boolean
+  - name: title2
+    occurrences: 1
+    components:
+      - notification
+    types:
+      - slot
+  - name: column
+    occurrences: 1
+    components:
+      - pageProduct
+    types:
+      - slot
+  - name: showDescription
+    occurrences: 1
+    components:
+      - productInfoCard
+    types:
+      - boolean
+  - name: groupLabel
+    occurrences: 1
+    components:
+      - radioGroup
+    types:
+      - string
+  - name: hasLabel
+    occurrences: 1
+    components:
+      - sliderField
+    types:
+      - boolean
+  - name: active
+    occurrences: 1
+    components:
+      - tab
+    types:
+      - string
   - name: scheme
     occurrences: 1
     components:
@@ -239,61 +591,240 @@ propNameFrequency:
       - tag
     types:
       - boolean
+  - name: subheading
+    occurrences: 1
+    components:
+      - textContentHeading
+    types:
+      - string
   - name: subtitle
     occurrences: 1
     components:
       - textContentTitle
     types:
       - string
-  - name: title
+  - name: price
     occurrences: 1
     components:
-      - textContentTitle
+      - textPrice
     types:
       - string
+  - name: currency
+    occurrences: 1
+    components:
+      - textPrice
+    types:
+      - string
+  - name: placement
+    occurrences: 1
+    components:
+      - tooltip
+    types:
+      - string
+  - name: hasBody
+    occurrences: 1
+    components:
+      - tooltip
+    types:
+      - boolean
 propTypes:
-  variant:
-    button: enum
-    iconButton: enum
-    tag: enum
+  items:
+    accordion: slot
   state:
+    accordionItem: enum
+    aiChatBox: enum
     button: enum
+    buttonDanger: enum
+    calendarButton: enum
     checkboxField: enum
     dateInputField: enum
     datePickerField: enum
+    header: enum
+    headerAuth: enum
     iconButton: enum
     inputField: enum
+    menuItem: enum
+    navigationButton: enum
+    navigationPill: enum
+    paginationNext: enum
+    paginationPage: enum
+    paginationPrevious: enum
     radioField: enum
     search: enum
+    selectField: enum
+    sliderField: enum
     switchField: enum
+    tab: enum
     tag: enum
     tagToggle: enum
     textareaField: enum
+  title:
+    accordionItem: string
+    avatarBlock: string
+    footer: slot
+    notification: string
+    textContentTitle: string
+    tooltip: string
+  content:
+    accordionItem: string
+    aiConversation: slot
+  code:
+    aiChatCodeBlock: slot
+  device:
+    aiChatbot: enum
+    pricingCard: enum
+  block:
+    aiSidebar: slot
+  type:
+    avatar: enum
+    dialogBody: enum
+    navigationButton: enum
   size:
+    avatar: enum
     button: enum
+    buttonDanger: enum
     iconButton: enum
-  label:
-    button: string
+    textPrice: enum
+  shape:
+    avatar: enum
+  initials:
+    avatar: string
+  description:
+    avatarBlock: string
     checkboxField: string
     dateInputField: string
     datePickerField: string
     inputField: string
+    menuItem: string
     radioField: string
+    selectField: string
+    sliderField: string
     switchField: string
+    textareaField: string
+  variant:
+    button: enum
+    buttonDanger: enum
+    card: enum
+    iconButton: enum
+    notification: enum
+    pricingCard: enum
+    tag: enum
+  label:
+    button: string
+    buttonDanger: string
+    calendarMonthField: string
+    checkboxField: string
+    dateInputField: string
+    datePickerField: string
+    inputField: string
+    menuItem: string
+    navigationButton: string
+    navigationPill: string
+    radioField: string
+    selectField: string
+    sliderField: string
+    switchField: string
+    tab: string
     tag: string
     tagToggle: string
+    textPrice: string
     textareaField: string
   iconEnd:
     button: string
+    buttonDanger: string
   iconStart:
     button: string
+    buttonDanger: string
   align:
     buttonGroup: enum
+    textContentHeading: enum
     textContentTitle: enum
   buttonStart:
     buttonGroup: boolean
   buttonEnd:
     buttonGroup: boolean
+  number:
+    calendarButton: string
+    paginationPage: string
+  open:
+    calendarMonthField: boolean
+    selectField: boolean
+  value:
+    calendarMonthField: string
+    calendarYearField: string
+    datePickerField: string
+    inputField: string
+    search: string
+    selectField: string
+    textareaField: string
+  assetType:
+    card: enum
+  direction:
+    card: enum
+    navigationButton: enum
+    navigationButtonList: enum
+    navigationPillList: enum
+  button:
+    card: boolean
+  heading:
+    card: string
+    dialogBody: string
+    textContentHeading: string
+  body:
+    card: string
+    dialogBody: string
+    notification: string
+    productInfoCard: slot
+    tooltip: string
+  icon:
+    card: string
+    iconButton: string
+    menuItem: string
+    navigationButton: string
+    notification: string
+    statsCard: string
+    tagToggle: string
+  body2:
+    card: slot
+  platform:
+    cardGridIcon: enum
+    cardGridPricing: enum
+    footer: enum
+    header: enum
+    heroActions: enum
+    heroBasic: enum
+    heroForm: enum
+    heroImage: enum
+    heroNewsletter: enum
+    heroSlot: enum
+    pageAccordion: enum
+    pageProduct: enum
+    pageProductResults: enum
+    panelImage: enum
+    panelImageContent: enum
+    panelImageContentReverse: enum
+    panelImageDouble: enum
+  cards:
+    cardGridIcon: slot
+  cardGrid:
+    cardGridPricing: slot
+    pageProductResults: slot
+  slot:
+    cardSlot: slot
+    dialogBody: slot
+    footer: slot
+    formSlot: slot
+    heroSlot: slot
+    menu: slot
+    navigationButtonList: slot
+    navigationPillList: slot
+    pageProductResults: slot
+    paginationList: slot
+    tabs: slot
+    tagToggleGroup: slot
+    textLinkList: slot
+    textList: slot
+    tooltip: slot
   valueType:
     checkboxField: enum
     dateInputField: enum
@@ -301,19 +832,12 @@ propTypes:
     inputField: enum
     radioField: enum
     search: enum
+    selectField: enum
     switchField: enum
     textareaField: enum
   hasDescription:
     checkboxField: boolean
     radioField: boolean
-  description:
-    checkboxField: string
-    dateInputField: string
-    datePickerField: string
-    inputField: string
-    radioField: string
-    switchField: string
-    textareaField: string
   hasError:
     checkboxField: boolean
     radioField: boolean
@@ -323,70 +847,150 @@ propTypes:
     datePickerField: string
     inputField: string
     radioField: string
+    selectField: string
     textareaField: string
   required:
     checkboxField: boolean
+  orientation:
+    checkboxGroup: enum
+    radioGroup: enum
   day:
     dateInputField: string
   month:
     dateInputField: string
   year:
     dateInputField: string
-  value:
-    datePickerField: string
-    inputField: string
-    search: string
-    textareaField: string
-  type:
-    dialogBody: enum
   dismissible:
     dialogBody: boolean
-  body:
-    dialogBody: string
-  heading:
-    dialogBody: string
-  slot:
-    dialogBody: slot
-    pageProductResults: slot
-    tagToggleGroup: slot
+    notification: boolean
   layer:
     dialogBody: slot
-  platform:
-    heroForm: enum
-    pageProductResults: enum
-  icon:
-    iconButton: string
-    tagToggle: string
-  cardGrid:
-    pageProductResults: slot
+  hasShortcut:
+    menuItem: boolean
+  shortcut:
+    menuShortcut: string
+  link2:
+    navigationButtonList: boolean
+    navigationPillList: boolean
+  link5:
+    navigationButtonList: boolean
+    navigationPillList: boolean
+  link4:
+    navigationButtonList: boolean
+    navigationPillList: boolean
+  link3:
+    navigationButtonList: boolean
+    navigationPillList: boolean
+  link1:
+    navigationButtonList: boolean
+    navigationPillList: boolean
+  link6:
+    navigationPillList: boolean
+  link7:
+    navigationPillList: boolean
+  slot2:
+    navigationPillList: slot
+  hasIcon:
+    notification: boolean
+  hasButton:
+    notification: boolean
+  title2:
+    notification: slot
+  column:
+    pageProduct: slot
+  textContentFlow:
+    panelImageContent: slot
+    panelImageContentReverse: slot
+  showDescription:
+    productInfoCard: boolean
+  groupLabel:
+    radioGroup: string
+  hasLabel:
+    sliderField: boolean
+  active:
+    tab: enum
   scheme:
     tag: enum
   removable:
     tag: boolean
+  text:
+    text: string
+    textCode: string
+    textEmphasis: string
+    textHeading: string
+    textLink: string
+    textLinkListItem: string
+    textListItem: string
+    textSmall: string
+    textStrong: string
+    textSubheading: string
+    textSubtitle: string
+    textTitleHero: string
+    textTitlePage: string
+  subheading:
+    textContentHeading: string
   subtitle:
     textContentTitle: string
-  title:
-    textContentTitle: string
-typeDiscordance: []
+  density:
+    textLinkList: enum
+    textList: enum
+  hasTitle:
+    textLinkList: boolean
+    textList: boolean
+  price:
+    textPrice: string
+  currency:
+    textPrice: string
+  placement:
+    tooltip: enum
+  hasBody:
+    tooltip: boolean
+typeDiscordance:
+  - propName: title
+    typeSets:
+      - type: string
+        components:
+          - accordionItem
+          - avatarBlock
+          - notification
+          - textContentTitle
+          - tooltip
+      - type: slot
+        components:
+          - footer
+  - propName: content
+    typeSets:
+      - type: string
+        components:
+          - accordionItem
+      - type: slot
+        components:
+          - aiConversation
+  - propName: body
+    typeSets:
+      - type: string
+        components:
+          - card
+          - dialogBody
+          - notification
+          - tooltip
+      - type: slot
+        components:
+          - productInfoCard
 enumDiscordance:
-  - propName: variant
-    type: string
-    valueSets:
-      - values:
-          - Primary
-          - Neutral
-          - Subtle
-        components:
-          - button
-          - iconButton
-      - values:
-          - Primary
-          - Secondary
-        components:
-          - tag
   - propName: state
     type: string
     valueSets:
+      - values:
+          - Closed
+          - Open
+        components:
+          - accordionItem
+      - values:
+          - Default
+          - Active
+        components:
+          - aiChatBox
       - values:
           - Default
           - Hover
@@ -395,6 +999,27 @@ enumDiscordance:
           - Loading
         components:
           - button
+      - values:
+          - Default
+          - Hover
+          - Disabled
+          - Focus
+        components:
+          - buttonDanger
+          - iconButton
+          - search
+          - sliderField
+          - switchField
+      - values:
+          - Default
+          - Hover
+          - Active
+          - Disabled
+          - Range
+          - Range Disabled
+          - Hidden
+        components:
+          - calendarButton
       - values:
           - Default
           - Disabled
@@ -415,26 +1040,133 @@ enumDiscordance:
           - datePickerField
           - inputField
           - radioField
+          - selectField
           - textareaField
+      - values:
+          - Open
+          - Default
+        components:
+          - header
+      - values:
+          - Logged In
+          - Logged Out
+          - Logged In - Hover
+        components:
+          - headerAuth
       - values:
           - Default
           - Hover
           - Disabled
-          - Focus
         components:
-          - iconButton
-          - search
-          - switchField
+          - menuItem
+          - paginationNext
+          - paginationPrevious
+      - values:
+          - Default
+          - Hover
+          - Active
+        components:
+          - navigationButton
+      - values:
+          - Default
+          - Active
+          - Hover
+          - Focus
+          - Disabled
+        components:
+          - navigationPill
+      - values:
+          - Default
+          - Hover
+          - Current
+          - Current Hover
+        components:
+          - paginationPage
       - values:
           - Default
           - Hover
         components:
+          - tab
           - tag
       - values:
           - Off
           - On
         components:
           - tagToggle
+  - propName: type
+    type: string
+    valueSets:
+      - values:
+          - Initial
+          - Image
+        components:
+          - avatar
+      - values:
+          - Card
+          - Sheet
+        components:
+          - dialogBody
+      - values:
+          - Small
+          - Medium
+        components:
+          - navigationButton
+  - propName: size
+    type: string
+    valueSets:
+      - values:
+          - Large
+          - Small
+          - Medium
+        components:
+          - avatar
+      - values:
+          - Medium
+          - Small
+        components:
+          - button
+          - buttonDanger
+          - iconButton
+      - values:
+          - Large
+          - Small
+        components:
+          - textPrice
+  - propName: variant
+    type: string
+    valueSets:
+      - values:
+          - Primary
+          - Neutral
+          - Subtle
+        components:
+          - button
+          - iconButton
+      - values:
+          - Primary
+          - Subtle
+        components:
+          - buttonDanger
+      - values:
+          - Stroke
+          - Default
+        components:
+          - card
+      - values:
+          - Message
+          - Alert
+        components:
+          - notification
+      - values:
+          - Stroke
+          - Brand
+        components:
+          - pricingCard
+      - values:
+          - Primary
+          - Secondary
+        components:
+          - tag
   - propName: align
     type: string
     valueSets:
@@ -450,7 +1182,23 @@ enumDiscordance:
           - Start
           - Center
         components:
+          - textContentHeading
           - textContentTitle
+  - propName: direction
+    type: string
+    valueSets:
+      - values:
+          - Horizontal
+          - Vertical
+        components:
+          - card
+      - values:
+          - Column
+          - Row
+        components:
+          - navigationButton
+          - navigationButtonList
+          - navigationPillList
   - propName: valueType
     type: string
     valueSets:
@@ -467,6 +1215,7 @@ enumDiscordance:
           - dateInputField
           - datePickerField
           - inputField
+          - selectField
           - textareaField
       - values:
           - Unchecked
@@ -481,10 +1230,20 @@ enumDiscordance:
           - search
 booleanNamingPatterns:
   isPrefix: 0
-  hasPrefix: 4
+  hasPrefix: 11
   canPrefix: 0
-  bare: 5
+  bare: 22
 apiSurface:
+  - component: navigationPillList
+    props: 10
+    enumValues: 2
+    slots: 2
+    booleans: 7
+  - component: card
+    props: 8
+    enumValues: 6
+    slots: 1
+    booleans: 1
   - component: checkboxField
     props: 8
     enumValues: 9
@@ -495,14 +1254,34 @@ apiSurface:
     enumValues: 7
     slots: 0
     booleans: 0
+  - component: notification
+    props: 8
+    enumValues: 2
+    slots: 1
+    booleans: 3
+  - component: navigationButtonList
+    props: 7
+    enumValues: 2
+    slots: 1
+    booleans: 5
   - component: radioField
     props: 7
     enumValues: 7
     slots: 0
     booleans: 2
+  - component: selectField
+    props: 7
+    enumValues: 7
+    slots: 0
+    booleans: 1
   - component: button
     props: 6
     enumValues: 10
+    slots: 0
+    booleans: 0
+  - component: buttonDanger
+    props: 6
+    enumValues: 8
     slots: 0
     booleans: 0
   - component: datePickerField
@@ -525,19 +1304,54 @@ apiSurface:
     enumValues: 7
     slots: 0
     booleans: 0
+  - component: menuItem
+    props: 5
+    enumValues: 3
+    slots: 0
+    booleans: 1
+  - component: navigationButton
+    props: 5
+    enumValues: 7
+    slots: 0
+    booleans: 0
   - component: tag
     props: 5
     enumValues: 9
     slots: 0
     booleans: 1
+  - component: tooltip
+    props: 5
+    enumValues: 4
+    slots: 1
+    booleans: 1
+  - component: avatar
+    props: 4
+    enumValues: 7
+    slots: 0
+    booleans: 0
   - component: iconButton
     props: 4
     enumValues: 9
     slots: 0
     booleans: 0
+  - component: sliderField
+    props: 4
+    enumValues: 4
+    slots: 0
+    booleans: 1
   - component: switchField
     props: 4
     enumValues: 6
+    slots: 0
+    booleans: 0
+  - component: textPrice
+    props: 4
+    enumValues: 2
+    slots: 0
+    booleans: 0
+  - component: accordionItem
+    props: 3
+    enumValues: 2
     slots: 0
     booleans: 0
   - component: buttonGroup
@@ -545,6 +1359,16 @@ apiSurface:
     enumValues: 5
     slots: 0
     booleans: 2
+  - component: calendarMonthField
+    props: 3
+    enumValues: 0
+    slots: 0
+    booleans: 1
+  - component: footer
+    props: 3
+    enumValues: 2
+    slots: 2
+    booleans: 0
   - component: pageProductResults
     props: 3
     enumValues: 2
@@ -555,7 +1379,17 @@ apiSurface:
     enumValues: 6
     slots: 0
     booleans: 0
+  - component: tab
+    props: 3
+    enumValues: 4
+    slots: 0
+    booleans: 0
   - component: tagToggle
+    props: 3
+    enumValues: 2
+    slots: 0
+    booleans: 0
+  - component: textContentHeading
     props: 3
     enumValues: 2
     slots: 0
@@ -565,17 +1399,335 @@ apiSurface:
     enumValues: 2
     slots: 0
     booleans: 0
+  - component: textLinkList
+    props: 3
+    enumValues: 2
+    slots: 1
+    booleans: 1
+  - component: textList
+    props: 3
+    enumValues: 2
+    slots: 1
+    booleans: 1
+  - component: avatarBlock
+    props: 2
+    enumValues: 0
+    slots: 0
+    booleans: 0
+  - component: calendarButton
+    props: 2
+    enumValues: 7
+    slots: 0
+    booleans: 0
+  - component: cardGridIcon
+    props: 2
+    enumValues: 2
+    slots: 1
+    booleans: 0
+  - component: cardGridPricing
+    props: 2
+    enumValues: 2
+    slots: 1
+    booleans: 0
+  - component: header
+    props: 2
+    enumValues: 4
+    slots: 0
+    booleans: 0
+  - component: heroSlot
+    props: 2
+    enumValues: 2
+    slots: 1
+    booleans: 0
+  - component: navigationPill
+    props: 2
+    enumValues: 5
+    slots: 0
+    booleans: 0
+  - component: pageProduct
+    props: 2
+    enumValues: 2
+    slots: 1
+    booleans: 0
+  - component: paginationPage
+    props: 2
+    enumValues: 4
+    slots: 0
+    booleans: 0
+  - component: panelImageContent
+    props: 2
+    enumValues: 2
+    slots: 1
+    booleans: 0
+  - component: panelImageContentReverse
+    props: 2
+    enumValues: 2
+    slots: 1
+    booleans: 0
+  - component: pricingCard
+    props: 2
+    enumValues: 4
+    slots: 0
+    booleans: 0
+  - component: productInfoCard
+    props: 2
+    enumValues: 0
+    slots: 1
+    booleans: 1
+  - component: radioGroup
+    props: 2
+    enumValues: 2
+    slots: 0
+    booleans: 0
+  - component: accordion
+    props: 1
+    enumValues: 0
+    slots: 1
+    booleans: 0
+  - component: aiChatBox
+    props: 1
+    enumValues: 2
+    slots: 0
+    booleans: 0
+  - component: aiChatCodeBlock
+    props: 1
+    enumValues: 0
+    slots: 1
+    booleans: 0
+  - component: aiChatbot
+    props: 1
+    enumValues: 2
+    slots: 0
+    booleans: 0
+  - component: aiConversation
+    props: 1
+    enumValues: 0
+    slots: 1
+    booleans: 0
+  - component: aiSidebar
+    props: 1
+    enumValues: 0
+    slots: 1
+    booleans: 0
+  - component: calendarYearField
+    props: 1
+    enumValues: 0
+    slots: 0
+    booleans: 0
+  - component: cardSlot
+    props: 1
+    enumValues: 0
+    slots: 1
+    booleans: 0
+  - component: checkboxGroup
+    props: 1
+    enumValues: 2
+    slots: 0
+    booleans: 0
+  - component: formSlot
+    props: 1
+    enumValues: 0
+    slots: 1
+    booleans: 0
+  - component: headerAuth
+    props: 1
+    enumValues: 3
+    slots: 0
+    booleans: 0
+  - component: heroActions
+    props: 1
+    enumValues: 2
+    slots: 0
+    booleans: 0
+  - component: heroBasic
+    props: 1
+    enumValues: 2
+    slots: 0
+    booleans: 0
   - component: heroForm
     props: 1
     enumValues: 2
     slots: 0
+    booleans: 0
+  - component: heroImage
+    props: 1
+    enumValues: 2
+    slots: 0
+    booleans: 0
+  - component: heroNewsletter
+    props: 1
+    enumValues: 2
+    slots: 0
+    booleans: 0
+  - component: menu
+    props: 1
+    enumValues: 0
+    slots: 1
+    booleans: 0
+  - component: menuShortcut
+    props: 1
+    enumValues: 0
+    slots: 0
+    booleans: 0
+  - component: pageAccordion
+    props: 1
+    enumValues: 2
+    slots: 0
+    booleans: 0
+  - component: paginationList
+    props: 1
+    enumValues: 0
+    slots: 1
+    booleans: 0
+  - component: paginationNext
+    props: 1
+    enumValues: 3
+    slots: 0
+    booleans: 0
+  - component: paginationPrevious
+    props: 1
+    enumValues: 3
+    slots: 0
+    booleans: 0
+  - component: panelImage
+    props: 1
+    enumValues: 2
+    slots: 0
+    booleans: 0
+  - component: panelImageDouble
+    props: 1
+    enumValues: 2
+    slots: 0
+    booleans: 0
+  - component: statsCard
+    props: 1
+    enumValues: 0
+    slots: 0
+    booleans: 0
+  - component: tabs
+    props: 1
+    enumValues: 0
+    slots: 1
     booleans: 0
   - component: tagToggleGroup
     props: 1
     enumValues: 0
     slots: 1
     booleans: 0
+  - component: text
+    props: 1
+    enumValues: 0
+    slots: 0
+    booleans: 0
+  - component: textCode
+    props: 1
+    enumValues: 0
+    slots: 0
+    booleans: 0
+  - component: textEmphasis
+    props: 1
+    enumValues: 0
+    slots: 0
+    booleans: 0
+  - component: textHeading
+    props: 1
+    enumValues: 0
+    slots: 0
+    booleans: 0
+  - component: textLink
+    props: 1
+    enumValues: 0
+    slots: 0
+    booleans: 0
+  - component: textLinkListItem
+    props: 1
+    enumValues: 0
+    slots: 0
+    booleans: 0
+  - component: textListItem
+    props: 1
+    enumValues: 0
+    slots: 0
+    booleans: 0
+  - component: textSmall
+    props: 1
+    enumValues: 0
+    slots: 0
+    booleans: 0
+  - component: textStrong
+    props: 1
+    enumValues: 0
+    slots: 0
+    booleans: 0
+  - component: textSubheading
+    props: 1
+    enumValues: 0
+    slots: 0
+    booleans: 0
+  - component: textSubtitle
+    props: 1
+    enumValues: 0
+    slots: 0
+    booleans: 0
+  - component: textTitleHero
+    props: 1
+    enumValues: 0
+    slots: 0
+    booleans: 0
+  - component: textTitlePage
+    props: 1
+    enumValues: 0
+    slots: 0
+    booleans: 0
 slots:
+  - component: accordion
+    name: items
+    anyOf: null
+    minItems: null
+    maxItems: null
+    nullable: true
+  - component: aiChatCodeBlock
+    name: code
+    anyOf: null
+    minItems: null
+    maxItems: null
+    nullable: true
+  - component: aiConversation
+    name: content
+    anyOf: null
+    minItems: null
+    maxItems: null
+    nullable: true
+  - component: aiSidebar
+    name: block
+    anyOf: null
+    minItems: null
+    maxItems: null
+    nullable: true
+  - component: card
+    name: body2
+    anyOf: null
+    minItems: null
+    maxItems: null
+    nullable: true
+  - component: cardGridIcon
+    name: cards
+    anyOf: null
+    minItems: null
+    maxItems: null
+    nullable: true
+  - component: cardGridPricing
+    name: cardGrid
+    anyOf: null
+    minItems: null
+    maxItems: null
+    nullable: true
+  - component: cardSlot
+    name: slot
+    anyOf: null
+    minItems: null
+    maxItems: null
+    nullable: true
   - component: dialogBody
     name: slot
     anyOf: null
@@ -584,6 +1736,66 @@ slots:
     nullable: true
   - component: dialogBody
     name: layer
+    anyOf: null
+    minItems: null
+    maxItems: null
+    nullable: true
+  - component: footer
+    name: slot
+    anyOf: null
+    minItems: null
+    maxItems: null
+    nullable: true
+  - component: footer
+    name: title
+    anyOf: null
+    minItems: null
+    maxItems: null
+    nullable: true
+  - component: formSlot
+    name: slot
+    anyOf: null
+    minItems: null
+    maxItems: null
+    nullable: true
+  - component: heroSlot
+    name: slot
+    anyOf: null
+    minItems: null
+    maxItems: null
+    nullable: true
+  - component: menu
+    name: slot
+    anyOf: null
+    minItems: null
+    maxItems: null
+    nullable: true
+  - component: navigationButtonList
+    name: slot
+    anyOf: null
+    minItems: null
+    maxItems: null
+    nullable: true
+  - component: navigationPillList
+    name: slot
+    anyOf: null
+    minItems: null
+    maxItems: null
+    nullable: true
+  - component: navigationPillList
+    name: slot2
+    anyOf: null
+    minItems: null
+    maxItems: null
+    nullable: true
+  - component: notification
+    name: title2
+    anyOf: null
+    minItems: null
+    maxItems: null
+    nullable: true
+  - component: pageProduct
+    name: column
     anyOf: null
     minItems: null
     maxItems: null
@@ -600,7 +1812,55 @@ slots:
     minItems: null
     maxItems: null
     nullable: true
+  - component: paginationList
+    name: slot
+    anyOf: null
+    minItems: null
+    maxItems: null
+    nullable: true
+  - component: panelImageContent
+    name: textContentFlow
+    anyOf: null
+    minItems: null
+    maxItems: null
+    nullable: true
+  - component: panelImageContentReverse
+    name: textContentFlow
+    anyOf: null
+    minItems: null
+    maxItems: null
+    nullable: true
+  - component: productInfoCard
+    name: body
+    anyOf: null
+    minItems: null
+    maxItems: null
+    nullable: true
+  - component: tabs
+    name: slot
+    anyOf: null
+    minItems: null
+    maxItems: null
+    nullable: true
   - component: tagToggleGroup
+    name: slot
+    anyOf: null
+    minItems: null
+    maxItems: null
+    nullable: true
+  - component: textLinkList
+    name: slot
+    anyOf: null
+    minItems: null
+    maxItems: null
+    nullable: true
+  - component: textList
+    name: slot
+    anyOf: null
+    minItems: null
+    maxItems: null
+    nullable: true
+  - component: tooltip
     name: slot
     anyOf: null
     minItems: null

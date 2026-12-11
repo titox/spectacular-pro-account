@@ -1,7 +1,7 @@
 summary:
-  components: 20
+  components: 107
   componentsAnnotated: 8
-  elements: 102
+  elements: 418
   elementsAnnotated: 40
   conceptsInUse:
     description: 7
@@ -38,7 +38,105 @@ summary:
     searchbox: specified
   findings: 0
 byComponent:
+  accordion:
+    annotated: 0
+    unannotated: 3
+    bare:
+      root: container
+      accordionItem: instance
+      items: slot
+  accordionItem:
+    annotated: 0
+    unannotated: 7
+    bare:
+      root: container
+      accordionTitle: container
+      title: text
+      chevronDown: glyph
+      chevronUp: glyph
+      accordionContent: container
+      body: text
+  aiChatBox:
+    annotated: 0
+    unannotated: 4
+    bare:
+      root: container
+      whatWouldYouLikeToKnow: text
+      block: container
+      iconButton: instance
+  aiChatChatResponse:
+    annotated: 0
+    unannotated: 3
+    bare:
+      root: container
+      figma: glyph
+      sureHereIsATypescriptCodeBlockForYourAnalogClockProjectItIsBuiltUsingReactAndUsesTheLocalTimeForLondonEnglandAsStandardLetMeKnowIfYouWouldLikeToMakeAnyRefinementsToTheCode: text
+  aiChatCodeBlock:
+    annotated: 0
+    unannotated: 4
+    bare:
+      root: container
+      lineNumber: container
+      "12345678910111213141516171819202122232425262728293031": text
+      code: slot
+  aiChatUserMessage:
+    annotated: 0
+    unannotated: 2
+    bare:
+      root: container
+      heyFlippyWriteMeAScriptForBuildingAnAnalagClock: text
+  aiChatbot:
+    annotated: 0
+    unannotated: 5
+    bare:
+      root: container
+      sidebar: instance
+      block: container
+      conversation: instance
+      aiChatBox: instance
+  aiConversation:
+    annotated: 0
+    unannotated: 1
+    bare:
+      root: container
+  aiSidebar:
+    annotated: 0
+    unannotated: 10
+    bare:
+      root: container
+      block: container
+      menu: glyph
+      flippyChats: text
+      search: instance
+      messageCircle: glyph
+      plusCircle: glyph
+      chats: text
+      avatar: instance
+      flippyFigmaCom: text
+  avatar:
+    annotated: 0
+    unannotated: 3
+    bare:
+      root: container
+      shape: rectangle
+      initials: text
+  avatarBlock:
+    annotated: 0
+    unannotated: 5
+    bare:
+      root: container
+      avatar: instance
+      info: container
+      title: text
+      description: text
   button:
+    annotated: 0
+    unannotated: 3
+    bare:
+      root: container
+      container: glyph
+      button: text
+  buttonDanger:
     annotated: 0
     unannotated: 3
     bare:
@@ -51,6 +149,104 @@ byComponent:
     bare:
       root: container
       button: instance
+  calendar:
+    annotated: 0
+    unannotated: 11
+    bare:
+      root: container
+      block: container
+      iconButton: instance
+      calendarSelectGroup: instance
+      table: container
+      thead: container
+      td: container
+      dayPicker: text
+      tbody: container
+      row: container
+      calendarButton: instance
+  calendarButton:
+    annotated: 0
+    unannotated: 2
+    bare:
+      root: container
+      dayPicker: text
+  calendarMonthField:
+    annotated: 0
+    unannotated: 17
+    bare:
+      root: container
+      label: text
+      select: container
+      september: text
+      chevronDown: glyph
+      options: container
+      january: text
+      february: text
+      march: text
+      april: text
+      may: text
+      june: text
+      july: text
+      august: text
+      october: text
+      november: text
+      december: text
+  calendarSelectGroup:
+    annotated: 0
+    unannotated: 3
+    bare:
+      root: container
+      calendarMonthField: instance
+      calendarYearField: instance
+  calendarYearField:
+    annotated: 0
+    unannotated: 17
+    bare:
+      "2014": text
+      "2015": text
+      "2016": text
+      "2017": text
+      "2018": text
+      "2019": text
+      "2020": text
+      "2021": text
+      "2022": text
+      "2023": text
+      "2024": text
+      "2025": text
+      root: container
+      label: text
+      select: container
+      chevronDown: glyph
+      options: container
+  card:
+    annotated: 0
+    unannotated: 4
+    bare:
+      root: container
+      info: glyph
+      body2: slot
+      image: container
+  cardGridIcon:
+    annotated: 0
+    unannotated: 3
+    bare:
+      root: container
+      textContentHeading: instance
+      cards: slot
+  cardGridPricing:
+    annotated: 0
+    unannotated: 3
+    bare:
+      root: container
+      navigationPillList: instance
+      cardGrid: slot
+  cardSlot:
+    annotated: 0
+    unannotated: 2
+    bare:
+      root: container
+      slot: slot
   checkboxField:
     annotated: 6
     unannotated: 5
@@ -67,6 +263,12 @@ byComponent:
       descriptionRow: container
       space: container
       errorRow: container
+  checkboxGroup:
+    annotated: 0
+    unannotated: 2
+    bare:
+      root: container
+      checkboxField: instance
   dateInputField:
     annotated: 7
     unannotated: 2
@@ -108,6 +310,14 @@ byComponent:
       slot: slot
       iconButton: instance
       layer: slot
+  footer:
+    annotated: 0
+    unannotated: 4
+    bare:
+      root: container
+      title: slot
+      slot: slot
+      links: container
   formContact:
     annotated: 0
     unannotated: 4
@@ -116,6 +326,88 @@ byComponent:
       inputField: instance
       textareaField: instance
       buttonGroup: instance
+  formForgotPassword:
+    annotated: 0
+    unannotated: 3
+    bare:
+      root: container
+      inputField: instance
+      buttonGroup: instance
+  formLogIn:
+    annotated: 0
+    unannotated: 4
+    bare:
+      root: container
+      inputField: instance
+      buttonGroup: instance
+      textLink: instance
+  formNewsletter:
+    annotated: 0
+    unannotated: 3
+    bare:
+      root: container
+      inputField: instance
+      button: instance
+  formRegister:
+    annotated: 0
+    unannotated: 4
+    bare:
+      root: container
+      inputField: instance
+      checkboxField: instance
+      buttonGroup: instance
+  formShipping:
+    annotated: 0
+    unannotated: 9
+    bare:
+      root: container
+      legend: container
+      shippingInformation: text
+      text: instance
+      inputField: instance
+      selectField: instance
+      textareaField: instance
+      checkboxField: instance
+      buttonGroup: instance
+  formSlot:
+    annotated: 0
+    unannotated: 2
+    bare:
+      root: container
+      slot: slot
+  header:
+    annotated: 0
+    unannotated: 8
+    bare:
+      root: container
+      block: container
+      iconButton: instance
+      figma: container
+      icon: vector
+      navigationPillList: instance
+      headerAuth: instance
+      menu: glyph
+  headerAuth:
+    annotated: 0
+    unannotated: 4
+    bare:
+      root: container
+      button: instance
+      avatar: instance
+      chevronDown: glyph
+  heroActions:
+    annotated: 0
+    unannotated: 3
+    bare:
+      root: container
+      textContentTitle: instance
+      buttonGroup: instance
+  heroBasic:
+    annotated: 0
+    unannotated: 2
+    bare:
+      root: container
+      textContentTitle: instance
   heroForm:
     annotated: 0
     unannotated: 3
@@ -123,6 +415,26 @@ byComponent:
       root: container
       textContentTitle: instance
       formContact: instance
+  heroImage:
+    annotated: 0
+    unannotated: 3
+    bare:
+      root: container
+      textContentTitle: instance
+      buttonGroup: instance
+  heroNewsletter:
+    annotated: 0
+    unannotated: 3
+    bare:
+      root: container
+      textContentTitle: instance
+      formNewsletter: instance
+  heroSlot:
+    annotated: 0
+    unannotated: 2
+    bare:
+      root: container
+      slot: slot
   iconButton:
     annotated: 0
     unannotated: 2
@@ -140,6 +452,95 @@ byComponent:
       error: errormessage
     bare:
       root: container
+  menu:
+    annotated: 0
+    unannotated: 2
+    bare:
+      root: container
+      slot: slot
+  menuHeader:
+    annotated: 0
+    unannotated: 3
+    bare:
+      root: container
+      textSmall: instance
+      textStrong: instance
+  menuHeading:
+    annotated: 0
+    unannotated: 2
+    bare:
+      root: container
+      textStrong: instance
+  menuItem:
+    annotated: 0
+    unannotated: 7
+    bare:
+      root: container
+      star: glyph
+      body: container
+      row: container
+      label: text
+      menuShortcut: instance
+      description: text
+  menuSeparator:
+    annotated: 0
+    unannotated: 2
+    bare:
+      root: container
+      rule: rectangle
+  menuShortcut:
+    annotated: 0
+    unannotated: 2
+    bare:
+      root: container
+      a: text
+  navigationButton:
+    annotated: 0
+    unannotated: 3
+    bare:
+      root: container
+      star: glyph
+      label: text
+  navigationButtonList:
+    annotated: 0
+    unannotated: 1
+    bare:
+      root: container
+  navigationPill:
+    annotated: 0
+    unannotated: 2
+    bare:
+      root: container
+      title: text
+  navigationPillList:
+    annotated: 0
+    unannotated: 3
+    bare:
+      root: container
+      slot: slot
+      slot2: slot
+  notification:
+    annotated: 0
+    unannotated: 2
+    bare:
+      root: container
+      title2: slot
+  pageAccordion:
+    annotated: 0
+    unannotated: 3
+    bare:
+      root: container
+      textContentHeading: instance
+      accordion: instance
+  pageProduct:
+    annotated: 0
+    unannotated: 5
+    bare:
+      root: container
+      section: container
+      image: container
+      column: slot
+      iconButton: instance
   pageProductResults:
     annotated: 0
     unannotated: 10
@@ -154,6 +555,89 @@ byComponent:
       search: instance
       tagToggleGroup: instance
       cardGrid: slot
+  pagination:
+    annotated: 0
+    unannotated: 4
+    bare:
+      root: container
+      paginationPrevious: instance
+      paginationList: instance
+      paginationNext: instance
+  paginationGap:
+    annotated: 0
+    unannotated: 2
+    bare:
+      root: container
+      "": text
+  paginationList:
+    annotated: 0
+    unannotated: 1
+    bare:
+      root: container
+  paginationNext:
+    annotated: 0
+    unannotated: 3
+    bare:
+      root: container
+      next: text
+      arrowRight: glyph
+  paginationPage:
+    annotated: 0
+    unannotated: 2
+    bare:
+      "1": text
+      root: container
+  paginationPrevious:
+    annotated: 0
+    unannotated: 3
+    bare:
+      root: container
+      arrowLeft: glyph
+      previous: text
+  panelImage:
+    annotated: 0
+    unannotated: 2
+    bare:
+      root: container
+      image: container
+  panelImageContent:
+    annotated: 0
+    unannotated: 3
+    bare:
+      root: container
+      image: container
+      textContentFlow: slot
+  panelImageContentReverse:
+    annotated: 0
+    unannotated: 3
+    bare:
+      root: container
+      textContentFlow: slot
+      image: container
+  panelImageDouble:
+    annotated: 0
+    unannotated: 2
+    bare:
+      root: container
+      image: container
+  pricingCard:
+    annotated: 0
+    unannotated: 7
+    bare:
+      root: container
+      top: container
+      textHeading: instance
+      textPrice: instance
+      textList: instance
+      button: instance
+      title: container
+  productInfoCard:
+    annotated: 0
+    unannotated: 3
+    bare:
+      root: container
+      image: container
+      body: slot
   radioField:
     annotated: 3
     unannotated: 7
@@ -169,6 +653,23 @@ byComponent:
       descriptionRow: container
       space: container
       errorRow: container
+  radioGroup:
+    annotated: 0
+    unannotated: 2
+    bare:
+      root: container
+      radioField: instance
+  reviewCard:
+    annotated: 0
+    unannotated: 7
+    bare:
+      root: container
+      rating: container
+      star: glyph
+      reviewBody: container
+      textHeading: instance
+      text: instance
+      avatarBlock: instance
   search:
     annotated: 4
     unannotated: 1
@@ -179,6 +680,46 @@ byComponent:
       clear: button
     bare:
       root: container
+  selectField:
+    annotated: 0
+    unannotated: 13
+    bare:
+      root: container
+      label: text
+      description: text
+      select: container
+      value: text
+      chevronDown: glyph
+      options: container
+      helloWorld: text
+      textOption2: text
+      textOption3: text
+      textOption4: text
+      textOption5: text
+      error: text
+  sliderField:
+    annotated: 0
+    unannotated: 10
+    bare:
+      root: container
+      label: text
+      sliderOutput: container
+      prefix: text
+      value: text
+      slider: container
+      block: container
+      knobStart: container
+      knobEnd: container
+      description: text
+  statsCard:
+    annotated: 0
+    unannotated: 5
+    bare:
+      root: container
+      clock: glyph
+      reviewBody: container
+      textHeading: instance
+      text: instance
   switchField:
     annotated: 4
     unannotated: 2
@@ -190,13 +731,24 @@ byComponent:
     bare:
       root: container
       checkboxAndLabel: container
+  tab:
+    annotated: 0
+    unannotated: 2
+    bare:
+      root: container
+      label: text
+  tabs:
+    annotated: 0
+    unannotated: 1
+    bare:
+      root: container
   tag:
     annotated: 0
     unannotated: 3
     bare:
       root: container
       tag: text
-      x: glyph
+      container: glyph
   tagToggle:
     annotated: 0
     unannotated: 3
@@ -209,6 +761,30 @@ byComponent:
     unannotated: 1
     bare:
       root: container
+  testimonialCard:
+    annotated: 0
+    unannotated: 3
+    bare:
+      root: container
+      textHeading: instance
+      avatarBlock: instance
+  text:
+    annotated: 0
+    unannotated: 1
+    bare:
+      root: text
+  textCode:
+    annotated: 0
+    unannotated: 1
+    bare:
+      root: text
+  textContentHeading:
+    annotated: 0
+    unannotated: 3
+    bare:
+      root: container
+      heading: text
+      subheading: text
   textContentTitle:
     annotated: 0
     unannotated: 3
@@ -216,6 +792,86 @@ byComponent:
       root: container
       title: text
       subtitle: text
+  textEmphasis:
+    annotated: 0
+    unannotated: 1
+    bare:
+      root: text
+  textHeading:
+    annotated: 0
+    unannotated: 1
+    bare:
+      root: text
+  textLink:
+    annotated: 0
+    unannotated: 1
+    bare:
+      root: text
+  textLinkList:
+    annotated: 0
+    unannotated: 4
+    bare:
+      root: container
+      title: container
+      textStrong: instance
+      slot: slot
+  textLinkListItem:
+    annotated: 0
+    unannotated: 1
+    bare:
+      root: text
+  textList:
+    annotated: 0
+    unannotated: 4
+    bare:
+      root: container
+      title: container
+      textStrong: instance
+      slot: slot
+  textListItem:
+    annotated: 0
+    unannotated: 1
+    bare:
+      root: text
+  textPrice:
+    annotated: 0
+    unannotated: 5
+    bare:
+      "50": text
+      root: container
+      price: container
+      "": text
+      mo: text
+  textSmall:
+    annotated: 0
+    unannotated: 1
+    bare:
+      root: text
+  textStrong:
+    annotated: 0
+    unannotated: 1
+    bare:
+      root: text
+  textSubheading:
+    annotated: 0
+    unannotated: 1
+    bare:
+      root: text
+  textSubtitle:
+    annotated: 0
+    unannotated: 1
+    bare:
+      root: text
+  textTitleHero:
+    annotated: 0
+    unannotated: 1
+    bare:
+      root: text
+  textTitlePage:
+    annotated: 0
+    unannotated: 1
+    bare:
+      root: text
   textareaField:
     annotated: 5
     unannotated: 2
@@ -228,3 +884,11 @@ byComponent:
     bare:
       root: container
       textarea: container
+  tooltip:
+    annotated: 0
+    unannotated: 4
+    bare:
+      root: container
+      beak: vector
+      beakStroke: vector
+      slot: slot

@@ -1,0 +1,30 @@
+meta:
+  concern: buttonGroup
+  status: proposed
+  author: Claude, from the Figma component description
+  updated: "2026-12-11"
+  sources:
+    - "Figma component set Button Group (2072:9432), description sections PURPOSE, BEHAVIOUR, USAGE and CODE GENERATION NOTES"
+    - react/src/components/ButtonGroup/component.tsx
+    - react/src/components/ButtonGroup/overrides.css
+
+props:
+  - statement: "Use `align: Justify` when the group fills a fixed-width panel, `Start` or `End` for inline toolbars and `Stack` on narrow layouts where side-by-side buttons would be cramped."
+    level: should
+  - statement: "Hide one side with `buttonStart` or `buttonEnd` to show a single action."
+    level: should-not
+    alternatives:
+      - to: button
+    instead: "Place the `button` on its own."
+  - statement: "Use more than two actions in one group."
+    level: should-not
+    instead: "Lay out the extra actions separately."
+
+behavior:
+  - statement: "Use the group for two related actions side by side, such as a primary and a secondary choice in a dialog footer, a form or a card."
+    level: should
+  - statement: "Restyle the buttons inside the group."
+    level: should-not
+    alternatives:
+      - to: button
+    instead: "Choose the variant on the nested `button` instead."

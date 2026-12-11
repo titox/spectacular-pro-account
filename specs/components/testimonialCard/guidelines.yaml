@@ -1,0 +1,16 @@
+meta:
+  concern: testimonialCard
+  status: proposed
+  author: "Claude, from the spec"
+  updated: "2026-12-11"
+  sources:
+    - "specs/components/testimonialCard/api.yaml"
+    - "specs/analysis/dependencies.byComponent.yaml"
+
+slotComposition:
+  - statement: "Put the quote in the `textHeading` and the person in the `avatarBlock`."
+    level: should
+  - statement: "Rebuild the person's avatar and name by hand."
+    level: should-not
+    alternatives:
+      - to: avatarBlock

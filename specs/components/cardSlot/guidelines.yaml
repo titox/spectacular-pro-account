@@ -1,0 +1,16 @@
+meta:
+  concern: cardSlot
+  status: proposed
+  author: "Claude, from the spec"
+  updated: "2026-12-11"
+  sources:
+    - "specs/components/cardSlot/api.yaml"
+
+slotComposition:
+  - statement: "Put the card's own content in `slot`."
+    level: should
+  - statement: "Use `cardSlot` when the content is a heading, body text and an optional button."
+    level: should-not
+    instead: "Use `card`, which has `heading`, `body` and `button` props."
+    alternatives:
+      - to: card

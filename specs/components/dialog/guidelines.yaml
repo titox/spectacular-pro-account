@@ -1,0 +1,22 @@
+meta:
+  concern: dialog
+  status: proposed
+  author: "Claude, from the Figma component description"
+  updated: "2026-12-11"
+  sources:
+    - "Figma component Dialog (192:31534), description"
+    - "specs/components/dialog/api.yaml"
+
+slotComposition:
+  - statement: "Put the content of a dialog in its `dialogBody` and swap the body's content."
+    level: should
+  - statement: "Build a dialog from loose containers and your own backdrop."
+    level: should-not
+    instead: "Use `dialog` (it already contains `dialogBody`) so the layout and backdrop stay consistent."
+    alternatives:
+      - to: dialogBody
+
+behavior:
+  - statement: "Remove the semi-transparent scrim."
+    level: should-not
+    instead: "Keep the scrim so the content underneath stays obscured."

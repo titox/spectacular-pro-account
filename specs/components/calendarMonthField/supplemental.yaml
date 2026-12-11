@@ -1,0 +1,31 @@
+meta:
+  concern: calendarMonthField
+  status: proposed
+  author: Claude, from the spec and the hand-written overrides
+  updated: "2026-12-11"
+  sources:
+    - specs/components/calendarMonthField/api.yaml
+    - react/src/components/CalendarMonthField/component.tsx
+    - react/src/components/CalendarMonthField/overrides.css
+
+props:
+  - intent: "The select shows the `value` prop; the text `September` is only its default."
+    schemaGap:
+      path: specs/components/calendarMonthField/api.yaml
+      need: "the `september` anatomy text is named after its sample content, so the spec reads as fixed text rather than a bound `value`"
+    platforms: [react, webcomponents]
+    checkedBy: manual
+
+layout:
+  - intent: "The value text fills the row so the chevron sits at the right edge, and the field is as tall as a 16px line plus its padding."
+    schemaGap:
+      path: specs/components/calendarMonthField/styling.yaml
+      need: "the grow behaviour of the text and its line height are not carried by the exported styles"
+    platforms: [react, webcomponents]
+    checkedBy: manual
+  - intent: "The field may shrink to fit inside `calendarSelectGroup` instead of keeping its own width."
+    schemaGap:
+      path: specs/components/calendarMonthField/styling.yaml
+      need: "a minimum width that allows shrinking cannot be declared on the root"
+    platforms: [react, webcomponents]
+    checkedBy: manual

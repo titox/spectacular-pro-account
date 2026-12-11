@@ -1,0 +1,17 @@
+meta:
+  concern: formNewsletter
+  status: proposed
+  author: Claude, from the spec
+  updated: "2026-12-11"
+  sources:
+    - specs/components/formNewsletter/api.yaml
+    - specs/components/formNewsletter/variants.yaml
+    - specs/analysis/dependencies.byComponent.yaml
+
+behavior:
+  - statement: "Build the field from `inputField` and the submit action from a single `button`, as this form does."
+    level: should
+  - statement: "Add more fields or a second action."
+    level: should-not
+    alternatives:
+      - to: formSlot

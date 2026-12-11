@@ -1,0 +1,29 @@
+meta:
+  concern: iconButton
+  status: proposed
+  author: Claude, from the Figma component description
+  updated: "2026-12-11"
+  sources:
+    - Figma component set Icon Button (11:11508), description sections PURPOSE, BEHAVIOUR, USAGE and CODE GENERATION NOTES
+    - specs/components/iconButton/api.yaml
+
+props:
+  - statement: "Give the single main action in a view `variant: Primary`."
+    level: should
+  - statement: "Use `variant: Neutral` for ordinary toolbar actions, and `variant: Subtle` inside cards, tables and headers."
+    level: should
+  - statement: "Use Icon Button when space is tight and the action is well understood, or when the same action repeats many times in a list."
+    level: may
+  - statement: "Set `state` to `Hover` or `Focus` yourself."
+    level: must-not
+    instead: "Set `Default` or `Disabled`; pointer and keyboard interaction produce hover and focus."
+  - statement: "Use Icon Button for an action that needs a label to be understood."
+    level: should-not
+    alternatives:
+      - to: button
+
+accessibility:
+  - statement: "Give every Icon Button an accessible name, for example `aria-label`, because the component has no text."
+    level: must
+  - statement: "Show a tooltip on hover and focus."
+    level: should

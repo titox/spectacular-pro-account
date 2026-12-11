@@ -1,0 +1,26 @@
+meta:
+  concern: headerAuth
+  status: proposed
+  author: Claude, from the spec and the hand-written overrides
+  updated: "2026-12-11"
+  sources:
+    - specs/components/headerAuth/api.yaml
+    - react/src/components/HeaderAuth/component.tsx
+    - react/src/components/HeaderAuth/overrides.css
+    - webcomponents/src/components/HeaderAuth/overrides.css
+
+behavior:
+  - intent: "With `state: Logged Out` the header shows a Sign in button (`variant: Neutral`) then a Register button (`variant: Primary`); with the logged-in states it shows only the avatar and chevron."
+    schemaGap:
+      path: component.schema.json#/definitions/EnumProp
+      need: "an enum value cannot declare which nested instances show, or their props; the spec has one `button` instance"
+    platforms: [react, webcomponents]
+    checkedBy: manual
+
+layout:
+  - intent: "The logged-in states are `56px` tall, with the avatar centred."
+    schemaGap:
+      path: component.schema.json#/definitions/EnumProp
+      need: "an enum value cannot declare a minimum height"
+    platforms: [react, webcomponents]
+    checkedBy: manual

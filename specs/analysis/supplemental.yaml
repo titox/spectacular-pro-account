@@ -1,37 +1,1283 @@
 summary:
-  componentsWithDocument: 0
-  componentsWithout: 20
-  entries: 0
-  schemaSurfacesCited: 0
+  componentsWithDocument: 107
+  componentsWithout: 0
+  entries: 129
+  schemaSurfacesCited: 60
   verified:
     automated: 0
     assisted: 0
-    manual: 0
+    manual: 129
     unstated: 0
-bySchemaGap: []
-byConcern: []
-byPlatform: []
-byComponent: []
+bySchemaGap:
+  - path: component.schema.json#/definitions/EnumProp
+    entries: 39
+    components:
+      - aiChatBox
+      - button
+      - buttonDanger
+      - checkboxField
+      - dateInputField
+      - datePickerField
+      - headerAuth
+      - iconButton
+      - inputField
+      - navigationButton
+      - navigationButtonList
+      - navigationPill
+      - radioField
+      - search
+      - sliderField
+      - switchField
+      - tab
+      - tagToggle
+    needs:
+      - an enum value cannot carry a colour change for one anatomy element
+      - an enum value cannot carry colour changes for individual anatomy elements
+      - an enum value cannot declare ARIA relationships or announcements
+      - an enum value cannot declare a minimum height
+      - an enum value cannot declare an ARIA attribute or the element it renders as
+      - an enum value cannot declare an ARIA state or a relationship to another element
+      - an enum value cannot declare an ARIA state or removal from the tab order
+      - an enum value cannot declare an ARIA state or reveal an element
+      - an enum value cannot declare an ARIA state or that it blocks activation
+      - an enum value cannot declare cross-axis alignment of the children
+      - an enum value cannot declare that a glyph in the anatomy is shown only for one value of the prop, and the off
+        colours are fixed values in overrides.css rather than tokens
+      - an enum value cannot declare that a state changes a stroke into an inset underline
+      - an enum value cannot declare that it maps to a DOM property rather than an attribute
+      - an enum value cannot declare that it maps to a native attribute on several children
+      - an enum value cannot declare that it removes the input from keyboard focus
+      - an enum value cannot declare the ARIA attributes it needs
+      - an enum value cannot declare which native attribute it maps to
+      - an enum value cannot declare which native attribute it maps to or that it blocks activation
+      - an enum value cannot declare which native attribute it maps to or that the element stays focusable
+      - an enum value cannot declare which native attribute it maps to or the keyboard behaviour
+      - an enum value cannot declare which native attribute it maps to or the size of the click target
+      - an enum value cannot declare which nested instances show, or their props; the spec has one `button` instance
+      - an enum value or anatomy role cannot declare the native element, its ARIA role or its label and description
+        relationships
+      - the `Hover` and `Focus` values of `state` are visual states in Figma; an enum value cannot declare that CSS
+        states drive them
+      - the `Hover` and `Focus` values of `state` are visual states in Figma; an enum value cannot declare that an
+        interaction pseudo-class drives them
+      - the `Hover` and `Focus` values of `state` are visual states in Figma; an enum value cannot declare that
+        interaction drives them
+      - the `Hover` and `Focus` values of `state` are visual states in Figma; an enum value cannot declare that it is
+        driven by an interaction pseudo-class
+      - the `Hover` and `Focus` values of `state` are visual states in Figma; an enum value cannot declare that it is
+        driven by an interaction pseudo-class instead of a prop
+      - the `Hover` and `Focus` values of `state` are visual states in Figma; an enum value cannot declare that
+        pseudo-classes drive them
+      - the `Hover` and `Focus` values of `state` are visual states in Figma; an enum value cannot declare that they are
+        driven by interaction pseudo-classes
+      - the `Hover` and `Focus` values of `state` are visual states in Figma; an enum value cannot declare that they are
+        driven by pseudo-classes
+      - the `Hover` and `Focus` values of `state` are visual states; an enum value cannot declare that they come from
+        interaction pseudo-classes
+      - the spec has no way to declare the native element behind a component or how its label is bound
+  - path: specs/components/calendar/api.yaml
+    entries: 4
+    components:
+      - calendar
+    needs:
+      - "`anatomy` holds a single `td`, `row` and `calendarButton` and cannot say that they repeat; the generated code
+        drew one day cell and one weekday label"
+      - a selected range is a pattern across the repeated `calendarButton` instances and has no representation in
+        `anatomy`
+      - the day cells are nested `calendarButton` instances whose state per cell is not declared
+      - the two `iconButton` instances have no prop that declares the direction of their glyph; the generated code
+        pointed both right
+  - path: specs/components/calendarButton/variants.yaml
+    entries: 4
+    components:
+      - calendarButton
+    needs:
+      - an enum value cannot declare that a layer is hidden while the box keeps its size
+      - the generated styles dropped the `Active` state; an enum value cannot declare the fill and text colour it applies
+      - the generated styles dropped the `Range Disabled` state; an enum value cannot declare its colours
+      - the generated styles dropped the `Range` state; an enum value cannot declare the fill and text colour it applies
+  - path: component.schema.json#/definitions/SlotProp
+    entries: 3
+    components:
+      - aiChatCodeBlock
+      - aiConversation
+      - aiSidebar
+    needs:
+      - a slot cannot declare default content
+      - a slot cannot declare that a child component stretches to the slot width
+      - a slot cannot declare that its text is syntax highlighted or where the colours come from
+  - path: specs/components/dateInputField/api.yaml
+    entries: 3
+    components:
+      - dateInputField
+    needs:
+      - "`anatomy` has no way to declare focus movement between children"
+      - "`anatomy` has no way to declare input handling that spans several children"
+      - the `group` and `label` roles on `anatomy` name the relationship but cannot declare the `fieldset` and legend
+        markup
+  - path: specs/components/formContact/api.yaml
+    entries: 3
+    components:
+      - formContact
+    needs:
+      - "`props` is empty, so the field labels the Figma component carries cannot be declared; the generated code
+        repeated the `Email` label for every input field"
+      - the button labels of a nested `buttonGroup` are not props, so the `Submit` label and the hidden start button
+        cannot be declared
+      - the instance configuration for `textareaField` cannot carry the placeholder look of its value
+  - path: specs/components/pricingCard/styling.yaml
+    entries: 3
+    components:
+      - pricingCard
+    needs:
+      - Figma has no bullet node, so the spec carries no bullet; the dot is drawn in code
+      - text colours set inside nested component instances cannot be overridden by the parent in the spec
+      - the spec cannot declare how two siblings in a row share width when the heading would otherwise fill it
+  - path: specs/components/sliderField/api.yaml
+    entries: 3
+    components:
+      - sliderField
+    needs:
+      - the generator nests the label, the output and the track inside each other, so the spec's anatomy does not give
+        the row structure
+      - the spec cannot declare keyboard behaviour
+      - the spec has no way to declare the native element, role or ARIA value attributes behind a component
+  - path: component.schema.json#/definitions/Component
+    entries: 2
+    components:
+      - buttonDanger
+      - search
+    needs:
+      - the schema has no way to declare events or timing
+      - the schema has no way to name the native element or its `type` attribute
+  - path: specs/components/avatar/styling.yaml
+    entries: 2
+    components:
+      - avatar
+    needs:
+      - the Figma variants position the initial without auto layout, so the spec carries no centring rule
+      - the generator drops the image fill of the `shape` layer, so the picture is supplied in code
+  - path: specs/components/avatarBlock/styling.yaml
+    entries: 2
+    components:
+      - avatarBlock
+    needs:
+      - the Figma text styles give a fractional line height that Figma rounds per text node
+      - the spec cannot declare that text layers stay on a single line or that the root hugs its text
+  - path: specs/components/buttonDanger/api.yaml
+    entries: 2
+    components:
+      - buttonDanger
+    needs:
+      - "`iconStart` and `iconEnd` are typed as strings and cannot declare an instance swap"
+      - "`visibilityProp` records that a slot can be hidden but not that it leaves no empty container in the output"
+  - path: specs/components/buttonGroup/api.yaml
+    entries: 2
+    components:
+      - buttonGroup
+    needs:
+      - "`anatomy` holds a single nested `button`, so the emphasis of the two buttons and their labels cannot be
+        declared; the generated group drew the end button twice with the label `Button`"
+      - a boolean prop cannot declare that it removes the element rather than hides it
+  - path: specs/components/buttonGroup/styling.yaml
+    entries: 2
+    components:
+      - buttonGroup
+    needs:
+      - one `align` value cannot be mapped to several gap tokens by breakpoint
+      - the exported styles leave the buttons growing in the Start, End and Center layouts and do not stretch them in
+        Stack
+  - path: specs/components/calendarMonthField/styling.yaml
+    entries: 2
+    components:
+      - calendarMonthField
+    needs:
+      - a minimum width that allows shrinking cannot be declared on the root
+      - the grow behaviour of the text and its line height are not carried by the exported styles
+  - path: specs/components/calendarYearField/styling.yaml
+    entries: 2
+    components:
+      - calendarYearField
+    needs:
+      - a minimum width that allows shrinking cannot be declared on the root
+      - the weight, grow behaviour and line height of the text are not carried by the exported styles
+  - path: specs/components/checkboxGroup/styles.yaml
+    entries: 2
+    components:
+      - checkboxGroup
+    needs:
+      - Figma rounds each line height of the fields to a whole pixel, and the fractional values add up over the rows; a
+        style cannot say that a rounding applies to nested instances
+      - the line-height rounding has to reach text inside a nested component's shadow root; the schema has no way to
+        express a token redefinition across a shadow boundary
+  - path: specs/components/dialog/api.yaml
+    entries: 2
+    components:
+      - dialog
+    needs:
+      - the spec has no prop on `dialog` for choosing the nested body's `type`
+      - the spec lists `dialogBody` as an instance with no props, so it cannot declare that the dialog forwards the
+        body's props and slots
+  - path: specs/components/dialogBody/api.yaml
+    entries: 2
+    components:
+      - dialogBody
+    needs:
+      - "`heading` and `body` are string props with no declared place in the anatomy, so the spec does not say where
+        they draw"
+      - the spec has no prop or slot for action content and cannot declare a default for it
+  - path: specs/components/heroForm/api.yaml
+    entries: 2
+    components:
+      - heroForm
+    needs:
+      - the nested `textContentTitle` instance carries a colour override on its subtitle; an anatomy instance cannot
+        record overrides on the elements inside it
+      - the nested `textContentTitle` instance carries a type-style override on its title for the Mobile variant; an
+        anatomy instance cannot record overrides on the elements inside it
+  - path: specs/components/inputField/api.yaml
+    entries: 2
+    components:
+      - inputField
+    needs:
+      - "`state: Error` and the error message visibility are separate in Figma; the schema cannot tie the two together"
+      - the `label` prop is nullable but the schema cannot require an alternative accessible name when it is hidden
+  - path: specs/components/radioGroup/api.yaml
+    entries: 2
+    components:
+      - radioGroup
+    needs:
+      - the spec cannot declare keyboard behaviour or roving focus
+      - the spec has no way to declare the native elements behind a component or that a text prop becomes a `legend`
+  - path: specs/components/search/api.yaml
+    entries: 2
+    components:
+      - search
+    needs:
+      - the `clear` element is detected only in one variant; the schema cannot tie an element's visibility to an enum
+        value
+      - the `searchbox` role is recorded on the input container; the schema cannot require an accessible name when no
+        label exists
+  - path: component.schema.json#/definitions/Anatomy
+    entries: 1
+    components:
+      - iconButton
+    needs:
+      - the anatomy has no text element and cannot declare an accessible-name requirement or the native element to
+        render; the generated code renders a `div` with `aria-hidden` glyph
+  - path: component.schema.json#/definitions/StringProp
+    entries: 1
+    components:
+      - datePickerField
+    needs:
+      - a text prop cannot declare that it describes another element or which ARIA relationship links them
+  - path: react/src/components/DatePickerField/overrides.css
+    entries: 1
+    components:
+      - datePickerField
+    needs:
+      - the value renders in a real input that the generated code does not mark with the value type, so the placeholder
+        colour is applied by hand
+  - path: react/src/components/Notification/overrides.css
+    entries: 1
+    components:
+      - notification
+    needs:
+      - the spec cannot declare an absolutely placed child or the positioning context it needs
+  - path: specs/components/aiChatBox/api.yaml
+    entries: 1
+    components:
+      - aiChatBox
+    needs:
+      - the spec lists one `iconButton` instance; the schema cannot record that the four buttons differ (three Subtle
+        tools, one Primary send) or their order and alignment
+  - path: specs/components/aiChatCodeBlock/api.yaml
+    entries: 1
+    components:
+      - aiChatCodeBlock
+    needs:
+      - the spec records the line numbers as one text layer; the schema cannot declare that it must stay in step with
+        the lines of the `code` slot
+  - path: specs/components/aiChatCodeBlock/styling.yaml
+    entries: 1
+    components:
+      - aiChatCodeBlock
+    needs:
+      - the schema cannot declare white-space handling or a rounded line height
+  - path: specs/components/aiSidebar/api.yaml
+    entries: 1
+    components:
+      - aiSidebar
+    needs:
+      - every Figma frame is named Block, so the spec has one `block` container and cannot tell the frames or their
+        directions apart
+  - path: specs/components/button/variants.yaml
+    entries: 1
+    components:
+      - button
+    needs:
+      - the Figma Loading variants use the `x` glyph in the icon slot, so the spec records `x`; the loader glyph is
+        applied in code
+  - path: specs/components/buttonGroup/variants.yaml
+    entries: 1
+    components:
+      - buttonGroup
+    needs:
+      - variants cannot declare that visual reordering must not change the DOM order
+  - path: specs/components/calendarMonthField/api.yaml
+    entries: 1
+    components:
+      - calendarMonthField
+    needs:
+      - the `september` anatomy text is named after its sample content, so the spec reads as fixed text rather than a
+        bound `value`
+  - path: specs/components/calendarSelectGroup/api.yaml
+    entries: 1
+    components:
+      - calendarSelectGroup
+    needs:
+      - "`anatomy` lists the two instances but cannot pass them a `value`; the generated group drew fixed text"
+  - path: specs/components/calendarYearField/api.yaml
+    entries: 1
+    components:
+      - calendarYearField
+    needs:
+      - the year texts in `anatomy` are named after their sample content, so the spec reads as fixed text rather than a
+        bound `value`
+  - path: specs/components/cardSlot/styling.yaml
+    entries: 1
+    components:
+      - cardSlot
+    needs:
+      - the generator collapses an empty slot to nothing and the spec cannot declare a minimum height for an empty slot
+  - path: specs/components/checkboxField/api.yaml
+    entries: 1
+    components:
+      - checkboxField
+    needs:
+      - the anatomy lists `check` and `minus` as glyphs; it cannot say to prefer an existing component over a new one
+  - path: specs/components/datePickerField/api.yaml
+    entries: 1
+    components:
+      - datePickerField
+    needs:
+      - the spec holds the trigger icon and value text only and cannot describe behaviour wired to another component
+  - path: specs/components/heroForm/themes.yaml
+    entries: 1
+    components:
+      - heroForm
+    needs:
+      - the Mobile variant is a fixed-width frame in Figma; the schema cannot say that a component supplies its own
+        theme width when no ancestor does
+  - path: specs/components/menuHeading/styling.yaml
+    entries: 1
+    components:
+      - menuHeading
+    needs:
+      - the nested `textStrong` instance carries its own text colour and the spec cannot record a colour override on an
+        instance
+  - path: specs/components/notification/api.yaml
+    entries: 1
+    components:
+      - notification
+    needs:
+      - the close button is an instance inside the `title2` slot that the Figma manifest does not record, so it is drawn
+        in code
+  - path: specs/components/pageProductResults/api.yaml
+    entries: 1
+    components:
+      - pageProductResults
+    needs:
+      - the spec records `slot` and the nested `tagToggleGroup` separately, so the generated code passes the slot
+        content to both and the filter options draw twice
+  - path: specs/components/pageProductResults/variants.yaml
+    entries: 1
+    components:
+      - pageProductResults
+    needs:
+      - "the generated styles give the grid `flex: 1 0 0` in a column, which collapses the page to its padding; the
+        Figma frame hugs the content"
+  - path: specs/components/pagination/api.yaml
+    entries: 1
+    components:
+      - pagination
+    needs:
+      - the anatomy records the list as an instance whose `slot` is empty; the default page items are not carried by the
+        spec, so the hand-written component supplies them to match Figma
+  - path: specs/components/paginationPage/variants.yaml
+    entries: 1
+    components:
+      - paginationPage
+    needs:
+      - the generated styles leave out the `Current` and `Current Hover` states of `state`, so they are restated in
+        overrides.css
+  - path: specs/components/productInfoCard/api.yaml
+    entries: 1
+    components:
+      - productInfoCard
+    needs:
+      - the `image` container has no image data or fill declared, and the generated code dropped the grey fill and the
+        icon
+  - path: specs/components/productInfoCard/examples.yaml
+    entries: 1
+    components:
+      - productInfoCard
+    needs:
+      - the slot content example cannot override the colour of a nested component's text
+  - path: specs/components/radioField/api.yaml
+    entries: 1
+    components:
+      - radioField
+    needs:
+      - the `description` anatomy element has the role `description`, but the spec cannot declare the ARIA link to the
+        control
+  - path: specs/components/radioGroup/variants.yaml
+    entries: 1
+    components:
+      - radioGroup
+    needs:
+      - the Figma variants draw a fixed number of options, which the spec records as the anatomy
+  - path: specs/components/reviewCard/styles.yaml
+    entries: 1
+    components:
+      - reviewCard
+    needs:
+      - Figma rounds the generated line heights per text node; a style on the card cannot say that a rounding applies to
+        the nested `textHeading` and `text` instances
+  - path: specs/components/statsCard/styling.yaml
+    entries: 1
+    components:
+      - statsCard
+    needs:
+      - the exported styles leave the nested text start-aligned and cannot set the alignment of an instance's text
+  - path: specs/components/switchField/api.yaml
+    entries: 1
+    components:
+      - switchField
+    needs:
+      - the knob is a plain `vector` in Figma, which the generator emits as a masked glyph; the schema cannot say that a
+        vector is drawn as a shape
+  - path: specs/components/switchField/variants.yaml
+    entries: 1
+    components:
+      - switchField
+    needs:
+      - the generated styles leave out the Unchecked variants, so they are restated in overrides.css, keyed off the real
+        input so they follow clicks
+  - path: specs/components/tab/styling.yaml
+    entries: 1
+    components:
+      - tab
+    needs:
+      - the schema cannot declare whether a stroke adds to or sits inside the box
+  - path: specs/components/tagToggleGroup/examples.yaml
+    entries: 1
+    components:
+      - tagToggleGroup
+    needs:
+      - the generator renders nothing for the slot and drops the example content, so the default content is supplied in
+        code
+  - path: specs/components/testimonialCard/styling.yaml
+    entries: 1
+    components:
+      - testimonialCard
+    needs:
+      - the Figma text styles give fractional line heights that Figma rounds per text node
+  - path: specs/components/textContentHeading/styling.yaml
+    entries: 1
+    components:
+      - textContentHeading
+    needs:
+      - Figma rounds the 28.8px heading line height to 29px per text node; the spec records the unrounded value and
+        cannot declare a rounding rule
+  - path: specs/components/textStrong/styling.yaml
+    entries: 1
+    components:
+      - textStrong
+    needs:
+      - the generated emit writes weight 700 for the Semi Bold style, and the spec cannot say which numeric weight a
+        named style must resolve to
+  - path: specs/components/tooltip/styling.yaml
+    entries: 1
+    components:
+      - tooltip
+    needs:
+      - a width that hugs the content cannot be declared; the generated code let the tooltip wrap
+byConcern:
+  - concern: anatomy
+    entries: 3
+    components:
+      - calendarSelectGroup
+      - formContact
+  - concern: props
+    entries: 6
+    components:
+      - calendarButton
+      - calendarMonthField
+      - calendarYearField
+  - concern: styles
+    entries: 20
+    components:
+      - aiChatBox
+      - aiChatCodeBlock
+      - checkboxGroup
+      - datePickerField
+      - heroForm
+      - inputField
+      - menuHeading
+      - navigationButton
+      - paginationPage
+      - productInfoCard
+      - reviewCard
+      - switchField
+      - tab
+      - textContentHeading
+      - textStrong
+  - concern: slotComposition
+    entries: 11
+    components:
+      - aiConversation
+      - aiSidebar
+      - dialog
+      - dialogBody
+      - notification
+      - pageProductResults
+      - pagination
+      - tagToggleGroup
+  - concern: accessibility
+    entries: 30
+    components:
+      - button
+      - buttonDanger
+      - checkboxField
+      - dateInputField
+      - datePickerField
+      - iconButton
+      - inputField
+      - navigationPill
+      - radioField
+      - radioGroup
+      - search
+      - sliderField
+      - switchField
+  - concern: behavior
+    entries: 30
+    components:
+      - button
+      - buttonDanger
+      - buttonGroup
+      - calendar
+      - checkboxField
+      - dateInputField
+      - datePickerField
+      - formContact
+      - headerAuth
+      - iconButton
+      - inputField
+      - navigationPill
+      - radioField
+      - search
+      - sliderField
+      - switchField
+      - tagToggle
+  - concern: color
+    entries: 1
+    components:
+      - pricingCard
+  - concern: typography
+    entries: 2
+    components:
+      - statsCard
+      - testimonialCard
+  - concern: layout
+    entries: 26
+    components:
+      - aiChatBox
+      - aiChatCodeBlock
+      - aiSidebar
+      - avatar
+      - avatarBlock
+      - buttonGroup
+      - calendar
+      - calendarMonthField
+      - calendarYearField
+      - cardSlot
+      - headerAuth
+      - heroForm
+      - navigationButtonList
+      - pageProductResults
+      - pricingCard
+      - radioGroup
+      - sliderField
+      - tab
+      - tooltip
+byPlatform:
+  - platform: react
+    entries: 93
+    components:
+      - aiChatBox
+      - aiChatCodeBlock
+      - aiConversation
+      - aiSidebar
+      - avatar
+      - avatarBlock
+      - button
+      - buttonDanger
+      - buttonGroup
+      - calendar
+      - calendarButton
+      - calendarMonthField
+      - calendarSelectGroup
+      - calendarYearField
+      - cardSlot
+      - checkboxField
+      - checkboxGroup
+      - dateInputField
+      - datePickerField
+      - dialog
+      - dialogBody
+      - formContact
+      - headerAuth
+      - heroForm
+      - iconButton
+      - inputField
+      - menuHeading
+      - navigationButton
+      - navigationButtonList
+      - notification
+      - pageProductResults
+      - pagination
+      - paginationPage
+      - pricingCard
+      - productInfoCard
+      - radioGroup
+      - reviewCard
+      - search
+      - sliderField
+      - statsCard
+      - switchField
+      - tab
+      - tagToggle
+      - tagToggleGroup
+      - testimonialCard
+      - textContentHeading
+      - textStrong
+      - tooltip
+  - platform: webcomponents
+    entries: 91
+    components:
+      - aiChatBox
+      - aiChatCodeBlock
+      - aiConversation
+      - aiSidebar
+      - avatar
+      - avatarBlock
+      - button
+      - buttonDanger
+      - buttonGroup
+      - calendar
+      - calendarButton
+      - calendarMonthField
+      - calendarSelectGroup
+      - calendarYearField
+      - cardSlot
+      - checkboxField
+      - checkboxGroup
+      - dateInputField
+      - datePickerField
+      - dialog
+      - dialogBody
+      - formContact
+      - headerAuth
+      - heroForm
+      - iconButton
+      - inputField
+      - menuHeading
+      - navigationButton
+      - navigationButtonList
+      - notification
+      - pagination
+      - paginationPage
+      - pricingCard
+      - productInfoCard
+      - radioGroup
+      - reviewCard
+      - search
+      - sliderField
+      - statsCard
+      - switchField
+      - tab
+      - tagToggle
+      - tagToggleGroup
+      - testimonialCard
+      - textContentHeading
+      - textStrong
+      - tooltip
+  - platform: web
+    entries: 34
+    components:
+      - button
+      - buttonDanger
+      - checkboxField
+      - dateInputField
+      - datePickerField
+      - inputField
+      - navigationPill
+      - radioField
+      - radioGroup
+      - search
+      - sliderField
+  - platform: ios
+    entries: 1
+    components:
+      - checkboxField
+  - platform: android
+    entries: 1
+    components:
+      - checkboxField
+byComponent:
+  - component: dateInputField
+    entries: 6
+    concerns:
+      - accessibility
+      - behavior
+    platforms:
+      - react
+      - web
+      - webcomponents
+    unverified: 0
+  - component: buttonDanger
+    entries: 5
+    concerns:
+      - accessibility
+      - behavior
+    platforms:
+      - react
+      - web
+      - webcomponents
+    unverified: 0
+  - component: buttonGroup
+    entries: 5
+    concerns:
+      - behavior
+      - layout
+    platforms:
+      - react
+      - webcomponents
+    unverified: 0
+  - component: checkboxField
+    entries: 5
+    concerns:
+      - accessibility
+      - behavior
+    platforms:
+      - react
+      - webcomponents
+    unverified: 0
+  - component: datePickerField
+    entries: 5
+    concerns:
+      - accessibility
+      - behavior
+      - styles
+    platforms:
+      - react
+      - web
+      - webcomponents
+    unverified: 0
+  - component: inputField
+    entries: 5
+    concerns:
+      - accessibility
+      - behavior
+      - styles
+    platforms:
+      - react
+      - web
+      - webcomponents
+    unverified: 0
+  - component: radioField
+    entries: 5
+    concerns:
+      - accessibility
+      - behavior
+    platforms:
+      - web
+    unverified: 0
+  - component: sliderField
+    entries: 5
+    concerns:
+      - accessibility
+      - behavior
+      - layout
+    platforms:
+      - react
+      - web
+      - webcomponents
+    unverified: 0
+  - component: switchField
+    entries: 5
+    concerns:
+      - accessibility
+      - behavior
+      - styles
+    platforms:
+      - react
+      - webcomponents
+    unverified: 0
+  - component: button
+    entries: 4
+    concerns:
+      - accessibility
+      - behavior
+    platforms:
+      - react
+      - web
+      - webcomponents
+    unverified: 0
+  - component: calendar
+    entries: 4
+    concerns:
+      - behavior
+      - layout
+    platforms:
+      - react
+      - webcomponents
+    unverified: 0
+  - component: calendarButton
+    entries: 4
+    concerns:
+      - props
+    platforms:
+      - react
+      - webcomponents
+    unverified: 0
+  - component: search
+    entries: 4
+    concerns:
+      - accessibility
+      - behavior
+    platforms:
+      - react
+      - web
+      - webcomponents
+    unverified: 0
+  - component: aiChatCodeBlock
+    entries: 3
+    concerns:
+      - layout
+      - styles
+    platforms:
+      - react
+      - webcomponents
+    unverified: 0
+  - component: calendarMonthField
+    entries: 3
+    concerns:
+      - layout
+      - props
+    platforms:
+      - react
+      - webcomponents
+    unverified: 0
+  - component: calendarYearField
+    entries: 3
+    concerns:
+      - layout
+      - props
+    platforms:
+      - react
+      - webcomponents
+    unverified: 0
+  - component: formContact
+    entries: 3
+    concerns:
+      - anatomy
+      - behavior
+    platforms:
+      - react
+      - webcomponents
+    unverified: 0
+  - component: heroForm
+    entries: 3
+    concerns:
+      - layout
+      - styles
+    platforms:
+      - react
+      - webcomponents
+    unverified: 0
+  - component: iconButton
+    entries: 3
+    concerns:
+      - accessibility
+      - behavior
+    platforms:
+      - react
+      - webcomponents
+    unverified: 0
+  - component: navigationPill
+    entries: 3
+    concerns:
+      - accessibility
+      - behavior
+    platforms:
+      - web
+    unverified: 0
+  - component: pricingCard
+    entries: 3
+    concerns:
+      - color
+      - layout
+    platforms:
+      - react
+      - webcomponents
+    unverified: 0
+  - component: radioGroup
+    entries: 3
+    concerns:
+      - accessibility
+      - layout
+    platforms:
+      - react
+      - web
+      - webcomponents
+    unverified: 0
+  - component: aiChatBox
+    entries: 2
+    concerns:
+      - layout
+      - styles
+    platforms:
+      - react
+      - webcomponents
+    unverified: 0
+  - component: aiSidebar
+    entries: 2
+    concerns:
+      - layout
+      - slotComposition
+    platforms:
+      - react
+      - webcomponents
+    unverified: 0
+  - component: avatar
+    entries: 2
+    concerns:
+      - layout
+    platforms:
+      - react
+      - webcomponents
+    unverified: 0
+  - component: avatarBlock
+    entries: 2
+    concerns:
+      - layout
+    platforms:
+      - react
+      - webcomponents
+    unverified: 0
+  - component: checkboxGroup
+    entries: 2
+    concerns:
+      - styles
+    platforms:
+      - react
+      - webcomponents
+    unverified: 0
+  - component: dialog
+    entries: 2
+    concerns:
+      - slotComposition
+    platforms:
+      - react
+      - webcomponents
+    unverified: 0
+  - component: dialogBody
+    entries: 2
+    concerns:
+      - slotComposition
+    platforms:
+      - react
+      - webcomponents
+    unverified: 0
+  - component: headerAuth
+    entries: 2
+    concerns:
+      - behavior
+      - layout
+    platforms:
+      - react
+      - webcomponents
+    unverified: 0
+  - component: notification
+    entries: 2
+    concerns:
+      - slotComposition
+    platforms:
+      - react
+      - webcomponents
+    unverified: 0
+  - component: pageProductResults
+    entries: 2
+    concerns:
+      - layout
+      - slotComposition
+    platforms:
+      - react
+    unverified: 0
+  - component: productInfoCard
+    entries: 2
+    concerns:
+      - styles
+    platforms:
+      - react
+      - webcomponents
+    unverified: 0
+  - component: tab
+    entries: 2
+    concerns:
+      - layout
+      - styles
+    platforms:
+      - react
+      - webcomponents
+    unverified: 0
+  - component: aiConversation
+    entries: 1
+    concerns:
+      - slotComposition
+    platforms:
+      - react
+      - webcomponents
+    unverified: 0
+  - component: calendarSelectGroup
+    entries: 1
+    concerns:
+      - anatomy
+    platforms:
+      - react
+      - webcomponents
+    unverified: 0
+  - component: cardSlot
+    entries: 1
+    concerns:
+      - layout
+    platforms:
+      - react
+      - webcomponents
+    unverified: 0
+  - component: menuHeading
+    entries: 1
+    concerns:
+      - styles
+    platforms:
+      - react
+      - webcomponents
+    unverified: 0
+  - component: navigationButton
+    entries: 1
+    concerns:
+      - styles
+    platforms:
+      - react
+      - webcomponents
+    unverified: 0
+  - component: navigationButtonList
+    entries: 1
+    concerns:
+      - layout
+    platforms:
+      - react
+      - webcomponents
+    unverified: 0
+  - component: pagination
+    entries: 1
+    concerns:
+      - slotComposition
+    platforms:
+      - react
+      - webcomponents
+    unverified: 0
+  - component: paginationPage
+    entries: 1
+    concerns:
+      - styles
+    platforms:
+      - react
+      - webcomponents
+    unverified: 0
+  - component: reviewCard
+    entries: 1
+    concerns:
+      - styles
+    platforms:
+      - react
+      - webcomponents
+    unverified: 0
+  - component: statsCard
+    entries: 1
+    concerns:
+      - typography
+    platforms:
+      - react
+      - webcomponents
+    unverified: 0
+  - component: tagToggle
+    entries: 1
+    concerns:
+      - behavior
+    platforms:
+      - react
+      - webcomponents
+    unverified: 0
+  - component: tagToggleGroup
+    entries: 1
+    concerns:
+      - slotComposition
+    platforms:
+      - react
+      - webcomponents
+    unverified: 0
+  - component: testimonialCard
+    entries: 1
+    concerns:
+      - typography
+    platforms:
+      - react
+      - webcomponents
+    unverified: 0
+  - component: textContentHeading
+    entries: 1
+    concerns:
+      - styles
+    platforms:
+      - react
+      - webcomponents
+    unverified: 0
+  - component: textStrong
+    entries: 1
+    concerns:
+      - styles
+    platforms:
+      - react
+      - webcomponents
+    unverified: 0
+  - component: tooltip
+    entries: 1
+    concerns:
+      - layout
+    platforms:
+      - react
+      - webcomponents
+    unverified: 0
 coverage:
-  withDocument: []
-  without:
+  withDocument:
+    - accordion
+    - accordionItem
+    - aiChatBox
+    - aiChatChatResponse
+    - aiChatCodeBlock
+    - aiChatUserMessage
+    - aiChatbot
+    - aiConversation
+    - aiSidebar
+    - avatar
+    - avatarBlock
     - button
+    - buttonDanger
     - buttonGroup
+    - calendar
+    - calendarButton
+    - calendarMonthField
+    - calendarSelectGroup
+    - calendarYearField
+    - card
+    - cardGridIcon
+    - cardGridPricing
+    - cardSlot
     - checkboxField
+    - checkboxGroup
     - dateInputField
     - datePickerField
     - dialog
     - dialogBody
+    - footer
     - formContact
+    - formForgotPassword
+    - formLogIn
+    - formNewsletter
+    - formRegister
+    - formShipping
+    - formSlot
+    - header
+    - headerAuth
+    - heroActions
+    - heroBasic
     - heroForm
+    - heroImage
+    - heroNewsletter
+    - heroSlot
     - iconButton
     - inputField
+    - menu
+    - menuHeader
+    - menuHeading
+    - menuItem
+    - menuSeparator
+    - menuShortcut
+    - navigationButton
+    - navigationButtonList
+    - navigationPill
+    - navigationPillList
+    - notification
+    - pageAccordion
+    - pageProduct
     - pageProductResults
+    - pagination
+    - paginationGap
+    - paginationList
+    - paginationNext
+    - paginationPage
+    - paginationPrevious
+    - panelImage
+    - panelImageContent
+    - panelImageContentReverse
+    - panelImageDouble
+    - pricingCard
+    - productInfoCard
     - radioField
+    - radioGroup
+    - reviewCard
     - search
+    - selectField
+    - sliderField
+    - statsCard
     - switchField
+    - tab
+    - tabs
     - tag
     - tagToggle
     - tagToggleGroup
+    - testimonialCard
+    - text
+    - textCode
+    - textContentHeading
     - textContentTitle
+    - textEmphasis
+    - textHeading
+    - textLink
+    - textLinkList
+    - textLinkListItem
+    - textList
+    - textListItem
+    - textPrice
+    - textSmall
+    - textStrong
+    - textSubheading
+    - textSubtitle
+    - textTitleHero
+    - textTitlePage
     - textareaField
+    - tooltip
+  without: []

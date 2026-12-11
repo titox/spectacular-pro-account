@@ -1,8 +1,8 @@
 summary:
   variables:
     total: 425
-    used: 83
-    unused: 342
+    used: 112
+    unused: 313
   colorStyles:
     total: 0
     used: 0
@@ -116,8 +116,6 @@ variables:
   - Color Primitives/Yellow/700
   - Color Primitives/Yellow/800
   - Color Primitives/Yellow/900
-  - Color/Background/Danger/Tertiary
-  - Color/Background/Danger/Tertiary Hover
   - Color/Background/Neutral/Default
   - Color/Background/Neutral/Hover
   - Color/Background/Neutral/Secondary
@@ -130,10 +128,7 @@ variables:
   - Color/Background/Warning/Tertiary
   - Color/Background/Warning/Tertiary Hover
   - Color/Border/Brand/Secondary
-  - Color/Border/Danger/Secondary
-  - Color/Border/Danger/Tertiary
   - Color/Border/Default/tertiary
-  - Color/Border/Neutral/Default
   - Color/Border/Positive/Default
   - Color/Border/Positive/Secondary
   - Color/Border/Positive/tertiary
@@ -145,11 +140,8 @@ variables:
   - Color/Icon/Brand/On Brand Secondary
   - Color/Icon/Brand/Secondary
   - Color/Icon/Brand/Tertiary
-  - Color/Icon/Danger/Default
   - Color/Icon/Danger/On Danger Tertiary
   - Color/Icon/Danger/Secondary
-  - Color/Icon/Default/Secondary
-  - Color/Icon/Disabled/Default
   - Color/Icon/Neutral/Default
   - Color/Icon/Neutral/On Neutral
   - Color/Icon/Neutral/On Neutral Secondary
@@ -166,8 +158,6 @@ variables:
   - Color/Icon/Warning/On Warning Tertiary
   - Color/Icon/Warning/Secondary
   - Color/Icon/Warning/Tertiary
-  - Color/Text/Brand/Default
-  - Color/Text/Brand/On Brand Secondary
   - Color/Text/Brand/Secondary
   - Color/Text/Danger/On Danger Tertiary
   - Color/Text/Danger/Secondary
@@ -176,7 +166,6 @@ variables:
   - Color/Text/Neutral/On Neutral Secondary
   - Color/Text/Neutral/On Neutral Tertiary
   - Color/Text/Neutral/Secondary
-  - Color/Text/Neutral/Tertiary
   - Color/Text/Positive/Default
   - Color/Text/Positive/On Positive Tertiary
   - Color/Text/Positive/Secondary
@@ -204,14 +193,6 @@ variables:
   - Size/Depth/Negative 200
   - Size/Depth/Negative 400
   - Size/Depth/Negative 800
-  - Size/Icon/Large
-  - Size/Icon/Medium
-  - Size/Icon/Small
-  - Size/Radius/400
-  - Size/Space/0
-  - Size/Space/050
-  - Size/Space/100
-  - Size/Space/150
   - Size/Space/2400
   - Size/Space/Negative 100
   - Size/Space/Negative 200
@@ -296,11 +277,9 @@ variables:
   - Spectacular/Text/Primary
   - Spectacular/Text/Secondary
   - Typography Primitives/Family Mono
-  - Typography Primitives/Family Sans
   - Typography Primitives/Family Serif
   - Typography Primitives/Scale 01
   - Typography Primitives/Scale 02
-  - Typography Primitives/Scale 03
   - Typography Primitives/Scale 04
   - Typography Primitives/Scale 08
   - Typography Primitives/Scale 09
@@ -323,21 +302,16 @@ variables:
   - Typography Primitives/Weight Semibold Italic
   - Typography Primitives/Weight Thin
   - Typography Primitives/Weight Thin Italic
-  - Typography/Body/Font Family
   - Typography/Body/Font Style Italic
   - Typography/Body/Font Weight Regular
   - Typography/Body/Font Weight Strong
   - Typography/Body/Size Large
-  - Typography/Body/Size Medium
-  - Typography/Body/Size Small
   - Typography/Code/Font Family
   - Typography/Code/Font Weight
   - Typography/Code/Size Base
   - Typography/Code/Size Large
   - Typography/Code/Size Small
-  - Typography/Heading/Font Family
   - Typography/Heading/Font Weight
-  - Typography/Heading/Size Base
   - Typography/Heading/Size Large
   - Typography/Heading/Size Small
   - Typography/Subheading/Font Family
@@ -349,13 +323,10 @@ variables:
   - Typography/Subtitle/Font Weight
   - Typography/Subtitle/Size Base
   - Typography/Subtitle/Size Large
-  - Typography/Subtitle/Size Small
   - Typography/Title Hero/Font Family
   - Typography/Title Hero/Font Weight
   - Typography/Title Hero/Size
-  - Typography/Title Page/Font Family
   - Typography/Title Page/Font Weight
-  - Typography/Title Page/Size Base
   - Typography/Title Page/Size Large
   - Typography/Title Page/Size Small
 colorStyles: []

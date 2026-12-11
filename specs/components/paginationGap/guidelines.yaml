@@ -1,0 +1,17 @@
+meta:
+  concern: paginationGap
+  status: proposed
+  author: Claude, from the spec
+  updated: "2026-12-11"
+  sources:
+    - specs/components/paginationGap/api.yaml
+    - specs/components/paginationGap/variants.yaml
+    - specs/analysis/dependencies.byComponent.yaml
+
+anatomy:
+  - statement: "Use Pagination Gap to stand in for page numbers left out of the list."
+    level: should
+  - statement: "Use Pagination Gap as a page link."
+    level: should-not
+    alternatives:
+      - to: paginationPage

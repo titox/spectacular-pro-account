@@ -1,0 +1,41 @@
+meta:
+  concern: buttonDanger
+  status: proposed
+  author: Claude, from the Figma component description
+  updated: "2026-12-11"
+  sources:
+    - "Figma component set Button Danger (185:852), description sections PURPOSE, BEHAVIOUR, USAGE and CODE GENERATION NOTES"
+
+accessibility:
+  - intent: "With `state: Disabled` the button sets the native `disabled` attribute and `aria-disabled=\"true\"`, and neither a pointer click nor the keyboard activates it."
+    schemaGap:
+      path: component.schema.json#/definitions/EnumProp
+      need: "an enum value cannot declare which native attribute it maps to or that it blocks activation"
+    platforms: [web]
+    checkedBy: manual
+  - intent: "The button renders as a native `button` element with `type` set explicitly."
+    schemaGap:
+      path: component.schema.json#/definitions/Component
+      need: "the schema has no way to name the native element or its `type` attribute"
+    platforms: [web]
+    checkedBy: manual
+
+behavior:
+  - intent: "The hover appearance comes from `:hover` and the focus ring from `:focus-visible`; with `state: Disabled` the hover and focus ring rules do not apply."
+    schemaGap:
+      path: component.schema.json#/definitions/EnumProp
+      need: "the `Hover` and `Focus` values of `state` are visual states in Figma; an enum value cannot declare that it is driven by an interaction pseudo-class"
+    platforms: [web]
+    checkedBy: manual
+  - intent: "When an icon is switched off the whole icon slot is removed, not rendered empty."
+    schemaGap:
+      path: specs/components/buttonDanger/api.yaml
+      need: "`visibilityProp` records that a slot can be hidden but not that it leaves no empty container in the output"
+    platforms: [react, webcomponents]
+    checkedBy: manual
+  - intent: "The icon slots take a node or component reference, not a fixed glyph name."
+    schemaGap:
+      path: specs/components/buttonDanger/api.yaml
+      need: "`iconStart` and `iconEnd` are typed as strings and cannot declare an instance swap"
+    platforms: [react, webcomponents]
+    checkedBy: manual

@@ -1,0 +1,18 @@
+meta:
+  concern: textContentTitle
+  status: proposed
+  author: Claude, from the spec
+  updated: "2026-12-11"
+  sources:
+    - specs/components/textContentTitle/api.yaml
+    - specs/components/textContentTitle/variants.yaml
+    - specs/analysis/dependencies.byComponent.yaml
+
+props:
+  - statement: "Set `title`, and set `subtitle` only when a supporting line is needed."
+    level: should
+  - statement: "Set `align: Center` only where the surrounding content is centred; otherwise keep `align: Start`."
+    level: should
+  - statement: "Build a title and subtitle pair from two separate text components."
+    level: should-not
+    instead: "Use `textContentTitle`, which holds both lines."

@@ -1,0 +1,20 @@
+meta:
+  concern: aiChatBox
+  status: proposed
+  author: Claude, from the spec and the hand-written overrides
+  updated: "2026-12-11"
+  sources:
+    - specs/components/aiChatBox/api.yaml
+    - react/src/components/AiChatBox/component.tsx
+
+props:
+  - statement: "Set `state` to `Active` when the person is typing or the box has focus, and `Default` otherwise."
+    level: should
+
+behavior:
+  - statement: "Use AI Chat Box as the place where a person writes the next message in an AI chat."
+    level: should
+  - statement: "Use AI Chat Box as a general text field."
+    level: should-not
+    alternatives:
+      - to: inputField

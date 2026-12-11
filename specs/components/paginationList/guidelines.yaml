@@ -1,0 +1,18 @@
+meta:
+  concern: paginationList
+  status: proposed
+  author: Claude, from the spec
+  updated: "2026-12-11"
+  sources:
+    - specs/components/paginationList/api.yaml
+    - specs/components/paginationList/variants.yaml
+    - specs/analysis/dependencies.byComponent.yaml
+
+slotComposition:
+  - statement: "Fill `slot` with `paginationPage` and `paginationGap` items."
+    level: should
+  - statement: "Place previous or next controls inside the list."
+    level: should-not
+    alternatives:
+      - to: paginationPrevious
+      - to: paginationNext

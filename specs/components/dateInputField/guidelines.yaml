@@ -1,0 +1,31 @@
+meta:
+  concern: dateInputField
+  status: proposed
+  author: Claude, from the Figma component description
+  updated: "2026-12-11"
+  sources:
+    - "Figma component set Date Input Field (4302:7505), description sections PURPOSE, BEHAVIOUR, USAGE and CODE GENERATION NOTES"
+    - testing/visual/visual-ignore.yaml
+
+props:
+  - statement: "Keep `description` off unless the date format or a constraint needs explaining."
+    level: should
+  - statement: "Use `state: Error` for a validation failure that has been resolved to a message."
+    level: should
+  - statement: "Set `state` to `Hover` or `Focus` yourself."
+    level: should-not
+    instead: "Set `Default`, `Error` or `Disabled`; pointer and keyboard interaction produce hover and focus."
+
+behavior:
+  - statement: "Use this field when the date must be typed and its parts matter separately, for example to validate the month before the day."
+    level: should
+  - statement: "Use this field when the date is often pasted or copied."
+    level: should-not
+    alternatives:
+      - to: inputField
+    instead: "Use a single `inputField` with a date mask."
+  - statement: "Use this field when the user is choosing from a range or needs to see the surrounding days."
+    level: should-not
+    alternatives:
+      - to: datePickerField
+      - to: calendar

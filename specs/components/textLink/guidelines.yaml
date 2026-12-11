@@ -1,0 +1,17 @@
+meta:
+  concern: textLink
+  status: proposed
+  author: Claude, from the spec
+  updated: "2026-12-11"
+  sources:
+    - specs/components/textLink/api.yaml
+    - specs/components/textLink/variants.yaml
+    - specs/analysis/dependencies.byComponent.yaml
+
+props:
+  - statement: "Use `textLink` for navigation to another page."
+    level: should
+  - statement: "Use `textLink` for an action that changes data."
+    level: should-not
+    alternatives:
+      - to: button

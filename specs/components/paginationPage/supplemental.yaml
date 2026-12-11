@@ -1,0 +1,17 @@
+meta:
+  concern: paginationPage
+  status: proposed
+  author: Claude, from the spec and the hand-written overrides
+  updated: "2026-12-11"
+  sources:
+    - specs/components/paginationPage/variants.yaml
+    - react/src/components/PaginationPage/overrides.css
+    - webcomponents/src/components/PaginationPage/overrides.css
+
+styles:
+  - intent: "With `state: Current` the page uses `--color-background-brand-default` with `--color-text-brand-on-brand` text; with `state: Current Hover`, and on pointer hover of the current page, the background is `--color-background-brand-hover`."
+    schemaGap:
+      path: specs/components/paginationPage/variants.yaml
+      need: "the generated styles leave out the `Current` and `Current Hover` states of `state`, so they are restated in overrides.css"
+    platforms: [react, webcomponents]
+    checkedBy: manual

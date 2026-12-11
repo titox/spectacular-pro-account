@@ -1,0 +1,27 @@
+meta:
+  concern: notification
+  status: proposed
+  author: Claude, from the Figma component description
+  updated: "2026-12-11"
+  sources:
+    - Figma component set Notification (124:8256), description sections PURPOSE, BEHAVIOUR, COMPOSITION, USAGE and CODE GENERATION NOTES
+
+props:
+  - statement: "Use `variant: Message` for general messages and feedback."
+    level: should
+  - statement: "Use `variant: Alert` for a message that needs attention."
+    level: should
+  - statement: "Keep `title` short and put the detail in `body`."
+    level: should
+  - statement: "Set `hasButton: false` when there is no action to take."
+    level: should
+
+slotComposition:
+  - statement: "Check for an existing `button`, `iconButton` and icon before building new ones inside `title2`."
+    level: should
+
+behavior:
+  - statement: "Use a notification for a blocking confirmation that needs a decision before the user continues."
+    level: should-not
+    alternatives:
+      - to: dialog

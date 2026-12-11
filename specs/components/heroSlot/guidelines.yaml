@@ -1,0 +1,24 @@
+meta:
+  concern: heroSlot
+  status: proposed
+  author: Claude, from the spec
+  updated: "2026-12-11"
+  sources:
+    - specs/components/heroSlot/api.yaml
+    - specs/components/heroSlot/variants.yaml
+    - specs/analysis/dependencies.byComponent.yaml
+
+props:
+  - statement: "Set `platform: Mobile` for a small-screen layout and `platform: Desktop` otherwise."
+    level: should
+
+slotComposition:
+  - statement: "Fill `slot` with the content of the hero when none of the dedicated heroes fits."
+    level: may
+  - statement: "Fill `slot` with a title block and actions, or with a title block and a form."
+    level: should-not
+    alternatives:
+      - to: heroActions
+      - to: heroForm
+      - to: heroNewsletter
+      - to: heroBasic

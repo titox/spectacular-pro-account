@@ -1,0 +1,21 @@
+meta:
+  concern: cardGridIcon
+  status: proposed
+  author: "Claude, from the spec"
+  updated: "2026-12-11"
+  sources:
+    - "specs/components/cardGridIcon/api.yaml"
+    - "specs/components/cardGridIcon/examples.yaml"
+
+slotComposition:
+  - statement: "Fill `cards` with `card` instances."
+    level: should
+  - statement: "Put unrelated components in `cards`."
+    level: should-not
+    instead: "Use `card` (or `cardSlot` for custom content) for each cell."
+    alternatives:
+      - to: card
+
+props:
+  - statement: "Set `platform` to `Mobile` or `Desktop` to match the screen the grid is shown on."
+    level: should

@@ -1,0 +1,29 @@
+meta:
+  concern: switchField
+  status: proposed
+  author: Claude, from the Figma component description
+  updated: "2026-12-11"
+  sources:
+    - Figma component set Switch Field (9762:1902), description sections PURPOSE, BEHAVIOUR, USAGE and CODE GENERATION NOTES
+    - specs/components/switchField/api.yaml
+
+props:
+  - statement: "Use Switch Field for a setting that applies straight away, such as notifications or visibility."
+    level: should
+  - statement: "Turn off the description when the label is self-explanatory."
+    level: should
+  - statement: "Turn off the label only when an adjacent element already names the setting."
+    level: may
+  - statement: "Set `state` to `Hover` or `Focus` yourself."
+    level: must-not
+    instead: "Set `Default` or `Disabled`; pointer and keyboard interaction produce hover and focus."
+
+behavior:
+  - statement: "Use a Switch Field for a choice that is part of a submitted form, or for one of several options picked from a list."
+    level: should-not
+    alternatives:
+      - to: checkboxField
+  - statement: "Use a Switch Field for mutually exclusive choices."
+    level: should-not
+    alternatives:
+      - to: radioGroup

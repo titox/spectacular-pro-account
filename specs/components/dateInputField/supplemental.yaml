@@ -1,0 +1,48 @@
+meta:
+  concern: dateInputField
+  status: proposed
+  author: Claude, from the Figma component description
+  updated: "2026-12-11"
+  sources:
+    - "Figma component set Date Input Field (4302:7505), description sections PURPOSE, BEHAVIOUR, USAGE and CODE GENERATION NOTES"
+    - testing/visual/visual-ignore.yaml
+
+accessibility:
+  - intent: "The three segments sit in one `fieldset` whose legend is the `label` (or an `aria-labelledby` reference), so a screen reader announces one date field."
+    schemaGap:
+      path: specs/components/dateInputField/api.yaml
+      need: "the `group` and `label` roles on `anatomy` name the relationship but cannot declare the `fieldset` and legend markup"
+    platforms: [web]
+    checkedBy: manual
+  - intent: "With `state: Error` the message in `error` is wired with `aria-describedby` and the inputs set `aria-invalid`, and the border colour is kept as well."
+    schemaGap:
+      path: component.schema.json#/definitions/EnumProp
+      need: "an enum value cannot declare the ARIA attributes it needs"
+    platforms: [web]
+    checkedBy: manual
+  - intent: "With `state: Disabled` all three inputs get the native `disabled` attribute, not only the styling."
+    schemaGap:
+      path: component.schema.json#/definitions/EnumProp
+      need: "an enum value cannot declare that it maps to a native attribute on several children"
+    platforms: [web]
+    checkedBy: manual
+
+behavior:
+  - intent: "Focus moves from day to month to year when a segment is complete, and Backspace steps back to the previous segment."
+    schemaGap:
+      path: specs/components/dateInputField/api.yaml
+      need: "`anatomy` has no way to declare focus movement between children"
+    platforms: [react, webcomponents]
+    checkedBy: manual
+  - intent: "Pasting a full date into the first segment splits it across the three segments."
+    schemaGap:
+      path: specs/components/dateInputField/api.yaml
+      need: "`anatomy` has no way to declare input handling that spans several children"
+    platforms: [react, webcomponents]
+    checkedBy: manual
+  - intent: "The hover and focus appearance come from `:hover` and `:focus-visible`, not from props."
+    schemaGap:
+      path: component.schema.json#/definitions/EnumProp
+      need: "the `Hover` and `Focus` values of `state` are visual states in Figma; an enum value cannot declare that they are driven by pseudo-classes"
+    platforms: [web]
+    checkedBy: manual

@@ -1,0 +1,15 @@
+meta:
+  concern: cardSlot
+  status: proposed
+  author: "Claude, from the spec and the hand-written overrides"
+  updated: "2026-12-11"
+  sources:
+    - "react/src/components/CardSlot/overrides.css"
+
+layout:
+  - intent: "An empty `slot` keeps a minimum height of `120px`, so an empty card is still drawn at its Figma size."
+    schemaGap:
+      path: "specs/components/cardSlot/styling.yaml"
+      need: "the generator collapses an empty slot to nothing and the spec cannot declare a minimum height for an empty slot"
+    platforms: [react, webcomponents]
+    checkedBy: manual

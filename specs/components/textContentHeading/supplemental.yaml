@@ -1,0 +1,17 @@
+meta:
+  concern: textContentHeading
+  status: proposed
+  author: Claude, from the spec and the hand-written overrides
+  updated: "2026-12-11"
+  sources:
+    - react/src/components/TextContentHeading/overrides.css
+    - webcomponents/src/components/TextContentHeading/overrides.css
+    - specs/components/textContentHeading/api.yaml
+
+styles:
+  - intent: "The heading line height is 29px, so the heading and subheading block measures 61px high."
+    schemaGap:
+      path: specs/components/textContentHeading/styling.yaml
+      need: "Figma rounds the 28.8px heading line height to 29px per text node; the spec records the unrounded value and cannot declare a rounding rule"
+    platforms: [react, webcomponents]
+    checkedBy: manual

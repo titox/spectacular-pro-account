@@ -1,0 +1,41 @@
+avatarBlock:
+  variables:
+    - name: Color/Text/Default/Secondary
+      type: color
+      appliedAs: textColor
+      appliedTo:
+        description: 1
+        title: 1
+    - name: Size/Icon/Large
+      type: dimension
+      appliedAs: height
+      appliedTo:
+        avatar: 1
+    - name: Size/Icon/Large
+      type: dimension
+      appliedAs: width
+      appliedTo:
+        avatar: 1
+    - name: Size/Space/050
+      type: dimension
+      appliedAs: itemSpacing
+      appliedTo:
+        info: 1
+    - name: Size/Space/300
+      type: dimension
+      appliedAs: itemSpacing
+      appliedTo:
+        root: 1
+  colorStyles: []
+  textStyles:
+    - name: Body Base
+      type: typography
+      appliedAs: typography
+      appliedTo:
+        description: 1
+    - name: Body Strong
+      type: typography
+      appliedAs: typography
+      appliedTo:
+        title: 1
+  effectStyles: []

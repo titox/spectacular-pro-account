@@ -1,0 +1,21 @@
+meta:
+  concern: cardGridPricing
+  status: proposed
+  author: "Claude, from the spec"
+  updated: "2026-12-11"
+  sources:
+    - "specs/components/cardGridPricing/api.yaml"
+    - "specs/components/cardGridPricing/examples.yaml"
+
+slotComposition:
+  - statement: "Fill `cardGrid` with `pricingCard` instances."
+    level: should
+  - statement: "Put unrelated components in `cardGrid`."
+    level: should-not
+    instead: "Use `pricingCard` for each cell."
+    alternatives:
+      - to: pricingCard
+
+props:
+  - statement: "Set `platform` to `Mobile` or `Desktop` to match the screen the grid is shown on."
+    level: should

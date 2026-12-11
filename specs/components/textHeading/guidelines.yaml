@@ -1,0 +1,21 @@
+meta:
+  concern: textHeading
+  status: proposed
+  author: Claude, from the spec
+  updated: "2026-12-11"
+  sources:
+    - specs/components/textHeading/api.yaml
+    - specs/components/textHeading/variants.yaml
+    - specs/analysis/dependencies.byComponent.yaml
+
+props:
+  - statement: "Use `textHeading` for a section heading."
+    level: should
+  - statement: "Use `textHeading` for a page title."
+    level: should-not
+    alternatives:
+      - to: textTitlePage
+  - statement: "Use `textHeading` for a hero title."
+    level: should-not
+    alternatives:
+      - to: textTitleHero

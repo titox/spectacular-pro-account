@@ -1,0 +1,20 @@
+meta:
+  concern: textStrong
+  status: proposed
+  author: Claude, from the spec and the hand-written overrides
+  updated: "2026-12-11"
+  sources:
+    - specs/components/textStrong/api.yaml
+    - specs/components/textStrong/variants.yaml
+    - specs/analysis/dependencies.byComponent.yaml
+    - react/src/components/TextStrong/component.tsx
+    - react/src/components/TextStrong/overrides.css
+    - webcomponents/src/components/TextStrong/component.ts
+
+props:
+  - statement: "Use `textStrong` for a label or a list heading that needs more weight than running text."
+    level: should
+  - statement: "Use `textStrong` for emphasis inside a sentence."
+    level: should-not
+    alternatives:
+      - to: textEmphasis

@@ -1,0 +1,15 @@
+meta:
+  concern: menuHeader
+  status: proposed
+  author: Claude, from the spec
+  updated: "2026-12-11"
+  sources:
+    - specs/components/menuHeader/api.yaml
+
+behavior:
+  - statement: "Use Menu Header at the top of a menu to hold a short title (`textStrong`) and supporting text (`textSmall`)."
+    level: may
+  - statement: "Use Menu Header to group items further down a menu."
+    level: should-not
+    alternatives:
+      - to: menuHeading

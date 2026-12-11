@@ -1,0 +1,45 @@
+heroBasic:
+  variables:
+    - name: Color/Background/Default/Secondary
+      type: color
+      appliedAs: backgroundColor
+      appliedTo:
+        root: 1
+    - name: Responsive/Device Width
+      type: dimension
+      appliedAs: width
+      appliedTo:
+        root: 1
+    - name: Size/Space/1600
+      type: dimension
+      appliedAs: padding.end
+      appliedTo:
+        root: 1
+    - name: Size/Space/1600
+      type: dimension
+      appliedAs: padding.start
+      appliedTo:
+        root: 1
+    - name: Size/Space/4000
+      type: dimension
+      appliedAs: padding.bottom
+      appliedTo:
+        root: 1
+    - name: Size/Space/4000
+      type: dimension
+      appliedAs: padding.top
+      appliedTo:
+        root: 1
+    - name: Size/Space/600
+      type: dimension
+      appliedAs: padding.end
+      appliedTo:
+        root: 1
+    - name: Size/Space/600
+      type: dimension
+      appliedAs: padding.start
+      appliedTo:
+        root: 1
+  colorStyles: []
+  textStyles: []
+  effectStyles: []

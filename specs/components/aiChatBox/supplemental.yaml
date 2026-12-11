@@ -1,0 +1,27 @@
+meta:
+  concern: aiChatBox
+  status: proposed
+  author: Claude, from the spec and the hand-written overrides
+  updated: "2026-12-11"
+  sources:
+    - specs/components/aiChatBox/api.yaml
+    - react/src/components/AiChatBox/component.tsx
+    - react/src/components/AiChatBox/overrides.css
+    - webcomponents/src/components/AiChatBox/overrides.css
+    - testing/visual/visual-ignore.yaml
+
+styles:
+  - intent: "With `state: Active` the prompt text uses `--color-text-default-default`."
+    schemaGap:
+      path: component.schema.json#/definitions/EnumProp
+      need: "an enum value cannot carry a colour change for one anatomy element"
+    platforms: [react, webcomponents]
+    checkedBy: manual
+
+layout:
+  - intent: "The send button sits at the far right of the box, with the three tool buttons before it."
+    schemaGap:
+      path: specs/components/aiChatBox/api.yaml
+      need: "the spec lists one `iconButton` instance; the schema cannot record that the four buttons differ (three Subtle tools, one Primary send) or their order and alignment"
+    platforms: [react, webcomponents]
+    checkedBy: manual

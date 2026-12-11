@@ -1,0 +1,18 @@
+meta:
+  concern: menu
+  status: proposed
+  author: Claude, from the Figma component description
+  updated: "2026-12-11"
+  sources:
+    - Figma component Menu (9762:720), description
+    - specs/components/menu/api.yaml
+
+behavior:
+  - statement: "Treat Menu as one worked example of a composed menu."
+    level: may
+  - statement: "Build a different composition from `menuItem`, `menuHeading`, `menuSeparator` and `menuShortcut` when this example does not fit."
+    level: may
+  - statement: "Fill the `slot` with something other than the menu primitives."
+    level: should-not
+    alternatives:
+      - to: menuItem

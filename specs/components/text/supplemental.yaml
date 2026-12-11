@@ -1,0 +1,9 @@
+meta:
+  concern: text
+  status: proposed
+  author: Claude, from the spec
+  updated: "2026-12-11"
+  sources:
+    - specs/components/text/api.yaml
+    - specs/components/text/variants.yaml
+    - specs/analysis/dependencies.byComponent.yaml

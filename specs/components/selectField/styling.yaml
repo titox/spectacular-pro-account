@@ -1,0 +1,155 @@
+selectField:
+  variables:
+    - name: Color/Background/Default/Default
+      type: color
+      appliedAs: backgroundColor
+      appliedTo:
+        options: 1
+        select: 1
+    - name: Color/Background/Disabled/Default
+      type: color
+      appliedAs: backgroundColor
+      appliedTo:
+        select: 1
+    - name: Color/Border/Danger/Default
+      type: color
+      appliedAs: strokes
+      appliedTo:
+        select: 1
+    - name: Color/Border/Default/Default
+      type: color
+      appliedAs: strokes
+      appliedTo:
+        options: 1
+        select: 1
+    - name: Color/Border/Disabled/default
+      type: color
+      appliedAs: strokes
+      appliedTo:
+        select: 1
+    - name: Color/Border/Focus/Default
+      type: color
+      appliedAs: strokes
+      appliedTo:
+        select: 1
+    - name: Color/Icon/Default/Default
+      type: color
+      appliedAs: fillColor
+      appliedTo:
+        chevronDown: 1
+    - name: Color/Icon/Disabled/On Disabled
+      type: color
+      appliedAs: fillColor
+      appliedTo:
+        chevronDown: 1
+    - name: Color/Text/Danger/Default
+      type: color
+      appliedAs: textColor
+      appliedTo:
+        error: 1
+    - name: Color/Text/Default/Default
+      type: color
+      appliedAs: textColor
+      appliedTo:
+        helloWorld: 1
+        label: 1
+        textOption2: 1
+        textOption3: 1
+        textOption4: 1
+        textOption5: 1
+        value: 1
+    - name: Color/Text/Default/Secondary
+      type: color
+      appliedAs: textColor
+      appliedTo:
+        description: 1
+    - name: Color/Text/Default/Tertiary
+      type: color
+      appliedAs: textColor
+      appliedTo:
+        value: 1
+    - name: Color/Text/Disabled/Default
+      type: color
+      appliedAs: textColor
+      appliedTo:
+        description: 1
+        label: 1
+        value: 1
+    - name: Size/Radius/200
+      type: dimension
+      appliedAs: cornerRadius
+      appliedTo:
+        options: 1
+        select: 1
+    - name: Size/Space/200
+      type: dimension
+      appliedAs: itemSpacing
+      appliedTo:
+        options: 1
+        root: 1
+        select: 1
+    - name: Size/Space/200
+      type: dimension
+      appliedAs: padding
+      appliedTo:
+        options: 1
+    - name: Size/Space/300
+      type: dimension
+      appliedAs: padding.bottom
+      appliedTo:
+        select: 1
+    - name: Size/Space/300
+      type: dimension
+      appliedAs: padding.end
+      appliedTo:
+        select: 1
+    - name: Size/Space/300
+      type: dimension
+      appliedAs: padding.top
+      appliedTo:
+        select: 1
+    - name: Size/Space/400
+      type: dimension
+      appliedAs: padding.start
+      appliedTo:
+        select: 1
+    - name: Size/Stroke/Border
+      type: dimension
+      appliedAs: strokeWeight
+      appliedTo:
+        options: 1
+        select: 1
+    - name: Size/Stroke/Focus Ring
+      type: dimension
+      appliedAs: strokeWeight
+      appliedTo:
+        select: 1
+  colorStyles: []
+  textStyles:
+    - name: Body Base
+      type: typography
+      appliedAs: typography
+      appliedTo:
+        description: 1
+        error: 1
+        label: 1
+        textOption2: 1
+        textOption3: 1
+        textOption4: 1
+        textOption5: 1
+    - name: Body Strong
+      type: typography
+      appliedAs: typography
+      appliedTo:
+        helloWorld: 1
+    - name: Single Line/Body Base
+      type: typography
+      appliedAs: typography
+      appliedTo:
+        value: 1
+  effectStyles:
+    - name: Drop Shadow/200
+      type: effects
+      appliedAs: effects
+      appliedTo:
+        options: 1

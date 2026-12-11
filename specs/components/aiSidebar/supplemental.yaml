@@ -1,0 +1,26 @@
+meta:
+  concern: aiSidebar
+  status: proposed
+  author: Claude, from the spec and the hand-written overrides
+  updated: "2026-12-11"
+  sources:
+    - specs/components/aiSidebar/api.yaml
+    - react/src/components/AiSidebar/component.tsx
+    - react/src/components/AiSidebar/overrides.css
+    - webcomponents/src/components/AiSidebar/overrides.css
+
+layout:
+  - intent: "The top area, the chats group and the chat list stack as columns; each chat row is its own row."
+    schemaGap:
+      path: specs/components/aiSidebar/api.yaml
+      need: "every Figma frame is named Block, so the spec has one `block` container and cannot tell the frames or their directions apart"
+    platforms: [react, webcomponents]
+    checkedBy: manual
+
+slotComposition:
+  - intent: "The chat list shows the five chat rows from Figma by default."
+    schemaGap:
+      path: component.schema.json#/definitions/SlotProp
+      need: "a slot cannot declare default content"
+    platforms: [react, webcomponents]
+    checkedBy: manual

@@ -1,0 +1,20 @@
+meta:
+  concern: aiSidebar
+  status: proposed
+  author: Claude, from the spec and the hand-written overrides
+  updated: "2026-12-11"
+  sources:
+    - specs/components/aiSidebar/api.yaml
+    - react/src/components/AiSidebar/component.tsx
+
+props:
+  - statement: "Fill the `block` slot with the list of earlier chats."
+    level: should
+
+behavior:
+  - statement: "Use `search` for finding earlier chats and `avatar` for the signed-in person."
+    level: should
+  - statement: "Add navigation destinations to AI Sidebar."
+    level: should-not
+    alternatives:
+      - to: navigationButtonList

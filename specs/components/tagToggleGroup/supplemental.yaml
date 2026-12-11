@@ -1,0 +1,16 @@
+meta:
+  concern: tagToggleGroup
+  status: proposed
+  author: "Claude, from the spec and the hand-written overrides"
+  updated: "2026-12-11"
+  sources:
+    - "react/src/components/TagToggleGroup/component.tsx"
+    - "webcomponents/src/components/TagToggleGroup/component.ts"
+
+slotComposition:
+  - intent: "The group renders its children. With no children it shows the example toggles from Figma, the first one on."
+    schemaGap:
+      path: "specs/components/tagToggleGroup/examples.yaml"
+      need: "the generator renders nothing for the slot and drops the example content, so the default content is supplied in code"
+    platforms: [react, webcomponents]
+    checkedBy: manual

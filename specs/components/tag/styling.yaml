@@ -104,47 +104,47 @@ tag:
       type: color
       appliedAs: fillColor
       appliedTo:
-        x: 1
+        container: 1
     - name: Color/Icon/Brand/On Brand Tertiary
       type: color
       appliedAs: fillColor
       appliedTo:
-        x: 1
+        container: 1
     - name: Color/Icon/Danger/On Danger
       type: color
       appliedAs: fillColor
       appliedTo:
-        x: 1
+        container: 1
     - name: Color/Icon/Danger/On Danger Secondary
       type: color
       appliedAs: fillColor
       appliedTo:
-        x: 1
+        container: 1
     - name: Color/Icon/Default/Default
       type: color
       appliedAs: fillColor
       appliedTo:
-        x: 1
+        container: 1
     - name: Color/Icon/Positive/On Positive
       type: color
       appliedAs: fillColor
       appliedTo:
-        x: 1
+        container: 1
     - name: Color/Icon/Positive/On Positive Secondary
       type: color
       appliedAs: fillColor
       appliedTo:
-        x: 1
+        container: 1
     - name: Color/Icon/Warning/On Warning
       type: color
       appliedAs: fillColor
       appliedTo:
-        x: 1
+        container: 1
     - name: Color/Icon/Warning/On Warning Secondary
       type: color
       appliedAs: fillColor
       appliedTo:
-        x: 1
+        container: 1
     - name: Color/Text/Brand/On Brand
       type: color
       appliedAs: textColor

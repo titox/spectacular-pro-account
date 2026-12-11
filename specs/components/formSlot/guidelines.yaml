@@ -1,0 +1,19 @@
+meta:
+  concern: formSlot
+  status: proposed
+  author: Claude, from the spec
+  updated: "2026-12-11"
+  sources:
+    - specs/components/formSlot/api.yaml
+    - specs/components/formSlot/variants.yaml
+    - specs/analysis/dependencies.byComponent.yaml
+
+slotComposition:
+  - statement: "Fill `slot` with the field components (`inputField`, `selectField`, `textareaField`, `checkboxField`) and `buttonGroup`."
+    level: should
+  - statement: "Rebuild a form that already exists as a ready-made form."
+    level: should-not
+    alternatives:
+      - to: formLogIn
+      - to: formRegister
+      - to: formContact

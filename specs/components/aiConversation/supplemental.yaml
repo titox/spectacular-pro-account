@@ -1,0 +1,18 @@
+meta:
+  concern: aiConversation
+  status: proposed
+  author: Claude, from the spec and the hand-written overrides
+  updated: "2026-12-11"
+  sources:
+    - specs/components/aiConversation/api.yaml
+    - react/src/components/AiConversation/component.tsx
+    - react/src/components/AiConversation/overrides.css
+    - webcomponents/src/components/AiConversation/overrides.css
+
+slotComposition:
+  - intent: "A Code Block placed in `content` fills the width of the conversation instead of keeping its own fixed width."
+    schemaGap:
+      path: component.schema.json#/definitions/SlotProp
+      need: "a slot cannot declare that a child component stretches to the slot width"
+    platforms: [react, webcomponents]
+    checkedBy: manual

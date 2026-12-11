@@ -1,0 +1,30 @@
+meta:
+  concern: pricingCard
+  status: proposed
+  author: "Claude, from the spec and the hand-written overrides"
+  updated: "2026-12-11"
+  sources:
+    - "react/src/components/PricingCard/overrides.css"
+    - "specs/components/pricingCard/styling.yaml"
+
+layout:
+  - intent: "With `device: Mobile` the heading in the title row keeps its own width so the price stays visible."
+    schemaGap:
+      path: "specs/components/pricingCard/styling.yaml"
+      need: "the spec cannot declare how two siblings in a row share width when the heading would otherwise fill it"
+    platforms: [react, webcomponents]
+    checkedBy: manual
+  - intent: "List items show a bullet `12px` in from the start and their text starts `24px` in."
+    schemaGap:
+      path: "specs/components/pricingCard/styling.yaml"
+      need: "Figma has no bullet node, so the spec carries no bullet; the dot is drawn in code"
+    platforms: [react, webcomponents]
+    checkedBy: manual
+
+color:
+  - intent: "With `variant: Brand` the heading, price and list text use `Text/Brand/On Brand`."
+    schemaGap:
+      path: "specs/components/pricingCard/styling.yaml"
+      need: "text colours set inside nested component instances cannot be overridden by the parent in the spec"
+    platforms: [react, webcomponents]
+    checkedBy: manual

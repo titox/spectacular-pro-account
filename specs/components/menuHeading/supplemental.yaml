@@ -1,0 +1,17 @@
+meta:
+  concern: menuHeading
+  status: proposed
+  author: Claude, from the spec and the hand-written overrides
+  updated: "2026-12-11"
+  sources:
+    - specs/components/menuHeading/api.yaml
+    - react/src/components/MenuHeading/overrides.css
+    - webcomponents/src/components/MenuHeading/overrides.css
+
+styles:
+  - intent: "The heading text uses `--color-text-default-secondary`, not the colour of the nested strong text."
+    schemaGap:
+      path: specs/components/menuHeading/styling.yaml
+      need: "the nested `textStrong` instance carries its own text colour and the spec cannot record a colour override on an instance"
+    platforms: [react, webcomponents]
+    checkedBy: manual

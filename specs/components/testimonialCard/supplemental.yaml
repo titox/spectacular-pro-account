@@ -1,0 +1,15 @@
+meta:
+  concern: testimonialCard
+  status: proposed
+  author: "Claude, from the spec and the hand-written overrides"
+  updated: "2026-12-11"
+  sources:
+    - "react/src/components/TestimonialCard/overrides.css"
+
+typography:
+  - intent: "The quote uses a line height of `29px` and the other text a line height of `22px`, the values Figma rounds the computed line heights to."
+    schemaGap:
+      path: "specs/components/testimonialCard/styling.yaml"
+      need: "the Figma text styles give fractional line heights that Figma rounds per text node"
+    platforms: [react, webcomponents]
+    checkedBy: manual
