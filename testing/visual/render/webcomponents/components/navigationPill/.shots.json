@@ -1,5 +1,5 @@
 {
-  "shotAt": "2026-12-09T07:39:49.277Z",
+  "shotAt": "2026-12-11T20:35:21.672Z",
   "target": "webcomponents",
   "shots": [
     {
@@ -9,6 +9,14 @@
     {
       "nodeId": "3206:13870",
       "status": "deferred-interaction"
+    },
+    {
+      "nodeId": "7768:19969",
+      "status": "shot",
+      "storyId": "web-components-navigation-pill--state-active",
+      "join": "exact",
+      "overlay": {},
+      "url": "http://localhost:6007/iframe.html?id=web-components-navigation-pill--state-active&viewMode=story&args=label:Link"
     },
     {
       "nodeId": "7768:19968",
@@ -25,14 +33,6 @@
       "join": "exact",
       "overlay": {},
       "url": "http://localhost:6007/iframe.html?id=web-components-navigation-pill--state-disabled&viewMode=story&args=label:Link"
-    },
-    {
-      "nodeId": "7768:19969",
-      "status": "shot",
-      "storyId": "web-components-navigation-pill--state-active",
-      "join": "exact",
-      "overlay": {},
-      "url": "http://localhost:6007/iframe.html?id=web-components-navigation-pill--state-active&viewMode=story&args=label:Link"
     }
   ]
 }

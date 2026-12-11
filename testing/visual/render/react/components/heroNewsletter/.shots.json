@@ -1,7 +1,15 @@
 {
-  "shotAt": "2026-12-09T07:38:50.206Z",
+  "shotAt": "2026-12-11T20:34:20.210Z",
   "target": "react",
   "shots": [
+    {
+      "nodeId": "2142:11090",
+      "status": "shot",
+      "storyId": "components-hero-newsletter--default",
+      "join": "exact",
+      "overlay": {},
+      "url": "http://localhost:6007/iframe.html?id=components-hero-newsletter--default&viewMode=story"
+    },
     {
       "nodeId": "348:15920",
       "status": "shot",
@@ -11,14 +19,6 @@
         "platform": "mobile"
       },
       "url": "http://localhost:6007/iframe.html?id=components-hero-newsletter--default&viewMode=story&args=platform:mobile"
-    },
-    {
-      "nodeId": "2142:11090",
-      "status": "shot",
-      "storyId": "components-hero-newsletter--default",
-      "join": "exact",
-      "overlay": {},
-      "url": "http://localhost:6007/iframe.html?id=components-hero-newsletter--default&viewMode=story"
     }
   ]
 }

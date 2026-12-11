@@ -40,6 +40,13 @@
   padding: var(--size-space-200);
 }
 
+/* Variant: size=Small — container */
+.icon-button[data-size="small"] .icon-button__container {
+  flex-shrink: 0;
+  width: 16px;
+  height: 16px;
+}
+
 /* Variant: state=Hover */
 .icon-button:hover:not(:disabled):not([aria-disabled="true"]) {
   background: var(--color-background-brand-hover);

@@ -1,5 +1,5 @@
 {
-  "shotAt": "2026-12-09T07:37:32.388Z",
+  "shotAt": "2026-12-11T20:34:20.206Z",
   "target": "react",
   "shots": [
     {
@@ -27,22 +27,12 @@
       "url": "http://localhost:6007/iframe.html?id=components-date-picker-field--value-type-placeholder&viewMode=story&args=label:Label;error:Error;description:!null;value:Value"
     },
     {
-      "nodeId": "4300:6948",
+      "nodeId": "4300:6893",
       "status": "shot",
-      "storyId": "components-date-picker-field--value-type-placeholder",
-      "join": "overlay",
-      "overlay": {
-        "state": "error"
-      },
-      "url": "http://localhost:6007/iframe.html?id=components-date-picker-field--value-type-placeholder&viewMode=story&args=label:Label;error:Error;description:!null;value:Value;state:error"
-    },
-    {
-      "nodeId": "4300:6967",
-      "status": "shot",
-      "storyId": "components-date-picker-field--state-disabled",
+      "storyId": "components-date-picker-field--default",
       "join": "exact",
       "overlay": {},
-      "url": "http://localhost:6007/iframe.html?id=components-date-picker-field--state-disabled&viewMode=story&args=label:Label;error:Error;description:!null;value:Value"
+      "url": "http://localhost:6007/iframe.html?id=components-date-picker-field--default&viewMode=story&args=label:Label;error:Error;description:!null;value:Value"
     },
     {
       "nodeId": "4300:6929",
@@ -53,6 +43,24 @@
       "url": "http://localhost:6007/iframe.html?id=components-date-picker-field--state-error&viewMode=story&args=label:Label;error:Error;description:!null;value:Value"
     },
     {
+      "nodeId": "4300:6967",
+      "status": "shot",
+      "storyId": "components-date-picker-field--state-disabled",
+      "join": "exact",
+      "overlay": {},
+      "url": "http://localhost:6007/iframe.html?id=components-date-picker-field--state-disabled&viewMode=story&args=label:Label;error:Error;description:!null;value:Value"
+    },
+    {
+      "nodeId": "4300:6948",
+      "status": "shot",
+      "storyId": "components-date-picker-field--value-type-placeholder",
+      "join": "overlay",
+      "overlay": {
+        "state": "error"
+      },
+      "url": "http://localhost:6007/iframe.html?id=components-date-picker-field--value-type-placeholder&viewMode=story&args=label:Label;error:Error;description:!null;value:Value;state:error"
+    },
+    {
       "nodeId": "4300:6973",
       "status": "shot",
       "storyId": "components-date-picker-field--value-type-placeholder",
@@ -61,14 +69,6 @@
         "state": "disabled"
       },
       "url": "http://localhost:6007/iframe.html?id=components-date-picker-field--value-type-placeholder&viewMode=story&args=label:Label;error:Error;description:!null;value:Value;state:disabled"
-    },
-    {
-      "nodeId": "4300:6893",
-      "status": "shot",
-      "storyId": "components-date-picker-field--default",
-      "join": "exact",
-      "overlay": {},
-      "url": "http://localhost:6007/iframe.html?id=components-date-picker-field--default&viewMode=story&args=label:Label;error:Error;description:!null;value:Value"
     }
   ]
 }

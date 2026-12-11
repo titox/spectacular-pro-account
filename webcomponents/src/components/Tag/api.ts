@@ -10,7 +10,7 @@ export const TagTag = "tag" as const;
 /** Shadow-root elements a consumer may target with `::part()`. */
 export const TagParts = [
   "tag",
-  "x",
+  "container",
 ] as const;
 
 export type TagPart = (typeof TagParts)[number];

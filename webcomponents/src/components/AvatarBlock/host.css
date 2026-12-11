@@ -10,8 +10,8 @@
   display: flex;
   flex-direction: row;
   gap: var(--size-space-300);
+  width: fit-content;
   height: fit-content;
-  width: 139px;
 }
 
 .avatar-block__avatar.avatar-block__avatar {
@@ -23,23 +23,27 @@
 .avatar-block__info {
   display: flex;
   flex-direction: column;
-  gap: 2px;
-  flex: 1 0 0;
+  gap: var(--size-space-050);
   height: fit-content;
+  flex-shrink: 0;
 }
 
 .avatar-block__title {
+  width: fit-content;
   flex-shrink: 0;
   color: var(--color-text-default-secondary);
   font: var(--body-strong);
   letter-spacing: var(--body-strong-letter-spacing, normal);
+  display: inline-block;
 }
 
 .avatar-block__description {
+  width: fit-content;
   flex-shrink: 0;
-  color: var(--color-text-default-tertiary);
+  color: var(--color-text-default-secondary);
   font: var(--body-base);
   letter-spacing: var(--body-base-letter-spacing, normal);
+  display: inline-block;
 }
 
 }

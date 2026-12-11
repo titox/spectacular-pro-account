@@ -1,5 +1,5 @@
 {
-  "shotAt": "2026-12-09T07:37:27.196Z",
+  "shotAt": "2026-12-11T20:34:20.206Z",
   "target": "react",
   "shots": [
     {
@@ -19,6 +19,22 @@
       "status": "deferred-interaction"
     },
     {
+      "nodeId": "4302:7506",
+      "status": "shot",
+      "storyId": "components-date-input-field--default",
+      "join": "exact",
+      "overlay": {},
+      "url": "http://localhost:6007/iframe.html?id=components-date-input-field--default&viewMode=story&args=label:Label;error:Error;description:!null;day:DD;month:MM;year:YYYY"
+    },
+    {
+      "nodeId": "4302:7512",
+      "status": "shot",
+      "storyId": "components-date-input-field--value-type-placeholder",
+      "join": "exact",
+      "overlay": {},
+      "url": "http://localhost:6007/iframe.html?id=components-date-input-field--value-type-placeholder&viewMode=story&args=label:Label;error:Error;description:!null;day:DD;month:MM;year:YYYY"
+    },
+    {
       "nodeId": "4302:7518",
       "status": "shot",
       "storyId": "components-date-input-field--state-error",
@@ -35,22 +51,6 @@
         "state": "disabled"
       },
       "url": "http://localhost:6007/iframe.html?id=components-date-input-field--value-type-placeholder&viewMode=story&args=label:Label;error:Error;description:!null;day:DD;month:MM;year:YYYY;state:disabled"
-    },
-    {
-      "nodeId": "4302:7512",
-      "status": "shot",
-      "storyId": "components-date-input-field--value-type-placeholder",
-      "join": "exact",
-      "overlay": {},
-      "url": "http://localhost:6007/iframe.html?id=components-date-input-field--value-type-placeholder&viewMode=story&args=label:Label;error:Error;description:!null;day:DD;month:MM;year:YYYY"
-    },
-    {
-      "nodeId": "4302:7506",
-      "status": "shot",
-      "storyId": "components-date-input-field--default",
-      "join": "exact",
-      "overlay": {},
-      "url": "http://localhost:6007/iframe.html?id=components-date-input-field--default&viewMode=story&args=label:Label;error:Error;description:!null;day:DD;month:MM;year:YYYY"
     },
     {
       "nodeId": "4302:7532",

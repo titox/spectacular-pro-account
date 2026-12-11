@@ -43,7 +43,7 @@ export class Tag extends LitElement {
     return html`
         <span class="tag__tag" part="tag" data-element="tag">${this.label}</span>
         ${this.removable ? html`
-          <span class="tag__x" data-element="x" style=${glyphStyle(glyphUrl("x"))} aria-hidden="true"></span>
+          <span class="tag__container" data-element="container" style=${glyphStyle(glyphUrl("x"))} aria-hidden="true"></span>
         ` : nothing}
     `;
   }

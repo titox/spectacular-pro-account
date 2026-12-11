@@ -1,15 +1,7 @@
 {
-  "shotAt": "2026-12-09T07:38:35.939Z",
+  "shotAt": "2026-12-11T20:34:20.209Z",
   "target": "react",
   "shots": [
-    {
-      "nodeId": "348:15897",
-      "status": "shot",
-      "storyId": "components-hero-basic--platform-mobile",
-      "join": "exact",
-      "overlay": {},
-      "url": "http://localhost:6007/iframe.html?id=components-hero-basic--platform-mobile&viewMode=story"
-    },
     {
       "nodeId": "2142:10483",
       "status": "shot",
@@ -17,6 +9,14 @@
       "join": "exact",
       "overlay": {},
       "url": "http://localhost:6007/iframe.html?id=components-hero-basic--default&viewMode=story"
+    },
+    {
+      "nodeId": "348:15897",
+      "status": "shot",
+      "storyId": "components-hero-basic--platform-mobile",
+      "join": "exact",
+      "overlay": {},
+      "url": "http://localhost:6007/iframe.html?id=components-hero-basic--platform-mobile&viewMode=story"
     }
   ]
 }

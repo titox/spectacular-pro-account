@@ -48,6 +48,10 @@ variants:
           padding:
             $token: Size/Space/200
             $type: dimension
+      container:
+        styles:
+          width: 16
+          height: 16
   - configuration:
       state: Hover
     elements:
@@ -218,5 +222,5 @@ metadata:
     pageId: 128:10284
     nodeId: 11:11508
     nodeType: COMPONENT_SET
-  lastUpdated: 2026-12-07T14:55:08.000Z
+  lastUpdated: 2026-12-11T18:39:26.000Z
   concern: variants

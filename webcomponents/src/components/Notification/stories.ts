@@ -83,7 +83,7 @@ export const VariantAlert: Story = {
           <span data-element="title" style="flex-shrink: 0; color: var(--color-text-danger-on-danger-tertiary); font: var(--body-strong)">Title</span>
           <span data-element="bodyText" style="flex-shrink: 0; color: var(--color-text-danger-on-danger-tertiary); font: var(--body-base)">Body text.</span>
         </div>
-        <button-danger label="Button" variant="primary" state="default" size="small" data-element="button" style="flex-shrink: 0"></button-danger>
+        <button-danger label="Button" variant="subtle" state="default" size="small" data-element="button" style="flex-shrink: 0"></button-danger>
       </div>
       <!-- instance: iconButtonDanger — no generated component found -->
     `,
@@ -123,7 +123,7 @@ export const StickerSheet: Story = {
           <span data-element="title" style="flex-shrink: 0; color: var(--color-text-danger-on-danger-tertiary); font: var(--body-strong)">Title</span>
           <span data-element="bodyText" style="flex-shrink: 0; color: var(--color-text-danger-on-danger-tertiary); font: var(--body-base)">Body text.</span>
         </div>
-        <button-danger label="Button" variant="primary" state="default" size="small" data-element="button" style="flex-shrink: 0"></button-danger>
+        <button-danger label="Button" variant="subtle" state="default" size="small" data-element="button" style="flex-shrink: 0"></button-danger>
       </div>
       <!-- instance: iconButtonDanger — no generated component found -->
             `,

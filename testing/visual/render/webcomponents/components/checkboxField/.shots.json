@@ -1,5 +1,5 @@
 {
-  "shotAt": "2026-12-09T07:37:20.123Z",
+  "shotAt": "2026-12-11T20:35:21.664Z",
   "target": "webcomponents",
   "shots": [
     {
@@ -39,14 +39,6 @@
       "status": "deferred-interaction"
     },
     {
-      "nodeId": "9762:1442",
-      "status": "shot",
-      "storyId": "web-components-checkbox-field--default",
-      "join": "exact",
-      "overlay": {},
-      "url": "http://localhost:6007/iframe.html?id=web-components-checkbox-field--default&viewMode=story&args=hasDescription:!true;description:Description;label:Label;hasError:!false;error:Error;required:!true"
-    },
-    {
       "nodeId": "565:15635",
       "status": "shot",
       "storyId": "web-components-checkbox-field--value-type-indeterminate",
@@ -55,12 +47,12 @@
       "url": "http://localhost:6007/iframe.html?id=web-components-checkbox-field--value-type-indeterminate&viewMode=story&args=hasDescription:!true;description:Description;label:Label;hasError:!false;error:Error;required:!true"
     },
     {
-      "nodeId": "565:15661",
+      "nodeId": "9762:1442",
       "status": "shot",
-      "storyId": "web-components-checkbox-field--state-disabled",
+      "storyId": "web-components-checkbox-field--default",
       "join": "exact",
       "overlay": {},
-      "url": "http://localhost:6007/iframe.html?id=web-components-checkbox-field--state-disabled&viewMode=story&args=hasDescription:!true;description:Description;label:Label;hasError:!false;error:Error;required:!true"
+      "url": "http://localhost:6007/iframe.html?id=web-components-checkbox-field--default&viewMode=story&args=hasDescription:!true;description:Description;label:Label;hasError:!false;error:Error;required:!true"
     },
     {
       "nodeId": "565:15610",
@@ -71,6 +63,14 @@
       "url": "http://localhost:6007/iframe.html?id=web-components-checkbox-field--value-type-unchecked&viewMode=story&args=hasDescription:!true;description:Description;label:Label;hasError:!false;error:Error;required:!true"
     },
     {
+      "nodeId": "565:15661",
+      "status": "shot",
+      "storyId": "web-components-checkbox-field--state-disabled",
+      "join": "exact",
+      "overlay": {},
+      "url": "http://localhost:6007/iframe.html?id=web-components-checkbox-field--state-disabled&viewMode=story&args=hasDescription:!true;description:Description;label:Label;hasError:!false;error:Error;required:!true"
+    },
+    {
       "nodeId": "9762:1448",
       "status": "shot",
       "storyId": "web-components-checkbox-field--value-type-unchecked",
@@ -79,16 +79,6 @@
         "state": "disabled"
       },
       "url": "http://localhost:6007/iframe.html?id=web-components-checkbox-field--value-type-unchecked&viewMode=story&args=hasDescription:!true;description:Description;label:Label;hasError:!false;error:Error;required:!true;state:disabled"
-    },
-    {
-      "nodeId": "3168:13233",
-      "status": "shot",
-      "storyId": "web-components-checkbox-field--value-type-unchecked",
-      "join": "overlay",
-      "overlay": {
-        "state": "error"
-      },
-      "url": "http://localhost:6007/iframe.html?id=web-components-checkbox-field--value-type-unchecked&viewMode=story&args=hasDescription:!true;description:Description;label:Label;hasError:!false;error:Error;required:!true;state:error"
     },
     {
       "nodeId": "3168:13222",
@@ -115,6 +105,16 @@
         "state": "error"
       },
       "url": "http://localhost:6007/iframe.html?id=web-components-checkbox-field--value-type-indeterminate&viewMode=story&args=hasDescription:!true;description:Description;label:Label;hasError:!false;error:Error;required:!true;state:error"
+    },
+    {
+      "nodeId": "3168:13233",
+      "status": "shot",
+      "storyId": "web-components-checkbox-field--value-type-unchecked",
+      "join": "overlay",
+      "overlay": {
+        "state": "error"
+      },
+      "url": "http://localhost:6007/iframe.html?id=web-components-checkbox-field--value-type-unchecked&viewMode=story&args=hasDescription:!true;description:Description;label:Label;hasError:!false;error:Error;required:!true;state:error"
     }
   ]
 }

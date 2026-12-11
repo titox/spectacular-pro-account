@@ -1,5 +1,5 @@
 {
-  "shotAt": "2026-12-09T07:41:41.418Z",
+  "shotAt": "2026-12-11T20:34:20.220Z",
   "target": "react",
   "shots": [
     {
@@ -19,28 +19,20 @@
       "status": "deferred-interaction"
     },
     {
-      "nodeId": "587:17032",
-      "status": "shot",
-      "storyId": "components-switch-field--value-type-unchecked",
-      "join": "exact",
-      "overlay": {},
-      "url": "http://localhost:6007/iframe.html?id=components-switch-field--value-type-unchecked&viewMode=story&args=description:Description;label:Label"
-    },
-    {
-      "nodeId": "9762:1912",
-      "status": "shot",
-      "storyId": "components-switch-field--state-disabled",
-      "join": "exact",
-      "overlay": {},
-      "url": "http://localhost:6007/iframe.html?id=components-switch-field--state-disabled&viewMode=story&args=description:Description;label:Label"
-    },
-    {
       "nodeId": "9762:1903",
       "status": "shot",
       "storyId": "components-switch-field--default",
       "join": "exact",
       "overlay": {},
       "url": "http://localhost:6007/iframe.html?id=components-switch-field--default&viewMode=story&args=description:Description;label:Label"
+    },
+    {
+      "nodeId": "587:17032",
+      "status": "shot",
+      "storyId": "components-switch-field--value-type-unchecked",
+      "join": "exact",
+      "overlay": {},
+      "url": "http://localhost:6007/iframe.html?id=components-switch-field--value-type-unchecked&viewMode=story&args=description:Description;label:Label"
     },
     {
       "nodeId": "587:17038",
@@ -51,6 +43,14 @@
         "state": "disabled"
       },
       "url": "http://localhost:6007/iframe.html?id=components-switch-field--value-type-unchecked&viewMode=story&args=description:Description;label:Label;state:disabled"
+    },
+    {
+      "nodeId": "9762:1912",
+      "status": "shot",
+      "storyId": "components-switch-field--state-disabled",
+      "join": "exact",
+      "overlay": {},
+      "url": "http://localhost:6007/iframe.html?id=components-switch-field--state-disabled&viewMode=story&args=description:Description;label:Label"
     }
   ]
 }

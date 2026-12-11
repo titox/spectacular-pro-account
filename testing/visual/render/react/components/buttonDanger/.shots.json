@@ -1,5 +1,5 @@
 {
-  "shotAt": "2026-12-09T07:36:49.960Z",
+  "shotAt": "2026-12-11T20:37:51.154Z",
   "target": "react",
   "shots": [
     {
@@ -43,6 +43,14 @@
       "url": "http://localhost:6007/iframe.html?id=components-button-danger--default&viewMode=story&args=label:Button;iconEnd:!null;iconStart:!null"
     },
     {
+      "nodeId": "185:977",
+      "status": "shot",
+      "storyId": "components-button-danger--size-small",
+      "join": "exact",
+      "overlay": {},
+      "url": "http://localhost:6007/iframe.html?id=components-button-danger--size-small&viewMode=story&args=label:Button;iconEnd:!null;iconStart:!null"
+    },
+    {
       "nodeId": "185:949",
       "status": "shot",
       "storyId": "components-button-danger--variant-subtle",
@@ -69,6 +77,16 @@
       "url": "http://localhost:6007/iframe.html?id=components-button-danger--size-small&viewMode=story&args=label:Button;iconEnd:!null;iconStart:!null;state:disabled"
     },
     {
+      "nodeId": "185:1061",
+      "status": "shot",
+      "storyId": "components-button-danger--size-small",
+      "join": "overlay",
+      "overlay": {
+        "variant": "subtle"
+      },
+      "url": "http://localhost:6007/iframe.html?id=components-button-danger--size-small&viewMode=story&args=label:Button;iconEnd:!null;iconStart:!null;variant:subtle"
+    },
+    {
       "nodeId": "196:10087",
       "status": "shot",
       "storyId": "components-button-danger--size-small",
@@ -86,24 +104,6 @@
       "join": "exact",
       "overlay": {},
       "url": "http://localhost:6007/iframe.html?id=components-button-danger--state-disabled&viewMode=story&args=label:Button;iconEnd:!null;iconStart:!null"
-    },
-    {
-      "nodeId": "185:977",
-      "status": "shot",
-      "storyId": "components-button-danger--size-small",
-      "join": "exact",
-      "overlay": {},
-      "url": "http://localhost:6007/iframe.html?id=components-button-danger--size-small&viewMode=story&args=label:Button;iconEnd:!null;iconStart:!null"
-    },
-    {
-      "nodeId": "185:1061",
-      "status": "shot",
-      "storyId": "components-button-danger--size-small",
-      "join": "overlay",
-      "overlay": {
-        "variant": "subtle"
-      },
-      "url": "http://localhost:6007/iframe.html?id=components-button-danger--size-small&viewMode=story&args=label:Button;iconEnd:!null;iconStart:!null;variant:subtle"
     }
   ]
 }

@@ -96,7 +96,7 @@ default:
     value:
       styles:
         layoutSizingHorizontal: FILL
-        layoutSizingVertical: HUG
+        layoutSizingVertical: FILL
         textColor:
           $token: Color/Text/Default/Default
           $type: color
@@ -237,5 +237,5 @@ metadata:
     pageId: 128:10423
     nodeId: 9762:3088
     nodeType: COMPONENT_SET
-  lastUpdated: 2026-12-07T14:55:08.000Z
+  lastUpdated: 2026-12-11T18:39:26.000Z
   concern: variants
