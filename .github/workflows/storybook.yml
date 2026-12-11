@@ -28,6 +28,9 @@ jobs:
         working-directory: storybook
       - run: npm run build-storybook
         working-directory: storybook
+      # Native platforms pages (showcase + DocC/Dokka API reference), built locally by
+      # platforms/tools/build_site.sh platforms/site spectacular-pro-account (needs Xcode)
+      - run: cp -R platforms/site/ios platforms/site/android storybook/storybook-static/
       - uses: actions/upload-pages-artifact@v3
         with:
           path: storybook/storybook-static
