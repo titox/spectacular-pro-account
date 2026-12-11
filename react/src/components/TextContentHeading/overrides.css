@@ -1,0 +1,4 @@
+@layer specs {
+  /* Figma rounds the 28.8px heading line height to 29px per text node (block is 61px, not 60.8). */
+  .text-content-heading__heading { line-height: 29px; }
+}

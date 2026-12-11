@@ -1,6 +1,6 @@
 # React: fidelity to Figma
 
-Generated 2026-12-11T20:38:36.586Z · platform: React · baseline: Figma exports · scale 2 · default threshold 0.12 · default passPct 1%
+Generated 2026-12-11T20:52:16.316Z · platform: React · baseline: Figma exports · scale 2 · default threshold 0.12 · default passPct 1%
 
 ## Components
 
@@ -15,10 +15,10 @@ Generated 2026-12-11T20:38:36.586Z · platform: React · baseline: Figma exports
 | ChatUserMessage | 0 | 1 | 0 | 0% | 1 |  | 0.11 | 0.11 | 1% | 0.00 |
 | Conversation | 0 | 1 | 0 | 0% | 1 |  | 0.16 | 0.16 | 1% | 0.00 |
 | Sidebar | 0 | 1 | 0 | 0% | 1 |  | 0.14 | 0.14 | 1% | 0.00 |
-| avatar | 0 | 12 | 0 | 0% | 12 |  | 0.12 | 0.39 | 1% | -1.50 |
-| Block | 0 | 1 | 0 | 0% | 1 |  | 0.04 | 0.04 | 1% | -2.78 |
-| button | 0 | 18 | 0 | 0% | 18 |  | 0.47 | 0.65 | 1.5% | -0.38 |
-| Danger | 0 | 8 | 0 | 0% | 8 |  | 0.52 | 0.72 | 1% | -0.33 |
+| avatar | 0 | 12 | 0 | 0% | 12 |  | 0.12 | 0.39 | 1% | 0.00 |
+| Block | 0 | 1 | 0 | 0% | 1 |  | 0.04 | 0.04 | 1% | 0.00 |
+| button | 0 | 18 | 0 | 0% | 18 |  | 0.47 | 0.65 | 1.5% | 0.00 |
+| Danger | 0 | 8 | 0 | 0% | 8 |  | 0.52 | 0.72 | 1% | 0.00 |
 | Group | 1 | 3 | 2 | 40% | 5 |  | 1.11 | 3.36 | 1% | 0.00 |
 | calendar | 0 | 1 | 0 | 0% | 1 |  | 0.44 | 0.44 | 1% | 0.00 |
 | Button | 0 | 6 | 0 | 0% | 6 |  | 0.01 | 0.05 | 1% | 0.00 |
@@ -26,7 +26,7 @@ Generated 2026-12-11T20:38:36.586Z · platform: React · baseline: Figma exports
 | SelectGroup | 0 | 0 | 1 | 100% | 1 |  | 8.61 | 8.61 | 5.5% | 0.00 |
 | YearField | 0 | 1 | 0 | 0% | 1 |  | 4.19 | 4.19 | 4.5% | 0.00 |
 | card | 0 | 0 | 0 | 0% | 0 |  | — | — | 1% | — |
-| GridIcon | 0 | 0 | 2 | 100% | 2 |  | 2.4 | 3.13 | 1% | 0.00 |
+| GridIcon | 0 | 0 | 2 | 100% | 2 |  | 2.37 | 3.09 | 1% | -0.03 |
 | GridPricing | 0 | 0 | 2 | 100% | 2 |  | 13.69 | 16.43 | 1% | 0.00 |
 | Slot | 0 | 1 | 0 | 0% | 1 |  | 0 | 0 | 1% | 0.00 |
 | Field | 0 | 9 | 0 | 0% | 9 |  | 0.16 | 0.9 | 2.5% | 0.00 |
@@ -51,7 +51,7 @@ Generated 2026-12-11T20:38:36.586Z · platform: React · baseline: Figma exports
 | Image | 0 | 1 | 1 | 50% | 2 |  | 2.5 | 4.78 | 1% | 0.00 |
 | Newsletter | 0 | 1 | 1 | 50% | 2 |  | 2.66 | 5.2 | 1% | 0.00 |
 | Slot | 0 | 0 | 0 | 0% | 0 |  | — | — | 1% | — |
-| Button | 0 | 12 | 0 | 0% | 12 |  | 0.02 | 0.17 | 1% | -0.31 |
+| Button | 0 | 12 | 0 | 0% | 12 |  | 0.02 | 0.17 | 1% | 0.00 |
 | Field | 0 | 6 | 0 | 0% | 6 |  | 2.13 | 2.72 | 3.5% | 0.00 |
 | menu | 0 | 1 | 0 | 0% | 1 |  | 0.17 | 0.17 | 1% | 0.00 |
 | Header | 0 | 1 | 0 | 0% | 1 |  | 0.84 | 0.84 | 1% | 0.00 |
@@ -63,8 +63,8 @@ Generated 2026-12-11T20:38:36.586Z · platform: React · baseline: Figma exports
 | ButtonList | 0 | 2 | 0 | 0% | 2 |  | 0.02 | 0.03 | 1% | 0.00 |
 | Pill | 0 | 3 | 0 | 0% | 3 |  | 0.21 | 0.55 | 1% | 0.00 |
 | PillList | 0 | 2 | 0 | 0% | 2 |  | 0.41 | 0.6 | 1% | 0.00 |
-| notification | 0 | 2 | 0 | 0% | 2 |  | 0.17 | 0.2 | 1% | -0.49 |
-| Accordion | 0 | 0 | 2 | 100% | 2 |  | 2.06 | 2.9 | 1% | 0.00 |
+| notification | 0 | 2 | 0 | 0% | 2 |  | 0.17 | 0.2 | 1% | 0.00 |
+| Accordion | 0 | 0 | 2 | 100% | 2 |  | 2.08 | 2.93 | 1% | 0.02 |
 | Product | 0 | 0 | 2 | 100% | 2 |  | 7.62 | 10.91 | 1% | 0.00 |
 | ProductResults | 1 | 0 | 2 | 100% | 2 |  | 3.1 | 4.52 | 1% | 0.00 |
 | pagination | 0 | 0 | 1 | 100% | 1 |  | 2.17 | 2.17 | 1% | 0.00 |
@@ -74,8 +74,8 @@ Generated 2026-12-11T20:38:36.586Z · platform: React · baseline: Figma exports
 | Page | 0 | 3 | 0 | 0% | 3 |  | 0.05 | 0.05 | 1% | 0.00 |
 | Previous | 0 | 2 | 0 | 0% | 2 |  | 0.02 | 0.03 | 1% | 0.00 |
 | Image | 0 | 2 | 0 | 0% | 2 |  | 0 | 0 | 1% | 0.00 |
-| ImageContent | 0 | 1 | 1 | 50% | 2 |  | 3.5 | 6.83 | 1% | 0.00 |
-| ImageContentReverse | 0 | 1 | 1 | 50% | 2 |  | 2.15 | 3.87 | 1% | 0.00 |
+| ImageContent | 0 | 1 | 1 | 50% | 2 |  | 3.56 | 6.84 | 1% | 0.06 |
+| ImageContentReverse | 0 | 1 | 1 | 50% | 2 |  | 2.05 | 3.82 | 1% | -0.10 |
 | ImageDouble | 0 | 2 | 0 | 0% | 2 |  | 0 | 0 | 1% | 0.00 |
 | Card | 0 | 4 | 0 | 0% | 4 |  | 0.85 | 1.2 | 2.5% | 0.00 |
 | InfoCard | 0 | 1 | 0 | 0% | 1 |  | 0 | 0 | 1% | 0.00 |
@@ -96,7 +96,7 @@ Generated 2026-12-11T20:38:36.586Z · platform: React · baseline: Figma exports
 | text | 0 | 1 | 0 | 0% | 1 |  | 0.1 | 0.1 | 1% | 0.00 |
 | Field | 0 | 6 | 0 | 0% | 6 |  | 1.8 | 2.07 | 3% | 0.00 |
 | Code | 0 | 1 | 0 | 0% | 1 |  | 0.7 | 0.7 | 1% | 0.00 |
-| ContentHeading | 0 | 0 | 2 | 100% | 2 |  | 1.26 | 1.29 | 1% | 0.03 |
+| ContentHeading | 0 | 2 | 0 | 0% | 2 |  | 0.48 | 0.54 | 1% | 0.00 |
 | ContentTitle | 0 | 2 | 0 | 0% | 2 |  | 0.12 | 0.24 | 1% | 0.00 |
 | Emphasis | 0 | 1 | 0 | 0% | 1 |  | 0 | 0 | 1% | 0.00 |
 | Heading | 0 | 1 | 0 | 0% | 1 |  | 0.52 | 0.52 | 1% | 0.00 |
@@ -174,9 +174,9 @@ Exported larger than the component; the baseline is cropped to the node box befo
 
 ## GridIcon — worst failures
 
-- 3.13% (dw 0, dh -932) — {"Platform":"Mobile"}
+- 3.09% (dw 0, dh -932) — {"Platform":"Mobile"}
   - diff/react/components/cardGridIcon/348-13222.triptych.png
-- 1.67% (dw 0, dh -188) — {"Platform":"Desktop"}
+- 1.65% (dw 0, dh -188) — {"Platform":"Desktop"}
   - diff/react/components/cardGridIcon/2143-14417.triptych.png
 
 ## GridPricing — worst failures
@@ -273,9 +273,9 @@ Exported larger than the component; the baseline is cropped to the node box befo
 
 ## Accordion — worst failures
 
-- 2.9% (dw 0, dh -710) — {"Platform":"Mobile"}
+- 2.93% (dw 0, dh -708) — {"Platform":"Mobile"}
   - diff/react/components/pageAccordion/348-13174.triptych.png
-- 1.22% (dw 0, dh -666) — {"Platform":"Desktop"}
+- 1.24% (dw 0, dh -664) — {"Platform":"Desktop"}
   - diff/react/components/pageAccordion/2142-11009.triptych.png
 
 ## Product — worst failures
@@ -304,12 +304,12 @@ Exported larger than the component; the baseline is cropped to the node box befo
 
 ## ImageContent — worst failures
 
-- 6.83% (dw 0, dh -702) — {"Platform":"Mobile"}
+- 6.84% (dw 0, dh -700) — {"Platform":"Mobile"}
   - diff/react/components/panelImageContent/348-13475.triptych.png
 
 ## ImageContentReverse — worst failures
 
-- 3.87% (dw 0, dh -922) — {"Platform":"Mobile"}
+- 3.82% (dw 0, dh -920) — {"Platform":"Mobile"}
   - diff/react/components/panelImageContentReverse/348-15102.triptych.png
 
 ## Field — worst failures
@@ -320,13 +320,6 @@ Exported larger than the component; the baseline is cropped to the node box befo
   - diff/react/components/selectField/622-21404.triptych.png
 - 2.41% (dw 0, dh 0) — {"State":"Error","Value Type":"Default"}
   - diff/react/components/selectField/589-17424.triptych.png
-
-## ContentHeading — worst failures
-
-- 1.29% (dw 0, dh -2) — {"Align":"Center"}
-  - diff/react/components/textContentHeading/2153-7835.triptych.png
-- 1.23% (dw 0, dh -2) — {"Align":"Start"}
-  - diff/react/components/textContentHeading/2144-3863.triptych.png
 
 ## tooltip — worst failures
 

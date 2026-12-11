@@ -4,7 +4,7 @@ import { LitElement, html, css, unsafeCSS, nothing } from 'lit';
 import styles0 from './host.css?inline';
 import './light.css';
 import { PageAccordionDefaults, type PageAccordionProps } from './contract';
-import '../TextContentHeading/scaffold';
+import '../TextContentHeading/component';
 import '../Accordion/scaffold';
 
 const TAG = 'page-accordion';
